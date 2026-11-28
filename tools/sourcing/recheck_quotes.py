@@ -345,6 +345,12 @@ def cmd_build(args):
     print(f"built {len(batches)} batches over {len(claims)} quotes -> {args.out}")
 
 
+def _cited_sites(quotes):
+    """Per quote id, the citation sites that cite it in the emitted data today."""
+    claims, _ = reconstruct_claims(quotes)
+    return {q: {site_of(t) for t in lines} for q, lines in claims.items()}
+
+
 def cmd_apply(args):
     quotes = {q["id"]: q for q in _jsonl("quotes.jsonl")}
     claims = {}
@@ -420,6 +426,15 @@ def cmd_apply(args):
     # makes a NEW quote). Left in, it is re-proposed by every pass for ever and reads as
     # an open item that nothing can close.
     flagged = [f for f in flagged if f.get("qid") in quotes]
+    # Same for a split row once its rejected sites are demoted: the quote stays cited
+    # (at the sites the judge confirmed), so the qid test above keeps it, yet nothing at
+    # the rejected sites is left to demote, and the row reads as open for ever.
+    # Only carried-over rows: this pass's own were built from live sites moments ago.
+    if any(f.get("sites") and f["qid"] not in judged for f in flagged):
+        cited = _cited_sites(quotes)
+        flagged = [f for f in flagged
+                   if not f.get("sites") or f["qid"] in judged
+                   or set(f["sites"]) & cited.get(f["qid"], set())]
     disputed = {q: d for q, d in disputed.items() if q in quotes}
     # ``.get``: the carried-over rows come from an older file that may predate a key.
     flagged.sort(key=lambda x: (bool(x.get("present")), bool(x.get("supports"))))

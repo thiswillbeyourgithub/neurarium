@@ -239,6 +239,40 @@ class ApplyMergeTest(unittest.TestCase):
             self.assertEqual(flagged, {live})
 
 
+    def test_a_split_flag_whose_rejected_sites_no_longer_cite_it_is_dropped(self):
+        # A split verdict flags only its rejected sites; once demote_quotes.py removed the
+        # source there the quote is still cited elsewhere, so the qid prune keeps the row
+        # and it lingers as an open item (three did, from the excretion and demographics
+        # passes). A row whose rejected site still cites the quote stays.
+        quotes = [q for q in R._jsonl("quotes.jsonl")][:3]
+        done, open_, judged = (q["id"] for q in quotes)
+        with tempfile.TemporaryDirectory() as tmp:
+            cache, batches = Path(tmp) / "cache", Path(tmp) / "batches"
+            cache.mkdir(), batches.mkdir()
+            (cache / "quote_recheck_flagged.json").write_text(json.dumps([
+                {"qid": done, "sites": ["drug:x/a"], "note": "already demoted"},
+                {"qid": open_, "sites": ["drug:x/b"], "note": "still to demote"}]),
+                encoding="utf-8")
+            (batches / "batch_0.json").write_text(
+                json.dumps({"pages": {}, "items": [{"qid": judged, "page_ref": "x:1",
+                                                    "quote": "q", "claims": ["c"]}]}),
+                encoding="utf-8")
+            verdicts = Path(tmp) / "v.json"
+            verdicts.write_text(json.dumps({"verdicts": {
+                judged: {"present": True, "supports": True}}}), encoding="utf-8")
+            old, old_cited = R.CACHE, R._cited_sites
+            try:
+                R.CACHE = str(cache)
+                R._cited_sites = lambda _q: {done: {"drug:x/keep"},
+                                             open_: {"drug:x/keep", "drug:x/b"}}
+                R.cmd_apply(argparse.Namespace(batches=str(batches),
+                                               verdicts=str(verdicts), llm="sonnet"))
+            finally:
+                R.CACHE, R._cited_sites = old, old_cited
+            flagged = {f["qid"] for f in json.loads(
+                (cache / "quote_recheck_flagged.json").read_text(encoding="utf-8"))}
+            self.assertEqual(flagged, {open_})
+
 class SiteKeyedJudgeTest(unittest.TestCase):
     """A judge verdict covers the claim(s) it was shown, never a claim added later.
 
