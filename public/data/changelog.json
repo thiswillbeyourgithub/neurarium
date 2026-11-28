@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.189.2",
+      "date": "2026-11-28",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "The quote recheck no longer keeps a flag open once the claim it rejected has already lost that quote, which cleared three stale flags whose citations were already corrected",
+          "commits": [
+            "e8530e9d"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.189.1",
       "date": "2026-11-28",
       "entries": [
