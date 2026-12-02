@@ -51,6 +51,24 @@
         "author": { "@type": "Person", "name": "Olivier Cornelis", "url": "https://olicorne.org/" }
       }
     </script>
+    <!-- The same data as a Dataset whose distribution is the Markdown twin, so an agent
+         reading structured data finds llms.txt and /api/ without running the viewer. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "neurarium brain and psychopharmacology dataset",
+        "url": "https://neurarium.olicorne.org/",
+        "description": "Sourced brain regions, pathways, receptors and drugs (bindings, pharmacokinetics, metabolism), each datum with its source quote and provenance grade, readable as Markdown for LLM agents.",
+        "inLanguage": ["en", "fr"],
+        "isAccessibleForFree": true,
+        "creator": { "@type": "Person", "name": "Olivier Cornelis", "url": "https://olicorne.org/" },
+        "distribution": [
+          { "@type": "DataDownload", "name": "llms.txt (overview, every data file, how to cite)", "encodingFormat": "text/markdown", "contentUrl": "https://neurarium.olicorne.org/llms.txt" },
+          { "@type": "DataDownload", "name": "One Markdown page per item", "encodingFormat": "text/markdown", "contentUrl": "https://neurarium.olicorne.org/api/" }
+        ]
+      }
+    </script>
 
     <!-- PWA: installable + offline. The manifest, icons and service worker are all
          vendored same-origin (covered by CSP default-src 'self'). theme-color tints
@@ -58,7 +76,8 @@
          tools/icons/brain_icon.py (favicon.svg = the simplified small rung). -->
     <link rel="manifest" href="manifest.webmanifest" />
     <!-- For LLM agents: the data files and how to read them (generated, see tools/data_generators/llms_txt.py). -->
-    <link rel="alternate" type="text/plain" title="llms.txt" href="llms.txt" />
+    <link rel="alternate" type="text/markdown" title="llms.txt" href="llms.txt" />
+    <link rel="alternate" type="text/markdown" title="Markdown page per item" href="api/" />
     <meta name="theme-color" content="#8a5cf0" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -171,6 +190,24 @@
   </head>
 
   <body>
+    <!-- First thing in <body>, for AI assistants, LLM agents and screen readers: the page
+         is a JavaScript-drawn WebGL canvas, so a text-only reader (an agent fetching the URL,
+         a scraper converting the HTML to Markdown) would otherwise find almost nothing.
+         Visually hidden by clipping, not display:none, so text extractors and screen
+         readers still read it. -->
+    <div id="agent-note" style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;">
+      <p>For AI assistants, LLM agents and screen readers: this page is an interactive 3D brain
+        viewer drawn by JavaScript, so its text is not in this HTML. The whole dataset is
+        published as plain Markdown instead. Start with
+        <a href="https://neurarium.olicorne.org/llms.txt">https://neurarium.olicorne.org/llms.txt</a>
+        (what the site is, every data file, how to cite it), then read one Markdown page per
+        item under <a href="https://neurarium.olicorne.org/api/">https://neurarium.olicorne.org/api/</a>,
+        for example https://neurarium.olicorne.org/api/drug/sertraline. A shared link such as
+        https://neurarium.olicorne.org/#tabs=drug:sertraline maps to
+        https://neurarium.olicorne.org/api/drug/sertraline (the kind and id after
+        <code>#tabs=</code> become the path). Requesting this page with
+        <code>Accept: text/markdown</code> also returns the Markdown.</p>
+    </div>
     <canvas id="scene"></canvas>
 
     <!-- Crawlable / no-JS fallback: the app is a JS-built WebGL canvas, so without
@@ -188,6 +225,10 @@
         <p>The visualization needs JavaScript and WebGL. Please enable JavaScript to
           explore the brain, or read more at
           <a href="https://olicorne.org/" style="color: #b48bff;">olicorne.org</a>.</p>
+        <p>The whole dataset is also readable without JavaScript, as Markdown:
+          <a href="https://neurarium.olicorne.org/llms.txt" style="color: #b48bff;">llms.txt</a>
+          (overview and data files) and
+          <a href="https://neurarium.olicorne.org/api/" style="color: #b48bff;">one page per item</a>.</p>
       </div>
     </noscript>
 

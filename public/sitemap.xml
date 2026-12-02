@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Two pages: the viewer and the drugs map (drugs-map.html, whose canonical is its
+<!-- The viewer, its Markdown overview for LLM agents (llms.txt), and the drugs map (drugs-map.html, whose canonical is its
      own host, drugsmap.olicorne.org). Deep links are hash fragments (#focusDrug=...),
      which crawlers fold into the page URL, so there is nothing more to list. No
      <lastmod> on purpose: a hardcoded date would go stale. -->
@@ -8,6 +8,11 @@
     <loc>https://neurarium.olicorne.org/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://neurarium.olicorne.org/llms.txt</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://drugsmap.olicorne.org/</loc>

@@ -23,7 +23,10 @@
     <meta property="og:url" content="https://drugsmap.olicorne.org/" />
     <meta property="og:image" content="https://drugsmap.olicorne.org/og-drugs-map.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="alternate" type="text/plain" title="llms.txt" href="llms.txt" />
+    <!-- For LLM agents: the map's Markdown description, the dataset overview, the per-item pages. -->
+    <link rel="alternate" type="text/markdown" title="DrugsMap (Markdown)" href="drugs-map/README.md" />
+    <link rel="alternate" type="text/markdown" title="llms.txt" href="llms.txt" />
+    <link rel="alternate" type="text/markdown" title="Markdown page per item" href="api/" />
     <!-- Installable as its own app: drugs-map.webmanifest is neurarium's manifest
          with the map's name, id and start_url (`drugs-map`, which the inner Caddyfile
          rewrites to this page on both hosts), sharing the brain icons. -->
@@ -63,6 +66,19 @@
     <link rel="stylesheet" href="css/modals.css" />
   </head>
   <body class="dmp">
+    <!-- First thing in <body>, for AI assistants, LLM agents and screen readers (see the
+         same note in index.html): visually hidden by clipping, not display:none. -->
+    <div id="agent-note" style="position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;">
+      <p>For AI assistants, LLM agents and screen readers: this page is an interactive map of
+        drugs by receptor binding profile, drawn by JavaScript, so its text is not in this
+        HTML. Its data is published as plain Markdown instead: how the map is built at
+        <a href="https://neurarium.olicorne.org/drugs-map.md">https://neurarium.olicorne.org/drugs-map.md</a>,
+        the whole dataset at
+        <a href="https://neurarium.olicorne.org/llms.txt">https://neurarium.olicorne.org/llms.txt</a>,
+        and one Markdown page per drug under
+        <a href="https://neurarium.olicorne.org/api/drug/">https://neurarium.olicorne.org/api/drug/</a>,
+        for example https://neurarium.olicorne.org/api/drug/sertraline.</p>
+    </div>
     <!-- Top banner stack, as in index.html: the error banners (js/error-banner.js) write here. -->
     <div id="banners"></div>
     <!-- "Work in progress" popup (js/dev-notice.js, only when DEV=1): when the server

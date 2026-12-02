@@ -1,10 +1,25 @@
 # neurarium is a single-page app; everything worth indexing is the one page.
 # Allow all crawlers, point them at the sitemap. The bulky vendored library and
 # raw data files are not pages, so keep them out of the crawl budget.
-# LLM agents: read /llms.txt instead of crawling; the code and data are on GitHub.
+# LLM agents: the whole site is readable as Markdown. Start at
+# https://neurarium.olicorne.org/llms.txt (overview + every data file), then one page per
+# item under https://neurarium.olicorne.org/api/ (e.g. /api/drug/sertraline).
 User-agent: *
 Allow: /
+Allow: /llms.txt
+Allow: /api/
 Disallow: /vendor/
 Disallow: /data/
+
+# Assistants fetching a page because a person asked them to may also read the data files
+# llms.txt links to (a group naming an agent replaces the * group for it).
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
+User-agent: MistralAI-User
+User-agent: Google-NotebookLM
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /vendor/
 
 Sitemap: https://neurarium.olicorne.org/sitemap.xml
