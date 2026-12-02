@@ -160,8 +160,15 @@
 	# (2) The pages advertise their Markdown twin in a header, which a harness sees even
 	# when it discards the <head>. Vary because (3) answers the same URL two ways.
 	# `header` runs before `rewrite`, so the short /drugs-map address is listed itself.
+	# The map lists its own README first, as its <head> does: an agent that reads only the
+	# first link should land on the page it fetched, not on the viewer's overview. The
+	# links are root-relative so they resolve on drugsmap.olicorne.org too (the outer proxy
+	# rewrites its `/` to /drugs-map.html, so that host's root matches @map_shell here).
 	@shell path / /index.html /drugs-map /drugs-map.html
-	header @shell Link `</llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/>; rel="alternate"; type="text/markdown"; title="Markdown page per item"`
+	@viewer_shell path / /index.html
+	@map_shell path /drugs-map /drugs-map.html
+	header @viewer_shell Link `</llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/>; rel="alternate"; type="text/markdown"; title="Markdown page per item"`
+	header @map_shell Link `</drugs-map.md>; rel="alternate"; type="text/markdown"; title="DrugsMap (Markdown)", </llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/drug/>; rel="alternate"; type="text/markdown"; title="Markdown page per drug"`
 	header @shell X-Llms-Txt /llms.txt
 	header @shell Vary "Accept, User-Agent"
 

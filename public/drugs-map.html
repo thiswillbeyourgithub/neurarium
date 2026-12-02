@@ -27,6 +27,28 @@
     <link rel="alternate" type="text/markdown" title="DrugsMap (Markdown)" href="drugs-map/README.md" />
     <link rel="alternate" type="text/markdown" title="llms.txt" href="llms.txt" />
     <link rel="alternate" type="text/markdown" title="Markdown page per item" href="api/" />
+    <!-- The map as a Dataset whose distribution is its Markdown twin, as index.html does
+         for the viewer: an agent reading structured data finds the README, llms.txt and the
+         per-drug pages without running the map. Absolute URLs, since this page is served
+         under two hosts and JSON-LD has no base URL. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "DrugsMap: psychiatric drugs by receptor binding profile",
+        "url": "https://drugsmap.olicorne.org/",
+        "description": "Psychiatric and CNS drugs placed by similarity of their receptor binding profiles (PCA), built from neurarium's sourced dataset, readable as Markdown for LLM agents.",
+        "inLanguage": ["en", "fr"],
+        "isAccessibleForFree": true,
+        "isPartOf": { "@type": "Dataset", "name": "neurarium", "url": "https://neurarium.olicorne.org/" },
+        "creator": { "@type": "Person", "name": "Olivier Cornelis", "url": "https://olicorne.org/" },
+        "distribution": [
+          { "@type": "DataDownload", "name": "How the map is built (Markdown)", "encodingFormat": "text/markdown", "contentUrl": "https://neurarium.olicorne.org/drugs-map.md" },
+          { "@type": "DataDownload", "name": "llms.txt (the whole neurarium dataset, how to cite)", "encodingFormat": "text/markdown", "contentUrl": "https://neurarium.olicorne.org/llms.txt" },
+          { "@type": "DataDownload", "name": "One Markdown page per drug", "encodingFormat": "text/markdown", "contentUrl": "https://neurarium.olicorne.org/api/drug/" }
+        ]
+      }
+    </script>
     <!-- Installable as its own app: drugs-map.webmanifest is neurarium's manifest
          with the map's name, id and start_url (`drugs-map`, which the inner Caddyfile
          rewrites to this page on both hosts), sharing the brain icons. -->
@@ -79,6 +101,20 @@
         <a href="https://neurarium.olicorne.org/api/drug/">https://neurarium.olicorne.org/api/drug/</a>,
         for example https://neurarium.olicorne.org/api/drug/sertraline.</p>
     </div>
+    <!-- No-JS fallback, as in index.html: the map is drawn by JavaScript, so a visitor or
+         text-only reader without it gets the Markdown links instead of an empty page. -->
+    <noscript>
+      <div style="max-width: 40em; margin: 2em auto; font-family: system-ui, sans-serif; line-height: 1.6;">
+        <h1>DrugsMap</h1>
+        <p>An interactive map of psychiatric and CNS drugs placed by similarity of their receptor
+          binding profiles, built from <a href="https://neurarium.olicorne.org/">neurarium</a>'s sourced
+          dataset. The map needs JavaScript.</p>
+        <p>Its data is also readable without JavaScript, as Markdown:
+          <a href="https://neurarium.olicorne.org/drugs-map.md">how the map is built</a>,
+          <a href="https://neurarium.olicorne.org/llms.txt">llms.txt</a> (the whole dataset) and
+          <a href="https://neurarium.olicorne.org/api/drug/">one page per drug</a>.</p>
+      </div>
+    </noscript>
     <!-- Top banner stack, as in index.html: the error banners (js/error-banner.js) write here. -->
     <div id="banners"></div>
     <!-- "Work in progress" popup (js/dev-notice.js, only when DEV=1): when the server

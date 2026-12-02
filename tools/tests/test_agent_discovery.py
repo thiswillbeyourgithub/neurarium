@@ -88,11 +88,22 @@ class AgentNoteTest(unittest.TestCase):
                     self.assertIn(f"{SITE}/llms.txt", content)
 
     def test_dataset_distribution_points_at_llms_txt(self):
-        _, page = _parse("index.html")
-        datasets = [d for d in page.ld_json if d.get("@type") == "Dataset"]
-        self.assertEqual(len(datasets), 1)
-        urls = {d["contentUrl"] for d in datasets[0]["distribution"]}
-        self.assertIn(f"{SITE}/llms.txt", urls)
+        for name in ("index.html", "drugs-map.html"):
+            with self.subTest(page=name):
+                _, page = _parse(name)
+                datasets = [d for d in page.ld_json if d.get("@type") == "Dataset"]
+                self.assertEqual(len(datasets), 1)
+                urls = {d["contentUrl"] for d in datasets[0]["distribution"]}
+                self.assertIn(f"{SITE}/llms.txt", urls)
+
+    def test_noscript_links_the_markdown_twin(self):
+        # A no-JS reader gets an empty canvas otherwise: the fallback must name llms.txt.
+        for name in ("index.html", "drugs-map.html"):
+            with self.subTest(page=name):
+                text, _ = _parse(name)
+                noscript = re.search(r"<noscript>.*?</noscript>", text, re.S)
+                self.assertIsNotNone(noscript, f"{name}: no <noscript> fallback")
+                self.assertIn(f"{SITE}/llms.txt", noscript.group(0))
 
 
 class CrawlerFilesTest(unittest.TestCase):
@@ -115,7 +126,9 @@ class CaddyNegotiationTest(unittest.TestCase):
         self.caddy = (ROOT / "docker" / "Caddyfile").read_text(encoding="utf-8")
 
     def test_link_header_and_aliases(self):
-        self.assertRegex(self.caddy, r'header @shell Link `</llms.txt>; rel="alternate"; type="text/markdown"')
+        self.assertRegex(self.caddy, r'header @viewer_shell Link `</llms.txt>; rel="alternate"; type="text/markdown"')
+        # The map's header names its own README first, like its <head>, not the viewer's overview.
+        self.assertRegex(self.caddy, r'header @map_shell Link `</drugs-map.md>; rel="alternate"; type="text/markdown"')
         for alias in ("/.well-known/llms.txt", "/llms-full.txt", "/index.html.md"):
             self.assertIn(alias, self.caddy)
 
