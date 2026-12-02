@@ -533,6 +533,7 @@
   "GABA transporter (GAT)": "Transporteur du GABA (GAT)",
   "GABA-A subunit assays were read as nicotinic receptor ones (alprazolam showed a 1 nM nicotinic affinity), and 71 \"bindings\" resting only on null results or a 1000 nM screening ceiling are removed, such as venlafaxine at opioid receptors": "Les essais sur sous-unités GABA-A étaient lus comme nicotiniques (l'alprazolam affichait une affinité nicotinique de 1 nM), et 71 « liaisons » qui ne reposaient que sur des résultats nuls ou un plafond de criblage à 1000 nM sont retirées, comme la venlafaxine aux récepteurs opioïdes",
   "GABAergic": "GABAergique",
+  "GBL (gamma-butyrolactone) joins the drugs as a recreational drug: it is inactive itself and acts through GHB, so its panel borrows sodium oxybate's GABA-B binding, with its class, prodrug flag, lipophilicity and polar surface area all sourced": "Le GBL (gamma-butyrolactone) rejoint les médicaments comme drogue récréative : inactif par lui-même, il agit via le GHB, donc son panneau reprend la liaison GABA-B de l'oxybate de sodium, avec sa classe, son statut de promédicament, sa lipophilie et sa surface polaire tous sourcés",
   "Germany": "Allemagne",
   "Gi GPCR in hypothalamic SCN + pituitary pars tuberalis; sleep/circadian, ramelteon target.": "RCPG Gi dans le NSC hypothalamique et la pars tuberalis hypophysaire ; sommeil/circadien, cible du ramelteon.",
   "Gi GPCR in hypothalamic SCN; drives circadian phase-shifting.": "RCPG Gi dans le NSC hypothalamique ; gère le décalage de phase circadien.",
