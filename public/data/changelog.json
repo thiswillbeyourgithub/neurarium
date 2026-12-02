@@ -1,6 +1,27 @@
 {
   "versions": [
     {
+      "version": "3.190.0",
+      "date": "2026-12-02",
+      "entries": [
+        {
+          "category": "added",
+          "text": "AI assistants and agents now find the Markdown version of the site far more easily: the pages announce it in their HTTP headers, in a hidden note at the top of the page, in structured data, in the sitemap and in robots.txt; a request asking for Markdown (or coming from a known AI agent or a command-line tool) gets it directly, common guesses such as /.well-known/llms.txt or /index.html.md lead to it, and an unknown address answers with a pointer to it",
+          "commits": [
+            "0c332d7b",
+            "4f9283b2"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "An /api/target/ address naming a receptor now leads to that receptor's page, matching the viewer's shared links",
+          "commits": [
+            "0c332d7b"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.189.3",
       "date": "2026-12-02",
       "entries": [
