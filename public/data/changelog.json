@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.190.3",
+      "date": "2026-12-02",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "Behind the scenes: a data build that stops on an error no longer leaves the published brain shapes deleted",
+          "commits": [
+            "b313d754"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.190.2",
       "date": "2026-12-02",
       "entries": [
