@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.190.2",
+      "date": "2026-12-02",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "The page description shown by search engines and link previews now also tells AI assistants where the Markdown version of the site lives",
+          "commits": [
+            "3e41a897"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.190.1",
       "date": "2026-12-02",
       "entries": [
