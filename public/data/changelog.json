@@ -1,6 +1,26 @@
 {
   "versions": [
     {
+      "version": "3.190.1",
+      "date": "2026-12-02",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "The EN/FR switch works again on a link that names a language (such as `?lang=fr`): clicking the other language used to reload the same address and land back in the first one",
+          "commits": [
+            "2658db7c"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "On the drugs map's own site, the links back to the 3D viewer now keep the language you are reading in, instead of opening it in the browser's default language",
+          "commits": [
+            "85af9820"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.190.0",
       "date": "2026-12-02",
       "entries": [
