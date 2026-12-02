@@ -27,7 +27,7 @@ import { createControls } from "./controls.js";
 import { LIST_SEP } from "../url-state.js";
 import { viewerUrl } from "./site.js";
 
-const { t } = window.__I18N__;
+const { t, lang } = window.__I18N__;
 const PAD = 30;
 // Room on the right for the names of the rightmost points.
 const PAD_RIGHT = 130;
@@ -508,4 +508,4 @@ function gridLines(b, k, angle) {
 }
 
 // The 3D viewer opened on one drug's tab (the `tabs` deep link, js/url-state.js).
-const drugUrl = (drug) => `${viewerUrl()}#tabs=drug:${encodeURIComponent(drug.id)}`;
+const drugUrl = (drug) => `${viewerUrl(lang)}#tabs=drug:${encodeURIComponent(drug.id)}`;

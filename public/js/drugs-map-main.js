@@ -21,8 +21,8 @@ async function main() {
   wireThemeButton(createTheme());
   // Rendered here rather than by i18n.js's data-i18n-html pass, which runs at
   // DOMContentLoaded and would overwrite a link filled before it with the bare template.
-  document.getElementById("dmp-intro").innerHTML = tHtml("drugmap.page.intro", { url: viewerUrl() });
-  document.getElementById("dmp-viewer").href = viewerUrl();
+  document.getElementById("dmp-intro").innerHTML = tHtml("drugmap.page.intro", { url: viewerUrl(lang) });
+  document.getElementById("dmp-viewer").href = viewerUrl(lang);
   document.getElementById("dmp-readme").href = readmeUrl(lang);
   showDevNotice();
 

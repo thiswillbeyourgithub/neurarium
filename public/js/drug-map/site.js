@@ -31,9 +31,15 @@ const DRUGSMAP_HOST = "drugsmap.olicorne.org";
 /** True when the map is the whole site (served at `/`, or on the dedicated host). */
 const mapIsRoot = () => location.pathname === "/" || location.hostname === DRUGSMAP_HOST;
 
-/** The 3D viewer's address, without a hash. */
-export function viewerUrl() {
-  return mapIsRoot() ? NEURARIUM_URL : new URL("./", location.href).href.replace(/[?#].*$/, "");
+/**
+ * The 3D viewer's address, without a hash. At its canonical address the viewer is
+ * another origin, whose saved language is not this page's, so `lang` (the page's
+ * language) rides the link as `?lang=`, which the viewer adopts and saves (js/i18n.js).
+ * @param {string} [lang]
+ */
+export function viewerUrl(lang) {
+  if (!mapIsRoot()) return new URL("./", location.href).href.replace(/[?#].*$/, "");
+  return lang ? `${NEURARIUM_URL}?lang=${lang}` : NEURARIUM_URL;
 }
 
 /**
