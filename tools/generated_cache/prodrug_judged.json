@@ -76,5 +76,11 @@
   "metabolite": "Aprepitant",
   "drug_id": "aprepitant",
   "qid": "49c8561a"
+ },
+ "gbl": {
+  "index": 1,
+  "metabolite": "GHB (gamma-hydroxybutyrate)",
+  "drug_id": "sodium_oxybate",
+  "qid": "b16457fb"
  }
 }

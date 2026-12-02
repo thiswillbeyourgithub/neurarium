@@ -11568,6 +11568,7 @@
         "gabab_receptor": "https://en.wikipedia.org/w/index.php?oldid=1379126032",
         "gabapentin": "https://en.wikipedia.org/w/index.php?oldid=1379577616",
         "galantamine": "https://en.wikipedia.org/w/index.php?oldid=1354799288",
+        "gamma_butyrolactone": "https://en.wikipedia.org/w/index.php?oldid=1384134553",
         "ganaxolone": "https://en.wikipedia.org/w/index.php?oldid=1380834673",
         "glutethimide": "https://en.wikipedia.org/w/index.php?oldid=1373201068",
         "glycine_receptor": "https://en.wikipedia.org/w/index.php?oldid=1378371600",
@@ -12658,8 +12659,8 @@
         "unknown": 0
       },
       "drug_categories": {
-        "total": 361,
-        "verified": 350,
+        "total": 362,
+        "verified": 351,
         "uncertain": 0,
         "sourced": 0,
         "llm": 11,
@@ -12748,8 +12749,8 @@
         "unknown": 0
       },
       "drug_prodrug": {
-        "total": 14,
-        "verified": 14,
+        "total": 15,
+        "verified": 15,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12788,8 +12789,8 @@
         "unknown": 0
       },
       "drug_lipophilicity": {
-        "total": 345,
-        "verified": 345,
+        "total": 346,
+        "verified": 346,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12798,8 +12799,8 @@
         "unknown": 0
       },
       "drug_polar_surface": {
-        "total": 345,
-        "verified": 345,
+        "total": 346,
+        "verified": 346,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12888,8 +12889,8 @@
         "unknown": 0
       },
       "drug_metabolites": {
-        "total": 79,
-        "verified": 76,
+        "total": 80,
+        "verified": 77,
         "uncertain": 2,
         "sourced": 1,
         "llm": 0,
@@ -13138,10 +13139,10 @@
         "unknown": 0
       },
       "references": {
-        "total": 518,
+        "total": 519,
         "verified": 0,
         "uncertain": 0,
-        "sourced": 518,
+        "sourced": 519,
         "llm": 0,
         "nosource": 0,
         "missing": 0,
@@ -13149,15 +13150,15 @@
       }
     },
     "nodes": {
-      "total": 12166,
-      "verified": 11298,
+      "total": 12171,
+      "verified": 11303,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 11747,
+      "backed": 11752,
       "pct_backed": 97
     },
     "ki_coverage": {

@@ -1409,7 +1409,7 @@
   },
   "riluzole": {
    "name": "Riluzole",
-   "bindings": 1,
+   "bindings": 2,
    "metabolites": [],
    "candidates": [
     {
@@ -1508,6 +1508,42 @@
      "page": "methysergide",
      "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
      "qid": "47b4735f"
+    }
+   ]
+  },
+  "gbl": {
+   "name": "GBL",
+   "bindings": 0,
+   "metabolites": [
+    {
+     "name": "GHB (gamma-hydroxybutyrate)",
+     "drug_id": "sodium_oxybate"
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gamma_butyrolactone",
+     "line": "In humans, GBL acts as a prodrug for gamma -hydroxybutyric acid (GHB) and is often used as a recreational drug .",
+     "qid": "d3eb73a9"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gamma_butyrolactone",
+     "line": "its mechanism of action stems from its identity as a prodrug of GHB.",
+     "qid": "b16457fb"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gamma_butyrolactone",
+     "line": "Due to its property of being a prodrug of GHB which increases sleep related growth hormone (GH) secretion, GBL was sold as a nutritional supplement after the scheduling of GHB, under the names Revivarant and Renewtrient , until they were banned by the FDA.",
+     "qid": "93bdb7ec"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gamma_butyrolactone",
+     "line": "GBL is a prodrug of GHB (naturally produced) and its recreational use comes entirely as a result of this.",
+     "qid": "31e1585d"
     }
    ]
   }

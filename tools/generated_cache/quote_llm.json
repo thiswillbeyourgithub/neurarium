@@ -4422,6 +4422,9 @@
 "q_47bbcf6fa29a": {
 "drug:naltrexone/brands[Revia]": "sonnet"
 },
+"q_47dbc2705821": {
+"drug:gbl/categories": "opus"
+},
 "q_47f1d6cb5331": {
 "drug:thiopental/brands[Pentothal]": "sonnet",
 "drug:thiopental/formulations[injection]/brands[Pentothal]": "opus"
@@ -15433,6 +15436,10 @@
 },
 "q_fbb68c567d7a": {
 "drug:cocaine/categories": "opus"
+},
+"q_fbb8f49f0d2f": {
+"drug:gbl/metabolites[ghb]": "opus",
+"drug:gbl/prodrug": "opus"
 },
 "q_fbd2223aba80": {
 "drug:donepezil/first_approval": "opus",

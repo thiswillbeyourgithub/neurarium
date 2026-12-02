@@ -5038,6 +5038,33 @@
     "value": 5.0
    }
   },
+  "gbl": {
+   "cid": 7302,
+   "tpsa": {
+    "sources": [
+     {
+      "corpus": "pubchem",
+      "extraction": "code",
+      "page": "7302",
+      "provenance": "verified",
+      "quote": "Topological polar surface area: 26.3 Å²"
+     }
+    ],
+    "value": 26.3
+   },
+   "xlogp": {
+    "sources": [
+     {
+      "corpus": "pubchem",
+      "extraction": "code",
+      "page": "7302",
+      "provenance": "verified",
+      "quote": "XLogP3: -0.6"
+     }
+    ],
+    "value": -0.6
+   }
+  },
   "glutethimide": {
    "bbb": {
     "label": "BBB+",

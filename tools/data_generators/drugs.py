@@ -498,6 +498,7 @@ DRUG_ALIASES: dict[str, list[str]] = {
     # The one that prompted this: GHB is modeled under its medicine name.
     "sodium_oxybate": ["GHB", "gamma-hydroxybutyrate", "gamma hydroxybutyrate",
                        "gamma-hydroxybutyric acid", "oxybate", "Xyrem"],
+    "gbl": ["gamma-butyrolactone", "γ-butyrolactone", "butyrolactone", "4-butyrolactone"],
     "ethanol": ["alcohol", "alcool", "ethyl alcohol", "EtOH", "booze"],
     "mdma": ["ecstasy", "molly", "XTC", "3,4-methylenedioxymethamphetamine"],
     "methamphetamine": ["meth", "crystal meth", "crystal", "ice", "metamfetamine",
