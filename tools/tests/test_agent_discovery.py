@@ -77,6 +77,16 @@ class AgentNoteTest(unittest.TestCase):
                 md = {a["href"] for a in page.alternates if a.get("type") == "text/markdown"}
                 self.assertLessEqual({"llms.txt", "api/"}, md)
 
+    def test_descriptions_name_llms_txt(self):
+        # Title + description survive every HTML-to-text extractor, even one that drops the note.
+        for name in ("index.html", "drugs-map.html"):
+            with self.subTest(page=name):
+                text, _ = _parse(name)
+                tags = re.findall(r'<meta (?:name|property)="(?:og:|twitter:)?description" content="([^"]*)"', text)
+                self.assertTrue(tags)
+                for content in tags:
+                    self.assertIn(f"{SITE}/llms.txt", content)
+
     def test_dataset_distribution_points_at_llms_txt(self):
         _, page = _parse("index.html")
         datasets = [d for d in page.ld_json if d.get("@type") == "Dataset"]
