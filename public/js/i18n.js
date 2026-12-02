@@ -108,10 +108,20 @@
 
   // Persist the choice and reload (js/data.js resolves the data language at
   // load, so a live re-render isn't needed - a reload is simplest and robust).
+  // A ?lang= in the address outranks the saved choice (detectLang), so a plain
+  // reload of `/?lang=fr` would land back in French: rewrite the param to the new
+  // language instead (also the only carrier when storage is unavailable).
   function setLang(next) {
     if (SUPPORTED.indexOf(next) === -1 || next === lang) return;
-    try { localStorage.setItem(STORAGE_KEY, next); } catch (e) { /* ignore */ }
-    location.reload();
+    var saved = true;
+    try { localStorage.setItem(STORAGE_KEY, next); } catch (e) { saved = false; }
+    var url = new URL(window.location.href);
+    if (!saved || url.searchParams.has("lang")) {
+      url.searchParams.set("lang", next);
+      window.location.replace(url.href);
+    } else {
+      window.location.reload();
+    }
   }
 
   // Fill static markup. Elements opt in via:
