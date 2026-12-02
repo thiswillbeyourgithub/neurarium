@@ -21,6 +21,19 @@ host reverse proxy forwarding `X-Forwarded-For` (trusted via `trusted_proxies`);
 it does not, rate-limit at the front proxy instead. The actual deploy procedure is
 in `CLAUDE.local.md`.
 
+## Markdown for LLM agents
+
+The viewer is a JavaScript-drawn canvas, so an agent fetching `https://neurarium.olicorne.org/` reads almost no text. No single convention is honoured by every LLM or harness, so the Markdown twin (`/llms.txt` + the `/api/` pages) is signposted at every layer an agent might look at, each layer independent of the others. `tools/tests/test_agent_discovery.py` guards them (a text check; the Caddy behaviour was probed against a real Caddy 2.11 binary).
+
+- **HTTP headers** (`docker/Caddyfile`, on `/`, `/index.html`, `/drugs-map`, `/drugs-map.html`): `Link: </llms.txt>; rel="alternate"; type="text/markdown"` (+ `/api/`), `X-Llms-Txt: /llms.txt`, `Vary: Accept, User-Agent`.
+- **Content negotiation** (`@agent_md`): those shells answer Markdown (`llms.txt`, or `drugs-map/README.md` for the map) when the request sends `Accept: text/markdown`, or its User-Agent is a named AI agent (`ChatGPT-User`, `Claude-User`, `PerplexityBot`, ...) or a bare HTTP library (`curl/`, `python-requests/`, `node`, ...). Browsers, search engines and link-preview bots keep the HTML: serving Googlebot different content than a browser would be cloaking. A new agent UA is one more alternative in that regexp.
+- **Guessed addresses**: `/.well-known/llms.txt`, `/llms-full.txt`, `/llm.txt`, `/llms.md`, `/index.md`, `/index.html.md` alias to `/llms.txt`; `/drugs-map.md` and `/drugs-map.html.md` to the map's README. `/api/target/<id>` redirects to `/api/receptor/<id>` when that page exists, since the viewer's `#tabs=target:<id>` names receptors too.
+- **404**: any unknown path outside `/api/` answers a short Markdown page pointing at `llms.txt` and `/api/` (`handle_errors`, which drops the main route's headers, hence its own `nosniff`).
+- **Inside the HTML** (`public/index.html`, `public/drugs-map.html`): a visually hidden `#agent-note` is the first element of `<body>` (clipped, never `display:none`, so HTML-to-text converters and screen readers keep it) with the absolute URLs and the `#tabs=kind:id` -> `/api/kind/id` mapping; `rel="alternate" type="text/markdown"` links; a JSON-LD `Dataset` whose `distribution` is the Markdown twin; the links again in `<noscript>`.
+- **Crawler files**: `sitemap.xml` lists `llms.txt`; `robots.txt` names it in a comment and gives person-triggered assistants (`ChatGPT-User`, `Claude-User`, ...) their own group without the `/data/` disallow, since `llms.txt` links to those files and Claude's fetcher honours `robots.txt`.
+
+The absolute URLs in the note, the JSON-LD and the 404 page are more hardcoded spots of the site URL (see the SEO trap in `CLAUDE.md`).
+
 ## Git hooks
 
 Shipped under `tools/git-hooks/` (tracked = single source of truth), activated
