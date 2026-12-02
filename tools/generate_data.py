@@ -1831,22 +1831,22 @@ def write_artifacts(root: Path) -> None:
 
     The dataset is split by record type for clarity: ``data/meta.json`` (a single
     object) plus one ``*.jsonl`` per collection (``structures``, ``projections``,
-    ``circuits``); the file a record lives in encodes its type. The
-    ``data/shapes`` directory is cleared of stale ``*.json`` first so removing a
-    structure here also removes its orphaned shape file.
+    ``circuits``); the file a record lives in encodes its type. Every input that can
+    raise (the records, the changelog) is built before the first write, and stale
+    ``data/shapes/*.json`` are pruned only once the new set is written, so removing a
+    structure here removes its orphaned shape file while a crashed run never leaves
+    the committed shapes deleted.
     """
     INTEGRITY.validate_tone_rules()
     INTEGRITY.validate_genes()
     INTEGRITY.validate_structure_aliases()
     data, shapes = build_records()
+    releases = load_changelog(Path(__file__).resolve().parent.parent / "docs")
 
     data_dir = root / "data"
     shapes_dir = data_dir / "shapes"
     data_dir.mkdir(parents=True, exist_ok=True)
     shapes_dir.mkdir(parents=True, exist_ok=True)
-
-    for stale in shapes_dir.glob("*.json"):
-        stale.unlink()
 
     # Externalize every bilingual {en,fr} dict to its English string at write time,
     # collecting the en->fr pairs into a single deduplicated side table
@@ -1893,8 +1893,7 @@ def write_artifacts(root: Path) -> None:
     # the boot payload). Goes through _emit like everything else, so its French ends
     # up in translations.fr.json rather than duplicated in the file.
     changelog_path = data_dir / "changelog.json"
-    releases = [_emit(release) for release in
-                load_changelog(Path(__file__).resolve().parent.parent / "docs")]
+    releases = [_emit(release) for release in releases]
     atomic_write_json(changelog_path, {"versions": releases}, indent=2)
     log.info("wrote %s (%d versions)", changelog_path, len(releases))
 
@@ -1932,9 +1931,13 @@ def write_artifacts(root: Path) -> None:
     atomic_write_json(sn_path, names, indent=0, sort_keys=True)
     log.info("wrote %s (%d names)", sn_path, len(names))
 
+    written = set()
     for sid, payload in shapes.items():
         path = page_path(shapes_dir, sid, ".json")
         atomic_write_json(path, payload, indent=2, ensure_ascii=True)
+        written.add(path)
+    for stale in set(shapes_dir.glob("*.json")) - written:
+        stale.unlink()
     log.info("wrote %d shape files to %s/", len(shapes), shapes_dir)
 
 
