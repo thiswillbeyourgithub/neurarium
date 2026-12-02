@@ -100,6 +100,16 @@
 			mime text/markdown
 			between {{% %}}
 		}
+		# The viewer's `#tabs=target:<id>` names receptors and other targets alike, while the
+		# pages split them (/api/receptor/d2, /api/target/sert). An agent turning a shared
+		# hash link into /api/target/d2 is sent to the receptor page when one exists.
+		# A path-segment placeholder, not a regexp capture: matchers in one set run in no fixed
+		# order, so `file` could read the capture before `path_regexp` had set it.
+		@target_as_receptor {
+			path_regexp ^/api/target/[^/.]+$
+			file /api/receptor/{http.request.uri.path.2}.md
+		}
+		redir @target_as_receptor /api/receptor/{http.request.uri.path.2} 308
 		# The folder index before {path} itself: a trailing-slash {path} matches the folder.
 		@page file {path}.md {path}/index.md {path}
 		handle @page {
@@ -129,8 +139,70 @@
 	# its own `rewrite / /drugs-map.html` in the OUTER proxy (public/drugs-map/README.md).
 	redir /drugs-map/ /drugs-map 308
 	rewrite /drugs-map /drugs-map.html
+
+	# ── The Markdown twin, made findable by any LLM or agent harness ──────────
+	# Both pages are a WebGL/JS app whose HTML holds almost no text, so an agent that
+	# fetches them reads nothing useful. Every layer below points it at /llms.txt (the
+	# dataset's Markdown entry point) or /api/, so whichever convention a harness
+	# follows, it lands there: (1) the usual guessed addresses, (2) a `Link` header on
+	# the pages, (3) content negotiation by Accept or by known agent User-Agent, (4) a
+	# Markdown 404 (handle_errors at the end). The pages also carry a text note as the
+	# first thing in <body> for harnesses that only convert the HTML.
+	#
+	# (1) Guessed addresses: the llms.txt spec's `.md` twin of a page, the
+	# /.well-known/ spot, and the common variants. llms-full.txt gets the same index:
+	# it links every Markdown page, which is the full text.
+	@llms_alias path /.well-known/llms.txt /llms-full.txt /llm.txt /llms.md /index.md /index.html.md
+	rewrite @llms_alias /llms.txt
+	@drugs_map_md path /drugs-map.md /drugs-map.html.md
+	rewrite @drugs_map_md /drugs-map/README.md
+
+	# (2) The pages advertise their Markdown twin in a header, which a harness sees even
+	# when it discards the <head>. Vary because (3) answers the same URL two ways.
+	# `header` runs before `rewrite`, so the short /drugs-map address is listed itself.
+	@shell path / /index.html /drugs-map /drugs-map.html
+	header @shell Link `</llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/>; rel="alternate"; type="text/markdown"; title="Markdown page per item"`
+	header @shell X-Llms-Txt /llms.txt
+	header @shell Vary "Accept, User-Agent"
+
+	# (3) Content negotiation. A client asking for Markdown (Accept: text/markdown, as
+	# several agent harnesses send) or one known not to run JavaScript (an AI assistant
+	# fetching for a user, an AI search or dataset crawler, a bare HTTP library) gets the
+	# Markdown instead of the shell: llms.txt for the viewer, the map's README for the
+	# map. Classic search engines and link-preview bots (Googlebot, Bingbot, Slackbot,
+	# facebookexternalhit, ...) are deliberately absent: they read the HTML's title, OG
+	# tags and JSON-LD, and showing a search engine other content than browsers see is
+	# cloaking. A browser never matches, so no visitor ever gets the Markdown.
+	@agent_md {
+		path / /index.html /drugs-map.html
+		expression `header_regexp('Accept', '(?i)text/(x-)?markdown') || header_regexp('User-Agent', '(?i)(ChatGPT-User|OAI-SearchBot|GPTBot|Claude-User|Claude-SearchBot|ClaudeBot|Claude-Web|anthropic-ai|Perplexity-User|PerplexityBot|MistralAI-User|Google-NotebookLM|DuckAssistBot|cohere-ai|YouBot|Meta-ExternalFetcher|CCBot|^curl/|^Wget/|^python-requests/|^python-httpx/|^Python-urllib/|^aiohttp/|^node-fetch/|^undici|^node$|^axios/|^Go-http-client/|^HTTPie/|^Deno/|^Bun/)')`
+	}
+	handle @agent_md {
+		@drugs_map_page path /drugs-map.html
+		rewrite @drugs_map_page /drugs-map/README.md
+		rewrite * /llms.txt
+		header Content-Type "text/markdown; charset=utf-8"
+		file_server
+	}
+
 	handle {
 		file_server
+	}
+
+	# (4) An address with no file (a guessed /drug/sertraline, a mistyped llms.txt) says
+	# where the readable version is instead of an empty 404. /api/* has its own 404 page.
+	handle_errors 404 {
+		header Content-Type "text/markdown; charset=utf-8"
+		header X-Content-Type-Options nosniff
+		respond <<MD
+			# 404: no file at this address
+
+			neurarium is a 3D brain viewer drawn by JavaScript. Its whole dataset is readable as Markdown:
+
+			- https://neurarium.olicorne.org/llms.txt : what the site is, every data file, how to cite it (start here)
+			- https://neurarium.olicorne.org/api/ : one page per item, e.g. https://neurarium.olicorne.org/api/drug/sertraline
+			- https://neurarium.olicorne.org/ : the viewer itself, in a browser
+			MD 404
 	}
 
 	# Hardening headers for a static, same-origin app.
