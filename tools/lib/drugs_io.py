@@ -185,14 +185,19 @@ def non_modeled_metabolites(drugs: list[dict], metabolites: list[dict],
     return out
 
 
-def unique_name_patterns(drugs: list[dict]) -> dict[str, re.Pattern]:
-    """drug id -> a whole-word pattern of its INN (parenthetical qualifier dropped), for
-    names only one roster id carries: a paper naming "methylphenidate" does not say
-    whether it means the racemate or an enantiomer, so neither is matched."""
+def unique_names(drugs: list[dict]) -> dict[str, str]:
+    """drug id -> its lower-cased INN (parenthetical qualifier dropped), for names only
+    one roster id carries: a paper naming "methylphenidate" does not say whether it
+    means the racemate or an enantiomer, so neither is kept."""
     by_name: dict[str, list[str]] = defaultdict(list)
     for d in drugs:
         base = re.sub(r"\s*\(.*\)\s*$", "", d["name"]).strip().lower()
         if base:
             by_name[base].append(d["id"])
-    return {ids[0]: re.compile(rf"\b{re.escape(n)}\b", re.IGNORECASE)
-            for n, ids in by_name.items() if len(ids) == 1}
+    return {ids[0]: n for n, ids in by_name.items() if len(ids) == 1}
+
+
+def unique_name_patterns(drugs: list[dict]) -> dict[str, re.Pattern]:
+    """drug id -> a whole-word pattern of its :func:`unique_names` INN."""
+    return {did: re.compile(rf"\b{re.escape(n)}\b", re.IGNORECASE)
+            for did, n in unique_names(drugs).items()}

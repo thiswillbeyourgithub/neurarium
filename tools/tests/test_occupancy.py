@@ -1,0 +1,227 @@
+#!/usr/bin/env python
+"""Unit tests for the PET / SPECT occupancy pass (kind ``drug_occupancy``): the figure
+and unit checks, the fetcher's species filter, the applier's gates and the generator's
+validation.
+
+Stdlib ``unittest`` only, hand-built inputs, so it runs on a clone lacking the
+gitignored ``data_sources/``::
+
+    python -m unittest discover -t tools/tests -s tools/tests -p test_occupancy.py
+
+Built with the help of Claude Code.
+"""
+import json
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "tools" / "fetch"))
+sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
+
+import apply_occupancy as A  # noqa: E402
+import fetch_occupancy as F  # noqa: E402
+from judged_fixture import fill  # noqa: E402
+from data_generators import occupancy as O  # noqa: E402
+from data_generators.provenance import _quote_sources  # noqa: E402
+
+ED50 = ("The total daily dose required to provide 50% SERT occupancy was 24.8 mg "
+        "SEP-227162 and 14.4 mg ODV.")
+AT_DOSE = "At 75 mg/day, venlafaxine occupied 76%-85% of the serotonin transporter."
+TARGETS = {"sert", "net", "d2"}
+
+
+class FigureTest(unittest.TestCase):
+    def test_numbers_in_reads_decimal_commas(self):
+        self.assertEqual(sorted(O.numbers_in("ED50 of 5,8 mg (range 76-85%)")),
+                         [5.8, 76.0, 85.0])
+        self.assertEqual(O.numbers_in(None), set())
+
+    def test_units_are_case_sensitive(self):
+        self.assertTrue(O.says_unit("nM", "an EC50 of 3 nM"))
+        self.assertFalse(O.says_unit("nM", "at 3 nm resolution"))
+        self.assertTrue(O.says_unit("mg", AT_DOSE))          # "mg/day" is a dose in mg
+        self.assertFalse(O.says_unit("mg", "0.5 mg/kg"))
+        self.assertTrue(O.says_unit("mg/kg", "0.5 mg/kg"))
+        self.assertFalse(O.says_unit("furlong", AT_DOSE))
+
+    def test_node_error_accepts(self):
+        self.assertIsNone(O.node_error({"target": "sert", "measure": "ed50", "value": 14.4,
+                                        "unit": "mg"}, ED50, TARGETS))
+        self.assertIsNone(O.node_error({"target": "sert", "measure": "at_dose", "value": 76,
+                                        "value_max": 85, "unit": "%", "dose": 75,
+                                        "dose_unit": "mg", "regimen": "repeated"},
+                                       AT_DOSE, TARGETS))
+
+    def test_node_error_rejects(self):
+        base = {"target": "sert", "measure": "at_dose", "value": 76, "value_max": 85,
+                "unit": "%", "dose": 75, "dose_unit": "mg"}
+        cases = {
+            "measure 'ki' not in": {"measure": "ki"},
+            "unit 'mg' not allowed": {"unit": "mg"},
+            "not a modeled": {"target": "sert2"},
+            "regimen 'daily'": {"regimen": "daily"},
+            "required for at_dose": {"dose": None},
+            "dose_unit 'g'": {"dose_unit": "g"},
+            "positive numbers": {"value": "76"},
+            "value_max must exceed": {"value_max": 70},
+            "above 100%": {"value_max": 120},
+            "value not written": {"value": 77},
+            "dose not written": {"dose": 150},
+        }
+        for why, patch in cases.items():
+            with self.subTest(why=why):
+                err = O.node_error({**base, **patch}, AT_DOSE, TARGETS)
+                self.assertIsNotNone(err)
+                self.assertIn(why, err)
+        # The line must state the measure: an at_dose figure is no ED50.
+        err = O.node_error({"target": "sert", "measure": "ed50", "value": 75, "unit": "mg"},
+                           AT_DOSE, TARGETS)
+        self.assertIn("does not state a ed50", err)
+        # ...and write the unit: a "50% occupancy" sentence in mg is no ng/mL EC50.
+        err = O.node_error({"target": "sert", "measure": "ec50", "value": 14.4,
+                            "unit": "ng/mL"}, ED50, TARGETS)
+        self.assertIn("does not write the unit 'ng/mL'", err)
+
+    def test_half_occupancy_wordings(self):
+        for line in ("50% SERT occupancy", "50% of maximal D2 occupancy",
+                     "to reach 50 % occupancy", "an occupancy of 50%", "the ED50 was"):
+            with self.subTest(line=line):
+                self.assertTrue(O.says_measure("ed50", line))
+        for line in ("150% occupancy", "50% of patients had high occupancy in striatum"):
+            with self.subTest(line=line):
+                self.assertFalse(O.says_measure("ed50", line))
+
+    def test_node_key(self):
+        self.assertEqual(O.node_key({"target": "sert", "measure": "ed50", "value": 14.4,
+                                     "unit": "mg"}), "sert:ed50:14.4mg")
+        self.assertEqual(O.node_key({"target": "sert", "measure": "at_dose", "value": 76,
+                                     "value_max": 85, "unit": "%", "dose": 75,
+                                     "dose_unit": "mg", "regimen": "repeated"}),
+                         "sert:at_dose:76-85%@75mg:repeated")
+
+
+class FetcherSpeciesTest(unittest.TestCase):
+    def test_mesh_decides_when_it_names_a_species(self):
+        self.assertTrue(F.is_human("1", {"1": ["human", "rat"]}, []))
+        self.assertFalse(F.is_human("1", {"1": ["monkey"]}, ["in healthy volunteers"]))
+
+    def test_unindexed_paper_needs_a_human_word(self):
+        self.assertTrue(F.is_human("1", {}, ["Twelve healthy volunteers were scanned."]))
+        self.assertFalse(F.is_human("1", {}, ["Baboons were scanned twice."]))
+
+
+class FakePages:
+    def __init__(self, text):
+        self.text = text
+
+    def on_page(self, corpus, page, line):
+        return line in self.text
+
+
+class ApplierGateTest(unittest.TestCase):
+    OFFERED = {"venlafaxine": {"name": "Venlafaxine", "candidates": [
+        {"corpus": "europepmc", "page": "1", "title": "t", "line": AT_DOSE},
+        {"corpus": "europepmc", "page": "2", "title": "t", "line": ED50}]}}
+
+    def gate(self, judged, page=AT_DOSE + "\n" + ED50):
+        judged = {d: [fill(dict(p), self.OFFERED.get(d, {}).get("candidates", []))
+                      for p in ps] for d, ps in judged.items()}
+        return A.gate(judged, self.OFFERED, {"venlafaxine", "clozapine"}, FakePages(page),
+                      targets=TARGETS)
+
+    PICK = {"index": 0, "target": "sert", "measure": "at_dose", "value": 76,
+            "value_max": 85, "unit": "%", "dose": 75, "dose_unit": "mg",
+            "regimen": "repeated"}
+
+    def test_accepts_one_node_with_fields_in_order(self):
+        out, rej = self.gate({"venlafaxine": [self.PICK, dict(self.PICK)]})
+        self.assertEqual(rej, [])
+        [node] = out["venlafaxine"]
+        self.assertEqual(list(node), ["target", "measure", "value", "value_max", "unit",
+                                      "dose", "dose_unit", "regimen", "sources"])
+        self.assertEqual(node["sources"], [{"corpus": "europepmc", "page": "1",
+                                            "quote": AT_DOSE, "provenance": "verified"}])
+
+    def test_absent_optional_fields_are_dropped(self):
+        out, rej = self.gate({"venlafaxine": [{"index": 1, "target": "sert",
+                                               "measure": "ed50", "value": 14.4,
+                                               "unit": "mg"}]})
+        self.assertEqual(rej, [])
+        self.assertEqual(list(out["venlafaxine"][0]),
+                         ["target", "measure", "value", "unit", "sources"])
+
+    def test_rejections(self):
+        out, rej = self.gate({
+            "ghost": [self.PICK],
+            "clozapine": [self.PICK],
+            "venlafaxine": [
+                {**self.PICK, "index": 9},
+                {**self.PICK, "qid": "deadbeef"},
+                {**self.PICK, "value": 77},
+                {**self.PICK, "target": "sert2"},
+                {"index": 1, "target": "sert", "measure": "ed50", "value": 24.8},
+            ]})
+        self.assertEqual(out, {})
+        joined = "\n".join(rej)
+        self.assertEqual(len(rej), 7, joined)
+        for why in ("not a dataset drug", "offers no candidate", "not written in the quote",
+                    "not a modeled", "unit None"):
+            self.assertIn(why, joined)
+
+    def test_quote_must_be_on_the_page(self):
+        out, rej = self.gate({"venlafaxine": [self.PICK]}, page="other text")
+        self.assertEqual(out, {})
+        self.assertIn("quote not found", rej[0])
+
+
+class GeneratorTest(unittest.TestCase):
+    SRC = [{"corpus": "europepmc", "page": "1", "quote": AT_DOSE, "provenance": "verified"}]
+    ROW = {"target": "sert", "measure": "at_dose", "value": 76, "value_max": 85,
+           "unit": "%", "dose": 75, "dose_unit": "mg"}
+
+    def run_rows(self, rows):
+        return O.drug_occupancy("x", _quote_sources, {"drugs": {"x": rows}}, TARGETS)
+
+    def test_emits_sorted(self):
+        ed50 = {"target": "net", "measure": "ed50", "value": 14.4, "unit": "mg",
+                "sources": [{**self.SRC[0], "quote": ED50}]}
+        rows = self.run_rows([{**self.ROW, "sources": self.SRC}, ed50])["occupancy"]
+        self.assertEqual([r["target"] for r in rows], ["net", "sert"])
+        self.assertEqual(O.drug_occupancy("y", _quote_sources, {"drugs": {}}), {})
+
+    def test_validation(self):
+        bad = [
+            [{**self.ROW}],                                          # no source
+            [{**self.ROW, "value": 77, "sources": self.SRC}],        # drifted hand edit
+            [{**self.ROW, "sources": self.SRC}] * 2,                 # duplicate node
+            [{**self.ROW, "target": "nope", "sources": self.SRC}],   # unmodeled target
+        ]
+        for rows in bad:
+            with self.subTest(rows=rows), self.assertRaises(ValueError):
+                self.run_rows(rows)
+
+    def test_committed_cache_validates(self):
+        if not O.CACHE.exists():
+            self.skipTest("no drug_occupancy.json yet")
+        data = json.loads(O.CACHE.read_text(encoding="utf-8"))
+        for did in data.get("drugs") or {}:
+            O.drug_occupancy(did, _quote_sources, data)
+
+
+class JudgedCoverageTest(unittest.TestCase):
+    """Every drug the committed worklist offers has an explicit decision."""
+
+    def test_every_offered_drug_is_judged(self):
+        cache = ROOT / "tools" / "generated_cache"
+        wl, judged = cache / "drug_occupancy_worklist.json", cache / "drug_occupancy_judged.json"
+        if not judged.exists():
+            self.skipTest("no drug_occupancy_judged.json yet")
+        worklist = json.loads(wl.read_text(encoding="utf-8"))
+        self.assertEqual(A.G.undecided(json.loads(judged.read_text(encoding="utf-8")),
+                                       worklist), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

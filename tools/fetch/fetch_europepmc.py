@@ -71,6 +71,16 @@ named in the abstract, plus an action word, an effect word and a human-study wor
 
     python tools/fetch/fetch_europepmc.py --effect-search
 
+**``--occupancy-search``** finds the human PET / SPECT receptor-occupancy studies of every
+roster drug (the ``drug_occupancy`` nodes, ``data_generators/occupancy.py``): one query per
+non-combination drug whose INN no other roster id shares (:func:`occupancy_query`: the drug
+named in the abstract, plus "occupancy", a PET / SPECT word and a human-study word), the top
+:data:`OCCUPANCY_SEARCH_TOP` abstracts stored, the query / hit count / PMIDs read recorded in
+``tools/generated_cache/europepmc_occupancy_search.json`` (keyed ``drug:<id>/occupancy``).
+``tools/fetch/fetch_occupancy.py`` then offers their sentences as candidates::
+
+    python tools/fetch/fetch_europepmc.py --occupancy-search  # --only <drug ids> scopes
+
 **The cited-paper mode, ``--ki-prose``**, follows a Wikipedia article's own citations to a
 measured affinity its prose states but no table or database carries (viloxazine's
 "K i = 3,900 nM and 6,400 nM" at 5-HT2B / 5-HT2C, PDSP and GtoPdb having nothing). For
@@ -664,7 +674,7 @@ def ledger_search(rows: list, ledger_path: Path, refresh: bool,
     """Run one query per ``(site, make_query)`` row, store the top ``size`` abstracts
     and record ``{query, hits, read, searched}`` per site in the ledger at
     ``ledger_path``. Resumable: a site already in the ledger is skipped unless
-    ``refresh``. Shared by the two UNKNOWN search legs (bindings, receptor effects)."""
+    ``refresh``. Shared by the search modes (bindings, receptor effects, occupancy)."""
     ledger = json.loads(ledger_path.read_text("utf-8")) if ledger_path.exists() else {}
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     PAGES_DIR.mkdir(parents=True, exist_ok=True)
@@ -776,6 +786,36 @@ def effect_search(only: set | None, refresh: bool) -> int:
     return ledger_search(rows, EFFECT_SEARCH_LEDGER, refresh, EFFECT_SEARCH_TOP)
 
 
+OCCUPANCY_SEARCH_LEDGER = ROOT / "tools" / "generated_cache" / "europepmc_occupancy_search.json"
+# A drug has a handful of occupancy studies at most; ten covers them with the reviews.
+OCCUPANCY_SEARCH_TOP = 10
+IMAGING_WORDS = ("PET", '"positron emission"', "SPECT", '"single photon"')
+
+
+def occupancy_query(name: str) -> str:
+    """The Europe PMC query for one drug's human receptor-occupancy imaging studies."""
+    return (f'ABSTRACT:"{name}" AND ABSTRACT:occupancy AND ({" OR ".join(IMAGING_WORDS)}) '
+            f'AND ({" OR ".join(HUMAN_WORDS)}) AND SRC:MED AND HAS_ABSTRACT:y')
+
+
+def occupancy_site(drug_id: str) -> str:
+    """A drug's occupancy-search ledger key."""
+    return f"drug:{drug_id}/occupancy"
+
+
+def occupancy_search(only: set | None, refresh: bool) -> int:
+    """One query per roster drug with a unique INN (combinations skipped)."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from lib import drugs_io                                         # noqa: E402
+    drugs = drugs_io.load_drugs()
+    names = drugs_io.unique_names(drugs)
+    rows = [(occupancy_site(d["id"]), lambda n=names[d["id"]]: occupancy_query(n))
+            for d in drugs
+            if d["id"] in names and not drugs_io.is_combination(d)
+            and (only is None or d["id"] in only)]
+    return ledger_search(rows, OCCUPANCY_SEARCH_LEDGER, refresh, OCCUPANCY_SEARCH_TOP)
+
+
 # A cited paper whose record carries no MeSH species (not yet indexed, or tagged only
 # "Animals"), read off its abstract by hand. Only for a PMID a shipped quote cites.
 SPECIES_OVERRIDES: dict[str, list[str]] = {
@@ -817,15 +857,20 @@ def main() -> int:
     ap.add_argument("--ki-prose", action="store_true",
                     help="store the papers Wikipedia cites for a Ki its prose states, "
                          "and write the ki_prose worklist")
+    ap.add_argument("--occupancy-search", action="store_true",
+                    help="search the human PET / SPECT occupancy studies of every drug; "
+                         "--only names drug ids")
     ap.add_argument("--species", action="store_true",
                     help="offline: rewrite the MeSH species ledger from raw/ and exit")
     args = ap.parse_args()
     if args.species:
         return write_species_ledger()
-    if args.binding_search or args.ki_prose or args.effect_search:
+    modes = {"binding_search": binding_search, "effect_search": effect_search,
+             "occupancy_search": occupancy_search, "ki_prose": ki_prose}
+    picked = [fn for flag, fn in modes.items() if getattr(args, flag)]
+    if picked:
         only = {d.strip() for d in args.only.split(",")} if args.only else None
-        code = (binding_search if args.binding_search else effect_search
-                if args.effect_search else ki_prose)(only, args.refresh)
+        code = picked[0](only, args.refresh)
         write_species_ledger()
         return code
     pmids = [p.strip() for p in args.only.split(",")] if args.only else list(PAPERS)
