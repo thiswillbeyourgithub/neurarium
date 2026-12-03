@@ -336,6 +336,10 @@
 "q_05a4d56470a1": {
 "drug:cariprazine/bindings[5ht2a:antagonist]": "sonnet"
 },
+"q_05b57957ec59": {
+"drug:cariprazine/occupancy[d2:at_dose:100%@12mg:repeated]": "opus",
+"drug:cariprazine/occupancy[d3:at_dose:100%@12mg:repeated]": "opus"
+},
 "q_05e7ce36f2f5": {
 "drug:escitalopram/brands[Sipralexa]": "sonnet"
 },
@@ -2334,6 +2338,10 @@
 "q_248639afadac": {
 "drug:perospirone/nbn": "sonnet"
 },
+"q_248820d097c2": {
+"drug:brexpiprazole/occupancy[d2:at_dose:64%@1mg:repeated]": "opus",
+"drug:brexpiprazole/occupancy[d2:at_dose:80%@4mg:repeated]": "opus"
+},
 "q_24a7ca7baff4": {
 "drug:tapentadol/formulations[ir]/tmax": "opus",
 "drug:tapentadol/tmax": "sonnet"
@@ -2658,6 +2666,10 @@
 "q_296e6eefb97c": {
 "drug:rasagiline/tmax": "sonnet"
 },
+"q_296f37c1f950": {
+"drug:duloxetine/occupancy[net:ec50:58ng/mL]": "opus",
+"drug:duloxetine/occupancy[net:ed50:76.8mg]": "opus"
+},
 "q_2977b822ad31": {
 "projection:accumbens_R->globus_pallidus_R": "opus",
 "projection:accumbens_R->globus_pallidus_R/sign": "opus",
@@ -2886,6 +2898,11 @@
 "q_2df87a89858d": {
 "drug:zotepine/categories": "sonnet"
 },
+"q_2e095fb68ce2": {
+"drug:duloxetine/occupancy[net:at_dose:29.7%@20mg]": "opus",
+"drug:duloxetine/occupancy[net:at_dose:30.5%@40mg]": "opus",
+"drug:duloxetine/occupancy[net:at_dose:40%@60mg]": "opus"
+},
 "q_2e1042e7a4bc": {
 "drug:citalopram/brands[Citalec]": "sonnet"
 },
@@ -3048,6 +3065,10 @@
 },
 "q_3176359103b1": {
 "drug:sevoflurane/seizure_threshold[lowers]": "opus"
+},
+"q_3195358f5b23": {
+"drug:naloxone/occupancy[mu:at_dose:67%@2mg]": "opus",
+"drug:naloxone/occupancy[mu:at_dose:85%@4mg]": "opus"
 },
 "q_31953c0f0002": {
 "drug:opipramol/bindings[alpha1a:antagonist]": "sonnet",
@@ -3270,6 +3291,9 @@
 },
 "q_34903df036af": {
 "drug:erenumab/half_life": "sonnet"
+},
+"q_34c28493d566": {
+"drug:biperiden/occupancy[muscarinic:at_dose:10-45%@4mg]": "opus"
 },
 "q_34c43c0d4f9e": {
 "drug:aripiprazole/metabolites[dehydroaripiprazole]": "opus"
@@ -3633,6 +3657,9 @@
 "q_3b235323abec": {
 "target:carbonic_anhydrase/classification": "opus"
 },
+"q_3b27b7969ed3": {
+"drug:blonanserin/occupancy[d2:ed50:6.9mg:repeated]": "opus"
+},
 "q_3b282236c244": {
 "drug:diazepam/half_life": "sonnet"
 },
@@ -3647,6 +3674,10 @@
 },
 "q_3b6557db4c3c": {
 "drug:brotizolam/brands[Sintonal]": "sonnet"
+},
+"q_3b6da5386f30": {
+"drug:modafinil/occupancy[dat:at_dose:51.4%@200mg]": "opus",
+"drug:modafinil/occupancy[dat:at_dose:56.9%@300mg]": "opus"
 },
 "q_3b77d5404548": {
 "receptor:5ht3/locations[medulla]": "sonnet"
@@ -3684,6 +3715,11 @@
 },
 "q_3bd08ff21167": {
 "drug:aripiprazole/brands[Abilify]": "sonnet"
+},
+"q_3bd261b616e9": {
+"drug:blonanserin/occupancy[d2:at_dose:60.8%@8mg]": "opus",
+"drug:blonanserin/occupancy[d2:at_dose:73.4%@16mg]": "opus",
+"drug:blonanserin/occupancy[d2:at_dose:79.7%@24mg]": "opus"
 },
 "q_3be770a6311c": {
 "drug:citalopram/brands[Cilift]": "sonnet"
@@ -4440,6 +4476,10 @@
 "q_48170eabe4fc": {
 "drug:levetiracetam/excretion[route:renal]": "opus"
 },
+"q_482af10fe0e7": {
+"drug:brexpiprazole/occupancy[d2:ec50:7.75ng/mL:single]": "opus",
+"drug:brexpiprazole/occupancy[d2:ec50:8.13ng/mL:single]": "opus"
+},
 "q_482cc7153cc1": {
 "drug:amantadine/excretion[route:renal]": "opus",
 "drug:amantadine/excretion[unchanged:urine]": "opus"
@@ -4486,6 +4526,9 @@
 },
 "q_4917812c11fb": {
 "receptor:5ht6/classification[synaptic]": "opus"
+},
+"q_49195a170370": {
+"drug:desvenlafaxine/occupancy[sert:ed50:14.4mg]": "opus"
 },
 "q_4932a7724ab9": {
 "drug:olanzapinesamidorphan/brands[Lybalvi]": "sonnet"
@@ -4635,6 +4678,12 @@
 },
 "q_4ad5bbd0696e": {
 "drug:flunarizine/categories": "sonnet"
+},
+"q_4ad6cb71bff5": {
+"drug:armodafinil/occupancy[dat:at_dose:34%@100mg]": "opus",
+"drug:armodafinil/occupancy[dat:at_dose:40.4%@100mg]": "opus",
+"drug:armodafinil/occupancy[dat:at_dose:60.5%@250mg]": "opus",
+"drug:armodafinil/occupancy[dat:at_dose:65.2%@250mg]": "opus"
 },
 "q_4aea9317dd05": {
 "drug:valproate/brands[Dépakote]": "sonnet"
@@ -4949,6 +4998,9 @@
 "q_50501e0f001e": {
 "drug:blonanserin/bindings[5ht2a:antagonist]": "sonnet"
 },
+"q_5067b6ebe143": {
+"drug:aprepitant/occupancy[nk1:ec50:10ng/mL]": "opus"
+},
 "q_507324d19587": {
 "metabolite:norclozapine/bindings[d2:partial_agonist]": "opus",
 "metabolite:norclozapine/bindings[d3:partial_agonist]": "opus"
@@ -4979,6 +5031,10 @@
 },
 "q_50c5ba4adfe3": {
 "drug:tiagabine/half_life": "sonnet"
+},
+"q_50cb88e6725e": {
+"drug:zotepine/occupancy[d2:at_dose:65.8%@150mg:repeated]": "opus",
+"drug:zotepine/occupancy[d2:at_dose:77.8%@300mg:repeated]": "opus"
 },
 "q_50d12d8fbaab": {
 "projection:fornix_R->mammillary_R": "sonnet"
@@ -5031,6 +5087,9 @@
 "q_516c5c8319e0": {
 "drug:fluoxetine/sleep[sleep_disruption]": "opus",
 "drug:venlafaxine/sleep[sleep_disruption]": "opus"
+},
+"q_51a0055e75fd": {
+"drug:ketanserin/occupancy[5ht2a:ec50:2.52ng/mL]": "opus"
 },
 "q_51ab1ad4235b": {
 "drug:gabapentin/bindings[cav:blocker]": "sonnet"
@@ -5603,6 +5662,10 @@
 "q_5d1719d75412": {
 "drug:ganaxolone/categories": "opus"
 },
+"q_5d18b9c5ac6a": {
+"drug:vortioxetine/occupancy[sert:at_dose:2%@2.5mg:single]": "opus",
+"drug:vortioxetine/occupancy[sert:at_dose:97%@60mg:repeated]": "opus"
+},
 "q_5d48916da936": {
 "drug:ketanserin/categories": "opus"
 },
@@ -5881,6 +5944,9 @@
 },
 "q_60faba97776d": {
 "drug:lurasidone/bindings[alpha1a:antagonist]": "opus"
+},
+"q_610444729453": {
+"drug:blonanserin/occupancy[d2:ec50:0.3ng/mL:repeated]": "opus"
 },
 "q_610b84399851": {
 "drug:ondansetron/bindings[5ht3:antagonist]": "sonnet"
@@ -6536,6 +6602,9 @@
 "q_6b7157c55280": {
 "drug:fluvoxamine/half_life": "sonnet"
 },
+"q_6b76aa533a38": {
+"drug:pimavanserin/occupancy[5ht2a:ec50:0.55ng/mL]": "opus"
+},
 "q_6b7d009dc80d": {
 "drug:amisulpride/brands[Barhemsys]": "sonnet"
 },
@@ -6565,6 +6634,10 @@
 },
 "q_6bd79242db3e": {
 "drug:brivaracetam/half_life": "sonnet"
+},
+"q_6bdaaca0b2ee": {
+"drug:caffeine/occupancy[a2a:at_dose:54.2%@129.5mg]": "opus",
+"drug:caffeine/occupancy[a2a:at_dose:65.1%@259mg]": "opus"
 },
 "q_6be863931dfa": {
 "drug:escitalopram/brands[Lexapro]": "sonnet"
@@ -7985,6 +8058,10 @@
 "q_83810bb80859": {
 "drug:oxetorone/categories": "opus"
 },
+"q_8388a5604b85": {
+"drug:duloxetine/occupancy[sert:ec50:3.7ng/mL]": "opus",
+"drug:duloxetine/occupancy[sert:ed50:7.9mg]": "opus"
+},
 "q_838f6ef24310": {
 "drug:levodopa/first_approval": "opus"
 },
@@ -8208,6 +8285,10 @@
 },
 "q_874a48cd9ef3": {
 "drug:trifluoperazine/bindings[h1:antagonist]": "sonnet"
+},
+"q_8759a88f72d7": {
+"drug:citalopram/occupancy[sert:at_dose:40%@4mg]": "opus",
+"drug:citalopram/occupancy[sert:at_dose:80%@16mg]": "opus"
 },
 "q_8766bab545f4": {
 "drug:cannabidiol/workup[liver_function:during]": "opus"
@@ -8579,6 +8660,9 @@
 "q_8ca8cf560694": {
 "drug:prazepam/excretion[route:renal]": "opus"
 },
+"q_8caa70eadc3a": {
+"drug:ziprasidone/occupancy[d2:ec50:64ng/mL]": "opus"
+},
 "q_8cba128e10f4": {
 "drug:meclizine/categories": "sonnet"
 },
@@ -8650,6 +8734,10 @@
 },
 "q_8da58fe30ead": {
 "drug:naltrexone/half_life": "sonnet"
+},
+"q_8daa15e4695b": {
+"drug:quetiapine/occupancy[net:at_dose:19%@150mg:repeated]": "opus",
+"drug:quetiapine/occupancy[net:at_dose:35%@300mg:repeated]": "opus"
 },
 "q_8dafb6219e9e": {
 "drug:phenterminetopiramate/originator": "opus"
@@ -8875,6 +8963,10 @@
 "drug:codeine/metabolites[morphine]": "opus",
 "drug:codeine/prodrug": "opus"
 },
+"q_91a73a74031c": {
+"drug:blonanserin/occupancy[d2:at_dose:59.2%@8mg:repeated]": "opus",
+"drug:blonanserin/occupancy[d2:at_dose:66.3%@16mg:repeated]": "opus"
+},
 "q_91b4181a59ed": {
 "receptor:5ht1a/release_modulation[autoreceptor:-:cell_body:serotonin:decrease]": "opus"
 },
@@ -8922,6 +9014,12 @@
 },
 "q_926cd7e2e2f9": {
 "drug:lithium/workup[drug_level:during]": "opus"
+},
+"q_92781c35cfef": {
+"drug:clomipramine/occupancy[sert:ec50:1.42ng/mL]": "opus",
+"drug:clomipramine/occupancy[sert:ed50:2.67mg]": "opus",
+"drug:fluvoxamine/occupancy[sert:ec50:4.19ng/mL]": "opus",
+"drug:fluvoxamine/occupancy[sert:ed50:18.6mg]": "opus"
 },
 "q_9279d6a1823d": {
 "drug:phenytoin/workup[pregnancy_test:before]": "opus"
@@ -9179,6 +9277,10 @@
 },
 "q_967277e388e9": {
 "drug:buprenorphine/bindings[delta:antagonist]": "sonnet"
+},
+"q_967d422e13d1": {
+"drug:cariprazine/occupancy[d2:ec50:13.03nM:repeated]": "opus",
+"drug:cariprazine/occupancy[d3:ec50:3.84nM:repeated]": "opus"
 },
 "q_967d47f4f16a": {
 "drug:thiothixene/bindings[h1:antagonist]": "sonnet"
@@ -9464,6 +9566,9 @@
 "q_9a1b90d85108": {
 "drug:aripiprazole/brands[Aristada]": "sonnet"
 },
+"q_9a24eb98aeef": {
+"drug:quetiapine/occupancy[net:ed50:256mg:repeated]": "opus"
+},
 "q_9a3b34fd9196": {
 "drug:cocaine/excretion[route:renal]": "opus"
 },
@@ -9707,6 +9812,13 @@
 "q_9da8bbfee38a": {
 "receptor:ampa/classification[sign]": "opus"
 },
+"q_9db89b96cbd4": {
+"drug:lurasidone/occupancy[d2:at_dose:41-43%@10mg]": "opus",
+"drug:lurasidone/occupancy[d2:at_dose:51-55%@20mg]": "opus",
+"drug:lurasidone/occupancy[d2:at_dose:63-67%@40mg]": "opus",
+"drug:lurasidone/occupancy[d2:at_dose:73-79%@80mg]": "opus",
+"drug:lurasidone/occupancy[d2:at_dose:77-84%@60mg]": "opus"
+},
 "q_9dcbfdfe9c3f": {
 "target:sert/demographics[age:decrease:-]": "opus"
 },
@@ -9765,6 +9877,12 @@
 },
 "q_9e7de6819216": {
 "drug:clomipramine/bindings[sert:reuptake_inhibitor]": "sonnet"
+},
+"q_9e878eff8166": {
+"drug:milnacipran/occupancy[net:at_dose:25.3%@25mg]": "opus",
+"drug:milnacipran/occupancy[net:at_dose:40%@100mg]": "opus",
+"drug:milnacipran/occupancy[net:at_dose:47.3%@125mg]": "opus",
+"drug:milnacipran/occupancy[net:at_dose:49.9%@200mg]": "opus"
 },
 "q_9e928ebf4279": {
 "drug:butorphanol/originator_country": "opus",
@@ -9925,6 +10043,10 @@
 "q_a0da63199cc0": {
 "drug:selegiline/categories": "sonnet"
 },
+"q_a0efc369b0ec": {
+"drug:tramadol/occupancy[sert:at_dose:34.7%@50mg:single]": "opus",
+"drug:tramadol/occupancy[sert:at_dose:50.2%@100mg:single]": "opus"
+},
 "q_a104e94a6d2e": {
 "drug:flupenthixol/workup[ecg:before]": "opus"
 },
@@ -10028,6 +10150,9 @@
 },
 "q_a298df5fafef": {
 "drug:venlafaxine/nbn": "sonnet"
+},
+"q_a2a1be0336d0": {
+"drug:tramadol/occupancy[sert:ed50:98.1mg]": "opus"
 },
 "q_a2aac0b15aed": {
 "receptor:a2a/locations[accumbens]": "opus"
@@ -10357,6 +10482,10 @@
 "projection:raphe->caudate_R": "opus",
 "projection:raphe->putamen_R": "opus"
 },
+"q_a7bdc39c2051": {
+"drug:blonanserin/occupancy[d2:ec50:0.39ng/mL:single]": "opus",
+"drug:blonanserin/occupancy[d3:ec50:0.4ng/mL:single]": "opus"
+},
 "q_a7c538c18101": {
 "drug:lemborexant/brands[Dayvigo]": "sonnet"
 },
@@ -10619,6 +10748,11 @@
 "q_acd76e69c1b9": {
 "drug:azacyclonol/categories": "opus"
 },
+"q_aceefc3d6eab": {
+"drug:istradefylline/occupancy[a2a:ed50:10.8mg]": "opus",
+"drug:istradefylline/occupancy[a2a:ed50:14.8mg]": "opus",
+"drug:istradefylline/occupancy[a2a:ed50:28.6mg]": "opus"
+},
 "q_acf0816b54a2": {
 "drug:alpidem/first_approval": "opus"
 },
@@ -10734,6 +10868,9 @@
 "drug:oxycodone/enzymes[cyp3a4:substrate]/strength": "opus",
 "drug:oxycodone/metabolites[oxymorphone]/formed_by[cyp2d6]": "opus"
 },
+"q_aef94f175d14": {
+"drug:amisulpride/occupancy[d2:at_dose:44.65%@233.3mg:repeated]": "opus"
+},
 "q_af023216efbb": {
 "drug:solriamfetol/half_life": "sonnet"
 },
@@ -10803,6 +10940,11 @@
 },
 "q_affef373abf0": {
 "drug:ziprasidone/bindings[d2:antagonist]": "sonnet"
+},
+"q_b0049f2e0198": {
+"drug:nortriptyline/occupancy[net:at_dose:16.4%@10mg]": "opus",
+"drug:nortriptyline/occupancy[net:at_dose:33.2%@25mg]": "opus",
+"drug:nortriptyline/occupancy[net:at_dose:41.1%@75mg]": "opus"
 },
 "q_b0162c068daa": {
 "drug:tolcapone/first_approval": "opus"
@@ -12509,6 +12651,10 @@
 "q_cb3e88d97cc1": {
 "drug:tapentadol/excretion[route:renal]": "opus"
 },
+"q_cb4ba6c142fe": {
+"drug:nortriptyline/occupancy[net:ec50:79.8ng/mL]": "opus",
+"drug:nortriptyline/occupancy[net:ed50:65.9mg]": "opus"
+},
 "q_cb5883425fe1": {
 "drug:diphenhydramine/brands[Sominex]": "sonnet"
 },
@@ -12532,6 +12678,10 @@
 "q_cba5dccb4b86": {
 "drug:doxylamine/half_life": "opus"
 },
+"q_cbb03f083af0": {
+"drug:paliperidone/occupancy[d2:ed50:2.38mg:repeated]": "opus",
+"drug:paliperidone/occupancy[d2:ed50:2.84mg:repeated]": "opus"
+},
 "q_cbcd1b11b3fd": {
 "drug:quazepam/metabolites[2_oxoquazepam]": "opus"
 },
@@ -12543,6 +12693,12 @@
 "drug:thioridazine/bindings[alpha1b:antagonist]": "sonnet",
 "drug:thioridazine/bindings[alpha1c:antagonist]": "sonnet",
 "drug:thioridazine/bindings[alpha1d:antagonist]": "sonnet"
+},
+"q_cbdea861a70d": {
+"drug:milnacipran/occupancy[sert:at_dose:33%@50mg]": "opus",
+"drug:milnacipran/occupancy[sert:at_dose:38.6%@100mg]": "opus",
+"drug:milnacipran/occupancy[sert:at_dose:60%@150mg]": "opus",
+"drug:milnacipran/occupancy[sert:at_dose:61.5%@200mg]": "opus"
 },
 "q_cc07c2dea820": {
 "drug:pizotifen/tmax": "sonnet"
@@ -13177,6 +13333,10 @@
 "q_d7098ff288e8": {
 "drug:droperidol/categories": "opus"
 },
+"q_d71c9bd848d7": {
+"drug:blonanserin/occupancy[d2:at_dose:73.3%@12mg:single]": "opus",
+"drug:blonanserin/occupancy[d2:at_dose:74.3%@12mg:single]": "opus"
+},
 "q_d749b6423126": {
 "drug:cannabidiol/workup[weight:during]": "opus"
 },
@@ -13234,6 +13394,10 @@
 },
 "q_d80b48906f31": {
 "drug:sertraline/nbn": "sonnet"
+},
+"q_d81b8b36a51c": {
+"drug:cariprazine/occupancy[d2:at_dose:45%@1mg:repeated]": "opus",
+"drug:cariprazine/occupancy[d3:at_dose:76%@1mg:repeated]": "opus"
 },
 "q_d84347f09ba4": {
 "drug:galantamine/nbn": "sonnet"
@@ -13322,6 +13486,9 @@
 },
 "q_d9a5917035a4": {
 "drug:perampanel/seizure_threshold[raises]": "opus"
+},
+"q_d9aa4e038239": {
+"drug:clomipramine/occupancy[sert:at_dose:80%@10mg]": "opus"
 },
 "q_d9b73706436f": {
 "drug:pimozide/excretion[route:renal]": "opus"
@@ -13525,6 +13692,9 @@
 },
 "q_dd4c98fcd749": {
 "drug:rotigotine/half_life": "opus"
+},
+"q_dd505384d527": {
+"drug:zolmitriptan/occupancy[5ht1b:at_dose:4-5%@10mg]": "opus"
 },
 "q_dd5bd9f6e4e8": {
 "drug:clozapine/brands[Leponex]": "sonnet"
@@ -14152,6 +14322,9 @@
 },
 "q_e6d8286c77f1": {
 "drug:salvinorin_a/categories": "sonnet"
+},
+"q_e6e23980405a": {
+"drug:ziprasidone/occupancy[d2:ec50:84ng/mL]": "opus"
 },
 "q_e6eb88a292cc": {
 "drug:brexpiprazole/brands[Rexulti]": "sonnet"
@@ -15217,6 +15390,10 @@
 "q_f7b8d9470c02": {
 "drug:benperidol/first_approval": "opus",
 "drug:benperidol/originator": "opus"
+},
+"q_f7c9062ec3c1": {
+"drug:sulpiride/occupancy[d2:at_dose:17%@200mg:single]": "opus",
+"drug:sulpiride/occupancy[d2:at_dose:28%@400mg:single]": "opus"
 },
 "q_f7d4120e5c0b": {
 "drug:quetiapine/brands[Seroquel XR]": "sonnet"

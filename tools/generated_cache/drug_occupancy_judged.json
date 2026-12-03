@@ -1,0 +1,1038 @@
+{
+ "alprazolam": [],
+ "amantadine": [],
+ "amisulpride": [
+  {
+   "index": 4,
+   "qid": "f87e3135",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 44.65,
+   "unit": "%",
+   "dose": 233.3,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  }
+ ],
+ "amitriptyline": [],
+ "amoxapine": [],
+ "aprepitant": [
+  {
+   "index": 15,
+   "qid": "217dd6c0",
+   "target": "nk1",
+   "measure": "ec50",
+   "value": 10,
+   "unit": "ng/mL"
+  }
+ ],
+ "aripiprazole": [],
+ "armodafinil": [
+  {
+   "index": 0,
+   "qid": "e91bc5f9",
+   "target": "dat",
+   "measure": "at_dose",
+   "value": 34.0,
+   "unit": "%",
+   "dose": 100,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 0,
+   "qid": "e91bc5f9",
+   "target": "dat",
+   "measure": "at_dose",
+   "value": 40.4,
+   "unit": "%",
+   "dose": 100,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 0,
+   "qid": "e91bc5f9",
+   "target": "dat",
+   "measure": "at_dose",
+   "value": 60.5,
+   "unit": "%",
+   "dose": 250,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 0,
+   "qid": "e91bc5f9",
+   "target": "dat",
+   "measure": "at_dose",
+   "value": 65.2,
+   "unit": "%",
+   "dose": 250,
+   "dose_unit": "mg"
+  }
+ ],
+ "asenapine": [],
+ "atogepant": [],
+ "atomoxetine": [],
+ "benperidol": [],
+ "benserazide": [],
+ "biperiden": [
+  {
+   "index": 1,
+   "qid": "329a24bc",
+   "target": "muscarinic",
+   "measure": "at_dose",
+   "value": 10,
+   "value_max": 45,
+   "unit": "%",
+   "dose": 4,
+   "dose_unit": "mg"
+  }
+ ],
+ "blonanserin": [
+  {
+   "index": 9,
+   "qid": "0747bdcb",
+   "target": "d2",
+   "measure": "ec50",
+   "value": 0.3,
+   "unit": "ng/mL",
+   "regimen": "repeated"
+  },
+  {
+   "index": 11,
+   "qid": "3280c3b3",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 59.2,
+   "unit": "%",
+   "dose": 8,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 11,
+   "qid": "3280c3b3",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 66.3,
+   "unit": "%",
+   "dose": 16,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 12,
+   "qid": "0e1297bd",
+   "target": "d2",
+   "measure": "ed50",
+   "value": 6.9,
+   "unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 18,
+   "qid": "a24164ed",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 74.3,
+   "unit": "%",
+   "dose": 12,
+   "dose_unit": "mg",
+   "regimen": "single"
+  },
+  {
+   "index": 18,
+   "qid": "a24164ed",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 73.3,
+   "unit": "%",
+   "dose": 12,
+   "dose_unit": "mg",
+   "regimen": "single"
+  },
+  {
+   "index": 19,
+   "qid": "529cb82a",
+   "target": "d2",
+   "measure": "ec50",
+   "value": 0.39,
+   "unit": "ng/mL",
+   "regimen": "single"
+  },
+  {
+   "index": 19,
+   "qid": "529cb82a",
+   "target": "d3",
+   "measure": "ec50",
+   "value": 0.4,
+   "unit": "ng/mL",
+   "regimen": "single"
+  },
+  {
+   "index": 22,
+   "qid": "5b33ee0d",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 60.8,
+   "unit": "%",
+   "dose": 8,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 22,
+   "qid": "5b33ee0d",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 73.4,
+   "unit": "%",
+   "dose": 16,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 22,
+   "qid": "5b33ee0d",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 79.7,
+   "unit": "%",
+   "dose": 24,
+   "dose_unit": "mg"
+  }
+ ],
+ "brexpiprazole": [
+  {
+   "index": 6,
+   "qid": "bfc2b07b",
+   "target": "d2",
+   "measure": "ec50",
+   "value": 8.13,
+   "unit": "ng/mL",
+   "regimen": "single"
+  },
+  {
+   "index": 6,
+   "qid": "bfc2b07b",
+   "target": "d2",
+   "measure": "ec50",
+   "value": 7.75,
+   "unit": "ng/mL",
+   "regimen": "single"
+  },
+  {
+   "index": 10,
+   "qid": "2140e6cb",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 64,
+   "unit": "%",
+   "dose": 1,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 10,
+   "qid": "2140e6cb",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 80,
+   "unit": "%",
+   "dose": 4,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  }
+ ],
+ "brivaracetam": [],
+ "bromazepam": [],
+ "buprenorphine": [],
+ "bupropion": [],
+ "buspirone": [],
+ "caffeine": [
+  {
+   "index": 1,
+   "qid": "ad49b293",
+   "target": "a2a",
+   "measure": "at_dose",
+   "value": 54.2,
+   "unit": "%",
+   "dose": 129.5,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 1,
+   "qid": "ad49b293",
+   "target": "a2a",
+   "measure": "at_dose",
+   "value": 65.1,
+   "unit": "%",
+   "dose": 259,
+   "dose_unit": "mg"
+  }
+ ],
+ "carbidopa": [],
+ "cariprazine": [
+  {
+   "index": 5,
+   "qid": "3578888c",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 100,
+   "unit": "%",
+   "dose": 12,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 5,
+   "qid": "3578888c",
+   "target": "d3",
+   "measure": "at_dose",
+   "value": 100,
+   "unit": "%",
+   "dose": 12,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 6,
+   "qid": "df42da6c",
+   "target": "d3",
+   "measure": "at_dose",
+   "value": 76,
+   "unit": "%",
+   "dose": 1,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 6,
+   "qid": "df42da6c",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 45,
+   "unit": "%",
+   "dose": 1,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 7,
+   "qid": "4fda2fec",
+   "target": "d3",
+   "measure": "ec50",
+   "value": 3.84,
+   "unit": "nM",
+   "regimen": "repeated"
+  },
+  {
+   "index": 7,
+   "qid": "4fda2fec",
+   "target": "d2",
+   "measure": "ec50",
+   "value": 13.03,
+   "unit": "nM",
+   "regimen": "repeated"
+  }
+ ],
+ "chlordiazepoxide": [],
+ "chlorpromazine": [],
+ "citalopram": [
+  {
+   "index": 7,
+   "qid": "dc76d46e",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 40,
+   "unit": "%",
+   "dose": 4,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 7,
+   "qid": "dc76d46e",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 80,
+   "unit": "%",
+   "dose": 16,
+   "dose_unit": "mg"
+  }
+ ],
+ "clomipramine": [
+  {
+   "index": 10,
+   "qid": "23b61cb3",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 80,
+   "unit": "%",
+   "dose": 10,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 11,
+   "qid": "7c83a23f",
+   "target": "sert",
+   "measure": "ed50",
+   "value": 2.67,
+   "unit": "mg"
+  },
+  {
+   "index": 11,
+   "qid": "7c83a23f",
+   "target": "sert",
+   "measure": "ec50",
+   "value": 1.42,
+   "unit": "ng/mL"
+  }
+ ],
+ "clonazepam": [],
+ "clonidine": [],
+ "clozapine": [],
+ "cocaine": [],
+ "cyamemazine": [],
+ "dantrolene": [],
+ "desipramine": [],
+ "desvenlafaxine": [
+  {
+   "index": 3,
+   "qid": "1009aa58",
+   "target": "sert",
+   "measure": "ed50",
+   "value": 14.4,
+   "unit": "mg"
+  }
+ ],
+ "diazepam": [],
+ "diphenhydramine": [],
+ "dmt": [],
+ "domperidone": [],
+ "donepezil": [],
+ "doxepin": [],
+ "duloxetine": [
+  {
+   "index": 8,
+   "qid": "b39bcebd",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 29.7,
+   "unit": "%",
+   "dose": 20,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 8,
+   "qid": "b39bcebd",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 30.5,
+   "unit": "%",
+   "dose": 40,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 8,
+   "qid": "b39bcebd",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 40.0,
+   "unit": "%",
+   "dose": 60,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 9,
+   "qid": "f83a4ead",
+   "target": "net",
+   "measure": "ed50",
+   "value": 76.8,
+   "unit": "mg"
+  },
+  {
+   "index": 9,
+   "qid": "f83a4ead",
+   "target": "net",
+   "measure": "ec50",
+   "value": 58.0,
+   "unit": "ng/mL"
+  },
+  {
+   "index": 18,
+   "qid": "ffa6c9ea",
+   "target": "sert",
+   "measure": "ed50",
+   "value": 7.9,
+   "unit": "mg"
+  },
+  {
+   "index": 18,
+   "qid": "ffa6c9ea",
+   "target": "sert",
+   "measure": "ec50",
+   "value": 3.7,
+   "unit": "ng/mL"
+  }
+ ],
+ "eletriptan": [],
+ "ephedrine": [],
+ "erenumab": [],
+ "escitalopram": [],
+ "ethanol": [],
+ "etifoxine": [],
+ "fenfluramine": [],
+ "fentanyl": [],
+ "flumazenil": [],
+ "fluoxetine": [],
+ "flupenthixol": [],
+ "fluphenazine": [],
+ "fluvoxamine": [
+  {
+   "index": 9,
+   "qid": "7c83a23f",
+   "target": "sert",
+   "measure": "ed50",
+   "value": 18.6,
+   "unit": "mg"
+  },
+  {
+   "index": 9,
+   "qid": "7c83a23f",
+   "target": "sert",
+   "measure": "ec50",
+   "value": 4.19,
+   "unit": "ng/mL"
+  }
+ ],
+ "fosaprepitant": [],
+ "haloperidol": [],
+ "heroin": [],
+ "hydromorphone": [],
+ "hydroxyzine": [],
+ "istradefylline": [
+  {
+   "index": 2,
+   "qid": "27961314",
+   "target": "a2a",
+   "measure": "ed50",
+   "value": 28.6,
+   "unit": "mg"
+  },
+  {
+   "index": 2,
+   "qid": "27961314",
+   "target": "a2a",
+   "measure": "ed50",
+   "value": 10.8,
+   "unit": "mg"
+  },
+  {
+   "index": 2,
+   "qid": "27961314",
+   "target": "a2a",
+   "measure": "ed50",
+   "value": 14.8,
+   "unit": "mg"
+  }
+ ],
+ "ketamine": [],
+ "ketanserin": [
+  {
+   "index": 2,
+   "qid": "51ac91e0",
+   "target": "5ht2a",
+   "measure": "ec50",
+   "value": 2.52,
+   "unit": "ng/mL"
+  }
+ ],
+ "levetiracetam": [],
+ "levodopa": [],
+ "lithium": [],
+ "lorazepam": [],
+ "loxapine": [],
+ "lsd": [],
+ "lumateperone": [],
+ "lurasidone": [
+  {
+   "index": 1,
+   "qid": "4c9d1f3a",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 41,
+   "unit": "%",
+   "dose": 10,
+   "dose_unit": "mg",
+   "value_max": 43
+  },
+  {
+   "index": 1,
+   "qid": "4c9d1f3a",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 51,
+   "unit": "%",
+   "dose": 20,
+   "dose_unit": "mg",
+   "value_max": 55
+  },
+  {
+   "index": 1,
+   "qid": "4c9d1f3a",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 63,
+   "unit": "%",
+   "dose": 40,
+   "dose_unit": "mg",
+   "value_max": 67
+  },
+  {
+   "index": 1,
+   "qid": "4c9d1f3a",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 77,
+   "unit": "%",
+   "dose": 60,
+   "dose_unit": "mg",
+   "value_max": 84
+  },
+  {
+   "index": 1,
+   "qid": "4c9d1f3a",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 73,
+   "unit": "%",
+   "dose": 80,
+   "dose_unit": "mg",
+   "value_max": 79
+  }
+ ],
+ "maprotiline": [],
+ "melperone": [],
+ "methadone": [],
+ "midazolam": [],
+ "milnacipran": [
+  {
+   "index": 7,
+   "qid": "23ba7db2",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 33.0,
+   "unit": "%",
+   "dose": 50,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 7,
+   "qid": "23ba7db2",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 38.6,
+   "unit": "%",
+   "dose": 100,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 7,
+   "qid": "23ba7db2",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 60.0,
+   "unit": "%",
+   "dose": 150,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 7,
+   "qid": "23ba7db2",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 61.5,
+   "unit": "%",
+   "dose": 200,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 8,
+   "qid": "d42640cb",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 25.3,
+   "unit": "%",
+   "dose": 25,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 8,
+   "qid": "d42640cb",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 40.0,
+   "unit": "%",
+   "dose": 100,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 8,
+   "qid": "d42640cb",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 47.3,
+   "unit": "%",
+   "dose": 125,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 8,
+   "qid": "d42640cb",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 49.9,
+   "unit": "%",
+   "dose": 200,
+   "dose_unit": "mg"
+  }
+ ],
+ "mirtazapine": [],
+ "moclobemide": [],
+ "modafinil": [
+  {
+   "index": 1,
+   "qid": "7ef9d4df",
+   "target": "dat",
+   "measure": "at_dose",
+   "value": 51.4,
+   "unit": "%",
+   "dose": 200,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 1,
+   "qid": "7ef9d4df",
+   "target": "dat",
+   "measure": "at_dose",
+   "value": 56.9,
+   "unit": "%",
+   "dose": 300,
+   "dose_unit": "mg"
+  }
+ ],
+ "morphine": [],
+ "nabilone": [],
+ "nalmefene": [],
+ "naloxone": [
+  {
+   "index": 3,
+   "qid": "8bd40ea1",
+   "target": "mu",
+   "measure": "at_dose",
+   "value": 67,
+   "unit": "%",
+   "dose": 2,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 3,
+   "qid": "8bd40ea1",
+   "target": "mu",
+   "measure": "at_dose",
+   "value": 85,
+   "unit": "%",
+   "dose": 4,
+   "dose_unit": "mg"
+  }
+ ],
+ "naltrexone": [],
+ "naratriptan": [],
+ "nicotine": [],
+ "nortriptyline": [
+  {
+   "index": 8,
+   "qid": "34550c48",
+   "target": "net",
+   "measure": "ed50",
+   "value": 65.9,
+   "unit": "mg"
+  },
+  {
+   "index": 8,
+   "qid": "34550c48",
+   "target": "net",
+   "measure": "ec50",
+   "value": 79.8,
+   "unit": "ng/mL"
+  },
+  {
+   "index": 11,
+   "qid": "799ecea8",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 16.4,
+   "unit": "%",
+   "dose": 10,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 11,
+   "qid": "799ecea8",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 33.2,
+   "unit": "%",
+   "dose": 25,
+   "dose_unit": "mg"
+  },
+  {
+   "index": 11,
+   "qid": "799ecea8",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 41.1,
+   "unit": "%",
+   "dose": 75,
+   "dose_unit": "mg"
+  }
+ ],
+ "olanzapine": [],
+ "ondansetron": [],
+ "oxycodone": [],
+ "paliperidone": [
+  {
+   "index": 6,
+   "qid": "3573f708",
+   "target": "d2",
+   "measure": "ed50",
+   "value": 2.38,
+   "unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 6,
+   "qid": "3573f708",
+   "target": "d2",
+   "measure": "ed50",
+   "value": 2.84,
+   "unit": "mg",
+   "regimen": "repeated"
+  }
+ ],
+ "palonosetron": [],
+ "paroxetine": [],
+ "perospirone": [],
+ "perphenazine": [],
+ "phencyclidine": [],
+ "phenelzine": [],
+ "pimavanserin": [
+  {
+   "index": 2,
+   "qid": "31c1fe3b",
+   "target": "5ht2a",
+   "measure": "ec50",
+   "value": 0.55,
+   "unit": "ng/mL"
+  }
+ ],
+ "pimozide": [],
+ "pitolisant": [],
+ "pramipexole": [],
+ "prazosin": [],
+ "prochlorperazine": [],
+ "pseudoephedrine": [],
+ "psilocybin": [],
+ "quetiapine": [
+  {
+   "index": 6,
+   "qid": "00d78376",
+   "target": "net",
+   "measure": "ed50",
+   "value": 256,
+   "unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 10,
+   "qid": "7f4ff623",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 19,
+   "unit": "%",
+   "dose": 150,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 10,
+   "qid": "7f4ff623",
+   "target": "net",
+   "measure": "at_dose",
+   "value": 35,
+   "unit": "%",
+   "dose": 300,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  }
+ ],
+ "reboxetine": [],
+ "reserpine": [],
+ "rimegepant": [],
+ "risperidone": [],
+ "rizatriptan": [],
+ "scopolamine": [],
+ "selegiline": [],
+ "sertindole": [],
+ "sertraline": [],
+ "sibutramine": [],
+ "sodium_oxybate": [],
+ "sulpiride": [
+  {
+   "index": 4,
+   "qid": "529e745e",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 17,
+   "unit": "%",
+   "dose": 200,
+   "dose_unit": "mg",
+   "regimen": "single"
+  },
+  {
+   "index": 4,
+   "qid": "529e745e",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 28,
+   "unit": "%",
+   "dose": 400,
+   "dose_unit": "mg",
+   "regimen": "single"
+  }
+ ],
+ "sumatriptan": [],
+ "thc": [],
+ "thioridazine": [],
+ "tiagabine": [],
+ "tramadol": [
+  {
+   "index": 2,
+   "qid": "e1418128",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 34.7,
+   "unit": "%",
+   "dose": 50,
+   "dose_unit": "mg",
+   "regimen": "single"
+  },
+  {
+   "index": 2,
+   "qid": "e1418128",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 50.2,
+   "unit": "%",
+   "dose": 100,
+   "dose_unit": "mg",
+   "regimen": "single"
+  },
+  {
+   "index": 3,
+   "qid": "6745b9fe",
+   "target": "sert",
+   "measure": "ed50",
+   "value": 98.1,
+   "unit": "mg"
+  }
+ ],
+ "tranylcypromine": [],
+ "trazodone": [],
+ "trihexyphenidyl": [],
+ "tropisetron": [],
+ "ubrogepant": [],
+ "valbenazine": [],
+ "varenicline": [],
+ "venlafaxine": [],
+ "viloxazine": [],
+ "vortioxetine": [
+  {
+   "index": 3,
+   "qid": "bd6cd5bd",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 2,
+   "unit": "%",
+   "dose": 2.5,
+   "dose_unit": "mg",
+   "regimen": "single"
+  },
+  {
+   "index": 3,
+   "qid": "bd6cd5bd",
+   "target": "sert",
+   "measure": "at_dose",
+   "value": 97,
+   "unit": "%",
+   "dose": 60,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  }
+ ],
+ "yohimbine": [],
+ "ziprasidone": [
+  {
+   "index": 6,
+   "qid": "234214d9",
+   "target": "d2",
+   "measure": "ec50",
+   "value": 84,
+   "unit": "ng/mL"
+  },
+  {
+   "index": 15,
+   "qid": "ebefbde7",
+   "target": "d2",
+   "measure": "ec50",
+   "value": 64,
+   "unit": "ng/mL"
+  }
+ ],
+ "zolmitriptan": [
+  {
+   "index": 1,
+   "qid": "13c05ec1",
+   "target": "5ht1b",
+   "measure": "at_dose",
+   "value": 4,
+   "value_max": 5,
+   "unit": "%",
+   "dose": 10,
+   "dose_unit": "mg"
+  }
+ ],
+ "zolpidem": [],
+ "zotepine": [
+  {
+   "index": 4,
+   "qid": "5e13d6b7",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 65.8,
+   "unit": "%",
+   "dose": 150,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  },
+  {
+   "index": 4,
+   "qid": "5e13d6b7",
+   "target": "d2",
+   "measure": "at_dose",
+   "value": 77.8,
+   "unit": "%",
+   "dose": 300,
+   "dose_unit": "mg",
+   "regimen": "repeated"
+  }
+ ],
+ "zuclopenthixol": []
+}

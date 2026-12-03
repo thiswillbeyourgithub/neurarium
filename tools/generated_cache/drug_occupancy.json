@@ -1,0 +1,1463 @@
+{
+ "drugs": {
+  "amisulpride": [
+   {
+    "dose": 233.3,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "32508577",
+      "provenance": "verified",
+      "quote": "A significant reduction in symptom severity was observed at a mean dose of 233.3 (SD = 109.9) mg, corresponding to D 2/3 R occupancy of 44.65%."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 44.65
+   }
+  ],
+  "aprepitant": [
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "15121485",
+      "provenance": "verified",
+      "quote": "The plasma concentrations of aprepitant that achieved 50% and 90% occupancy were estimated as approximately 10 ng/mL and approximately 100 ng/mL, respectively."
+     }
+    ],
+    "target": "nk1",
+    "unit": "ng/mL",
+    "value": 10
+   }
+  ],
+  "armodafinil": [
+   {
+    "dose": 100,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "21035624",
+      "provenance": "verified",
+      "quote": "Results Armodafinil (100 mg by mouth [PO]) occupied striatal DAT (34.0 ± 9.0% at 1 hour, 40.4 ± 9.5% at 2.5 hours, n = 6) and 250 mg occupied striatal DAT (60.5 ± 7.4% at 1 hour, 65.2 ± 6.1% at 2.5 hours, n = 6)."
+     }
+    ],
+    "target": "dat",
+    "unit": "%",
+    "value": 34.0
+   },
+   {
+    "dose": 100,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "21035624",
+      "provenance": "verified",
+      "quote": "Results Armodafinil (100 mg by mouth [PO]) occupied striatal DAT (34.0 ± 9.0% at 1 hour, 40.4 ± 9.5% at 2.5 hours, n = 6) and 250 mg occupied striatal DAT (60.5 ± 7.4% at 1 hour, 65.2 ± 6.1% at 2.5 hours, n = 6)."
+     }
+    ],
+    "target": "dat",
+    "unit": "%",
+    "value": 40.4
+   },
+   {
+    "dose": 250,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "21035624",
+      "provenance": "verified",
+      "quote": "Results Armodafinil (100 mg by mouth [PO]) occupied striatal DAT (34.0 ± 9.0% at 1 hour, 40.4 ± 9.5% at 2.5 hours, n = 6) and 250 mg occupied striatal DAT (60.5 ± 7.4% at 1 hour, 65.2 ± 6.1% at 2.5 hours, n = 6)."
+     }
+    ],
+    "target": "dat",
+    "unit": "%",
+    "value": 60.5
+   },
+   {
+    "dose": 250,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "21035624",
+      "provenance": "verified",
+      "quote": "Results Armodafinil (100 mg by mouth [PO]) occupied striatal DAT (34.0 ± 9.0% at 1 hour, 40.4 ± 9.5% at 2.5 hours, n = 6) and 250 mg occupied striatal DAT (60.5 ± 7.4% at 1 hour, 65.2 ± 6.1% at 2.5 hours, n = 6)."
+     }
+    ],
+    "target": "dat",
+    "unit": "%",
+    "value": 65.2
+   }
+  ],
+  "biperiden": [
+   {
+    "dose": 4,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "10069534",
+      "provenance": "verified",
+      "quote": "After the baseline scan each subject underwent one or two post-dose PET scans. mAchR occupancy was 10-45% in the frontal cortex three hours after the oral administration of 4 mg of biperiden."
+     }
+    ],
+    "target": "muscarinic",
+    "unit": "%",
+    "value": 10,
+    "value_max": 45
+   }
+  ],
+  "blonanserin": [
+   {
+    "measure": "ec50",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "33180175",
+      "provenance": "verified",
+      "quote": "EC 50 was 0.30 ng/mL for D 2 receptor for caudate and putamen (df = 19, p 3 receptor for globus pallidus and substantia nigra (df = 19, p 50 for D 3 receptor of blonanserin changed to 0.22 ng/mL (df = 13, p = 0.0041) when we used BP ND of olanzapine condition as baseline."
+     }
+    ],
+    "target": "d2",
+    "unit": "ng/mL",
+    "value": 0.3
+   },
+   {
+    "dose": 8,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "32936897",
+      "provenance": "verified",
+      "quote": "Mean D2 receptor occupancy for blonanserin tablets 8 mg/d (59.2%, n = 5) and 16 mg/d (66.3%, n = 9) was within the values for blonanserin patches: 10 mg/d (33.3%, n = 3), 20 mg/d (29.9%, n = 2), 40 mg/d (61.2%, n = 3), 60 mg/d (59.0%, n = 3), and 80 mg/d (69.9%, n = 3)."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 59.2
+   },
+   {
+    "dose": 16,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "32936897",
+      "provenance": "verified",
+      "quote": "Mean D2 receptor occupancy for blonanserin tablets 8 mg/d (59.2%, n = 5) and 16 mg/d (66.3%, n = 9) was within the values for blonanserin patches: 10 mg/d (33.3%, n = 3), 20 mg/d (29.9%, n = 2), 40 mg/d (61.2%, n = 3), 60 mg/d (59.0%, n = 3), and 80 mg/d (69.9%, n = 3)."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 66.3
+   },
+   {
+    "measure": "ed50",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "32936897",
+      "provenance": "verified",
+      "quote": "Occupancy generally increased with increasing blonanserin dose for both formulations with the half maximal receptor occupancy for tablets and patches associated with doses of 6.9 mg/d and 31.9 mg/d, respectively."
+     }
+    ],
+    "target": "d2",
+    "unit": "mg",
+    "value": 6.9
+   },
+   {
+    "dose": 12,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29346639",
+      "provenance": "verified",
+      "quote": "Results Occupancy of each region by 12 mg blonanserin was: caudate (range 64.3%-81.5%; mean±SD, 74.3±5.6%), putamen (range 60.4%-84.3%; mean±SD, 73.3%±8.2%), ventral striatum (range 40.1%-88.2%; mean±SD, 60.8%±17.1%), globus pallidus (range 65.8%-87.6%; mean±SD, 75.7%±8.6%), and substantia nigra (range 56.0%-88.7%; mean±SD, 72.4%±11.0%)."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 74.3
+   },
+   {
+    "dose": 12,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29346639",
+      "provenance": "verified",
+      "quote": "Results Occupancy of each region by 12 mg blonanserin was: caudate (range 64.3%-81.5%; mean±SD, 74.3±5.6%), putamen (range 60.4%-84.3%; mean±SD, 73.3%±8.2%), ventral striatum (range 40.1%-88.2%; mean±SD, 60.8%±17.1%), globus pallidus (range 65.8%-87.6%; mean±SD, 75.7%±8.6%), and substantia nigra (range 56.0%-88.7%; mean±SD, 72.4%±11.0%)."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 73.3
+   },
+   {
+    "measure": "ec50",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29346639",
+      "provenance": "verified",
+      "quote": "Correlation analysis between plasma concentration of blonanserin and receptor occupancy in D2-rich (caudate and putamen) and D3-rich (globus pallidus and substantia nigra) regions showed that EC50 for D2-rich region was 0.39 ng/mL (r=0.43) and EC50 for D3-rich region was 0.40 ng/mL (r=0.79)."
+     }
+    ],
+    "target": "d2",
+    "unit": "ng/mL",
+    "value": 0.39
+   },
+   {
+    "measure": "ec50",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29346639",
+      "provenance": "verified",
+      "quote": "Correlation analysis between plasma concentration of blonanserin and receptor occupancy in D2-rich (caudate and putamen) and D3-rich (globus pallidus and substantia nigra) regions showed that EC50 for D2-rich region was 0.39 ng/mL (r=0.43) and EC50 for D3-rich region was 0.40 ng/mL (r=0.79)."
+     }
+    ],
+    "target": "d3",
+    "unit": "ng/mL",
+    "value": 0.4
+   },
+   {
+    "dose": 8,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23422369",
+      "provenance": "verified",
+      "quote": "Striatal dopamine D(2) receptor occupancy by blonanserin was 60.8% (3.0%) [mean (SD)] at 8 mg, 73.4% (4.9%) at 16 mg, and 79.7% (2.3%) at 24 mg."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 60.8
+   },
+   {
+    "dose": 16,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23422369",
+      "provenance": "verified",
+      "quote": "Striatal dopamine D(2) receptor occupancy by blonanserin was 60.8% (3.0%) [mean (SD)] at 8 mg, 73.4% (4.9%) at 16 mg, and 79.7% (2.3%) at 24 mg."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 73.4
+   },
+   {
+    "dose": 24,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23422369",
+      "provenance": "verified",
+      "quote": "Striatal dopamine D(2) receptor occupancy by blonanserin was 60.8% (3.0%) [mean (SD)] at 8 mg, 73.4% (4.9%) at 16 mg, and 79.7% (2.3%) at 24 mg."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 79.7
+   }
+  ],
+  "brexpiprazole": [
+   {
+    "measure": "ec50",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "33196868",
+      "provenance": "verified",
+      "quote": "Estimates of maximum obtainable receptor occupancy (O max ) were 89.2% for the putamen and 95.4% for the caudate nucleus; plasma concentrations predicted to provide 50% of O max (EC 50 ) were 8.13 ng/mL and 7.75 ng/mL, respectively."
+     }
+    ],
+    "target": "d2",
+    "unit": "ng/mL",
+    "value": 8.13
+   },
+   {
+    "measure": "ec50",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "33196868",
+      "provenance": "verified",
+      "quote": "Estimates of maximum obtainable receptor occupancy (O max ) were 89.2% for the putamen and 95.4% for the caudate nucleus; plasma concentrations predicted to provide 50% of O max (EC 50 ) were 8.13 ng/mL and 7.75 ng/mL, respectively."
+     }
+    ],
+    "target": "d2",
+    "unit": "ng/mL",
+    "value": 7.75
+   },
+   {
+    "dose": 1,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "31847007",
+      "provenance": "verified",
+      "quote": "Dose dependency was observed at D 2 receptors, with occupancies reaching 64 ± 8% (mean +/- SD) following 1 mg/day and 80 ± 12% following 4 mg/day."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 64
+   },
+   {
+    "dose": 4,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "31847007",
+      "provenance": "verified",
+      "quote": "Dose dependency was observed at D 2 receptors, with occupancies reaching 64 ± 8% (mean +/- SD) following 1 mg/day and 80 ± 12% following 4 mg/day."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 80
+   }
+  ],
+  "caffeine": [
+   {
+    "dose": 129.5,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "35001424",
+      "provenance": "verified",
+      "quote": "The mean occupancy rates of striatal A 2A Rs by 129.5 and 259 mg of caffeine were 54.2% and 65.1%, respectively."
+     }
+    ],
+    "target": "a2a",
+    "unit": "%",
+    "value": 54.2
+   },
+   {
+    "dose": 259,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "35001424",
+      "provenance": "verified",
+      "quote": "The mean occupancy rates of striatal A 2A Rs by 129.5 and 259 mg of caffeine were 54.2% and 65.1%, respectively."
+     }
+    ],
+    "target": "a2a",
+    "unit": "%",
+    "value": 65.1
+   }
+  ],
+  "cariprazine": [
+   {
+    "dose": 12,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "27525990",
+      "provenance": "verified",
+      "quote": "After 2 weeks of treatment, near complete (∼100 %) occupancies were observed for both receptors at a dose of 12 mg/day."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 100
+   },
+   {
+    "dose": 12,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "27525990",
+      "provenance": "verified",
+      "quote": "After 2 weeks of treatment, near complete (∼100 %) occupancies were observed for both receptors at a dose of 12 mg/day."
+     }
+    ],
+    "target": "d3",
+    "unit": "%",
+    "value": 100
+   },
+   {
+    "dose": 1,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "27525990",
+      "provenance": "verified",
+      "quote": "At the lowest cariprazine dose (1 mg/day), mean D3 and D2 receptor occupancies were 76 and 45 %, respectively, suggesting selectivity for D3 over D2 receptors at low doses."
+     }
+    ],
+    "target": "d3",
+    "unit": "%",
+    "value": 76
+   },
+   {
+    "dose": 1,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "27525990",
+      "provenance": "verified",
+      "quote": "At the lowest cariprazine dose (1 mg/day), mean D3 and D2 receptor occupancies were 76 and 45 %, respectively, suggesting selectivity for D3 over D2 receptors at low doses."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 45
+   },
+   {
+    "measure": "ec50",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "27525990",
+      "provenance": "verified",
+      "quote": "An exposure-response analysis found a ∼3-fold difference in EC50 (D3 = 3.84 nM and D2 = 13.03 nM) in plasma after 2 weeks of dosing."
+     }
+    ],
+    "target": "d3",
+    "unit": "nM",
+    "value": 3.84
+   },
+   {
+    "measure": "ec50",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "27525990",
+      "provenance": "verified",
+      "quote": "An exposure-response analysis found a ∼3-fold difference in EC50 (D3 = 3.84 nM and D2 = 13.03 nM) in plasma after 2 weeks of dosing."
+     }
+    ],
+    "target": "d2",
+    "unit": "nM",
+    "value": 13.03
+   }
+  ],
+  "citalopram": [
+   {
+    "dose": 4,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "30082141",
+      "provenance": "verified",
+      "quote": "The subjects were randomized to pre-treatment with placebo, a low (4 mg; 'low group') or clinically standard (16 mg; 'high group') oral citalopram dose (corresponding to 0%, ∼40% and ∼80% SERT occupancy, respectively)."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 40
+   },
+   {
+    "dose": 16,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "30082141",
+      "provenance": "verified",
+      "quote": "The subjects were randomized to pre-treatment with placebo, a low (4 mg; 'low group') or clinically standard (16 mg; 'high group') oral citalopram dose (corresponding to 0%, ∼40% and ∼80% SERT occupancy, respectively)."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 80
+   }
+  ],
+  "clomipramine": [
+   {
+    "dose": 10,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "12695316",
+      "provenance": "verified",
+      "quote": "Even 10 mg of clomipramine hydrochloride showed approximately 80% occupancy, which was comparable with that of 50 mg of fluvoxamine maleate."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 80
+   },
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "12695316",
+      "provenance": "verified",
+      "quote": "Estimated median effective dose (ED50) of clomipramine hydrochloride was 2.67 mg for oral dose and 1.42 ng/mL for plasma concentration; those of fluvoxamine maleate were 18.6 mg and 4.19 ng/mL, respectively."
+     }
+    ],
+    "target": "sert",
+    "unit": "mg",
+    "value": 2.67
+   },
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "12695316",
+      "provenance": "verified",
+      "quote": "Estimated median effective dose (ED50) of clomipramine hydrochloride was 2.67 mg for oral dose and 1.42 ng/mL for plasma concentration; those of fluvoxamine maleate were 18.6 mg and 4.19 ng/mL, respectively."
+     }
+    ],
+    "target": "sert",
+    "unit": "ng/mL",
+    "value": 1.42
+   }
+  ],
+  "desvenlafaxine": [
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29216407",
+      "provenance": "verified",
+      "quote": "The total daily dose required to provide 50% SERT occupancy was 24.8 mg for SEP-227162 and 14.4 mg for ODV."
+     }
+    ],
+    "target": "sert",
+    "unit": "mg",
+    "value": 14.4
+   }
+  ],
+  "duloxetine": [
+   {
+    "dose": 20,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29016875",
+      "provenance": "verified",
+      "quote": "Results Norepinephrine transporter occupancy by duloxetine was 29.7% at 20 mg, 30.5% at 40 mg, and 40.0% at 60 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 29.7
+   },
+   {
+    "dose": 40,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29016875",
+      "provenance": "verified",
+      "quote": "Results Norepinephrine transporter occupancy by duloxetine was 29.7% at 20 mg, 30.5% at 40 mg, and 40.0% at 60 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 30.5
+   },
+   {
+    "dose": 60,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29016875",
+      "provenance": "verified",
+      "quote": "Results Norepinephrine transporter occupancy by duloxetine was 29.7% at 20 mg, 30.5% at 40 mg, and 40.0% at 60 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 40.0
+   },
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29016875",
+      "provenance": "verified",
+      "quote": "The estimated dose of duloxetine inducing 50% norepinephrine transporter occupancy was 76.8 mg, and the estimated plasma drug concentration inducing 50% norepinephrine transporter occupancy was 58.0 ng/mL."
+     }
+    ],
+    "target": "net",
+    "unit": "mg",
+    "value": 76.8
+   },
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29016875",
+      "provenance": "verified",
+      "quote": "The estimated dose of duloxetine inducing 50% norepinephrine transporter occupancy was 76.8 mg, and the estimated plasma drug concentration inducing 50% norepinephrine transporter occupancy was 58.0 ng/mL."
+     }
+    ],
+    "target": "net",
+    "unit": "ng/mL",
+    "value": 58.0
+   },
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "16506079",
+      "provenance": "verified",
+      "quote": "The ED50 value of 5-HTT occupancy was 7.9 mg for dose and 3.7 ng/ml for plasma concentration."
+     }
+    ],
+    "target": "sert",
+    "unit": "mg",
+    "value": 7.9
+   },
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "16506079",
+      "provenance": "verified",
+      "quote": "The ED50 value of 5-HTT occupancy was 7.9 mg for dose and 3.7 ng/ml for plasma concentration."
+     }
+    ],
+    "target": "sert",
+    "unit": "ng/mL",
+    "value": 3.7
+   }
+  ],
+  "fluvoxamine": [
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "12695316",
+      "provenance": "verified",
+      "quote": "Estimated median effective dose (ED50) of clomipramine hydrochloride was 2.67 mg for oral dose and 1.42 ng/mL for plasma concentration; those of fluvoxamine maleate were 18.6 mg and 4.19 ng/mL, respectively."
+     }
+    ],
+    "target": "sert",
+    "unit": "mg",
+    "value": 18.6
+   },
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "12695316",
+      "provenance": "verified",
+      "quote": "Estimated median effective dose (ED50) of clomipramine hydrochloride was 2.67 mg for oral dose and 1.42 ng/mL for plasma concentration; those of fluvoxamine maleate were 18.6 mg and 4.19 ng/mL, respectively."
+     }
+    ],
+    "target": "sert",
+    "unit": "ng/mL",
+    "value": 4.19
+   }
+  ],
+  "istradefylline": [
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "30253174",
+      "provenance": "verified",
+      "quote": "Maximal A 2A R occupancy and ED 50 were 93.5% and 28.6 mg in the ventral striatum, 69.5% and 10.8 mg in the caudate, and 66.8% and 14.8 mg in the putamen, respectively."
+     }
+    ],
+    "target": "a2a",
+    "unit": "mg",
+    "value": 28.6
+   },
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "30253174",
+      "provenance": "verified",
+      "quote": "Maximal A 2A R occupancy and ED 50 were 93.5% and 28.6 mg in the ventral striatum, 69.5% and 10.8 mg in the caudate, and 66.8% and 14.8 mg in the putamen, respectively."
+     }
+    ],
+    "target": "a2a",
+    "unit": "mg",
+    "value": 10.8
+   },
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "30253174",
+      "provenance": "verified",
+      "quote": "Maximal A 2A R occupancy and ED 50 were 93.5% and 28.6 mg in the ventral striatum, 69.5% and 10.8 mg in the caudate, and 66.8% and 14.8 mg in the putamen, respectively."
+     }
+    ],
+    "target": "a2a",
+    "unit": "mg",
+    "value": 14.8
+   }
+  ],
+  "ketanserin": [
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "39121715",
+      "provenance": "verified",
+      "quote": "The relation between mean plasma ketanserin concentrations and 5-HT2A receptor occupancy conformed to a single-site binding model with an estimated EC 50 (95 % CI) of 2.52 (0.75; 8.1) ng/mL, which corresponds to a peroral dose of ketanserin of approximately 10 mg."
+     }
+    ],
+    "target": "5ht2a",
+    "unit": "ng/mL",
+    "value": 2.52
+   }
+  ],
+  "lurasidone": [
+   {
+    "dose": 10,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23649882",
+      "provenance": "verified",
+      "quote": "Results The D₂ receptor occupancy levels were 41-43% for 10 mg, 51-55% for 20 mg, 63-67% for 40 mg, 77-84% for 60 mg, and 73-79% for 80 mg of lurasidone."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 41,
+    "value_max": 43
+   },
+   {
+    "dose": 20,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23649882",
+      "provenance": "verified",
+      "quote": "Results The D₂ receptor occupancy levels were 41-43% for 10 mg, 51-55% for 20 mg, 63-67% for 40 mg, 77-84% for 60 mg, and 73-79% for 80 mg of lurasidone."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 51,
+    "value_max": 55
+   },
+   {
+    "dose": 40,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23649882",
+      "provenance": "verified",
+      "quote": "Results The D₂ receptor occupancy levels were 41-43% for 10 mg, 51-55% for 20 mg, 63-67% for 40 mg, 77-84% for 60 mg, and 73-79% for 80 mg of lurasidone."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 63,
+    "value_max": 67
+   },
+   {
+    "dose": 60,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23649882",
+      "provenance": "verified",
+      "quote": "Results The D₂ receptor occupancy levels were 41-43% for 10 mg, 51-55% for 20 mg, 63-67% for 40 mg, 77-84% for 60 mg, and 73-79% for 80 mg of lurasidone."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 77,
+    "value_max": 84
+   },
+   {
+    "dose": 80,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23649882",
+      "provenance": "verified",
+      "quote": "Results The D₂ receptor occupancy levels were 41-43% for 10 mg, 51-55% for 20 mg, 63-67% for 40 mg, 77-84% for 60 mg, and 73-79% for 80 mg of lurasidone."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 73,
+    "value_max": 79
+   }
+  ],
+  "milnacipran": [
+   {
+    "dose": 50,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23067569",
+      "provenance": "verified",
+      "quote": "Our data show that mean 5-HTT occupancy in the thalamus was 33.0% at 50 mg, 38.6% at 100 mg, 60.0% at 150 mg and 61.5% at 200 mg."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 33.0
+   },
+   {
+    "dose": 100,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23067569",
+      "provenance": "verified",
+      "quote": "Our data show that mean 5-HTT occupancy in the thalamus was 33.0% at 50 mg, 38.6% at 100 mg, 60.0% at 150 mg and 61.5% at 200 mg."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 38.6
+   },
+   {
+    "dose": 150,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23067569",
+      "provenance": "verified",
+      "quote": "Our data show that mean 5-HTT occupancy in the thalamus was 33.0% at 50 mg, 38.6% at 100 mg, 60.0% at 150 mg and 61.5% at 200 mg."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 60.0
+   },
+   {
+    "dose": 200,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23067569",
+      "provenance": "verified",
+      "quote": "Our data show that mean 5-HTT occupancy in the thalamus was 33.0% at 50 mg, 38.6% at 100 mg, 60.0% at 150 mg and 61.5% at 200 mg."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 61.5
+   },
+   {
+    "dose": 25,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23067569",
+      "provenance": "verified",
+      "quote": "Mean NET occupancy in the thalamus was 25.3% at 25 mg, 40.0% at 100 mg, 47.3% at 125 mg and 49.9% at 200 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 25.3
+   },
+   {
+    "dose": 100,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23067569",
+      "provenance": "verified",
+      "quote": "Mean NET occupancy in the thalamus was 25.3% at 25 mg, 40.0% at 100 mg, 47.3% at 125 mg and 49.9% at 200 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 40.0
+   },
+   {
+    "dose": 125,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23067569",
+      "provenance": "verified",
+      "quote": "Mean NET occupancy in the thalamus was 25.3% at 25 mg, 40.0% at 100 mg, 47.3% at 125 mg and 49.9% at 200 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 47.3
+   },
+   {
+    "dose": 200,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23067569",
+      "provenance": "verified",
+      "quote": "Mean NET occupancy in the thalamus was 25.3% at 25 mg, 40.0% at 100 mg, 47.3% at 125 mg and 49.9% at 200 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 49.9
+   }
+  ],
+  "modafinil": [
+   {
+    "dose": 200,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "24451483",
+      "provenance": "verified",
+      "quote": "Mean striatal DAT occupancies were 51.4% at 200 mg and 56.9% at 300 mg."
+     }
+    ],
+    "target": "dat",
+    "unit": "%",
+    "value": 51.4
+   },
+   {
+    "dose": 300,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "24451483",
+      "provenance": "verified",
+      "quote": "Mean striatal DAT occupancies were 51.4% at 200 mg and 56.9% at 300 mg."
+     }
+    ],
+    "target": "dat",
+    "unit": "%",
+    "value": 56.9
+   }
+  ],
+  "naloxone": [
+   {
+    "dose": 2,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "30867551",
+      "provenance": "verified",
+      "quote": "Estimated peak occupancies were 67 and 85% following 2 and 4 mg IN doses, respectively."
+     }
+    ],
+    "target": "mu",
+    "unit": "%",
+    "value": 67
+   },
+   {
+    "dose": 4,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "30867551",
+      "provenance": "verified",
+      "quote": "Estimated peak occupancies were 67 and 85% following 2 and 4 mg IN doses, respectively."
+     }
+    ],
+    "target": "mu",
+    "unit": "%",
+    "value": 85
+   }
+  ],
+  "nortriptyline": [
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "24345533",
+      "provenance": "verified",
+      "quote": "The estimated effective dose (ED₅₀) and concentration (EC₅₀) required to induce 50% occupancy was 65.9 mg/d and 79.8 ng/ml, respectively."
+     }
+    ],
+    "target": "net",
+    "unit": "mg",
+    "value": 65.9
+   },
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "24345533",
+      "provenance": "verified",
+      "quote": "The estimated effective dose (ED₅₀) and concentration (EC₅₀) required to induce 50% occupancy was 65.9 mg/d and 79.8 ng/ml, respectively."
+     }
+    ],
+    "target": "net",
+    "unit": "ng/mL",
+    "value": 79.8
+   },
+   {
+    "dose": 10,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "20309528",
+      "provenance": "verified",
+      "quote": "Results Mean NET occupancies by nortriptyline were 16.4% at 10 mg, 33.2% at 25 mg, and 41.1% at 75 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 16.4
+   },
+   {
+    "dose": 25,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "20309528",
+      "provenance": "verified",
+      "quote": "Results Mean NET occupancies by nortriptyline were 16.4% at 10 mg, 33.2% at 25 mg, and 41.1% at 75 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 33.2
+   },
+   {
+    "dose": 75,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "20309528",
+      "provenance": "verified",
+      "quote": "Results Mean NET occupancies by nortriptyline were 16.4% at 10 mg, 33.2% at 25 mg, and 41.1% at 75 mg."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 41.1
+   }
+  ],
+  "paliperidone": [
+   {
+    "measure": "ed50",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "18058087",
+      "provenance": "verified",
+      "quote": "ED50 values of the striatum and temporal cortex were 2.38 and 2.84 mg/day, respectively."
+     }
+    ],
+    "target": "d2",
+    "unit": "mg",
+    "value": 2.38
+   },
+   {
+    "measure": "ed50",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "18058087",
+      "provenance": "verified",
+      "quote": "ED50 values of the striatum and temporal cortex were 2.38 and 2.84 mg/day, respectively."
+     }
+    ],
+    "target": "d2",
+    "unit": "mg",
+    "value": 2.84
+   }
+  ],
+  "pimavanserin": [
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42677352",
+      "provenance": "verified",
+      "quote": "The half maximal effective plasma concentration (EC 50 ) values for remlifanserin and pimavanserin were estimated to be 0.37 and 0.55 ng/mL, respectively, suggesting that remlifanserin occupies 5-HT 2A receptors with comparable to slightly greater potency than pimavanserin."
+     }
+    ],
+    "target": "5ht2a",
+    "unit": "ng/mL",
+    "value": 0.55
+   }
+  ],
+  "quetiapine": [
+   {
+    "measure": "ed50",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "29016993",
+      "provenance": "verified",
+      "quote": "The estimated dose of quetiapine XR associated with 50% norepinephrine transporter occupancy in hypothalamus at week 2 was 256 mg and the estimated plasma levels of norquetiapine to achieve 50% norepinephrine transporter occupancy was 36.8 µg/L."
+     }
+    ],
+    "target": "net",
+    "unit": "mg",
+    "value": 256
+   },
+   {
+    "dose": 150,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23809226",
+      "provenance": "verified",
+      "quote": "Following quetiapine XR treatment, the mean NET occupancy in the thalamus was 19 and 35%, respectively, at quetiapine XR doses of 150 and 300 mg/d."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 19
+   },
+   {
+    "dose": 300,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23809226",
+      "provenance": "verified",
+      "quote": "Following quetiapine XR treatment, the mean NET occupancy in the thalamus was 19 and 35%, respectively, at quetiapine XR doses of 150 and 300 mg/d."
+     }
+    ],
+    "target": "net",
+    "unit": "%",
+    "value": 35
+   }
+  ],
+  "sulpiride": [
+   {
+    "dose": 200,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "17912501",
+      "provenance": "verified",
+      "quote": "Results Striatal sulpiride occupancy was approximately 17% (200 mg) and approximately 28% (400 mg), with similar occupancy within the midbrain."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 17
+   },
+   {
+    "dose": 400,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "17912501",
+      "provenance": "verified",
+      "quote": "Results Striatal sulpiride occupancy was approximately 17% (200 mg) and approximately 28% (400 mg), with similar occupancy within the midbrain."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 28
+   }
+  ],
+  "tramadol": [
+   {
+    "dose": 50,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "24423243",
+      "provenance": "verified",
+      "quote": "Our data showed that mean 5-HTT occupancies in the thalamus by single doses of tramadol were 34.7% at 50 mg and 50.2% at 100 mg."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 34.7
+   },
+   {
+    "dose": 100,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "24423243",
+      "provenance": "verified",
+      "quote": "Our data showed that mean 5-HTT occupancies in the thalamus by single doses of tramadol were 34.7% at 50 mg and 50.2% at 100 mg."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 50.2
+   },
+   {
+    "measure": "ed50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "24423243",
+      "provenance": "verified",
+      "quote": "The estimated median effective dose (ED50) of tramadol was 98.1 mg, and the plasma concentration was 0.33 μg/ml 2 h after its administration; 5-HTT occupancy by tramadol was dose-dependent."
+     }
+    ],
+    "target": "sert",
+    "unit": "mg",
+    "value": 98.1
+   }
+  ],
+  "vortioxetine": [
+   {
+    "dose": 2.5,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "single",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23428337",
+      "provenance": "verified",
+      "quote": "5-HTT occupancy ranged from 2 (mean, 2.5 mg day 1) to 97% (60 mg day 9)."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 2
+   },
+   {
+    "dose": 60,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23428337",
+      "provenance": "verified",
+      "quote": "5-HTT occupancy ranged from 2 (mean, 2.5 mg day 1) to 97% (60 mg day 9)."
+     }
+    ],
+    "target": "sert",
+    "unit": "%",
+    "value": 97
+   }
+  ],
+  "ziprasidone": [
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23417515",
+      "provenance": "verified",
+      "quote": "The serum level of ziprasidone associated with 50 % D2/3 receptors occupancy was estimated to be 204 nmol/L (84 ng/ml)."
+     }
+    ],
+    "target": "d2",
+    "unit": "ng/mL",
+    "value": 84
+   },
+   {
+    "measure": "ec50",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "19011428",
+      "provenance": "verified",
+      "quote": "Half maximal effective concentration values were consistently higher in striatal than in extrastriatal regions (temporal cortex: 39 ng/mL; putamen: 64 ng/mL), irrespective of the time between last dosing and scan."
+     }
+    ],
+    "target": "d2",
+    "unit": "ng/mL",
+    "value": 64
+   }
+  ],
+  "zolmitriptan": [
+   {
+    "dose": 10,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "23430984",
+      "provenance": "verified",
+      "quote": "Results After administration of 10 mg zolmitriptan, mean receptor occupancy was 4-5%."
+     }
+    ],
+    "target": "5ht1b",
+    "unit": "%",
+    "value": 4,
+    "value_max": 5
+   }
+  ],
+  "zotepine": [
+   {
+    "dose": 150,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "11605078",
+      "provenance": "verified",
+      "quote": "Patients with 150 mg daily showed a significantly lower occupancy (65.8%, SD=6.2) than patients with 300 mg/day (77.8%, SD=10.7; P Conclusions There was no correlation between the degree of striatal D2 receptor occupancy and clinical improvement."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 65.8
+   },
+   {
+    "dose": 300,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "regimen": "repeated",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "11605078",
+      "provenance": "verified",
+      "quote": "Patients with 150 mg daily showed a significantly lower occupancy (65.8%, SD=6.2) than patients with 300 mg/day (77.8%, SD=10.7; P Conclusions There was no correlation between the degree of striatal D2 receptor occupancy and clinical improvement."
+     }
+    ],
+    "target": "d2",
+    "unit": "%",
+    "value": 77.8
+   }
+  ]
+ }
+}
