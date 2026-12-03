@@ -63,7 +63,7 @@ export const KINDS = [
   { kind: "drug_bbb", label: "about.kindDrugBbb", example: "olanzapine" },
   { kind: "drug_workup", label: "about.kindDrugWorkup", example: "olanzapine" },
   { kind: "drug_excretion", label: "about.kindDrugExcretion", example: "lithium" },
-  { kind: "drug_occupancy", label: "about.kindDrugOccupancy", example: "venlafaxine" },
+  { kind: "drug_occupancy", label: "about.kindDrugOccupancy", example: "duloxetine" },
   { kind: "drug_sleep", label: "about.kindDrugSleep", example: "mirtazapine" },
   { kind: "drug_seizure_threshold", label: "about.kindDrugSeizure", example: "bupropion" },
   { kind: "drug_enzymes", label: "about.kindDrugEnzymes", example: "olanzapine" },
