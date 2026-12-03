@@ -143,17 +143,48 @@ def _num(v: float) -> str:
     return f"{v:g}"
 
 
+def _fig(node: dict) -> str:
+    """``value`` or ``value-value_max``, unitless: ``76-85``."""
+    return _num(node["value"]) + (f"-{_num(node['value_max'])}"
+                                  if node.get("value_max") is not None else "")
+
+
 def node_key(node: dict) -> str:
     """The node's identity within a drug, e.g. ``sert:at_dose:84%@75mg``,
     ``sert:ed50:5.8mg``, ``d2:at_dose:60-70%@2mg:repeated``."""
-    fig = _num(node["value"]) + (f"-{_num(node['value_max'])}"
-                                 if node.get("value_max") is not None else "")
-    key = f"{node['target']}:{node['measure']}:{fig}{node['unit']}"
+    key = f"{node['target']}:{node['measure']}:{_fig(node)}{node['unit']}"
     if node.get("dose") is not None:
         key += f"@{_num(node['dose'])}{node['dose_unit']}"
     if node.get("regimen"):
         key += f":{node['regimen']}"
     return key
+
+
+def figure_en(node: dict) -> str:
+    """The node's figure as prose, e.g. ``76-85%`` or ``14.4 mg``."""
+    return _fig(node) + ("%" if node["unit"] == "%" else f" {node['unit']}")
+
+
+def claim_en(node: dict, drug: str, target: str) -> str:
+    """The English claim one node makes, the sentence a quote judge checks.
+
+    >>> claim_en({"target": "sert", "measure": "at_dose", "value": 76, "value_max": 85,
+    ...           "unit": "%", "dose": 75, "dose_unit": "mg", "regimen": "repeated"},
+    ...          "venlafaxine", "SERT")
+    'In the living human brain (PET / SPECT), drug venlafaxine at 75 mg occupies 76-85% of target SERT (repeated dosing).'
+    >>> claim_en({"target": "sert", "measure": "ed50", "value": 14.4, "unit": "mg"},
+    ...          "desvenlafaxine", "SERT")
+    'In the living human brain (PET / SPECT), the dose of drug desvenlafaxine occupying half of target SERT is 14.4 mg.'
+    """
+    m = node["measure"]
+    if m == "at_dose":
+        body = (f"drug {drug} at {_num(node['dose'])} {node['dose_unit']} occupies "
+                f"{figure_en(node)} of target {target}")
+    else:
+        what = "dose" if m == "ed50" else "plasma concentration"
+        body = f"the {what} of drug {drug} occupying half of target {target} is {figure_en(node)}"
+    reg = f" ({REGIMENS[node['regimen']]['en']})" if node.get("regimen") else ""
+    return f"In the living human brain (PET / SPECT), {body}{reg}."
 
 
 def meta_vocab() -> dict[str, Any]:

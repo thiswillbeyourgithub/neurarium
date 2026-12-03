@@ -7,6 +7,7 @@ import { extLink, btn, emptySection, heading, withSubtitle } from "./dom.js";
 import { deriveReleaseChanges, transmitterVars } from "../release-modulation.js";
 import { formatConditions, groupWorkup } from "../workup.js";
 import { formatValue, groupExcretion } from "../excretion.js";
+import { formatOccupancy, groupOccupancy } from "../occupancy.js";
 import { groupByVariant, variantsForDrug } from "../receptor-variants.js";
 import { groupByMode } from "../receptor-effects.js";
 import { EFFECT_GROUPINGS, groupPossibleEffects, loadEffectGrouping, saveEffectGrouping }
@@ -435,6 +436,27 @@ export function makeSections(P) {
     close();
   };
 
+  // A drug panel's "Brain target occupancy" section (BETA): one row per drug_occupancy
+  // node (a human PET / SPECT figure), grouped by target, each with its pill.
+  const appendOccupancy = (drug) => {
+    const hasOccupancy = (d) => !!(d.occupancy && d.occupancy.length);
+    const has = hasOccupancy(drug);
+    const { group, close } = betaSection("occupancy", "drug.occupancy", "drug.occupancyHint",
+      { grouped: true, subKey: "drug.occupancySub", empty: has ? null : "drug",
+        extra: otherFormsExtra(drug, "occupancy", hasOccupancy) });
+    if (!has) return close();
+    for (const g of groupOccupancy(drug.occupancy)) {
+      const list = group(g.label);
+      for (const n of g.rows) {
+        const li = el("li", "eff-row");
+        li.appendChild(el("span", "loc-name", formatOccupancy(n, t("drug.occupancyAtDose"))));
+        li.appendChild(nodePill(n));
+        list.appendChild(li);
+      }
+    }
+    close();
+  };
+
   // A drug panel's section for one drug-level effect kind (BETA, meta
   // drug_effect_kinds, e.g. "Seizure threshold"): one row per node of kind `k`, keyed
   // by its `section` (tour anchor, icon, drug.<section>* i18n keys).
@@ -460,7 +482,7 @@ export function makeSections(P) {
   };
 
   return {
-    appendDemographics, appendExcretion, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,
+    appendDemographics, appendExcretion, appendOccupancy, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,
     appendPossibleEffects, appendReleaseChanges, appendVariants, appendWorkup,
     betaHeading, betaSection, derivedRow, effectLink, inStructure, linkName,
     variantRow, viaChip,

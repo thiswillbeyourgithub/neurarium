@@ -78,7 +78,7 @@ CACHE_FILES = ("location_sources.json", "classification_sources.json",
                "expression_density.json", "enzyme_variability.json",
                "receptor_effects.json", "release_modulation.json",
                "receptor_demographics.json", "workup.json",
-               "excretion.json", *(k.cache.name for k in DRUG_EFFECT_KINDS))
+               "excretion.json", "drug_occupancy.json", *(k.cache.name for k in DRUG_EFFECT_KINDS))
 
 
 def _is_source(obj) -> bool:

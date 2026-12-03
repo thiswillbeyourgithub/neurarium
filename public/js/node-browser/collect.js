@@ -10,6 +10,7 @@ import { formatAlert, formatRange } from "../tdm.js";
 import { formatBbb, formatLogP, formatTpsa } from "../physchem.js";
 import { formatWorkup } from "../workup.js";
 import { formatExcretion } from "../excretion.js";
+import { formatOccupancy } from "../occupancy.js";
 import { transmitterVars } from "../release-modulation.js";
 import { stripSide } from "../util.js";
 import { shownGrade } from "../grades.js";
@@ -364,6 +365,11 @@ export function collectNodes(data, deps, opts = {}) {
     }
     for (const n of d.excretion || []) {
       push("drug_excretion", d.name, `${t("drug.excretionShort")} ${formatExcretion(n)}`,
+        n.provenance, go, n);
+    }
+    for (const n of d.occupancy || []) {
+      push("drug_occupancy", d.name,
+        `${t("drug.occupancyShort")} ${n.targetName}, ${formatOccupancy(n, t("drug.occupancyAtDose"))}`,
         n.provenance, go, n);
     }
     if (d.originator) {

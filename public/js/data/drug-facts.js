@@ -1,5 +1,5 @@
 // The per-drug scalar facts: description, NbN, class, kinetics, formulations,
-// regulatory history, TDM, physicochemistry, workup, excretion, the drug-level effect
+// regulatory history, TDM, physicochemistry, workup, excretion, PET occupancy, the drug-level effect
 // kinds (sleep, seizure threshold). One graded node each.
 
 import { localize } from "./localize.js";
@@ -14,7 +14,7 @@ const pkValue = (v) => (v ? { ...v, uncertainty: mapUncertainty(v.uncertainty) }
 export function resolveDrugFacts(d, v) {
   const { drugCategoryLabels, releaseLabels, historyCountries, historyAgencies,
           historyScopes, withdrawalReasons, workupTests, workupTimings, excretionAspects,
-          drugEffectKinds } = v;
+          occupancyMeasures, occupancyRegimens, drugTargets, drugEffectKinds } = v;
   d.description = d.description ? localize(d.description) : "";
   // Provenance grade of the description (llm synthesis vs a sourced Wikipedia
   // lead); the panel shows a pill beside it.
@@ -160,6 +160,22 @@ export function resolveDrugFacts(d, v) {
       aspectLabel: a.label, valueLabel: a.values[x.value] || x.value,
       sources: mapSources(x.sources),
       provenance: strongestGrade(x.sources),
+    };
+  });
+  // PET / SPECT target occupancy (kind drug_occupancy, BETA): one node per (target,
+  // measure, figures), rendered by js/occupancy.js + panel/sections.js appendOccupancy.
+  d.occupancy = (d.occupancy || []).map((x) => {
+    const tgt = (drugTargets || {})[x.target];
+    return {
+      target: x.target, targetName: tgt && tgt.name ? localize(tgt.name) : x.target,
+      measure: x.measure, measureLabel: occupancyMeasures[x.measure] || x.measure,
+      value: x.value, valueMax: x.value_max ?? null, unit: x.unit,
+      dose: x.dose ?? null, doseUnit: x.dose_unit || null,
+      regimen: x.regimen || null,
+      regimenLabel: x.regimen ? occupancyRegimens[x.regimen] || x.regimen : null,
+      sources: mapSources(x.sources),
+      provenance: strongestGrade(x.sources),
+      uncertainty: mapUncertainty(x.uncertainty),
     };
   });
   // Pre-prescription workup (kind drug_workup, BETA): one node per (test, timing) the

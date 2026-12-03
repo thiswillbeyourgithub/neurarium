@@ -13,7 +13,7 @@ from typing import Any
 
 from data_generators import clinpgx as CLINPGX
 from data_generators import demographics as DEMOG
-from data_generators import excretion, formulations, history, provenance, workup
+from data_generators import excretion, formulations, history, occupancy, provenance, workup
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS
 from data_generators import receptor_effects as REFFECTS
 from data_generators import release_modulation as RELMOD
@@ -123,6 +123,8 @@ def build_meta(*, structures, projections, circuits, projection_groups, receptor
         "workup_timings": workup.labels(workup.TIMINGS),
         # Excretion aspects + value labels (BETA, data_generators/excretion.py).
         "excretion_aspects": excretion.meta_labels(),
+        # PET occupancy measure + regimen labels (BETA, data_generators/occupancy.py).
+        **occupancy.meta_vocab(),
         # Drug-level effect kinds (BETA, data_generators/drug_effect_kinds.py), in panel
         # order: {kind, field, section, effects: {effect -> label}}.
         "drug_effect_kinds": [k.meta_entry() for k in DRUG_EFFECT_KINDS],

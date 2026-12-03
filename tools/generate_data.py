@@ -186,6 +186,7 @@ from data_generators import tdm  # noqa: E402 (AGNP TDM ranges, corpus #19)
 from data_generators import physchem  # noqa: E402 (PubChem #21 + B3DB #22)
 from data_generators import workup  # noqa: E402 (RCP 4.2-4.4 workup, BDPM #24)
 from data_generators import excretion  # noqa: E402 (route, unchanged share, kidney, urine pH)
+from data_generators import occupancy  # noqa: E402 (PET / SPECT occupancy, Europe PMC #17)
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS  # noqa: E402 (sleep, seizure threshold)
 from data_generators import functional_areas as FUNCTIONAL_AREAS  # noqa: E402 (BETA)
 from data_generators import networks as NETWORKS  # noqa: E402 (BETA)
@@ -1324,6 +1325,9 @@ def _drug_record(drug: dict[str, Any], valid_targets: set[str],
     # Excretion (kind drug_excretion, BETA): one node per (aspect, value). See
     # data_generators/excretion.py.
     out.update(excretion.drug_excretion(drug["id"], _quote_sources))
+    # PET / SPECT target occupancy (kind drug_occupancy, BETA): one node per (target,
+    # measure, figures). See data_generators/occupancy.py.
+    out.update(occupancy.drug_occupancy(drug["id"], _quote_sources, targets=valid_targets))
     # Drug-level effect kinds (BETA: sleep, seizure threshold): one node per effect. See
     # data_generators/drug_effect_kinds.py.
     for kind in DRUG_EFFECT_KINDS:

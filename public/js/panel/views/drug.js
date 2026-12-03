@@ -44,7 +44,7 @@ function metabolitePicker(on, onChange) {
 export function showDrug(P, drug, opts = {}) {
   const {
     addFactRow, appendAddons, appendLookupLink,
-    appendPossibleEffects, appendReference, appendReleaseChanges, appendWorkup, appendExcretion, appendDrugEffects,
+    appendPossibleEffects, appendReference, appendReleaseChanges, appendWorkup, appendExcretion, appendOccupancy, appendDrugEffects,
     bindingRow, body, clearBody, clinpgxSearchUrl, data, derivedActiveMetabolites,
     derivedAutoModulation, derivedBox, directionArrow, drugById, drugNameLink,
     drugVariantsSubsection, el,
@@ -662,6 +662,7 @@ export function showDrug(P, drug, opts = {}) {
   // push the established sections down, in this relative order.
   appendPossibleEffects(drug);
   appendReleaseChanges(drug);
+  appendOccupancy(drug);
   appendWorkup(drug);
   appendExcretion(drug);
   for (const k of data.meta.drugEffectKinds || []) appendDrugEffects(drug, k);

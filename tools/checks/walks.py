@@ -68,6 +68,9 @@ def iter_drug_sources(drug):
     for xi, x in enumerate(drug.get("excretion", []) or []):
         yield from _listed(f"{did} excretion[{xi}] sources", x.get("sources"), True,
                            "excretion", x)
+    for oi, x in enumerate(drug.get("occupancy", []) or []):
+        yield from _listed(f"{did} occupancy[{oi}] sources", x.get("sources"), False,
+                           "occupancy", x)
     for kind in DRUG_EFFECT_KINDS:
         for si, x in enumerate(drug.get(kind.field, []) or []):
             yield from _listed(f"{did} {kind.field}[{si}] sources", x.get("sources"),

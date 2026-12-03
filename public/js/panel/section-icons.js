@@ -47,6 +47,7 @@ export const SECTION_ICONS = {
   downstream: "droplets", // Presynaptic / release modulation
   workup: "clipboard-check", // Monitoring (drug)
   excretion: "droplet", // Excretion (drug)
+  occupancy: "crosshair", // Brain target occupancy (drug)
   sleep: "moon", // Sleep (drug)
   seizure: "activity", // Seizure threshold (drug)
   regions: "map-pin", // Regional distribution (receptor / target)
