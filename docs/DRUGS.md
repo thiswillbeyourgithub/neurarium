@@ -298,6 +298,18 @@ A drug panel's "Excretion" section (BETA, `js/excretion.js`) says how the drug l
 
 Pipeline (built with Claude Code): `tools/fetch/fetch_excretion.py` reuses the Tmax scan (`fetch_tmax.build`: English Wikipedia #9, Stahl #1, DailyMed #14, BDPM #16) to offer the lines that are about elimination and name a vocabulary value -> index pick into `excretion_judged.json` -> `tools/sourcing/apply_excretion.py` (five gates, sole writer of `excretion.json`) -> `recheck_quotes.py` judge (a site the judge rejects is dropped from the picks and re-applied). Coverage: 523 nodes over 251 drugs, 325 with an amount: renal route 244, fecal route 129, unchanged in urine 116, urine pH 23 (12 faster in acidic urine, 10 pH-dependent, 1 faster in alkaline urine), renal process 11 (5 filtration, 5 tubular secretion, 1 tubular reabsorption).
 
+### Brain target occupancy (beta)
+
+A drug panel's "Brain target occupancy" section (BETA, `js/occupancy.js`) lists how much of a target a dose occupies in the living human brain, measured by PET / SPECT, grouped by target, each row its own `drug_occupancy` node with its pill. It is the measured anchor of the hyperbolic dose -> occupancy curve `occ = D / (D + ED50)`, the curve a hyperbolic taper is planned on. ONE node per (drug, target, measure, figures), three measures in `tools/data_generators/occupancy.py`:
+
+- `ed50`: the dose occupying half the target, e.g. desvenlafaxine SERT `{"measure": "ed50", "value": 14.4, "unit": "mg", "regimen": "repeated"}`, shown "Half-occupancy dose: 14.4 mg (repeated dosing)";
+- `ec50`: the plasma concentration occupying half the target (`ng/mL`, `nM`, `nmol/L`, `µg/L`);
+- `at_dose`: the occupancy measured at one dose, `value` in `%` (`value_max` for a range), e.g. `{"measure": "at_dose", "value": 76, "value_max": 85, "unit": "%", "dose": 75, "dose_unit": "mg"}`, shown "76-85% at 75 mg".
+
+An optional `regimen` (`single` dose or `repeated` dosing) says whether the figure is at steady state. Unlike an excretion `amount`, figures stay numbers (a planner computes with them), but every figure must be written in the quote and the measure and units attested by it (`occupancy.node_error`, run by both the applier and the generator).
+
+Pipeline (built with Claude Code): `tools/fetch/fetch_europepmc.py --occupancy-search` (one Europe PMC query per drug whose INN no other roster id shares: the drug in the abstract + "occupancy" + a PET / SPECT word + a human-study word, top hits stored as corpus #17 pages, ledger `europepmc_occupancy_search.json`) -> `tools/fetch/fetch_occupancy.py` (every abstract sentence stating occupancy or a half-maximal figure with a number, human papers only by the MeSH species ledger) -> index pick into `drug_occupancy_judged.json` (a figure is filed under the drug it is about, so a comparator's line in another drug's paper goes to that comparator or nowhere) -> `tools/sourcing/apply_occupancy.py` (four gates, sole writer of `drug_occupancy.json`) -> `recheck_quotes.py` judge. Coverage: TODO (filled once the first pass lands).
+
 ### Drug map
 
 A page of its own (`public/drugs-map.html`, beta, also served as drugsmap.olicorne.org: see `public/drugs-map/README.md`; opened in a new tab by the Drugs list's **Show on a map** button or a list heading's "map" link) placing every drug in 2D by a PCA of its binding profile. Like the Simulation, it **computes**, never stores: nothing here is a node.
