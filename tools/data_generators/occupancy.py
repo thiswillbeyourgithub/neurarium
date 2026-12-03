@@ -37,8 +37,9 @@ from .caches import attests, labels
 CACHE = caches.CACHE_DIR / "drug_occupancy.json"
 
 # "half-maximal", "50% occupancy", "50% of maximal D2 occupancy", "50% SERT occupancy",
-# "occupancy of 50%": a half-occupancy figure, up to three words between "50%" and it.
-_HALF = (r"half[- ]maximal|\b50\s?%(?:\s+[\w-]+){0,3}?\s+occupancy|"
+# "occupancy of 50%", "50% D2/3 receptors occupancy", "50% and 90% occupancy": a
+# half-occupancy figure, up to three words between "50%" (or "50% and 90%") and it.
+_HALF = (r"half[- ]maximal|\b50\s?%(?:\s+(?:and|or|to)\s+\d+\s?%)?(?:\s+[\w/-]+){0,3}?\s+occupancy|"
          r"occupancy (?:of|at|reach\w*) 50\s?%")
 
 # Measure -> {en, fr, attests, units}. ``attests`` is the pattern the quote must hold for
@@ -49,7 +50,7 @@ MEASURES: dict[str, dict[str, Any]] = {
              "units": ("mg", "mg/kg")},
     "ec50": {"en": "plasma level for 50% occupancy (EC50)",
              "fr": "concentration plasmatique pour 50 % d'occupation (CE50)",
-             "attests": r"\bEC\s?50|\bEC\(?50|\bIC\s?50|K\s?(?:D|d|i),?\s?(?:app|plasma)|"
+             "attests": r"\bE[CD]\s?50|\bE[CD]\(?50|\bIC\s?50|K\s?(?:D|d|i),?\s?(?:app|plasma)|"
                         + _HALF,
              "units": ("ng/mL", "nM", "nmol/L", "µg/L")},
     "at_dose": {"en": "occupancy at a dose", "fr": "occupation à une dose",
@@ -57,12 +58,14 @@ MEASURES: dict[str, dict[str, Any]] = {
 }
 
 # Unit -> the pattern a quote must hold for it (case-sensitive: "nM" is not "nm").
+# ``_U`` instead of a leading ``\b``: a unit glued to its number ("160mg") still counts.
+_U = r"(?<![A-Za-z])"
 UNITS: dict[str, str] = {
-    "mg": r"\bmg\b(?!\s*/\s*kg)|\bmg\s*/\s*(?:d|day)\b",
-    "mg/kg": r"\bmg\s*/\s*kg\b|\bmg\s*kg",
-    "ng/mL": r"\bng\s*/\s*m[lL]\b|\bng\s*m[lL]",
-    "nM": r"\bnM\b",
-    "nmol/L": r"\bnmol\s*/\s*[lL]\b",
+    "mg": _U + r"mg\b(?!\s*/\s*kg)|" + _U + r"mg\s*/\s*(?:d|day)\b",
+    "mg/kg": _U + r"mg\s*/\s*kg\b|" + _U + r"mg\s*kg",
+    "ng/mL": _U + r"ng\s*/\s*m[lL]\b|" + _U + r"ng\s*m[lL]",
+    "nM": _U + r"nM\b",
+    "nmol/L": _U + r"nmol\s*/\s*[lL]\b",
     "µg/L": r"[µμu]g\s*/\s*[lL]\b",
     "%": r"%|\bper ?cent",
 }

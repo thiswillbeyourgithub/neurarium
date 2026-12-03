@@ -84,9 +84,26 @@ class FigureTest(unittest.TestCase):
                             "unit": "ng/mL"}, ED50, TARGETS)
         self.assertIn("does not write the unit 'ng/mL'", err)
 
+    def test_ed50_spelled_concentration_is_an_ec50(self):
+        # A paper may call the half-occupancy plasma level an "ED50": still an EC50, since
+        # the concentration unit is written in the line.
+        line = ("The ED50 value of 5-HTT occupancy was 7.9 mg for dose and 3.7 ng/ml "
+                "for plasma concentration.")
+        self.assertIsNone(O.node_error({"target": "sert", "measure": "ec50", "value": 3.7,
+                                        "unit": "ng/mL"}, line, TARGETS))
+        self.assertIsNone(O.node_error({"target": "sert", "measure": "ed50", "value": 7.9,
+                                        "unit": "mg"}, line, TARGETS))
+
+    def test_unit_glued_to_number(self):
+        self.assertTrue(O.says_unit("mg", "doses of 80 and 160mg achieved"))
+        self.assertTrue(O.says_unit("ng/mL", "approximately 10ng/mL"))
+        self.assertFalse(O.says_unit("mg", "160 kmg"))
+
     def test_half_occupancy_wordings(self):
         for line in ("50% SERT occupancy", "50% of maximal D2 occupancy",
-                     "to reach 50 % occupancy", "an occupancy of 50%", "the ED50 was"):
+                     "to reach 50 % occupancy", "an occupancy of 50%", "the ED50 was",
+                     "achieved 50% and 90% occupancy",
+                     "associated with 50 % D2/3 receptors occupancy"):
             with self.subTest(line=line):
                 self.assertTrue(O.says_measure("ed50", line))
         for line in ("150% occupancy", "50% of patients had high occupancy in striatum"):
