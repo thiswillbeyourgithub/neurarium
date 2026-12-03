@@ -46,6 +46,7 @@ Stdlib only; authoring helper, not served. Built with the help of Claude Code.
 from __future__ import annotations
 
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS
+from data_generators.occupancy import node_key as occupancy_key
 
 
 def site(kind: str, owner: str, facet: str | None = None,
@@ -190,16 +191,9 @@ def _workup_site(path: list) -> str | None:
     return site("drug", path[1], f"workup[{path[2]}]")
 
 
-def _excretion_site(path: list) -> str | None:
-    """``excretion.json``: ``drugs/<drug>/<aspect:value>/sources``."""
-    if len(path) < 3 or path[0] != "drugs":
-        return None
-    return site("drug", path[1], f"excretion[{path[2]}]")
-
-
 def _drug_effect_site(field: str):
-    """A drug-level effect cache (``seizure_threshold.json``):
-    ``drugs/<drug>/<effect>/sources``."""
+    """A drug-keyed node-list cache (``seizure_threshold.json``, ``excretion.json``,
+    ``drug_occupancy.json``): ``drugs/<drug>/<node key>/sources``."""
     def resolve(path: list) -> str | None:
         if len(path) < 3 or path[0] != "drugs":
             return None
@@ -268,7 +262,8 @@ RESOLVERS = {
     "drug_enzymes.json": _drug_enzymes_site,
     "drug_enzymes_wikipedia.json": _drug_enzymes_site,
     "workup.json": _workup_site,
-    "excretion.json": _excretion_site,
+    "excretion.json": _drug_effect_site("excretion"),
+    "drug_occupancy.json": _drug_effect_site("occupancy"),
     **{k.cache.name: _drug_effect_site(k.field) for k in DRUG_EFFECT_KINDS},
     "receptor_effects.json": _owner_keyed("effects"),
     "receptor_demographics.json": _owner_keyed("demographics"),
@@ -354,6 +349,8 @@ def node_index(*, drugs=(), metabolites=(), receptors=(), targets=None,
             put(site("drug", did, f"workup[{workup_key(w)}]"), w)
         for x in d.get("excretion") or []:
             put(site("drug", did, f"excretion[{excretion_key(x)}]"), x)
+        for x in d.get("occupancy") or []:
+            put(site("drug", did, f"occupancy[{occupancy_key(x)}]"), x)
         for k in DRUG_EFFECT_KINDS:
             for x in d.get(k.field) or []:
                 put(site("drug", did, f"{k.field}[{effect_key(x)}]"), x)
@@ -401,6 +398,8 @@ def member_label(obj, index: int) -> str:
     if isinstance(obj, dict):
         if "enzyme" in obj and "role" in obj:
             return enzyme_key(obj)
+        if "measure" in obj and "target" in obj:
+            return occupancy_key(obj)
         if "target" in obj:
             return binding_key(obj)
         if "country" in obj and "year" in obj:
