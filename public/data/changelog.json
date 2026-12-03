@@ -1,6 +1,37 @@
 {
   "versions": [
     {
+      "version": "3.191.0",
+      "date": "2026-12-03",
+      "entries": [
+        {
+          "category": "added",
+          "text": "New beta panel section on 29 drugs, \"Brain target occupancy\": how much of a receptor or transporter a dose occupies in the living human brain (PET / SPECT), as the dose or blood level that occupies half of it, or the share occupied at a given dose, each figure quoted from its study abstract",
+          "commits": [
+            "79ccd41c",
+            "8e8520d7",
+            "66a4fb3d",
+            "c8b4dce5"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "89 occupancy figures over 29 drugs (duloxetine, clomipramine, cariprazine, blonanserin, milnacipran...), each checked against the paper's own sentence",
+          "commits": [
+            "b8314fea",
+            "e39e9e02"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Behind the scenes: the drugs map now points AI assistants to its own Markdown summary first",
+          "commits": [
+            "75e1a72c"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.190.3",
       "date": "2026-12-02",
       "entries": [
