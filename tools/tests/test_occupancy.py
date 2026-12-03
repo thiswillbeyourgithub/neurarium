@@ -13,6 +13,7 @@ Built with the help of Claude Code.
 import json
 import sys
 import unittest
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -22,6 +23,7 @@ sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
 
 import apply_occupancy as A  # noqa: E402
 import fetch_occupancy as F  # noqa: E402
+from lib import drugs_io  # noqa: E402
 from judged_fixture import fill  # noqa: E402
 from data_generators import occupancy as O  # noqa: E402
 from data_generators.provenance import _quote_sources  # noqa: E402
@@ -127,6 +129,41 @@ class FetcherSpeciesTest(unittest.TestCase):
     def test_unindexed_paper_needs_a_human_word(self):
         self.assertTrue(F.is_human("1", {}, ["Twelve healthy volunteers were scanned."]))
         self.assertFalse(F.is_human("1", {}, ["Baboons were scanned twice."]))
+
+
+class FetcherMetaboliteTest(unittest.TestCase):
+    """A roster drug that is also a parent's metabolite borrows the parent's papers
+    naming it: the ODV ED50 read by venlafaxine's search belongs to desvenlafaxine."""
+
+    DRUGS = [{"id": "venlafaxine", "name": "Venlafaxine",
+              "metabolites": [{"id": "o_desmethylvenlafaxine"}]},
+             {"id": "desvenlafaxine", "name": "Desvenlafaxine"}]
+    METS = [{"id": "o_desmethylvenlafaxine", "name": "O-desmethylvenlafaxine",
+             "drug_id": "desvenlafaxine"}]
+
+    def test_modeled_metabolites(self):
+        self.assertEqual(drugs_io.modeled_metabolites(self.DRUGS, self.METS),
+                         {"desvenlafaxine": [{"parent": "venlafaxine",
+                                              "name": "O-desmethylvenlafaxine"}]})
+        self.assertEqual(drugs_io.non_modeled_metabolites(self.DRUGS, self.METS), [])
+
+    def test_borrows_only_papers_naming_it(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = Path(tmp)
+            (pages / "1.md").write_text(
+                "# SERT occupancy of (R)-(-)-O-desmethylvenlafaxine\npmid: 1\n\n"
+                "The dose for 50% SERT occupancy was 14.4 mg for ODV.\n", "utf-8")
+            (pages / "2.md").write_text("# Venlafaxine occupancy\npmid: 2\n\n"
+                                        "Venlafaxine 75 mg occupied 84% of SERT.\n", "utf-8")
+            metas = drugs_io.modeled_metabolites(self.DRUGS, self.METS)
+            read = {"venlafaxine": ["1", "2"], "desvenlafaxine": []}
+            self.assertEqual(F.borrowed_papers("desvenlafaxine", read, metas, pages), ["1"])
+            self.assertEqual(F.borrowed_papers("venlafaxine", read, metas, pages), [])
+
+    def test_name_pattern_is_whole_word(self):
+        pat = F.name_pattern("Desmethyldiazepam (nordazepam)")
+        self.assertTrue(pat.search("plasma Nordazepam levels"))
+        self.assertFalse(pat.search("N-nordazepamine"))
 
 
 class FakePages:

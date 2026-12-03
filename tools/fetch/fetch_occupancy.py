@@ -5,7 +5,8 @@ First of the four steps behind the ``drug_occupancy`` nodes (``data_generators/o
 and it states **no verdict**. Per drug it lists, indexed, every abstract sentence of the
 papers ``fetch_europepmc.py --occupancy-search`` read for it (the ledger
 ``tools/generated_cache/europepmc_occupancy_search.json``) that talks about occupancy or a
-half-maximal dose / concentration AND writes a number. Each candidate carries its paper's
+half-maximal dose / concentration AND writes a number. A drug that is also a parent's
+metabolite borrows the parent's papers naming it (:func:`borrowed_papers`). Each candidate carries its paper's
 ``title``, so the pick can tell a sentence about the drug from one about a comparator.
 
 Only human papers are offered: the species ledger (``europepmc_species.json``, MeSH)
@@ -84,18 +85,47 @@ def candidates(pmids: list[str], species: dict, pages: Path = PAGES_DIR) -> list
     return out
 
 
+def name_pattern(name: str) -> re.Pattern:
+    """Whole-word, case-blind pattern of a name and its parenthesised synonyms:
+    ``"Desmethyldiazepam (nordazepam)"`` matches either word."""
+    parts = [name.split("(")[0]] + re.findall(r"\(([^)]*)\)", name)
+    alts = "|".join(re.escape(p.strip()) for p in parts if p.strip())
+    return re.compile(rf"(?<!\w)(?:{alts})(?!\w)", re.I)
+
+
+def borrowed_papers(drug_id: str, read: dict[str, list[str]], metas: dict[str, list[dict]],
+                    pages: Path = PAGES_DIR) -> list[str]:
+    """Papers found for a parent whose abstract or title names ``drug_id`` as its
+    metabolite: venlafaxine's search reads the paper stating "O-desmethylvenlafaxine
+    (ODV)"'s ED50, which belongs to desvenlafaxine, a roster drug of its own."""
+    out = []
+    for m in metas.get(drug_id, []):
+        pat = name_pattern(m["name"])
+        for pmid in read.get(m["parent"], []):
+            text = " ".join([title_of(pmid, pages)] + abstract_lines(pmid, pages))
+            if pmid not in out and pat.search(text):
+                out.append(pmid)
+    return out
+
+
 def build(only: set[str] | None = None) -> dict[str, dict]:
     """The worklist: ``drug id -> {name, candidates[{corpus, page, title, line}]}``."""
     ledger = (json.loads(OCCUPANCY_SEARCH_LEDGER.read_text("utf-8"))
               if OCCUPANCY_SEARCH_LEDGER.exists() else {})
     species = (json.loads(SPECIES_LEDGER.read_text("utf-8"))
                if SPECIES_LEDGER.exists() else {})
+    drugs = drugs_io.load_drugs()
+    metas = drugs_io.modeled_metabolites(drugs, drugs_io.load_metabolites())
+    read = {d["id"]: [str(p) for p in
+                      (ledger.get(occupancy_site(d["id"])) or {}).get("read") or []]
+            for d in drugs}
     work = {}
-    for d in drugs_io.load_drugs():
+    for d in drugs:
         if only and d["id"] not in only:
             continue
-        read = (ledger.get(occupancy_site(d["id"])) or {}).get("read") or []
-        cands = candidates([str(p) for p in read], species)
+        own = read[d["id"]]
+        cands = candidates(own + [p for p in borrowed_papers(d["id"], read, metas)
+                                  if p not in own], species)
         if cands:
             work[d["id"]] = {"name": d["name"], "candidates": cands}
     return work

@@ -170,18 +170,39 @@ def non_modeled_metabolites(drugs: list[dict], metabolites: list[dict],
     the Wikipedia slug, for --only / worklist). One record per molecule, so a metabolite
     two drugs make (mCPP: nefazodone AND trazodone) is sourced once, both parents listed.
     """
+    link = _drug_linker(drugs)
+    parents = parents_of(drugs)
+    return [{"id": m["id"], "name": m["name"], "parents": parents[m["id"]],
+             "key": key(m["name"])}
+            for m in metabolites if m["id"] in parents and not link(m)]
+
+
+def _drug_linker(drugs: list[dict]):
+    """``metabolite record -> the modeled drug id it is, or None``: by explicit
+    ``drug_id``, else by its name matching a drug name (as ``js/data.js`` links them)."""
     drug_ids = {d["id"] for d in drugs}
     by_norm = {_fold(d.get("name", "")): d["id"] for d in drugs}
-    parents = parents_of(drugs)
-    out = []
-    for m in metabolites:
-        if m["id"] not in parents:
-            continue
+
+    def link(m: dict) -> str | None:
         linked = m.get("drug_id") or by_norm.get(_fold(m["name"]))
-        if linked and linked in drug_ids:
-            continue
-        out.append({"id": m["id"], "name": m["name"], "parents": parents[m["id"]],
-                    "key": key(m["name"])})
+        return linked if linked in drug_ids else None
+    return link
+
+
+def modeled_metabolites(drugs: list[dict], metabolites: list[dict]) -> dict[str, list[dict]]:
+    """The complement of :func:`non_modeled_metabolites`: modeled drug id -> ``[{parent,
+    name}]`` for every parent listing it as a metabolite, e.g. ``"desvenlafaxine" ->
+    [{"parent": "venlafaxine", "name": "O-desmethylvenlafaxine"}]``. A paper found for the
+    parent may state the metabolite's own figure under the metabolite's name."""
+    link = _drug_linker(drugs)
+    by_id = {m["id"]: m for m in metabolites}
+    out: dict[str, list[dict]] = {}
+    for mid, parents in parents_of(drugs).items():
+        m = by_id.get(mid)
+        did = link(m) if m else None
+        if did:
+            out.setdefault(did, []).extend({"parent": p, "name": m["name"]}
+                                           for p in parents if p != did)
     return out
 
 

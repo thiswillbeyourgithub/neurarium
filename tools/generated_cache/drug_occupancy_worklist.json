@@ -1817,6 +1817,39 @@
    }
   ]
  },
+ "desvenlafaxine": {
+  "name": "Desvenlafaxine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "37857898",
+    "title": "Venlafaxine's therapeutic reference range in the treatment of depression revised: a systematic review and meta-analysis.",
+    "line": "One PET study reported an occupancy of 80% serotonin transporters for ODV serum levels above 85 ng/ml.",
+    "qid": "95c63ad8"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "29216407",
+    "title": "An open-label positron emission tomography study to evaluate serotonin transporter occupancy following escalating dosing regimens of (R)-(-)-O-desmethylvenlafaxine and racemic O-desmethylvenlafaxine.",
+    "line": "This study compared the serotonin transporter (SERT) occupancy achieved by SEP-227162 and ODV, at daily doses of 25, 50, 100, and 150 mg using [ 11 C]DASB positron emission tomography (PET).",
+    "qid": "d0f3bc82"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "29216407",
+    "title": "An open-label positron emission tomography study to evaluate serotonin transporter occupancy following escalating dosing regimens of (R)-(-)-O-desmethylvenlafaxine and racemic O-desmethylvenlafaxine.",
+    "line": "Across all doses ODV produced significantly greater SERT occupancy than SEP-227162 (ANOVA F = 21.8, df = 1,23, p < .001).",
+    "qid": "a227fbe2"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "29216407",
+    "title": "An open-label positron emission tomography study to evaluate serotonin transporter occupancy following escalating dosing regimens of (R)-(-)-O-desmethylvenlafaxine and racemic O-desmethylvenlafaxine.",
+    "line": "The total daily dose required to provide 50% SERT occupancy was 24.8 mg for SEP-227162 and 14.4 mg for ODV.",
+    "qid": "1009aa58"
+   }
+  ]
+ },
  "diazepam": {
   "name": "Diazepam",
   "candidates": [
