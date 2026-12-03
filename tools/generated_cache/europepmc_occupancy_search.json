@@ -1,0 +1,2898 @@
+{
+ "drug:cyamemazine/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"cyamemazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "21479533",
+   "22421069",
+   "15948013"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:venlafaxine/occupancy": {
+  "hits": 8,
+  "query": "ABSTRACT:\"venlafaxine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "38287888",
+   "37857898",
+   "30649319",
+   "29216407",
+   "17224717",
+   "17497139",
+   "15121647"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:acamprosate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"acamprosate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:alimemazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"alimemazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:alpidem/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"alpidem\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:alprazolam/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"alprazolam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "10193652"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:amantadine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"amantadine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "31505542",
+   "8914102"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:amisulpride/occupancy": {
+  "hits": 20,
+  "query": "ABSTRACT:\"amisulpride\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "39414986",
+   "38018857",
+   "42540002",
+   "33961287",
+   "32508577",
+   "30642415",
+   "23948784",
+   "28334978",
+   "24578318",
+   "15683553"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:amitriptyline/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"amitriptyline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42942236",
+   "38287888"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:amobarbital/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"amobarbital\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:amoxapine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"amoxapine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "10331115"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:aripiprazole/occupancy": {
+  "hits": 26,
+  "query": "ABSTRACT:\"aripiprazole\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38018857",
+   "42250291",
+   "35463532",
+   "32726002",
+   "35840763",
+   "29686254",
+   "22237854",
+   "39006904",
+   "23029533",
+   "23948784"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:armodafinil/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"armodafinil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "21035624"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:asenapine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"asenapine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "21184291",
+   "18593577"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:atomoxetine/occupancy": {
+  "hits": 6,
+  "query": "ABSTRACT:\"atomoxetine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "25530024",
+   "23933039",
+   "16896954",
+   "20869448",
+   "24098676"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:azacyclonol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"azacyclonol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:baclofen/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"baclofen\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:benperidol/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"benperidol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "8740053"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:biperiden/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"biperiden\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "10069534",
+   "18763218",
+   "11198054",
+   "3126517"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:blonanserin/occupancy": {
+  "hits": 6,
+  "query": "ABSTRACT:\"blonanserin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "35384896",
+   "33180175",
+   "32936897",
+   "33599975",
+   "29346639",
+   "23422369"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:bremelanotide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"bremelanotide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:brexanolone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"brexanolone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:brexpiprazole/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"brexpiprazole\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "35463532",
+   "33196868",
+   "31847007",
+   "39006904"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:bromazepam/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"bromazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "22421069"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:bromperidol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"bromperidol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:buprenorphine/occupancy": {
+  "hits": 8,
+  "query": "ABSTRACT:\"buprenorphine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42631870",
+   "42642789",
+   "37234261",
+   "33603137",
+   "27625351",
+   "15661624",
+   "16950210",
+   "2546225"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:bupropion/occupancy": {
+  "hits": 10,
+  "query": "ABSTRACT:\"bupropion\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "38287888",
+   "29089770",
+   "29189941",
+   "19969097",
+   "16213028",
+   "14550679",
+   "21443419",
+   "12185406",
+   "15787205"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:buspirone/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"buspirone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "26089182",
+   "10962259",
+   "11401009",
+   "9342787",
+   "10962260"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:butobarbital/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"butobarbital\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:caffeine/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"caffeine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "35001424",
+   "23332393",
+   "24434292",
+   "22966134"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:calcium_carbimide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"calcium carbimide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:carbamazepine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"carbamazepine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:cariprazine/occupancy": {
+  "hits": 7,
+  "query": "ABSTRACT:\"cariprazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38018857",
+   "35463532",
+   "39006904",
+   "31571826",
+   "27525990",
+   "21625907",
+   "23320989"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:chloral_hydrate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"chloral hydrate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:chlordiazepoxide/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"chlordiazepoxide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "20147571"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:chlorpromazine/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"chlorpromazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42540002",
+   "16119757",
+   "11873706",
+   "11370998",
+   "10645324"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:chlorprothixene/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"chlorprothixene\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:citalopram/occupancy": {
+  "hits": 34,
+  "query": "ABSTRACT:\"citalopram\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "40221064",
+   "42964923",
+   "38287888",
+   "36071112",
+   "30887865",
+   "31354428",
+   "30082141",
+   "33450276",
+   "31076187",
+   "31824335"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:clobazam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"clobazam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:clomethiazole/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"clomethiazole\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:clomipramine/occupancy": {
+  "hits": 8,
+  "query": "ABSTRACT:\"clomipramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "38287888",
+   "21336575",
+   "12695316",
+   "14993096",
+   "9951565",
+   "12084414",
+   "14615704"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:clonazepam/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"clonazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "2552484",
+   "1670787"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:clonidine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"clonidine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "34224852"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:clorazepate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"clorazepate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:clorgiline/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"clorgiline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:clotiazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"clotiazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:clozapine/occupancy": {
+  "hits": 97,
+  "query": "ABSTRACT:\"clozapine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42717264",
+   "42250291",
+   "42540002",
+   "38018857",
+   "40562225",
+   "32726002",
+   "38396013",
+   "30676661",
+   "22795368",
+   "23948784"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:cocaine/occupancy": {
+  "hits": 36,
+  "query": "ABSTRACT:\"cocaine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "40341091",
+   "35543868",
+   "27936579",
+   "23731497",
+   "23660705",
+   "21473026",
+   "22237864",
+   "26802568",
+   "26618331",
+   "20386883"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:cyclobarbital/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"cyclobarbital\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:cyproheptadine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"cyproheptadine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:cytisine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"cytisine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "22173841"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:daridorexant/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"daridorexant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:desipramine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"desipramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:desvenlafaxine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"desvenlafaxine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:deutetrabenazine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"deutetrabenazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42682903"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:dexmedetomidine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"dexmedetomidine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:diazepam/occupancy": {
+  "hits": 8,
+  "query": "ABSTRACT:\"diazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "40761395",
+   "42312333",
+   "41271639",
+   "33833333",
+   "26644334",
+   "15888506",
+   "3045802",
+   "1660750"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:diphenhydramine/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"diphenhydramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "28190755",
+   "18410464",
+   "21105284"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:disulfiram/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"disulfiram\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:dmt/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"dmt\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "37841918",
+   "33562713",
+   "34658876"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:domperidone/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"domperidone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "39561517",
+   "35631611",
+   "37315691"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:donepezil/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"donepezil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "37375167",
+   "18070217",
+   "15134572"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:dothiepin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"dothiepin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:doxepin/occupancy": {
+  "hits": 22,
+  "query": "ABSTRACT:\"doxepin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "31338198",
+   "28457804",
+   "26146015",
+   "24833043",
+   "25466429",
+   "23728612",
+   "21433074",
+   "19697300",
+   "16390347"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:doxylamine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"doxylamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:duloxetine/occupancy": {
+  "hits": 10,
+  "query": "ABSTRACT:\"duloxetine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "41035416",
+   "40656060",
+   "38287888",
+   "29016875",
+   "22235148",
+   "20940733",
+   "16506079",
+   "24846338",
+   "24098676"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:escitalopram/occupancy": {
+  "hits": 20,
+  "query": "ABSTRACT:\"escitalopram\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42964923",
+   "38287888",
+   "36325531",
+   "36202797",
+   "32521736",
+   "34732695",
+   "27557550",
+   "28644875",
+   "27082864",
+   "25980484"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:esketamine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"esketamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:estazolam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"estazolam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:eszopiclone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"eszopiclone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:flibanserin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"flibanserin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:flumazenil/occupancy": {
+  "hits": 24,
+  "query": "ABSTRACT:\"flumazenil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42282899",
+   "40800748",
+   "41271639",
+   "34636937",
+   "33050827",
+   "26644334",
+   "28929924",
+   "28013354",
+   "22214903",
+   "20696179"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:flunitrazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"flunitrazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:fluoxetine/occupancy": {
+  "hits": 9,
+  "query": "ABSTRACT:\"fluoxetine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38287888",
+   "28644875",
+   "23933039",
+   "19421742",
+   "15121647",
+   "15450785",
+   "24098676",
+   "22050051",
+   "14615704"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:flupenthixol/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"flupenthixol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "11873706",
+   "1358126"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:fluphenazine/occupancy": {
+  "hits": 6,
+  "query": "ABSTRACT:\"fluphenazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "24781442",
+   "11370998",
+   "9372541",
+   "11873706",
+   "11281952",
+   "7907218"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:flurazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"flurazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:fluspirilene/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"fluspirilene\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:fluvoxamine/occupancy": {
+  "hits": 10,
+  "query": "ABSTRACT:\"fluvoxamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38287888",
+   "23728612",
+   "26914771",
+   "20021353",
+   "19236731",
+   "12695316",
+   "16633150",
+   "16040180",
+   "18493251",
+   "14615704"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:furosemide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"furosemide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:gabapentin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"gabapentin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:galantamine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"galantamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:glutethimide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"glutethimide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:guanfacine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"guanfacine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:haloperidol/occupancy": {
+  "hits": 75,
+  "query": "ABSTRACT:\"haloperidol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42872513",
+   "42642789",
+   "38018857",
+   "42250291",
+   "42540002",
+   "39754528",
+   "32726002",
+   "33446643",
+   "24781442",
+   "23948784"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:hydroxyzine/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"hydroxyzine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "24833043",
+   "19697300",
+   "15286093"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:iloperidone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"iloperidone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:imipramine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"imipramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:indalpine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"indalpine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:isocarboxazid/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"isocarboxazid\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:ketamine/occupancy": {
+  "hits": 8,
+  "query": "ABSTRACT:\"ketamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "41113438",
+   "39893013",
+   "29045739",
+   "29499855",
+   "29050469",
+   "30158438",
+   "24487737",
+   "25530024"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:ketanserin/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"ketanserin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "39121715",
+   "26383152",
+   "23824248",
+   "16741301",
+   "18593577"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:lamotrigine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"lamotrigine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:lemborexant/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"lemborexant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:levetiracetam/occupancy": {
+  "hits": 8,
+  "query": "ABSTRACT:\"levetiracetam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38884834",
+   "38758370",
+   "40892927",
+   "30924924",
+   "32859701",
+   "30084043",
+   "26848175",
+   "26663401"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:levomepromazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"levomepromazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:levomilnacipran/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"levomilnacipran\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:lisdexamfetamine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"lisdexamfetamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:lithium/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"lithium\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "16119757"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:lofepramine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"lofepramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:lofexidine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"lofexidine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:loflazepate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"loflazepate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:loprazolam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"loprazolam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:lorazepam/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"lorazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "22433185",
+   "19789360",
+   "15888506",
+   "8395663"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:lormetazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"lormetazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:loxapine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"loxapine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "9356559",
+   "8946430"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:lsd/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"lsd\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42864445",
+   "34658876",
+   "29763291",
+   "31303095"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:lumateperone/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"lumateperone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42250291",
+   "30449883"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:lurasidone/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"lurasidone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42540002",
+   "23649882",
+   "24073841",
+   "34763737"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:maprotiline/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"maprotiline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "7683143"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:mdma/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"mdma\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "40372776",
+   "19421742",
+   "18266547"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:melatonin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"melatonin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:melperone/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"melperone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "2573239"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:memantine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"memantine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:meprobamate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"meprobamate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:mesoridazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"mesoridazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:methadone/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"methadone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42631870",
+   "15661624",
+   "15347732",
+   "11082442"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:methamphetamine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"methamphetamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "29050469",
+   "25576373"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:methaqualone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"methaqualone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:methylfolate_l/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"methylfolate l\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:mianserin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"mianserin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:midazolam/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"midazolam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "41271639",
+   "15864554",
+   "9014164"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:milnacipran/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"milnacipran\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "38287888",
+   "23067569"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:mirtazapine/occupancy": {
+  "hits": 6,
+  "query": "ABSTRACT:\"mirtazapine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "23728612",
+   "22243688",
+   "17653532",
+   "20083209",
+   "16685260",
+   "16517171"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:moclobemide/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"moclobemide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38287888",
+   "26316187",
+   "21463543"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:modafinil/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"modafinil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "24451483",
+   "20386883",
+   "19293415",
+   "16885432"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:molindone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"molindone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:nalmefene/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"nalmefene\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "26483076",
+   "15956985"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:naloxone/occupancy": {
+  "hits": 16,
+  "query": "ABSTRACT:\"naloxone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42927577",
+   "40341091",
+   "38722383",
+   "35978096",
+   "35440607",
+   "30867551",
+   "37848025",
+   "32192089",
+   "33603137",
+   "32787100"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:naltrexone/occupancy": {
+  "hits": 9,
+  "query": "ABSTRACT:\"naltrexone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42942236",
+   "35978096",
+   "32541931",
+   "30212182",
+   "25182664",
+   "24844744",
+   "25637376",
+   "22397905",
+   "21502953"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:nefazodone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"nefazodone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:niaprazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"niaprazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:nicotine/occupancy": {
+  "hits": 17,
+  "query": "ABSTRACT:\"nicotine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "33442731",
+   "31096265",
+   "28460123",
+   "23474015",
+   "29105121",
+   "22968817",
+   "26802568",
+   "21536968",
+   "22169936",
+   "22039577"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:nitrazepam/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"nitrazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "7846205"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:nortriptyline/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"nortriptyline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "38287888",
+   "24345533",
+   "20309528",
+   "2892477"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:olanzapine/occupancy": {
+  "hits": 80,
+  "query": "ABSTRACT:\"olanzapine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42872513",
+   "38018857",
+   "42250291",
+   "42540002",
+   "37471567",
+   "32726002",
+   "33180175",
+   "40562225",
+   "35112390",
+   "38049583"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:ondansetron/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"ondansetron\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "23430308",
+   "24846338",
+   "24098676"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:oxazepam/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"oxazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "7846205"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:oxcarbazepine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"oxcarbazepine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:paliperidone/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"paliperidone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "29226628",
+   "30676661",
+   "31254838",
+   "22214649",
+   "18058087"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pargyline/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"pargyline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:paroxetine/occupancy": {
+  "hits": 20,
+  "query": "ABSTRACT:\"paroxetine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38287888",
+   "37773812",
+   "27082864",
+   "31634334",
+   "36513909",
+   "26253622",
+   "24406081",
+   "29955664",
+   "18830236",
+   "17033844"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pentobarbital/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"pentobarbital\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:perampanel/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"perampanel\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:perazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"perazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:perospirone/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"perospirone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "32726002",
+   "27745731",
+   "20349050"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:perphenazine/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"perphenazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "19717284",
+   "15007534",
+   "2573104"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:phenazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"phenazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:phenelzine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"phenelzine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "26316187"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:phenobarbital/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"phenobarbital\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:phenytoin/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"phenytoin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "17437332"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pimavanserin/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"pimavanserin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42677352",
+   "39169749"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pimozide/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"pimozide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "10724107",
+   "11873706"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pipamperone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"pipamperone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:pipothiazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"pipothiazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:pitolisant/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"pitolisant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "32293706"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pramipexole/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"pramipexole\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "27408789",
+   "19487625"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:prazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"prazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:prazosin/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"prazosin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "17052252",
+   "19220295"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pregabalin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"pregabalin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:primidone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"primidone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:prochlorperazine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"prochlorperazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42760332",
+   "26388148"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:promethazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"promethazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:propranolol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"propranolol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:prothipendyl/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"prothipendyl\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:protriptyline/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"protriptyline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:quazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"quazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:quetiapine/occupancy": {
+  "hits": 47,
+  "query": "ABSTRACT:\"quetiapine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38018857",
+   "32726002",
+   "40562225",
+   "29016993",
+   "31473354",
+   "33144221",
+   "26146015",
+   "23809226",
+   "22795368",
+   "21477416"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:ramelteon/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"ramelteon\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:reboxetine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"reboxetine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42549822",
+   "29016993"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:risperidone/occupancy": {
+  "hits": 101,
+  "query": "ABSTRACT:\"risperidone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38018857",
+   "42250291",
+   "42540002",
+   "32726002",
+   "41724750",
+   "35112390",
+   "24781442",
+   "30676661",
+   "32562717",
+   "28086010"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:rivastigmine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"rivastigmine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "15134572"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:ropinirole/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"ropinirole\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "26388148"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:rotigotine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"rotigotine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:rubidium_chloride/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"rubidium chloride\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:scopolamine/occupancy": {
+  "hits": 7,
+  "query": "ABSTRACT:\"scopolamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42872513",
+   "33442731",
+   "32859711",
+   "30733324",
+   "21430646",
+   "24051602",
+   "20598326"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:secobarbital/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"secobarbital\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:selegiline/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"selegiline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "19129751",
+   "10348466"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:serdexmethylphenidate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"serdexmethylphenidate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:sertindole/occupancy": {
+  "hits": 9,
+  "query": "ABSTRACT:\"sertindole\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "12107615",
+   "9179638",
+   "12107616",
+   "9690965",
+   "9600582",
+   "10907666",
+   "11873706",
+   "17465637",
+   "9106913"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:sertraline/occupancy": {
+  "hits": 7,
+  "query": "ABSTRACT:\"sertraline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38287888",
+   "33450276",
+   "27082864",
+   "17497139",
+   "16213473",
+   "19717141",
+   "15121647"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:sildenafil/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"sildenafil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:sodium_oxybate/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"sodium oxybate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "33899252"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:solriamfetol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"solriamfetol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:sulfonmethane/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"sulfonmethane\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:sulpiride/occupancy": {
+  "hits": 11,
+  "query": "ABSTRACT:\"sulpiride\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42540002",
+   "32726002",
+   "23399671",
+   "17912501",
+   "20361897",
+   "16288681",
+   "20641338",
+   "1352677",
+   "2892477",
+   "1358126"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:suvorexant/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"suvorexant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:tasimelteon/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"tasimelteon\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:temazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"temazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:tetrabenazine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"tetrabenazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "32122751"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:thc/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"tetrahydrocannabinol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42269696",
+   "27549374"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:thiopental/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"thiopental\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:thioridazine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"thioridazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "11370998",
+   "7622344"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:thiothixene/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"thiothixene\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:tiagabine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"tiagabine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "8395663"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:tianeptine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"tianeptine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:tizanidine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"tizanidine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:tofisopam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"tofisopam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:topiramate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"topiramate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:tranylcypromine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"tranylcypromine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38287888"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:trazodone/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"trazodone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "14615704"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:triazolam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"triazolam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:trifluoperazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"trifluoperazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:trihexyphenidyl/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"trihexyphenidyl\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "8579768"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:triiodothyronine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"triiodothyronine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:trimipramine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"trimipramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:tropatepine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"tropatepine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:valbenazine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"valbenazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "39757283"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:valproate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"valproate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:varenicline/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"varenicline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "33977560",
+   "31096265",
+   "25145965",
+   "22395733"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:vilazodone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"vilazodone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:viloxazine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"viloxazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42335010",
+   "41931242"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:vortioxetine/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"vortioxetine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38287888",
+   "29189941",
+   "26253622",
+   "23428337",
+   "24846338"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:xanomeline/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"xanomeline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:zaleplon/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"zaleplon\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:zimelidine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"zimelidine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:ziprasidone/occupancy": {
+  "hits": 19,
+  "query": "ABSTRACT:\"ziprasidone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38018857",
+   "32726002",
+   "23417515",
+   "23948784",
+   "19011428",
+   "20600460",
+   "23727135",
+   "22281201",
+   "21508857",
+   "22133697"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:zolpidem/occupancy": {
+  "hits": 4,
+  "query": "ABSTRACT:\"zolpidem\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "29214652",
+   "28929924",
+   "22214903",
+   "8925872"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:zonisamide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"zonisamide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:zopiclone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"zopiclone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:zotepine/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"zotepine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42540002",
+   "11605078",
+   "12107616"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:zuclopenthixol/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"zuclopenthixol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42540002",
+   "27782768",
+   "8748043"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:zuranolone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"zuranolone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:reserpine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"reserpine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "18651641",
+   "11333372"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:ethanol/occupancy": {
+  "hits": 8,
+  "query": "ABSTRACT:\"ethanol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "35218059",
+   "26628406",
+   "24263088",
+   "24434292",
+   "26802568",
+   "19770002",
+   "2505772",
+   "1314112"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:apomorphine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"apomorphine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "20974176"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:bromocriptine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"bromocriptine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:cabergoline/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"cabergoline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:rasagiline/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"rasagiline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "37587571"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:safinamide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"safinamide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:bumetanide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"bumetanide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:cannabidiol/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"cannabidiol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "27549374"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:cannabinol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"cannabinol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:nabilone/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"nabilone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42269696"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:rimonabant/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"rimonabant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "41185392",
+   "38075761",
+   "34151207",
+   "25791528",
+   "27525312"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:morphine/occupancy": {
+  "hits": 6,
+  "query": "ABSTRACT:\"morphine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "41185392",
+   "37848025",
+   "25637376",
+   "23638492",
+   "20641482",
+   "24098676"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:tramadol/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"tramadol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "30346535",
+   "24423243"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:codeine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"codeine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:oxycodone/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"oxycodone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "35543868"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:fentanyl/occupancy": {
+  "hits": 6,
+  "query": "ABSTRACT:\"fentanyl\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42927577",
+   "40341091",
+   "35440607",
+   "32192089",
+   "27625351",
+   "25637376"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:hydromorphone/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"hydromorphone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "16950210"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:tapentadol/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"tapentadol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "24098676"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pethidine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"pethidine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:pentazocine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"pentazocine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "26872437"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:heroin/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"heroin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "16950210",
+   "11082442"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:metoclopramide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"metoclopramide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:granisetron/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"granisetron\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:meclizine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"meclizine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:dimenhydrinate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"dimenhydrinate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:psilocybin/occupancy": {
+  "hits": 10,
+  "query": "ABSTRACT:\"psilocybin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42864445",
+   "39610321",
+   "42766349",
+   "41493065",
+   "38235248",
+   "37783788",
+   "30685771",
+   "34658876",
+   "33288378",
+   "31303095"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:mescaline/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"mescaline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:ibogaine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"ibogaine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:salvinorin_a/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"salvinorin a\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "30212182"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:2cb/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"2c-b\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:nitrous_oxide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"nitrous oxide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:phencyclidine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"phencyclidine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "38049583",
+   "18800169"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:propofol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"propofol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:sevoflurane/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"sevoflurane\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:etomidate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"etomidate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:isoflurane/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"isoflurane\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "37234261",
+   "24434292",
+   "22039577",
+   "11400181",
+   "18249010"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:xenon/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"xenon\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "8811262"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:vigabatrin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"vigabatrin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:ethosuximide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"ethosuximide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:lacosamide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"lacosamide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:brivaracetam/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"brivaracetam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "40892927",
+   "37070382",
+   "30924924"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:levodopa/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"levodopa\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42282899",
+   "30253174",
+   "37497384",
+   "15329355",
+   "2012508"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:benserazide/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"benserazide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "8579768"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:tolcapone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"tolcapone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:sumatriptan/occupancy": {
+  "hits": 5,
+  "query": "ABSTRACT:\"sumatriptan\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "39478486",
+   "31135819",
+   "28972127",
+   "31020659",
+   "25488888"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:rizatriptan/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"rizatriptan\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "25488888"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pizotifen/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"pizotifen\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:erenumab/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"erenumab\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "31020659"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:phentermine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"phentermine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:fenfluramine/occupancy": {
+  "hits": 6,
+  "query": "ABSTRACT:\"fenfluramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "33762906",
+   "28685616",
+   "26825776",
+   "21484884",
+   "20571518",
+   "11400181"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:ephedrine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"ephedrine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "35711596"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:pseudoephedrine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"pseudoephedrine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "39242643"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:sibutramine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"sibutramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "19890256"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:yohimbine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"yohimbine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "34224852"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:tiapride/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"tiapride\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:opipramol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"opipramol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:atropine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"atropine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:betahistine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"betahistine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:periciazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"periciazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:penfluridol/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"penfluridol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42540002"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:carpipramine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"carpipramine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:iproniazid/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"iproniazid\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:etifoxine/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"etifoxine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "35524344",
+   "26644334"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:nefopam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"nefopam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:nordazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"nordazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:piribedil/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"piribedil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:eslicarbazepine_acetate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"eslicarbazepine acetate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:valpromide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"valpromide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:oxetorone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"oxetorone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:stiripentol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"stiripentol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:opium/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"opium\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:droperidol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"droperidol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:palonosetron/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"palonosetron\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "30685793"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:tropisetron/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"tropisetron\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "23430308"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:metopimazine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"metopimazine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:alizapride/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"alizapride\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:cyclizine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"cyclizine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:chlorphenamine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"chlorphenamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:remimazolam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"remimazolam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:methohexital/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"methohexital\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:desflurane/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"desflurane\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:remifentanil/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"remifentanil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:sufentanil/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"sufentanil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:alfentanil/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"alfentanil\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:oxymorphone/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"oxymorphone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "37848025"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:levomethadone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"levomethadone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:dihydrocodeine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"dihydrocodeine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:nalbuphine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"nalbuphine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:butorphanol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"butorphanol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:cyclobenzaprine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"cyclobenzaprine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:orphenadrine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"orphenadrine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:carisoprodol/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"carisoprodol\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:tolperisone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"tolperisone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:thiocolchicoside/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"thiocolchicoside\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:opicapone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"opicapone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:cenobamate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"cenobamate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:rufinamide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"rufinamide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:felbamate/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"felbamate\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:fosphenytoin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"fosphenytoin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:ganaxolone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"ganaxolone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:riluzole/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"riluzole\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:physostigmine/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"physostigmine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "15134572"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:mirogabalin/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"mirogabalin\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:ziconotide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"ziconotide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:aprepitant/occupancy": {
+  "hits": 9,
+  "query": "ABSTRACT:\"aprepitant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "42701103",
+   "28753469",
+   "25609595",
+   "22739139",
+   "25030801",
+   "23687442",
+   "15121485",
+   "16248986",
+   "12562139"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:fosaprepitant/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"fosaprepitant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "22739139",
+   "23687442"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:dantrolene/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"dantrolene\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "8914102"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:zolmitriptan/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"zolmitriptan\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "23430984",
+   "25488888"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:eletriptan/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"eletriptan\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "39478486",
+   "25488888"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:naratriptan/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"naratriptan\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "25488888"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:almotriptan/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"almotriptan\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:frovatriptan/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"frovatriptan\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:lasmiditan/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"lasmiditan\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:ubrogepant/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"ubrogepant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "31020659"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:atogepant/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"atogepant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "31020659"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:ergotamine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"ergotamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:dihydroergotamine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"dihydroergotamine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:methysergide/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"methysergide\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:gbl/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"gbl\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:agomelatine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"agomelatine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:benztropine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"benztropine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:brotizolam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"brotizolam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:caprylidene/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"caprylidene\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:nimetazepam/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"nimetazepam\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:carbidopa/occupancy": {
+  "hits": 2,
+  "query": "ABSTRACT:\"carbidopa\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "10348466",
+   "15329355"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:entacapone/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"entacapone\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:flunarizine/occupancy": {
+  "hits": 0,
+  "query": "ABSTRACT:\"flunarizine\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-03"
+ },
+ "drug:rimegepant/occupancy": {
+  "hits": 1,
+  "query": "ABSTRACT:\"rimegepant\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "31020659"
+  ],
+  "searched": "2026-12-03"
+ },
+ "drug:istradefylline/occupancy": {
+  "hits": 3,
+  "query": "ABSTRACT:\"istradefylline\" AND ABSTRACT:occupancy AND (PET OR \"positron emission\" OR SPECT OR \"single photon\") AND (human OR humans OR patients OR volunteers OR \"healthy subjects\") AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "30253174",
+   "25082853",
+   "18566974"
+  ],
+  "searched": "2026-12-03"
+ }
+}
