@@ -32,101 +32,45 @@ Built with the help of Claude Code.
 """
 from __future__ import annotations
 
-import argparse
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent           # repo root
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools" / "fetch"))
+sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
 
-from lib import cache_io, drugs_io, worklist_io                 # noqa: E402
-from pipeline.gate import PageGate, registry_pages              # noqa: E402
-from pipeline.judged import resolve                             # noqa: E402
+import drug_effect_gate as G                                    # noqa: E402
 import fetch_excretion                                          # noqa: E402
 from data_generators import excretion as X                      # noqa: E402
 
 JUDGED_PATH = ROOT / "tools" / "generated_cache" / "excretion_judged.json"
 
 
+def check(p: dict, line: str) -> tuple[str, dict, str | None]:
+    """Gates 3 and 5 for one pick (``drug_effect_gate.gate_picks`` runs the rest)."""
+    aspect, value, amount = p.get("aspect"), p.get("value"), p.get("amount")
+    key = f"{aspect}:{value}"
+    if value not in X.values(aspect):
+        return key, {}, "not in excretion.ASPECTS"
+    if not X.says(aspect, value, line):
+        return key, {}, "the line does not name it"
+    if amount is not None and not X.is_span(amount, line):
+        return key, {}, f"amount {amount!r} is not a span of the line"
+    return key, {"aspect": aspect, "value": value, "amount": amount}, None
+
+
 def gate(judged: dict, offered: dict, drug_ids: set[str], pages
          ) -> tuple[dict[str, list[dict]], list[str]]:
     """Gate every pick. Returns ``({drug: [{aspect, value, amount?, sources}]}, rejections)``."""
-    out: dict[str, list[dict]] = {}
-    rejected: list[str] = []
-    for did, picks in sorted(judged.items()):
-        if did.startswith("_"):
-            continue
-        if did not in drug_ids:
-            rejected.append(f"{did}: not a dataset drug")
-            continue
-        entry = offered.get(did)
-        if not entry:
-            rejected.append(f"{did}: the fetcher offers no candidate for this drug")
-            continue
-        nodes: dict[tuple[str, str], dict] = {}
-        for p in picks or []:
-            aspect, value = p.get("aspect"), p.get("value")
-            what = f"{did}[{p.get('index')}] {aspect}:{value}"
-            cand, why = resolve(entry["candidates"], p)
-            if why:
-                rejected.append(f"{what}: {why}")
-                continue
-            line = cand["line"]
-            if value not in X.values(aspect):
-                rejected.append(f"{what}: not in excretion.ASPECTS")
-                continue
-            if not X.says(aspect, value, line):
-                rejected.append(f"{what}: the line does not name it")
-                continue
-            if not pages.on_page(cand["corpus"], cand["page"], line):
-                rejected.append(f"{what}: quote not found on {cand['corpus']} page {cand['page']}")
-                continue
-            amount = p.get("amount")
-            if amount is not None and not X.is_span(amount, line):
-                rejected.append(f"{what}: amount {amount!r} is not a span of the line")
-                continue
-            src = {"corpus": cand["corpus"], "page": cand["page"], "quote": line,
-                   "provenance": "verified"}
-            node = nodes.setdefault((aspect, value), {"aspect": aspect, "value": value,
-                                                      "sources": []})
-            if amount is not None and "amount" not in node:
-                node["amount"] = amount
-            if src not in node["sources"]:
-                node["sources"].append(src)
-        if nodes:
-            # Stable key order (aspect, value, amount?, sources), what the generator reads.
-            out[did] = [{k: n[k] for k in ("aspect", "value", "amount", "sources") if k in n}
-                        for n in nodes.values()]
-    return out, rejected
+    return G.gate_picks(judged, offered, drug_ids, pages, check)
 
 
-def undecided(judged: dict, offered: dict) -> list[str]:
-    """The offered drugs the judged file holds no decision for (not even ``[]``)."""
-    return sorted(set(offered) - set(judged))
+undecided = G.undecided
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__,
-                                 formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--dry-run", action="store_true", help="report without writing")
-    ap.add_argument("--judged", type=Path, default=JUDGED_PATH)
-    args = ap.parse_args()
-    judged = worklist_io.read(args.judged)
-    offered = fetch_excretion.build()
-    drug_ids = {d["id"] for d in drugs_io.load_drugs()}
-    out, rejected = gate(judged, offered, drug_ids, PageGate(registry_pages()))
-    for r in rejected:
-        print(f"[reject] {r}")
-    pending = undecided(judged, offered)
-    if pending:
-        print(f"[warn] {len(pending)} offered drug(s) not judged: {', '.join(pending)}")
-    n = sum(len(v) for v in out.values())
-    print(f"[ok] {n} excretion node(s) over {len(out)} drug(s), {len(rejected)} rejected")
-    if not args.dry_run:
-        cache_io.write(X.CACHE, {"drugs": out})
-        print(f"[ok] wrote {X.CACHE.relative_to(ROOT)}")
-    return 0
+    return G.run(__doc__, JUDGED_PATH, fetch_excretion.build, gate, X.CACHE, "excretion")
 
 
 if __name__ == "__main__":
