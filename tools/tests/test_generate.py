@@ -336,6 +336,10 @@ class MetaAndTranslationsTest(unittest.TestCase):
         self.assertEqual(names.get("Frontal lobe"), "Lobe frontal")
         # receptor_effect labels too, so "Nausées" finds the Effects panel's nausea row.
         self.assertEqual(names.get("Nausea / vomiting"), "Nausées / vomissements")
+        # functional areas + networks too, so "Cortex somatosensoriel primaire" finds BA 3-1-2.
+        self.assertEqual(names.get("Primary somatosensory cortex"), "Cortex somatosensoriel primaire")
+        net = json.loads((DATA_DIR / "networks.jsonl").read_text(encoding="utf-8").splitlines()[0])
+        self.assertIn(net["name"], names)
         sided = [k for k in names if k.startswith(("Right ", "Left "))]
         self.assertFalse(sided, f"per-hemisphere names leaked: {sided[:5]}")
         tr = json.loads(
