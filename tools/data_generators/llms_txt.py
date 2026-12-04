@@ -143,6 +143,8 @@ Hash deep links open detail panels: `{SITE_URL}/#tabs=drug:sertraline` (kinds `d
 
 DrugsMap, every drug placed by a PCA of its binding profile (an example of a tool built on these data files alone), is at `https://drugsmap.olicorne.org/` (also `{SITE_URL}/drugs-map`), filterable by hash: `#dmcat=<category ids, comma-separated>`, `#dmyear=<from>-<to>`; its README: `{REPO_URL}/blob/main/public/drugs-map/README.md`.
 
+The taper planner (BETA, an illustration, not medical advice) is at `{SITE_URL}/taper.html`: it turns a drug's French dose units (`dose_units`), half-life and Tmax, and its PET occupancy ED50 (`occupancy`, else an assumed anchor, else a relative taper) into a stepwise withdrawal that cuts occupancy hyperbolically, saying which product to take, how much and when, and how many of each to prescribe. Its whole state is in the hash: `#tpd=<drug id>`, `tpdose=<mg/day>`, `tpw=<weeks>`, `tps=<steps>`, `tpwin=<from>-<to>` (allowed hours), `tpn=<intakes a day>`, `tpt=A|B|C` (tier), `tpa=<dose>-<occupancy %>` (tier B anchor).
+
 ## Feature ideas, errors, questions
 
 Tell the developer at {CONTACT_URL}. A suggestion from an agent relaying its user is welcome, as is a report of a wrong or badly sourced claim (cite the record `id` and `quote_id`).
