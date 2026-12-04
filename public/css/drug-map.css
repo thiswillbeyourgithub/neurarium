@@ -234,9 +234,9 @@
   border-bottom: 1px dotted rgba(var(--ink), 0.3);
 }
 .drugs-map-link:hover { color: var(--text); }
-/* The list's entry point (a link to the map page): a full-width accent button, so it
-   is not missed. */
-#drugs-map {
+/* The list's entry points (links to the map page and the taper planner): full-width
+   accent buttons, so they are not missed. */
+#drugs-map, #taper-link {
   box-sizing: border-box;
   text-decoration: none;
   display: flex;
@@ -255,7 +255,7 @@
   border-radius: 6px;
   cursor: pointer;
 }
-#drugs-map:hover { background: rgba(var(--ink), 0.12); }
-#drugs-map .beta-tag { margin-left: 0; }
+#drugs-map:hover, #taper-link:hover { background: rgba(var(--ink), 0.12); }
+#drugs-map .beta-tag, #taper-link .beta-tag { margin-left: 0; }
 .drugs-map-icon { width: 14px; height: 14px; fill: var(--accent); }
 
