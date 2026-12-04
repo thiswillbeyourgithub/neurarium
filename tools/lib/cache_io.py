@@ -145,6 +145,7 @@ FORMATS: dict[str, Format | Callable[[Any], str]] = {
     "receptor_effects.json": SORTED,
     "receptor_effects_judged.json": DEFAULT,
     "receptor_effects_worklist.json": DEFAULT,
+    "bdpm_dose_units.json": SORTED,
     "excretion.json": SORTED,
     "excretion_judged.json": DEFAULT,
     "excretion_worklist.json": DEFAULT,

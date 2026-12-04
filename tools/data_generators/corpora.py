@@ -591,6 +591,31 @@ SOURCE_CORPORA: dict[str, dict] = {
         "url": "https://doi.org/10.1055/a-2860-7861",
         "pages_dir": "data_sources/books/agnp_tdm_2026/pages",
     },
+    "bdpm_compo": {
+        # Dose-unit corpus #27: the same ANSM database as #16 / #24, read for what a
+        # patient can take one of (kind drug_dose_units, data_generators/dose_units.py):
+        # each marketed oral product's form and composition line (strength per tablet,
+        # capsule or 100 ml) from the bulk tables, plus the RCP sentence giving a drop's
+        # size or saying whether a score line splits a tablet into equal doses.
+        # tools/fetch/fetch_dose_units.py writes one page per product (header, form line,
+        # composition lines, the RCP sentences it read); every quote is a code read
+        # (`machine`: a table cell copied, or a sentence whose number a strict pattern read
+        # and a plausibility guard checked), so no judge. A sibling corpus for the same
+        # reason as #24: one pages_dir keyed by the CIS. `page` = the product CIS.
+        # Licence: Licence Ouverte / Open Licence (Etalab), as #16.
+        "ref": "Base de données publique des médicaments (ANSM), composition and RCP",
+        "citation": "ANSM / Ministère de la Santé. Base de données publique des "
+                    "médicaments, composition table and résumé des caractéristiques du "
+                    "produit (RCP) of the cited product. "
+                    "base-donnees-publique.medicaments.gouv.fr (Licence Ouverte; CIS code "
+                    "pinned per citation).",
+        "url": "https://base-donnees-publique.medicaments.gouv.fr/",
+        "pages_dir": "data_sources/bdpm/pages_compo",
+        "machine": True,
+        "editable": True,
+        "page_kind": "cis",
+        "page_url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/{page}/extrait",
+    },
 }
 
 
