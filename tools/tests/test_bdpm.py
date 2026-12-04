@@ -101,6 +101,12 @@ class JoinTest(unittest.TestCase):
         self.assertIn("VIGABATRINE", keys)
         self.assertEqual(B.molecule_key("SODIUM (VALPROATE DE)")[0], "VALPROATE")
 
+    def test_acid_salt_word_is_stripped_but_a_named_acid_is_kept(self):
+        # Nozinan's tablets were unmatched: "ACIDE" after a counter-ion is part of the salt.
+        self.assertEqual(B.molecule_key("MALÉATE ACIDE DE LÉVOMÉPROMAZINE")[0], "LEVOMEPROMAZINE")
+        self.assertEqual(B.molecule_key("TRIMIPRAMINE (MALÉATE ACIDE DE)")[0], "TRIMIPRAMINE")
+        self.assertEqual(B.molecule_key("ACIDE VALPROÏQUE")[0], "ACIDE VALPROIQUE")
+
 
 class RankTest(unittest.TestCase):
     def test_prolonged_release_never_supplies_the_ir_rcp(self):

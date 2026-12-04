@@ -126,12 +126,24 @@ def molecule_key(substance: str, salt_words: frozenset[str] | set[str] = SALT_WO
     ('VALPROATE', None)
     >>> molecule_key("ACIDE VALPROÏQUE")
     ('ACIDE VALPROIQUE', None)
+    >>> molecule_key("MALÉATE ACIDE DE LÉVOMÉPROMAZINE")
+    ('LEVOMEPROMAZINE', None)
+
+    "ACIDE" is a counter-ion word only right after another one (an acid salt, "MALÉATE
+    ACIDE"); on its own it names the molecule (valproic acid).
     """
     stem, tag = chirality.split_stereo(substance)
-    words = [w for w in fold(re.sub(r"\([^)]*\)", " ", stem)).split()
-             if w not in salt_words]
+
+    def strip(text: str) -> list[str]:
+        out, prev = [], ""
+        for w in fold(text).split():
+            if w not in salt_words and not (w == "ACIDE" and prev in salt_words):
+                out.append(w)
+            prev = w
+        return out
+    words = strip(re.sub(r"\([^)]*\)", " ", stem))
     if not words:      # an inverted line, "SODIUM (VALPROATE DE)": the molecule is inside
-        words = [w for w in fold(stem).split() if w not in salt_words]
+        words = strip(stem)
     return " ".join(words), tag
 
 
@@ -179,17 +191,23 @@ def load_products(rows: list[list[str]]) -> dict[str, dict]:
 
 
 def load_compo(rows: list[list[str]]) -> dict[str, list[dict]]:
-    """``CIS_COMPO_bdpm.txt`` rows -> ``{cis: [{name, nature, link}]}``.
+    """``CIS_COMPO_bdpm.txt`` rows -> ``{cis: [{name, nature, link, element, strength,
+    reference}]}``.
 
     ``nature`` is ``SA`` (substance active) or ``FT`` (fraction thérapeutique, the same
     active restated as its base); ``link`` ties an FT to its SA, so the number of
-    distinct links is the number of actives.
+    distinct links is the number of actives. ``element`` is the dosage form the line
+    describes ("comprimé", "solution"), ``strength`` the amount as written ("37,5 mg",
+    "4,0000 g", sometimes empty on an SA line) and ``reference`` what it is per ("un
+    comprimé", "100 ml"), the three read by ``lib.corpora.bdpm_units``.
     """
     out: dict[str, list[dict]] = {}
     for r in rows:
         if len(r) < 8:
             continue
-        out.setdefault(r[0], []).append({"name": r[3], "nature": r[6], "link": r[7]})
+        out.setdefault(r[0], []).append({"name": r[3], "nature": r[6], "link": r[7],
+                                         "element": r[1], "strength": r[4],
+                                         "reference": r[5]})
     return out
 
 
