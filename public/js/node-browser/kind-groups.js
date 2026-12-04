@@ -76,6 +76,7 @@ export const KIND_GROUPS = [
     { label: "variant.heading", kinds: [["receptor_variant", "nodes.k.receptor_variant"]] },
   ] },
   { label: "nodes.ownerRegion", kinds: [["structures", "nodes.k.structures"]] },
+  { label: "nodes.ownerCollective", kinds: [["collectives", "nodes.k.collectives"]] },
   { label: "nodes.ownerPathway", kinds: [
     ["projections", "nodes.k.projections"],
     ["projection_transmitter", "nodes.k.projection_transmitter"],

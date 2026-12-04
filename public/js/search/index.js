@@ -31,7 +31,8 @@ function connectionSideTag(proj) {
  * @returns {Array<{type:string, label:string, names?:string[], keywords?:string,
  *   fields?:object, select:Function, preview?:Function}>}
  */
-export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, selectConnection, focusTarget, focusDrug, focusEnzyme, focusEffect, focusCircuit, focusProjectionGroup, focusArea, focusNetwork }) {
+export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, selectConnection, focusTarget, focusDrug, focusEnzyme, focusEffect, focusCircuit, focusProjectionGroup, focusArea, focusNetwork,
+  focusCollective }) {
   // One searchable index over structures + connections + receptors, each carrying
   // the action to run when it is picked. Built once. Mirrored L/R twins are
   // collapsed to a single row (a brain is symmetric, so "frontal lobe" and
@@ -238,6 +239,16 @@ export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, 
     // Named circuits (the loops in the Projections section): a pick isolates the
     // loop, plays its traveling pulse and opens its panel, exactly like its legend
     // row, so search reaches them too (part of "anything from search == the panel").
+    // Structure collectives ("striatum", "basal ganglia"): a pick lights every member,
+    // like a network; aliases ("neostriatum") are search-only, like a structure's.
+    ...(data.collectives || []).map((col) => ({
+      type: "collective",
+      label: `${col.name} · ${t("search.tagCollective")}`,
+      names: [col.name],
+      keywords: [...(col.aliases || []), t("panel.collectives")].join(" "),
+      select: () => focusCollective(col, { frame: true }),
+      preview: () => focusCollective(col, { preview: true }),
+    })),
     // Functional areas (BETA): findable by function ("primary motor cortex") and by
     // number ("Brodmann area 4", "BA4"); a pick isolates the structures it lies in.
     ...(data.functionalAreas || []).map((area) => ({

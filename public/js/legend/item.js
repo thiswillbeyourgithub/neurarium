@@ -37,17 +37,30 @@ export function reflectRows(rows) {
 
 /**
  * A flat browse list in `#<section>-body`: its caption, then one clickable row per
- * item with a neutral swatch (the item carries no effect colour, and borrowing one
- * would imply a net effect the row does not claim) and a count tag. Rows carry
- * `data-tour-id="<kind>:<id>"` for the tour and the snapshot tooling.
+ * item (see appendBrowseRows). The body is rebuilt from scratch.
  * @param {{section: string, captionKey: string, kind: string, items: object[],
  *   count: (item: object) => number, tagTitle?: string, onPick: (item: object) => void}} o
  * @returns {(activeId: string|null) => void} reflect: lights the active row
  */
-export function buildBrowseList({ section, captionKey, kind, items, count, tagTitle, onPick }) {
+export function buildBrowseList({ section, ...opts }) {
   const container = document.getElementById(`${section}-body`);
   if (!container) return () => {};
   container.replaceChildren();
+  return appendBrowseRows(container, opts);
+}
+
+/**
+ * Append a caption then one clickable row per item with a neutral swatch (the item
+ * carries no effect colour, and borrowing one would imply a net effect the row does not
+ * claim) and a count tag. Rows carry `data-tour-id="<kind>:<id>"` for the tour and the
+ * snapshot tooling. Also used for a sub-list inside another section (the Collectives
+ * rows atop Structures).
+ * @param {HTMLElement} container
+ * @param {{captionKey: string, kind: string, items: object[],
+ *   count: (item: object) => number, tagTitle?: string, onPick: (item: object) => void}} o
+ * @returns {(activeId: string|null) => void} reflect: lights the active row
+ */
+export function appendBrowseRows(container, { captionKey, kind, items, count, tagTitle, onPick }) {
   const rows = [];
   const caption = document.createElement("p");
   caption.className = "legend-caption";

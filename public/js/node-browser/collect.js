@@ -158,6 +158,9 @@ export function collectNodes(data, deps, opts = {}) {
     }
   }
 
+  for (const c of data.collectives || []) {
+    push("collectives", c.name, "", c.provenance, () => nav.collective(c), c);
+  }
   for (const a of data.functionalAreas || []) {
     push("functional_areas", a.name, `BA ${a.number}`, a.provenance, () => nav.area(a), a);
   }

@@ -7,6 +7,7 @@ import { showEffect } from "./views/effect.js";
 import { showCircuit } from "./views/circuit.js";
 import { showArea } from "./views/area.js";
 import { showNetwork } from "./views/network.js";
+import { showCollective } from "./views/collective.js";
 import { showProjectionGroup } from "./views/projection-group.js";
 import { show } from "./views/connection.js";
 import { showStructure } from "./views/structure.js";
@@ -254,6 +255,7 @@ export function createInfoPanel(data, sourcingModal) {
     showCircuit: (...args) => showCircuit(P, ...args),
     showArea: (...args) => showArea(P, ...args),
     showNetwork: (...args) => showNetwork(P, ...args),
+    showCollective: (...args) => showCollective(P, ...args),
 
     showProjectionGroup: (...args) => showProjectionGroup(P, ...args),
 

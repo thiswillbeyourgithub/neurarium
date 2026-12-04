@@ -1,10 +1,38 @@
 // The anatomy legend: Structures, Projections and Circuits sections, plus the
 // projection visibility filter they drive.
 
-import { addLegendItem } from "./item.js";
+import { addLegendItem, appendBrowseRows } from "./item.js";
 import { stripSide } from "../util.js";
 
 const { t } = window.__I18N__;
+
+const COLLECTIVES_HOST = "collectives-legend";
+
+/**
+ * The Collectives sub-list atop the Structures section: a heading, a caption, then one
+ * row per structure collective (count tag = its modeled member structures). Built once
+ * by the collective focus (boot/focus.js), which owns its row highlight; buildLegend's
+ * rebuilds keep this host in place.
+ * @param {object} data
+ * @param {(collective: object) => void} onPick
+ * @returns {(activeId: string|null) => void} reflect: lights the active row
+ */
+export function buildCollectiveLegend(data, onPick) {
+  const body = document.getElementById("structures-body");
+  const collectives = data.collectives || [];
+  if (!body || !collectives.length) return () => {};
+  const host = document.createElement("div");
+  host.id = COLLECTIVES_HOST;
+  const h = document.createElement("h2");
+  h.textContent = t("panel.collectives");
+  host.appendChild(h);
+  const actions = document.getElementById("structures-actions");
+  body.insertBefore(host, actions ? actions.nextSibling : body.firstChild);
+  return appendBrowseRows(host, { captionKey: "collectives.legendHint", kind: "collective",
+    items: collectives.map((c) => ({ ...c, label: c.name })),
+    count: (c) => new Set(c.structures.map(stripSide)).size,
+    onPick: (item) => onPick(collectives.find((c) => c.id === item.id)) });
+}
 
 /**
  * Build the legend from the live dataset so it can never drift from what is
@@ -146,8 +174,9 @@ export function buildLegend(data, meshById, arrows, selection, projVis, circuitA
   // the Controls section now, so it is untouched by these rebuilds.)
   const structuresBody = document.getElementById("structures-body");
   const structuresActions = document.getElementById("structures-actions");
-  if (structuresActions) structuresBody.replaceChildren(structuresActions);
-  else structuresBody.replaceChildren();
+  // The Collectives sub-list (buildCollectiveLegend, owned by its focus) survives too.
+  structuresBody.replaceChildren(...[structuresActions,
+    document.getElementById(COLLECTIVES_HOST)].filter(Boolean));
   const projectionsBody = document.getElementById("projections-body");
   const projectionsActions = document.getElementById("projections-actions");
   if (projectionsActions) projectionsBody.replaceChildren(projectionsActions);

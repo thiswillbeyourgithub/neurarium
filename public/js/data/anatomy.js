@@ -27,7 +27,8 @@ export function mirrorProjections(projections) {
  * Resolve projection colours + every anatomy display string; returns the
  * projection groups indexed by `${mode}:${key}`.
  */
-export function resolveAnatomy({ projections, structures, circuits, functionalAreas = [], networks = [], projectionGroups, v }) {
+export function resolveAnatomy({ projections, structures, circuits, functionalAreas = [], networks = [], collectives = [],
+                                projectionGroups, v }) {
   const { projectionColors, kindSigns, signColors } = v;
   // Resolve each projection's colours from its kind (kept as the raw key, since it
   // indexes the colour/label maps): `color` is the per-transmitter colour (default
@@ -80,6 +81,13 @@ export function resolveAnatomy({ projections, structures, circuits, functionalAr
   for (const n of networks) {
     n.name = localize(n.name);
     n.provenance = strongestGrade(n.sources);
+  }
+  // Structure collectives: a textbook name for a set of modeled structures (the
+  // striatum), lit like a network; `unmodeled` lists the parts the viewer does not draw.
+  for (const c of collectives) {
+    c.name = localize(c.name);
+    c.provenance = strongestGrade(c.sources);
+    c.unmodeled = (c.unmodeled || []).map(localize);
   }
   for (const c of circuits) {
     c.name = localize(c.name);

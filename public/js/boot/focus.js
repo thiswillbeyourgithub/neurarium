@@ -10,6 +10,7 @@ import { createDrugAnimation } from "../drug-anim.js";
 import { createAreaOverlay } from "../scene/area-overlay.js";
 import { buildAreaLegend, buildEffectLegend, buildEnzymeLegend, buildNetworkLegend } from "../legend/browse.js";
 import { buildTargetLegend } from "../legend/targets.js";
+import { buildCollectiveLegend } from "../legend/anatomy.js";
 import { buildDrugLegend } from "../legend/drugs.js";
 import { TYPING_SETTLE_MS } from "./toolbar.js";
 
@@ -418,6 +419,13 @@ export function wireFocus({
     show: (net) => info.showNetwork(net),
     buildLegend: (onPick) => buildNetworkLegend(data, onPick),
   });
+  // A structure collective (the striatum) lights its members like a network, with no
+  // area overlay; its legend rows sit atop the Structures section.
+  const focusCollective = createOverlayFocus({
+    kind: "collective", areasOf: () => [],
+    show: (col) => info.showCollective(col),
+    buildLegend: (onPick) => buildCollectiveLegend(data, onPick),
+  });
   // The (established) arrows this projection group stands for: by sign in sign
   // mode, by kind otherwise (the data record is per kind/sign). Tentative arrows
   // are excluded, matching the established-only legend rows.
@@ -440,6 +448,6 @@ export function wireFocus({
   return {
     circuitAnim, drugAnim, receptorMarkers,
     focusArea, focusCircuit, focusDrug, focusEffect, focusEnzyme, focusNetwork, focusProjectionGroup,
-    focusTarget, selectConnection, selectDrug, selectStructure, selectTarget,
+    focusCollective, focusTarget, selectConnection, selectDrug, selectStructure, selectTarget,
   };
 }

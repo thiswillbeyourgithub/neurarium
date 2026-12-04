@@ -20,6 +20,7 @@
 export const KINDS = [
   { kind: "addons", label: "about.kindAddons" },
   { kind: "structures", label: "about.kindStructures", example: "hippocampus" },
+  { kind: "collectives", label: "about.kindCollectives", example: "striatum" },
   { kind: "projections", label: "about.kindProjections" },
   { kind: "projection_transmitter", label: "about.kindProjectionTransmitter" },
   { kind: "projection_sign", label: "about.kindProjectionSign" },
