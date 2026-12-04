@@ -262,7 +262,7 @@ function spread(n, k) {
  * `maxCycle` days, with 1..`maxPerDay` intakes a day at evenly spread allowed hours,
  * every intake one of two neighbouring amounts (so the doses stay even), placed
  * evenly. Scored on the steady state: mean error first, then swing, then the number
- * of intakes. `occTarget` + `ed50` score in occupancy, else in relative dose.
+ * of intakes and the cycle length. `occTarget` + `ed50` score in occupancy, else in relative dose.
  * Returns `{intakes: [{day, hour, mg}], cycle, perDay, mean, min, max}` (mean / min /
  * max in occupancy, or mg/day without an ED50).
  */
@@ -295,7 +295,10 @@ export function fitStep(target, { amounts, window, maxPerDay, maxCycle = MAX_CYC
         24 * cycle, k, ed50);
       const score = Math.abs(prof.mean - goal) / norm
         + 0.5 * (prof.max - prof.min) / norm
-        + 0.002 * intakes.length / cycle;
+        + 0.002 * intakes.length / cycle
+        // A longer cycle is harder to follow: it must beat a shorter one by more than float
+        // noise (a 3-day repeat of an exact 1-day pattern otherwise won by 1e-16).
+        + 0.001 * (cycle - 1);
       if (!best || score < best.score) {
         best = { score, intakes, cycle, perDay, ...prof };
       }

@@ -154,3 +154,13 @@ test("planTaper (tier C): no ED50, fraction targets down to the smallest makeabl
   close(p.targets.at(-1).dose, p.floor);
   assert.equal(p.trace[0].occ, null);
 });
+
+test("fitStep: a dose one day already makes is never stretched over a longer cycle", () => {
+  // Cyamemazine 100 mg/day from halves of a 100 mg tablet, twice a day: the 3-day
+  // repeat of that same day scored a hair lower by float noise, so the schedule read
+  // the same day three times.
+  const amounts = doseTable([{ label: "100 mg", strength: 100, parts: 2 }, { label: "25 mg", strength: 25, parts: 4 }], 200).amounts;
+  const fit = fitStep(100, { amounts, window: [8, 22], maxPerDay: 2, maxCycle: 3, k: rates(10, 2) });
+  assert.equal(fit.cycle, 1);
+  assert.deepEqual(fit.intakes.map((i) => i.mg), [50, 50]);
+});
