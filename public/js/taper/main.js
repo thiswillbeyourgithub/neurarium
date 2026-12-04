@@ -14,13 +14,13 @@ import { viewerUrl } from "../drug-map/site.js";
 import { el } from "../drug-map/dom.js";
 import { unitLabel } from "./params.js";
 import { computeTaper } from "./compute.js";
-import { buildTaperCharts } from "./chart.js";
+import { createTaperView } from "./view.js";
 import { buildReport } from "./report.js";
 import { createTaperForm } from "./form.js";
 
 const { t, tHtml, lang } = window.__I18N__;
 
-function draw(out, form, addonsBySlot) {
+function draw(out, form, addonsBySlot, view) {
   const drug = form.drug();
   out.replaceChildren();
   if (!drug) {
@@ -36,7 +36,7 @@ function draw(out, form, addonsBySlot) {
   const plots = out.appendChild(el("section", "tp-section tp-plots"));
   plots.appendChild(el("h2", null, t("taper.chart.title")));
   plots.appendChild(el("p", "tp-note", t("taper.chart.note")));
-  for (const svg of buildTaperCharts(r, t)) plots.appendChild(svg);
+  view.mount(plots, r);
   out.appendChild(buildReport(r, t));
 }
 
@@ -59,13 +59,15 @@ async function main() {
   }
   const controls = document.getElementById("tp-form");
   const out = document.getElementById("tp-out");
-  const form = createTaperForm(controls, data.drugs, { t, onChange: () => draw(out, form, data.addonsBySlot) });
+  const form = createTaperForm(controls, data.drugs, { t, onChange: () => draw(out, form, data.addonsBySlot, view) });
+  const view = createTaperView({ t });
   const urlState = createUrlState();
   form.registerUrl(urlState);
+  view.registerUrl(urlState);
   urlState.applyHash();
   urlState.start();
   form.render();
-  draw(out, form, data.addonsBySlot);
+  draw(out, form, data.addonsBySlot, view);
 }
 
 main();

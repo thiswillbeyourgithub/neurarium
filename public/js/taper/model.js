@@ -428,7 +428,8 @@ export function fitStep(target, { amounts, simple = null, cost = null, window, m
  * for its share of an intake (see `kineticMix`). Returns `{targets, steps: [{from, to,
  * target, fit, parts}], intakes: [{t, mg}], trace: [{t, c, occ}], floor}` with
  * `from`/`to` in days (day 0 = the first reduced day), `intakes` every taper intake from
- * day 0 (hours), `trace` hourly from 3 days before to the washout. Steps that make the
+ * day 0 (hours), `trace` hourly from 3 days before to the washout (`traceAt(t0, t1, step)`
+ * the same at any resolution). Steps that make the
  * same pattern are merged (see mergeSteps), so `steps.length` may be below `opts.steps`.
  */
 export function planTaper(opts) {
@@ -452,7 +453,9 @@ export function planTaper(opts) {
   const tail = Math.max(2, Math.ceil(5 * halfLifeH / 24));
   return { targets, steps: out, start, pieces: table.pieces, floor,
     intakes: intakes.filter((i) => i.t >= 0),
-    trace: trace(intakes, -Math.min(lead, 3) * 24, (days + tail) * 24, k, ed50) };
+    trace: trace(intakes, -Math.min(lead, 3) * 24, (days + tail) * 24, k, ed50),
+    // The same curve at any resolution, for a zoomed plot: hourly points smear a peak.
+    traceAt: (t0, t1, step) => trace(intakes, t0, t1, k, ed50, step) };
 }
 
 /**
@@ -502,16 +505,17 @@ function pushPattern(into, fit, from, to, mix = null) {
 }
 
 /**
- * Hourly `{t, c, occ}` from `t0` to `t1` hours (occ null without an ED50). An intake
- * stops counting after ten half-lives (plus ten absorption time constants) of the
- * slowest rate any intake uses.
+ * `{t, c, occ}` every `step` hours (hourly by default) from `t0` to `t1` (occ null
+ * without an ED50). An intake stops counting after ten half-lives (plus ten absorption
+ * time constants) of the slowest rate any intake uses.
  */
-export function trace(intakes, t0, t1, k, ed50) {
+export function trace(intakes, t0, t1, k, ed50, step = 1) {
   const ks = [k, ...new Set(intakes.flatMap((i) => (i.mix ? i.mix.map((m) => m.k) : [])))];
   const horizon = Math.max(...ks.map((r) => 10 * LN2 / r.ke + (r.ka ? 10 / r.ka : 0)));
   const out = [];
   let first = 0;
-  for (let t = t0; t <= t1; t += 1) {
+  // t from the index, not summed: a fractional step must not drift over a long range.
+  for (let n = 0, t = t0; t <= t1 + 1e-9; n += 1, t = t0 + n * step) {
     while (first < intakes.length && t - intakes[first].t > horizon) first += 1;
     let c = 0;
     for (let i = first; i < intakes.length && intakes[i].t < t; i++) {

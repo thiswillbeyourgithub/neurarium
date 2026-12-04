@@ -47,6 +47,27 @@
 .tp-target { stroke: rgba(var(--ink), 0.55); stroke-width: 1.2; stroke-dasharray: 5 4; }
 .tp-bound { stroke: rgba(var(--ink), 0.18); stroke-width: 1; stroke-dasharray: 2 3; }
 .tp-band { fill: var(--accent-soft); stroke: none; }
+/* The intakes of a close-up: ticks on the time axis, their mg above in a day view. */
+.tp-intake { stroke: var(--accent-bright); stroke-width: 1.5; }
+.tp-intake-mg { font-size: 9.5px; }
+/* The time window: the whole / day-by-day switch, the day stepper, the gesture hint. */
+.tp-view { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 4px 0 2px; }
+.tp-view .seg-switch { margin: 0; }
+.tp-day { display: flex; align-items: center; gap: 6px; }
+.tp-day[hidden], .tp-view-reset[hidden] { display: none; }
+.tp-day-field { display: flex; align-items: center; gap: 6px; font-size: 12.5px; }
+.tp-day-input { width: 4.5em; }
+.tp-day-btn { height: 30px; min-width: 30px; padding: 0 8px; border-radius: 6px; cursor: pointer;
+  border: 1px solid rgba(var(--ink), 0.18); background: rgba(var(--ink), 0.05); color: inherit; font: inherit; font-size: 12.5px; }
+.tp-day-btn:hover:not(:disabled) { background: rgba(var(--ink), 0.10); }
+.tp-day-btn:disabled { opacity: 0.4; cursor: default; }
+.tp-view-hint { margin: 0; }
+.tp-view-reset { height: 24px; font-size: 11.5px; }
+/* Vertical page scroll stays the browser's; horizontal drags and pinches are the plot's. */
+.tp-plots-wrap { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.tp-plots-wrap .sim-plot { touch-action: pan-y; }
+.tp-plots-wrap.tp-zoomed { cursor: grab; }
+.tp-plots-wrap.tp-zoomed:active { cursor: grabbing; }
 
 .tp-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
 .tp-table th, .tp-table td { text-align: left; vertical-align: top; padding: 5px 8px;

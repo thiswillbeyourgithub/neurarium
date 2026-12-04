@@ -234,3 +234,15 @@ test("planTaper: a product with its own peak curves as if the plan had that peak
   own.trace.forEach((pt, i) => close(pt.c, ref.trace[i].c, 1e-9));
   assert.deepEqual(own.steps.map((s) => s.fit.intakes), ref.steps.map((s) => s.fit.intakes));
 });
+
+test("planTaper traceAt: a finer step agrees with the stored hourly trace at whole hours", () => {
+  const p = planTaper({ d0: 60, days: 28, steps: 7, ed50: 7.9, halfLifeH: 12, tmaxH: 6,
+    units: [{ label: "30 mg", strength: 30, parts: 1 }], window: [8, 22], maxPerDay: 2 });
+  const fine = p.traceAt(48, 72, 0.25);
+  assert.equal(fine.length, 97);
+  const hourly = new Map(p.trace.map((x) => [x.t, x]));
+  for (const x of fine.filter((x) => Number.isInteger(x.t))) {
+    close(x.c, hourly.get(x.t).c, 1e-9);
+    close(x.occ, hourly.get(x.t).occ, 1e-9);
+  }
+});
