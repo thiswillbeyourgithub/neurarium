@@ -5,23 +5,31 @@
 .tp-form { display: flex; flex-direction: column; gap: 10px; margin: 6px 0 18px; padding: 12px 14px;
   background: rgba(var(--ink), 0.04); border: 1px solid rgba(var(--ink), 0.10); border-radius: 10px; }
 /* Top-aligned: every field is label / control / hint (blank hint kept), so labels,
-   controls and hints each line up across a row. */
-.tp-row { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 18px; }
+   controls and hints each line up across a row; and every row is the same column grid,
+   so fields line up down the form too (a `.tp-wide` field takes two columns). */
+/* Columns wide enough for the longest label on one line (FR "Hypothèse : cette dose"),
+   never under two, which a `.tp-wide` field needs. */
+.tp-row { display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(11.5em, calc(50% - 9px)), 1fr));
+  align-items: start; gap: 10px 18px; font-size: 12px; }
+.tp-wide { grid-column: span 2; }
 .tp-field { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
 .tp-label { color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
 .tp-hint { color: var(--muted); font-size: 11px; }
 .tp-input { font: inherit; font-size: 13px; color: var(--text); background: var(--page-bg);
   border: 1px solid rgba(var(--ink), 0.18); border-radius: 6px; padding: 0 6px;
   height: 30px; box-sizing: border-box; }
-.tp-num { width: 6.5em; }
+.tp-num, .tp-row select { width: 6.5em; }
 /* The drug field: its matches drop down over the form instead of pushing it. */
 .tp-drug { position: relative; }
-.tp-drug-input { width: 18em; max-width: 70vw; }
+.tp-drug-input, .tp-wide select { width: 100%; }
 .tp-drug-hits { position: absolute; z-index: 5; top: 100%; left: 0; width: max(100%, 22em); max-width: 80vw;
   margin-top: 2px; background: var(--page-bg); border-radius: 8px; }
 .tp-drug-hits:not(:empty) { padding: 6px; border: 1px solid rgba(var(--ink), 0.18);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); }
-.tp-tiers { margin: 0; }
+/* As tall as the inputs beside it, so its buttons sit level with them. */
+.tp-tiers { margin: 0; height: 30px; }
+.tp-tiers .seg-btn { display: flex; align-items: center; }
 .tp-tiers .seg-btn:disabled { opacity: 0.4; cursor: not-allowed; }
 .tp-units { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 6px 10px 8px;
   border: 1px solid rgba(var(--ink), 0.10); border-radius: 8px; font-size: 12px; }

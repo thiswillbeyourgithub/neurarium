@@ -75,6 +75,8 @@ export function createTaperForm(host, drugs, { t, onChange }) {
     f.appendChild(el("span", "tp-hint", hint || "\u00a0"));
     return f;
   };
+  /** A field two grid columns wide (the drug name, a long select, the tier switch). */
+  const wide = (f) => { f.classList.add("tp-wide"); return f; };
 
   /** The drug field: type to filter (js/search-hits.js), nothing listed while empty. */
   const items = list.map((x) => ({ id: x.id, label: x.label, folded: foldText(`${x.label} ${x.id}`) }));
@@ -93,7 +95,7 @@ export function createTaperForm(host, drugs, { t, onChange }) {
       onPick: (it) => { setDrug(it.id); changed(true); } });
     input.addEventListener("focus", () => input.select());
     input.addEventListener("blur", restore);
-    return field(t("taper.form.drug"), wrap, null, "div");
+    return wide(field(t("taper.form.drug"), wrap, null, "div"));
   };
   const select = (options, value, onPick) => {
     const s = el("select", "tp-input");
@@ -150,9 +152,9 @@ export function createTaperForm(host, drugs, { t, onChange }) {
     const model = host.appendChild(el("div", "tp-row"));
     const choices = halfLifeChoices(d, releases[0]);
     if (choices.length > 1) {
-      model.appendChild(field(t("taper.form.halfLife"), select(
+      model.appendChild(wide(field(t("taper.form.halfLife"), select(
         choices.map((c) => [c.key, t("taper.form.hlOption", { name: c.name, h: Number(c.hours.toPrecision(3)) })]),
-        state.hl || choices[0].key, (v) => { state.hl = v === choices[0].key ? null : v; changed(false); })));
+        state.hl || choices[0].key, (v) => { state.hl = v === choices[0].key ? null : v; changed(false); }))));
     }
     const tier = state.tier || defaultTier(d);
     const seg = el("div", "seg-switch tp-tiers");
@@ -165,7 +167,7 @@ export function createTaperForm(host, drugs, { t, onChange }) {
       b.title = t(`taper.tier.${k}Tip`);
       if (k === "A" && !hasMeasured(d)) b.disabled = true;
     }
-    model.appendChild(field(t("taper.form.tier"), seg));
+    model.appendChild(wide(field(t("taper.form.tier"), seg)));
     if (tier === "B") {
       const a = state.anchor || { dose: null, pct: DEFAULT_ANCHOR_PCT };
       const setA = (key) => (v) => {
