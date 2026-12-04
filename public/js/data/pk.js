@@ -134,6 +134,20 @@ export function resolveDrugMetabolism(d, v, metaRecord, variabilityEntry) {
     && d.enzymes.some((o) => o.enzyme === e.enzyme && o.role === "substrate"));
 }
 
+/**
+ * Does this drug's dose/level relation bend away from a straight line? True when it has
+ * enzyme rows AND either an authored `drug.metabolism` addon (a mechanism a source
+ * attests, e.g. paroxetine's CYP2D6 autoinhibition) or, failing one, the derived
+ * `autoModulation` above. One test shared by the drug panel's T½ warning chip and the
+ * taper planner's nonlinear caveat, so the two can never disagree.
+ * `addonsBySlot` is js/data/addons.js's map (absent: authored addons are not consulted).
+ */
+export function hasNonLinearPk(drug, addonsBySlot) {
+  if (!drug.enzymes || !drug.enzymes.length) return false;
+  const authored = addonsBySlot ? addonsBySlot.get(`drug:${drug.id}:drug.metabolism`) || [] : [];
+  return Boolean(authored.length || (drug.autoModulation || []).length);
+}
+
 /** The Enzymes browse list, its reverse index and pkInteractionsOf. */
 export function indexEnzymes({ drugs, metaRecord, v }) {
   const { enzymeDefs } = v;

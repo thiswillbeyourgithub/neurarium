@@ -73,3 +73,14 @@ test("a current dose the products cannot make is flagged", () => {
   assert.ok(keys(r).includes("startOff"), keys(r).join());
   assert.equal(patternDose({ intakes: [{ mg: 37.5 }, { mg: 37.5 }], cycle: 2 }), 37.5);
 });
+
+test("nonlinear kinetics: raised by the derived autoModulation or an authored addon", () => {
+  // Paroxetine-like: a CYP2D6 substrate that also inhibits CYP2D6 (js/data/pk.js
+  // autoModulation), the same test the drug panel's T½ chip uses (hasNonLinearPk).
+  const inhibitor = { enzyme: "cyp2d6", label: "CYP2D6", role: "inhibitor", direction: -1 };
+  const self = { ...venlafaxine, autoModulation: [inhibitor] };
+  assert.ok(keys(computeTaper(self, {}, unitLabel)).includes("nonlinear"));
+  assert.ok(!keys(computeTaper(venlafaxine, {}, unitLabel)).includes("nonlinear"));
+  const addons = new Map([["drug:venlafaxine:drug.metabolism", [{ id: "x" }]]]);
+  assert.ok(keys(computeTaper(venlafaxine, {}, unitLabel, addons)).includes("nonlinear"));
+});

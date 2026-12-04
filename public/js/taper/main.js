@@ -20,14 +20,14 @@ import { createTaperForm } from "./form.js";
 
 const { t, tHtml, lang } = window.__I18N__;
 
-function draw(out, form) {
+function draw(out, form, addonsBySlot) {
   const drug = form.drug();
   out.replaceChildren();
   if (!drug) {
     out.appendChild(el("p", "tp-empty", t("taper.empty")));
     return;
   }
-  const r = computeTaper(drug, form.state, unitLabel);
+  const r = computeTaper(drug, form.state, unitLabel, addonsBySlot);
   if (r.error) {
     out.appendChild(el("p", "tp-error", t(`taper.error.${r.error}`)));
     return;
@@ -59,13 +59,13 @@ async function main() {
   }
   const controls = document.getElementById("tp-form");
   const out = document.getElementById("tp-out");
-  const form = createTaperForm(controls, data.drugs, { t, onChange: () => draw(out, form) });
+  const form = createTaperForm(controls, data.drugs, { t, onChange: () => draw(out, form, data.addonsBySlot) });
   const urlState = createUrlState();
   form.registerUrl(urlState);
   urlState.applyHash();
   urlState.start();
   form.render();
-  draw(out, form);
+  draw(out, form, data.addonsBySlot);
 }
 
 main();

@@ -11,6 +11,7 @@ import { activeMetabolitesSubsection } from "../active-metabolites.js";
 import { variantsForDrug } from "../../receptor-variants.js";
 import { toneWeightOf } from "../../data.js";
 import { loadFlag, saveFlag } from "../../prefs.js";
+import { hasNonLinearPk } from "../../data/pk.js";
 
 const { t } = window.__I18N__;
 
@@ -276,10 +277,7 @@ export function showDrug(P, drug, opts = {}) {
   // its absence, the derived autoModulation flag, exactly the fallback the section
   // itself uses. Gated on the section actually rendering, or the warning would
   // promise a place to jump to that is not there.
-  const metabAddons = data.addonsBySlot
-    ? data.addonsBySlot.get(`drug:${drug.id}:drug.metabolism`) || [] : [];
-  const nonLinearPk = Boolean(drug.enzymes && drug.enzymes.length
-    && (metabAddons.length || (drug.autoModulation || []).length));
+  const nonLinearPk = hasNonLinearPk(drug, data.addonsBySlot);
 
   // The two per-drug durations, each its own sourced node, placed between brands
   // and the binding list and formatted to days/hours/minutes. They share one

@@ -5,6 +5,7 @@
 
 import { planTaper, defaultSteps } from "./model.js";
 import { plannerUnits, prescription } from "./units.js";
+import { hasNonLinearPk } from "../data/pk.js";
 import {
   drugReleases, halfLifeChoices, curveTmax, hasMeasured, resolveEd50, clearingEnzymes,
   DEFAULT_ANCHOR_PCT,
@@ -32,11 +33,12 @@ export const defaultTier = (drug) => (hasMeasured(drug) ? "A" : "C");
  * Everything the page shows for one drug and form state.
  * `state`: `{release?, dose?, weeks?, steps?, window?, maxPerDay?, hl?, tier?, anchor?:
  * {dose, pct}, skip?: Set}`, any field left out taking its default.
- * `labelOf(row)` names a dose-unit row (js/taper/params.js `unitLabel`).
+ * `labelOf(row)` names a dose-unit row (js/taper/params.js `unitLabel`); `addonsBySlot`
+ * (js/data/addons.js) lets an authored nonlinear-kinetics addon raise its caveat.
  * Returns `{error}` (`"noUnits"` / `"noHalfLife"`) or `{release, units, choices,
  * choice, tmax, d0, days, steps, ed, plan, rx, warnings: [{key, params}]}`.
  */
-export function computeTaper(drug, state, labelOf) {
+export function computeTaper(drug, state, labelOf, addonsBySlot = null) {
   const releases = drugReleases(drug);
   const release = releases.includes(state.release) ? state.release : releases[0];
   const allUnits = plannerUnits(drug.doseUnits, release, labelOf);
@@ -60,7 +62,7 @@ export function computeTaper(drug, state, labelOf) {
   });
   const rx = prescription(plan.intakes, plan.pieces);
   const out = { ...base, choices, choice, tmax, d0, days, steps, anchor, ed, window, plan, rx };
-  return { ...out, warnings: warningsFor(drug, out) };
+  return { ...out, warnings: warningsFor(drug, { ...out, addonsBySlot }) };
 }
 
 /** Mean daily dose (mg/day) of one fitted pattern: what it delivers per cycle, per day. */
@@ -89,9 +91,7 @@ export function warningsFor(drug, r) {
   if (r.choice.metabolite) add("metabolite", { name: r.choice.name });
   if (r.ed.tier === "B") add("tierB", { dose: r.anchor.dose, pct: r.anchor.pct });
   if (r.ed.tier === "C") add("tierC");
-  // TODO: `pkNonlinear` is a hook for a sourced nonlinear-kinetics node kind that does not
-  // exist yet (no drug carries the field), so today only the generic line below shows.
-  if (drug.pkNonlinear) add("nonlinear");
+  if (hasNonLinearPk(drug, r.addonsBySlot)) add("nonlinear");
   add("linear");
   const enzymes = clearingEnzymes(drug);
   add(enzymes.length ? "enzymes" : "enzymesNone", { list: enzymes.join(", ") });
