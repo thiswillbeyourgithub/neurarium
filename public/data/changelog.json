@@ -1,6 +1,71 @@
 {
   "versions": [
     {
+      "version": "3.195.0",
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "category": "added",
+          "text": "Structure collectives: textbook names for groups of structures (striatum, ventral striatum, basal ganglia, brainstem, ...) are searchable, listed atop Brain structures, light their members and open a panel listing the pathways entering, leaving and inside the group",
+          "commits": [
+            "e6c24e83",
+            "65ac1615",
+            "49ebc673",
+            "d60c7d94"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "A Tools section (beta), last in the panel, gathers the taper planner, the simulation and the drugs map; the beta lists (Effects, Functional areas, Networks) now sit together just before it",
+          "commits": [
+            "05c890d2"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "Taper planner: the plots zoom (mouse wheel, pinch, drag to pan, double-click or double-tap to reset) and a day-by-day view shows one midnight-to-midnight day at a time, stepped with the arrows, a swipe or the day field; both are kept in the link",
+          "commits": [
+            "af26c112"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Opening a panel section collapses the 3D controls and glides the section's header to the top, and the open header stays pinned while its list scrolls, so it can always be closed",
+          "commits": [
+            "05c890d2"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Taper planner: the drug is picked by typing its name, with suggestions as in the simulation",
+          "commits": [
+            "d29d27c3"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The taper planner and the drugs map have clean addresses, /taper and /drugs-map",
+          "commits": [
+            "434328a5"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "Taper planner: two products of the same strength (a plain and a scored tablet) shared one checkbox state, so unticking one also dropped the other while it still showed ticked",
+          "commits": [
+            "8d479737"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "Taper planner: the form fields line up on one grid, their labels, inputs and hints level across each row",
+          "commits": [
+            "b580de76"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.194.0",
       "date": "2026-12-04",
       "entries": [
