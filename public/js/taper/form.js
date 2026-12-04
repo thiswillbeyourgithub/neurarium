@@ -1,7 +1,7 @@
 // The taper page's inputs (BETA): one state object, the controls that edit it, and its
 // mirror in the URL hash (js/url-state.js), so a link reproduces a plan. The controls are
-// rebuilt only when their structure changes (another drug, release or tier); a number
-// edit only recomputes the output. Built with the help of Claude Code.
+// rebuilt only when their structure changes (another drug or tier); a number edit or a
+// ticked product only recomputes the output. Built with the help of Claude Code.
 
 import { el, button } from "../drug-map/dom.js";
 import { LIST_SEP } from "../url-state.js";
@@ -11,7 +11,7 @@ import { DEFAULTS, defaultTier } from "./compute.js";
 
 /** A fresh state: everything at its default (the drug included: none picked). */
 export const emptyState = () => ({
-  drug: null, release: null, dose: null, weeks: null, steps: null, window: null,
+  drug: null, dose: null, weeks: null, steps: null, window: null,
   maxPerDay: null, hl: null, tier: null, anchor: null, skip: new Set(),
 });
 
@@ -100,12 +100,6 @@ export function createTaperForm(host, drugs, { t, onChange }) {
     if (!d) return;
 
     const releases = drugReleases(d);
-    const release = releases.includes(state.release) ? state.release : releases[0];
-    const relLabel = (r) => (d.doseUnits.find((u) => u.release === r) || {}).releaseLabel || r;
-    if (releases.length > 1) {
-      top.appendChild(field(t("taper.form.release"), select(releases.map((r) => [r, relLabel(r)]), release,
-        (v) => { state.release = v; state.skip = new Set(); state.hl = null; state.dose = null; changed(true); })));
-    }
     inputs.dose = number(state.dose, { min: 0, step: "any" }, (v) => { state.dose = v; changed(false); });
     top.appendChild(field(t("taper.form.dose"), inputs.dose, t("taper.form.mgDay")));
 
@@ -132,7 +126,7 @@ export function createTaperForm(host, drugs, { t, onChange }) {
       })));
 
     const model = host.appendChild(el("div", "tp-row"));
-    const choices = halfLifeChoices(d, release);
+    const choices = halfLifeChoices(d, releases[0]);
     if (choices.length > 1) {
       model.appendChild(field(t("taper.form.halfLife"), select(
         choices.map((c) => [c.key, t("taper.form.hlOption", { name: c.name, h: Number(c.hours.toPrecision(3)) })]),
@@ -163,21 +157,30 @@ export function createTaperForm(host, drugs, { t, onChange }) {
         number(a.pct, { min: 1, max: 99, step: "any" }, setA("pct")), "%"));
     }
 
-    const all = plannerUnits(d.doseUnits, release, unitLabel);
+    // Every product of every release, ticked unless the visitor said it is not at hand;
+    // grouped under its release's name when there are several.
     const units = host.appendChild(el("fieldset", "tp-units"));
     units.appendChild(el("legend", null, t("taper.form.units")));
-    for (const u of all) {
-      const lab = units.appendChild(el("label", "tp-unit"));
-      const box = lab.appendChild(el("input"));
-      box.type = "checkbox";
-      box.checked = !state.skip.has(u.key);
-      box.addEventListener("change", () => {
-        if (box.checked) state.skip.delete(u.key); else state.skip.add(u.key);
-        changed(false);
-      });
-      const parts = u.parts > 1 ? ` ${t("taper.form.parts", { n: u.parts })}` : "";
-      lab.appendChild(el("span", null, `${u.label}${parts}`));
+    for (const release of releases) {
+      const all = plannerUnits(d.doseUnits, [release], unitLabel);
+      const group = releases.length > 1 ? units.appendChild(el("div", "tp-unit-group")) : units;
+      if (group !== units) group.appendChild(el("span", "tp-label", all[0].row.releaseLabel || release));
+      for (const u of all) unitBox(group, u);
     }
+  }
+
+  /** One product's checkbox: unticking it drops it from the plan and recomputes. */
+  function unitBox(host, u) {
+    const lab = host.appendChild(el("label", "tp-unit"));
+    const box = lab.appendChild(el("input"));
+    box.type = "checkbox";
+    box.checked = !state.skip.has(u.key);
+    box.addEventListener("change", () => {
+      if (box.checked) state.skip.delete(u.key); else state.skip.add(u.key);
+      changed(false);
+    });
+    const parts = u.parts > 1 ? ` ${t("taper.form.parts", { n: u.parts })}` : "";
+    lab.appendChild(el("span", null, `${u.label}${parts}`));
   }
 
   /** Placeholders show the computed defaults (largest unit, auto step count, the anchor). */
@@ -200,8 +203,6 @@ export function createTaperForm(host, drugs, { t, onChange }) {
       read, write: (v) => { write(v); redraw(); },
     }, priority);
     reg("tpd", () => state.drug, (v) => setDrug(v), 0);
-    reg("tpr", () => (state.release && drug() && state.release !== drugReleases(drug())[0] ? state.release : null),
-      (v) => { state.release = v; });
     reg("tpdose", () => (state.dose ? String(state.dose) : null), (v) => { state.dose = num(v); });
     reg("tpw", () => (state.weeks ? String(state.weeks) : null), (v) => { state.weeks = num(v); });
     reg("tps", () => (state.steps ? String(state.steps) : null), (v) => { state.steps = num(v); });

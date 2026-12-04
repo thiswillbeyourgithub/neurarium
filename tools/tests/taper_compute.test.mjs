@@ -21,10 +21,14 @@ const venlafaxine = {
 
 const keys = (r) => r.warnings.map((w) => w.key);
 
-test("defaults: IR first, largest unit, tier A from the PET node", () => {
+test("defaults: every release's units ticked, largest unit, tier A from the PET node", () => {
   const r = computeTaper(venlafaxine, {}, unitLabel);
-  assert.equal(r.release, "ir");
-  assert.equal(r.d0, 50);
+  assert.deepEqual(r.releases, ["ir", "xr"]);
+  assert.deepEqual(r.units.map((u) => [u.strength, u.release]), [[50, "ir"], [37.5, "xr"], [75, "xr"]]);
+  // The IR tablet peaks at its sourced 2 h, the LP capsules at the assumed default.
+  assert.equal(r.units[0].tmaxH, 2);
+  assert.equal(r.tmax.hours, 2);
+  assert.equal(r.d0, 75);
   assert.equal(r.ed.tier, "A");
   assert.equal(r.days, 56);
   assert.ok(r.plan.steps.length >= 1);
@@ -33,45 +37,54 @@ test("defaults: IR first, largest unit, tier A from the PET node", () => {
 });
 
 test("an extended-release plan has an assumed peak and counts capsules", () => {
-  const r = computeTaper(venlafaxine, { release: "xr", dose: 150, weeks: 4, steps: 4 }, unitLabel);
-  assert.equal(r.release, "xr");
+  const r = computeTaper(venlafaxine, { dose: 150, weeks: 4, steps: 4,
+    skip: new Set(["tablet:ir:50"]) }, unitLabel);
+  assert.deepEqual(r.units.map((u) => u.release), ["xr", "xr"]);
   assert.ok(keys(r).includes("tmaxAssumed"));
+  assert.equal(r.warnings.find((w) => w.key === "tmaxAssumed").params.form, "xr");
   assert.equal(r.rx.unmade, 0);
   assert.ok(r.rx.rows.every((row) => Number.isInteger(row.units)));
   assert.equal(defaultDose(r.units), 75);
 });
 
 test("the metabolite half-life, tier C and dropped units", () => {
-  const r = computeTaper(venlafaxine, { release: "xr", hl: "odv", tier: "C",
-    skip: new Set(["capsule:xr:75"]) }, unitLabel);
+  const r = computeTaper(venlafaxine, { hl: "odv", tier: "C",
+    skip: new Set(["capsule:xr:75", "tablet:ir:50"]) }, unitLabel);
   assert.equal(r.choice.key, "odv");
   assert.deepEqual(r.units.map((u) => u.strength), [37.5]);
-  assert.equal(r.allUnits.length, 2);
+  assert.equal(r.allUnits.length, 3);
   assert.ok(keys(r).includes("metabolite") && keys(r).includes("tierC"));
   assert.equal(r.ed.ed50, null);
 });
 
 test("every unit dropped, or no half-life, is an error not a crash", () => {
-  assert.equal(computeTaper(venlafaxine, { release: "ir", skip: new Set(["tablet:ir:50"]) },
-    unitLabel).error, "noUnits");
+  assert.equal(computeTaper(venlafaxine,
+    { skip: new Set(["tablet:ir:50", "capsule:xr:37.5", "capsule:xr:75"]) }, unitLabel).error, "noUnits");
   assert.equal(computeTaper({ ...venlafaxine, halfLife: null, metabolites: [] }, {}, unitLabel)
     .error, "noHalfLife");
 });
 
 test("tier B takes its ED50 from the anchor, the current dose by default", () => {
-  // 50 mg occupying 80% -> ED50 = 50 * (1 - 0.8) / 0.8 = 12.5 mg.
+  // 75 mg (the largest unit) occupying 80% -> ED50 = 75 * (1 - 0.8) / 0.8 = 18.75 mg.
   const dflt = computeTaper(venlafaxine, { tier: "B" }, unitLabel);
   assert.equal(dflt.ed.tier, "B");
-  assert.ok(Math.abs(dflt.ed.ed50 - 12.5) < 1e-9, String(dflt.ed.ed50));
+  assert.ok(Math.abs(dflt.ed.ed50 - 18.75) < 1e-9, String(dflt.ed.ed50));
   assert.ok(keys(dflt).includes("tierB"));
   const set = computeTaper(venlafaxine, { tier: "B", anchor: { dose: 150, pct: 80 } }, unitLabel);
   assert.ok(Math.abs(set.ed.ed50 - 37.5) < 1e-9, String(set.ed.ed50));
 });
 
 test("a current dose the products cannot make is flagged", () => {
-  const r = computeTaper(venlafaxine, { release: "xr", dose: 20 }, unitLabel);
+  const r = computeTaper(venlafaxine, { dose: 20, skip: new Set(["tablet:ir:50"]) }, unitLabel);
   assert.ok(keys(r).includes("startOff"), keys(r).join());
   assert.equal(patternDose({ intakes: [{ mg: 37.5 }, { mg: 37.5 }], cycle: 2 }), 37.5);
+});
+
+test("only the IR tablet ticked: no assumed peak, the plan uses only it", () => {
+  const r = computeTaper(venlafaxine, { skip: new Set(["capsule:xr:37.5", "capsule:xr:75"]) }, unitLabel);
+  assert.equal(r.assumedTmax, null);
+  assert.ok(!keys(r).includes("tmaxAssumed"));
+  assert.deepEqual(r.rx.rows.map((row) => row.strength), [50]);
 });
 
 test("nonlinear kinetics: raised by the derived autoModulation or an authored addon", () => {

@@ -30,16 +30,17 @@ export function releasesOf(rows) {
 export const unitKey = (r) => `${r.per}:${r.release}:${Number(r.amount)}`;
 
 /**
- * The planner units of one release: `[{key, label, strength, parts, per, row}]`,
- * `label` naming the form and its first product ("25 mg tablet (TERCIAN 25 mg)").
- * `skip` is a Set of unit keys the visitor unticked.
+ * The planner units of these releases, in their order: `[{key, label, strength, parts,
+ * per, release, row}]`, `label` naming the form and its first product ("25 mg tablet
+ * (TERCIAN 25 mg)"). `skip` is a Set of unit keys the visitor unticked.
+ * @param {string[]} releases the releases to keep (`["ir", "xr"]`)
  * @param {(row: object) => string} labelOf localized label of a row
  */
-export function plannerUnits(rows, release, labelOf, skip = new Set()) {
-  return (rows || [])
+export function plannerUnits(rows, releases, labelOf, skip = new Set()) {
+  return releases.flatMap((release) => (rows || [])
     .filter((r) => r.release === release && !skip.has(unitKey(r)))
     .map((r) => ({ key: unitKey(r), label: labelOf(r), strength: Number(r.amount),
-      parts: plannerParts(r), per: r.per, row: r }));
+      parts: plannerParts(r), per: r.per, release, row: r })));
 }
 
 /**

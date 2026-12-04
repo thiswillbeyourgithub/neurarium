@@ -17,6 +17,8 @@
   border: 1px solid rgba(var(--ink), 0.10); border-radius: 8px; font-size: 12px; }
 .tp-units legend { color: var(--muted); font-weight: 600; padding: 0 4px; }
 .tp-unit { display: flex; align-items: center; gap: 5px; }
+/* One release's products on their own line, headed by the release's name. */
+.tp-unit-group { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
 
 /* The thought-experiment disclaimer, above the form so it is read before any plan. */
 .tp-experiment { margin: 0 0 12px; padding: 8px 12px; border-left: 3px solid var(--sem-missing);

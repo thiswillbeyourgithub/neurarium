@@ -21,7 +21,7 @@ const STEADY_HALF_LIVES = 5;
 /** The current dose counts as "not makeable" when its best fit misses by more. */
 const START_TOLERANCE = 0.1;
 
-/** The default current dose: the release's largest unit (150 for venlafaxine LP). */
+/** The default current dose: the largest ticked unit (150 for venlafaxine LP). */
 export function defaultDose(units) {
   return units.reduce((m, u) => Math.max(m, u.strength), 0) || null;
 }
@@ -31,24 +31,33 @@ export const defaultTier = (drug) => (hasMeasured(drug) ? "A" : "C");
 
 /**
  * Everything the page shows for one drug and form state.
- * `state`: `{release?, dose?, weeks?, steps?, window?, maxPerDay?, hl?, tier?, anchor?:
- * {dose, pct}, skip?: Set}`, any field left out taking its default.
+ * `state`: `{dose?, weeks?, steps?, window?, maxPerDay?, hl?, tier?, anchor?: {dose,
+ * pct}, skip?: Set}`, any field left out taking its default. Every release's units are
+ * offered (the visitor unticks what is not at hand, `skip`), each absorbing at its own
+ * release's time-to-peak; the half-lives are the first release's (immediate release when
+ * there is one), since elimination belongs to the molecule.
  * `labelOf(row)` names a dose-unit row (js/taper/params.js `unitLabel`); `addonsBySlot`
  * (js/data/addons.js) lets an authored nonlinear-kinetics addon raise its caveat.
- * Returns `{error}` (`"noUnits"` / `"noHalfLife"`) or `{release, units, choices,
- * choice, tmax, d0, days, steps, ed, plan, rx, warnings: [{key, params}]}`.
+ * Returns `{error}` (`"noUnits"` / `"noHalfLife"`) or `{releases, allUnits, units,
+ * choices, choice, tmax, assumedTmax, d0, days, steps, ed, plan, rx, warnings: [{key,
+ * params}]}`, `tmax` the first ticked unit's peak (the plan's reference), `assumedTmax`
+ * the first ticked unit's peak that had to be assumed (null when all are sourced).
  */
 export function computeTaper(drug, state, labelOf, addonsBySlot = null) {
   const releases = drugReleases(drug);
-  const release = releases.includes(state.release) ? state.release : releases[0];
-  const allUnits = plannerUnits(drug.doseUnits, release, labelOf);
-  const units = plannerUnits(drug.doseUnits, release, labelOf, state.skip || new Set());
-  const base = { release, releases, allUnits, units };
-  if (!units.length) return { ...base, error: "noUnits" };
-  const choices = halfLifeChoices(drug, release);
+  const allUnits = plannerUnits(drug.doseUnits, releases, labelOf);
+  const ticked = plannerUnits(drug.doseUnits, releases, labelOf, state.skip || new Set());
+  const base = { releases, allUnits, units: ticked };
+  if (!ticked.length) return { ...base, error: "noUnits" };
+  const choices = halfLifeChoices(drug, releases[0]);
   if (!choices.length) return { ...base, error: "noHalfLife" };
   const choice = choices.find((c) => c.key === state.hl) || choices[0];
-  const tmax = curveTmax(drug, release, choice);
+  const peaks = new Map(releases.map((r) => [r, curveTmax(drug, r, choice)]));
+  const units = ticked.map((u) => ({ ...u, tmaxH: peaks.get(u.release).hours }));
+  const tmax = peaks.get(units[0].release);
+  const assumed = units.find((u) => peaks.get(u.release).assumed);
+  const assumedTmax = assumed ? { ...peaks.get(assumed.release),
+    form: assumed.row.releaseLabel || assumed.release } : null;
   const d0 = state.dose > 0 ? state.dose : defaultDose(units);
   const days = Math.round((state.weeks > 0 ? state.weeks : DEFAULTS.weeks) * 7);
   const steps = state.steps > 0 ? Math.round(state.steps) : defaultSteps(days, choice.hours);
@@ -61,7 +70,8 @@ export function computeTaper(drug, state, labelOf, addonsBySlot = null) {
     window, maxPerDay: state.maxPerDay || DEFAULTS.maxPerDay,
   });
   const rx = prescription(plan.intakes, plan.pieces);
-  const out = { ...base, choices, choice, tmax, d0, days, steps, anchor, ed, window, plan, rx };
+  const out = { ...base, units, choices, choice, tmax, assumedTmax, d0, days, steps, anchor, ed,
+    window, plan, rx };
   return { ...out, warnings: warningsFor(drug, { ...out, addonsBySlot }) };
 }
 
@@ -89,7 +99,7 @@ export function warningsFor(drug, r) {
   if (stepHours < STEADY_HALF_LIVES * r.choice.hours) {
     add("shortSteps", { days: round(r.days / r.steps), need: round(STEADY_HALF_LIVES * r.choice.hours / 24) });
   }
-  if (r.tmax.assumed) add("tmaxAssumed", { h: r.tmax.hours });
+  if (r.assumedTmax) add("tmaxAssumed", { h: r.assumedTmax.hours, form: r.assumedTmax.form });
   if (r.choice.metabolite) add("metabolite", { name: r.choice.name });
   if (r.ed.tier === "B") add("tierB", { dose: r.anchor.dose, pct: r.anchor.pct });
   if (r.ed.tier === "C") add("tierC");

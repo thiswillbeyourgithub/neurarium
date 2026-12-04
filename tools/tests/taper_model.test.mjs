@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import {
   occupancy, doseForOccupancy, ed50FromAnchor, measuredEd50, bestTarget,
   occupancyTargets, fractionTargets, defaultSteps, doseTable, slotHours, rates,
-  steadyProfile, fitStep, planTaper, trace, mergeSteps,
+  steadyProfile, fitStep, planTaper, trace, mergeSteps, kineticMix,
 } from "../../public/js/taper/model.js";
 
 const close = (a, b, tol = 1e-6) => assert.ok(Math.abs(a - b) <= tol, `${a} != ${b} (tol ${tol})`);
@@ -200,4 +200,37 @@ test("mergeSteps: two steps making the same pattern read as one longer step", ()
   assert.equal(at20.length, 1);
   assert.equal(at20[0].fit.intakes[0].hour, 8);
   assert.equal(mergeSteps([steps[1], { ...steps[2], fit: { cycle: 2, intakes: [{ day: 0, hour: 8, mg: 25 }] } }]).length, 2);
+});
+
+test("doseTable split: how many mg of a handful each product gives", () => {
+  const ir = { label: "10 mg tablet", strength: 10, parts: 1 };
+  const xr = { label: "75 mg capsule", strength: 75, parts: 1 };
+  const t = doseTable([ir, xr], 300);
+  // 95 needs both products: one 75 mg capsule + two 10 mg tablets.
+  const parts = new Map(t.split(95).map((p) => [p.unit.label, p.mg]));
+  assert.deepEqual([...parts.entries()].sort(), [["10 mg tablet", 20], ["75 mg capsule", 75]]);
+  assert.deepEqual(t.split(0), []);
+  assert.equal(t.split(1), null);
+});
+
+test("kineticMix: null when every product peaks alike, mg-weighted rates otherwise", () => {
+  const ir = { label: "10 mg tablet", strength: 10, parts: 1 };
+  const xr = { label: "40 mg capsule", strength: 40, parts: 1, tmaxH: 6 };
+  const t = doseTable([ir, xr], 300);
+  assert.equal(kineticMix(t.split, [ir, { ...xr, tmaxH: 2 }], 5, 2), null);
+  const mix = kineticMix(t.split, [ir, xr], 5, 2);
+  // 50 mg can only be one 40 mg capsule (6 h peak) + one 10 mg tablet (the plan's 2 h).
+  const w = mix(50).map((m) => [m.w, m.k.ka === rates(5, 6).ka ? "xr" : "ir"]).sort();
+  assert.deepEqual(w, [[0.2, "ir"], [0.8, "xr"]]);
+  assert.equal(mix(50), mix(50), "memoized per amount");
+});
+
+test("planTaper: a product with its own peak curves as if the plan had that peak", () => {
+  // Only one product, peaking at 8 h: the plan's own 1 h peak must not leak into its curve.
+  const base = { d0: 75, days: 20, steps: 4, ed50: 10, halfLifeH: 5, window: [8, 22], maxPerDay: 2 };
+  const own = planTaper({ ...base, tmaxH: 1, units: [{ label: "75 mg", strength: 75, parts: 1, tmaxH: 8 }] });
+  const ref = planTaper({ ...base, tmaxH: 8, units: [{ label: "75 mg", strength: 75, parts: 1 }] });
+  assert.equal(own.trace.length, ref.trace.length);
+  own.trace.forEach((pt, i) => close(pt.c, ref.trace[i].c, 1e-9));
+  assert.deepEqual(own.steps.map((s) => s.fit.intakes), ref.steps.map((s) => s.fit.intakes));
 });

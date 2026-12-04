@@ -26,14 +26,16 @@ test("extended release keeps only its sourced label split", () => {
   assert.equal(plannerParts(row("capsule", "xr", 37.5)), 1);
 });
 
-test("plannerUnits keeps one release and honours unticked forms", () => {
-  const rows = [row("tablet", "ir", 25, 2), row("tablet", "ir", 100, 2), row("drop", "ir", 1),
-    row("capsule", "xr", 37.5)];
-  assert.deepEqual(releasesOf(rows), ["ir", "xr"]);
+test("plannerUnits keeps the given releases in order and honours unticked forms", () => {
+  const rows = [row("capsule", "xr", 37.5), row("tablet", "ir", 25, 2), row("tablet", "ir", 100, 2),
+    row("drop", "ir", 1)];
+  assert.deepEqual(releasesOf(rows), ["xr", "ir"]);
   const label = (r) => `${r.amount} mg ${r.per}`;
-  const ir = plannerUnits(rows, "ir", label, new Set([unitKey(rows[2])]));
+  const ir = plannerUnits(rows, ["ir"], label, new Set([unitKey(rows[3])]));
   assert.deepEqual(ir.map((u) => [u.label, u.parts]), [["25 mg tablet", 4], ["100 mg tablet", 4]]);
-  assert.deepEqual(plannerUnits(rows, "xr", label).map((u) => u.strength), [37.5]);
+  // Both releases at once, immediate release first as asked, each unit naming its release.
+  assert.deepEqual(plannerUnits(rows, ["ir", "xr"], label).map((u) => [u.strength, u.release]),
+    [[25, "ir"], [100, "ir"], [1, "ir"], [37.5, "xr"]]);
 });
 
 test("prescription pools a cut tablet's pieces across intakes", () => {

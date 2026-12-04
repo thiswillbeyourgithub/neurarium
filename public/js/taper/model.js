@@ -152,8 +152,9 @@ const HANDLING = 0.005;
  * handful (`PRODUCT_COST`, `pieceCost`). `units`: `[{label, strength, parts, per?}]`,
  * `parts` = how many equal pieces it splits into (2 for a scored tablet, 1 otherwise),
  * `per` = "drop" for a liquid. Returns `{amounts, simple, cost(mg), pieces(mg) ->
- * [{label, strength, parts, frac, count}]}`: `amounts` every reachable mg ascending (0
- * first), `simple` those one product alone makes, `cost` an amount's handful price.
+ * [{label, strength, parts, frac, count}], split(mg) -> [{unit, mg}]}`: `amounts` every
+ * reachable mg ascending (0 first), `simple` those one product alone makes, `cost` an
+ * amount's handful price, `split` how many mg of the handful each unit gives.
  * >>> doseTable([{label: "37.5 mg tablet", strength: 37.5, parts: 2}], 75).amounts
  * [0, 18.75, 37.5, 56.25, 75]
  */
@@ -166,7 +167,7 @@ export function doseTable(units, maxMg) {
       cost: pieceCost(u, (j + 1) / parts),
     }));
   });
-  if (!portions.length) return { amounts: [0], pieces: () => [] };
+  if (!portions.length) return { amounts: [0], pieces: () => [], split: () => [] };
   const g = portions.map((p) => p.size).reduce(gcd);
   const cells = Math.min(MAX_CELLS, Math.floor(Math.round(maxMg * SCALE) / g));
   const tables = productSubsets(list.length).map((mask) =>
@@ -191,25 +192,35 @@ export function doseTable(units, maxMg) {
     const tb = c > 0 ? pick(c) : null;
     return tb ? tb.cost[c] : 0;
   };
-  const pieces = (mg) => {
+  /** The portions of `mg`'s cheapest handful, `[]` for 0, null when unreachable. */
+  const handful = (mg) => {
     let c = cell(mg);
     if (c < 0) return null;
-    if (c === 0) return [];
-    const tb = pick(c);
-    if (!tb) return null;
-    const tally = new Map();
-    while (c > 0) {
-      const p = tb.portions[tb.via[c]];
-      const key = `${p.unit.label}|${p.frac}`;
-      const row = tally.get(key) || { label: p.unit.label, strength: p.unit.strength,
-        parts: p.unit.parts || 1, frac: p.frac, count: 0 };
-      row.count += 1;
-      tally.set(key, row);
-      c -= p.size / g;
-    }
-    return [...tally.values()];
+    const tb = c > 0 ? pick(c) : null;
+    if (c > 0 && !tb) return null;
+    const out = [];
+    for (; c > 0; c -= tb.portions[tb.via[c]].size / g) out.push(tb.portions[tb.via[c]]);
+    return out;
   };
-  return { amounts, simple, cost, pieces };
+  /** Group a handful's portions by `keyOf`, folding each group with `add(row, portion)`. */
+  const tally = (mg, keyOf, init, add) => {
+    const ps = handful(mg);
+    if (!ps) return null;
+    const rows = new Map();
+    for (const p of ps) {
+      const key = keyOf(p);
+      if (!rows.has(key)) rows.set(key, init(p));
+      add(rows.get(key), p);
+    }
+    return [...rows.values()];
+  };
+  const pieces = (mg) => tally(mg, (p) => `${p.unit.label}|${p.frac}`,
+    (p) => ({ label: p.unit.label, strength: p.unit.strength, parts: p.unit.parts || 1,
+      frac: p.frac, count: 0 }),
+    (row) => { row.count += 1; });
+  const split = (mg) => tally(mg, (p) => p.ui, (p) => ({ unit: p.unit, mg: 0 }),
+    (row, p) => { row.mg += p.size / SCALE; });
+  return { amounts, simple, cost, pieces, split };
 }
 
 /** Bit masks of every product subset of up to `MAX_PRODUCTS`, plus the full set. */
@@ -277,6 +288,37 @@ function kernel(dt, { ke, ka }) {
   return 24 * ke * shape;
 }
 
+/**
+ * One intake's contribution given a per-rate response `f(k)`: an intake made of several
+ * products absorbing at different speeds (`mix: [{w, k}]`, weights summing to 1, see
+ * `kineticMix`) sums each share's response, any other intake uses the plan's `k`.
+ */
+const dosed = (it, k, f) =>
+  it.mg * (it.mix ? it.mix.reduce((a, m) => a + m.w * f(m.k), 0) : f(k));
+
+/**
+ * `mg -> [{w, k}]` for plans mixing products with different times-to-peak (an
+ * immediate-release tablet with an extended-release capsule): each unit's share of the
+ * intake's mg absorbs at its own rate. A unit's `tmaxH` defaults to the plan's; null
+ * when every unit shares it (every intake then uses the plan's `k`, the fast path).
+ * >>> kineticMix(table, [ir50 (tmaxH 2), xr75 (tmaxH 6)], 5, 2)(125)
+ * [{w: 0.6, k: rates(5, 6)}, {w: 0.4, k: rates(5, 2)}]
+ */
+export function kineticMix(split, units, halfLifeH, tmaxH) {
+  const tm = (u) => (u.tmaxH > 0 ? u.tmaxH : tmaxH);
+  if (units.every((u) => tm(u) === tmaxH)) return null;
+  const ks = new Map(units.map((u) => [u, rates(halfLifeH, tm(u))]));
+  const memo = new Map();
+  return (mg) => {
+    if (!memo.has(mg)) {
+      const parts = split(mg) || [];
+      const total = parts.reduce((a, p) => a + p.mg, 0);
+      memo.set(mg, total > 0 ? parts.map((p) => ({ w: p.mg / total, k: ks.get(p.unit) })) : null);
+    }
+    return memo.get(mg);
+  };
+}
+
 /** Steady-state version of `kernel` for a pattern repeating every `period` hours. */
 function kernelSteady(dt, period, { ke, ka }) {
   const e = (k) => Math.exp(-k * dt) / (1 - Math.exp(-k * period));
@@ -285,7 +327,7 @@ function kernelSteady(dt, period, { ke, ka }) {
 }
 
 /**
- * Steady-state profile of a repeating pattern: `intakes` `[{t, mg}]` within one
+ * Steady-state profile of a repeating pattern: `intakes` `[{t, mg, mix?}]` within one
  * `period` (hours). Returns `{mean, min, max}` of concentration, or of occupancy when
  * `ed50` is given.
  */
@@ -297,7 +339,7 @@ export function steadyProfile(intakes, period, k, ed50 = null) {
     let c = 0;
     for (const it of intakes) {
       const dt = ((t - it.t) % period + period) % period || period;
-      c += it.mg * kernelSteady(dt, period, k);
+      c += dosed(it, k, (kk) => kernelSteady(dt, period, kk));
     }
     const v = ed50 ? occupancy(c, ed50) : c;
     sum += v;
@@ -323,12 +365,12 @@ function spread(n, k) {
  * evenly, the neighbours taken on the full ladder and on `simple` (one product). Scored
  * on the steady state: mean error first, then swing, then the number of intakes, the
  * cycle length and the handful price (`cost(mg)`). `ed50` scores in occupancy, else in
- * relative dose.
+ * relative dose; `mix` (see `kineticMix`) gives each amount its products' absorption.
  * Returns `{intakes: [{day, hour, mg}], cycle, perDay, mean, min, max}` (mean / min /
  * max in occupancy, or mg/day without an ED50).
  */
 export function fitStep(target, { amounts, simple = null, cost = null, window, maxPerDay,
-  maxCycle = MAX_CYCLE_DAYS, k, ed50 = null }) {
+  maxCycle = MAX_CYCLE_DAYS, k, mix = null, ed50 = null }) {
   if (!(target > 0)) return { intakes: [], cycle: 1, perDay: 0, mean: 0, min: 0, max: 0 };
   const goal = ed50 ? occupancy(target, ed50) : target;
   const norm = ed50 ? 1 : target;
@@ -355,8 +397,8 @@ export function fitStep(target, { amounts, simple = null, cost = null, window, m
         if (mg > 0) intakes.push({ day: Math.floor(s / perDay), hour: hours[s % perDay], mg });
       }
       if (!intakes.length) continue;
-      const prof = steadyProfile(intakes.map((i) => ({ t: 24 * i.day + i.hour, mg: i.mg })),
-        24 * cycle, k, ed50);
+      const prof = steadyProfile(intakes.map((i) => ({ t: 24 * i.day + i.hour, mg: i.mg,
+        mix: mix && mix(i.mg) })), 24 * cycle, k, ed50);
       const score = Math.abs(prof.mean - goal) / norm
         + 0.5 * (prof.max - prof.min) / norm
         + 0.002 * intakes.length / cycle
@@ -382,7 +424,8 @@ export function fitStep(target, { amounts, simple = null, cost = null, window, m
 
 /**
  * A full taper. `opts`: `{d0, days, steps, ed50 (null = tier C), halfLifeH, tmaxH,
- * units, window: [startH, endH], maxPerDay}`. Returns `{targets, steps: [{from, to,
+ * units, window: [startH, endH], maxPerDay}`, a unit's own `tmaxH` overriding the plan's
+ * for its share of an intake (see `kineticMix`). Returns `{targets, steps: [{from, to,
  * target, fit, parts}], intakes: [{t, mg}], trace: [{t, c, occ}], floor}` with
  * `from`/`to` in days (day 0 = the first reduced day), `intakes` every taper intake from
  * day 0 (hours), `trace` hourly from 3 days before to the washout. Steps that make the
@@ -394,8 +437,9 @@ export function planTaper(opts) {
   const table = doseTable(units, d0 * 2);
   const floor = table.amounts.find((a) => a > 0) / MAX_CYCLE_DAYS;
   const targets = ed50 ? occupancyTargets(d0, ed50, steps) : fractionTargets(d0, floor, steps);
+  const mix = kineticMix(table.split, units, halfLifeH, tmaxH);
   const fitOpts = { amounts: table.amounts, simple: table.simple, cost: table.cost,
-    window, maxPerDay, k, ed50 };
+    window, maxPerDay, k, mix, ed50 };
   const len = days / steps;
   const out = mergeSteps(targets.map((tg, i) => ({
     from: i * len, to: (i + 1) * len, target: tg, fit: fitStep(tg.dose, fitOpts),
@@ -403,8 +447,8 @@ export function planTaper(opts) {
   const start = fitStep(d0, fitOpts);
   const intakes = [];
   const lead = Math.max(3, Math.ceil(7 * halfLifeH / 24));
-  pushPattern(intakes, start, -lead, 0);
-  for (const s of out) pushPattern(intakes, s.fit, s.from, s.to);
+  pushPattern(intakes, start, -lead, 0, mix);
+  for (const s of out) pushPattern(intakes, s.fit, s.from, s.to, mix);
   const tail = Math.max(2, Math.ceil(5 * halfLifeH / 24));
   return { targets, steps: out, start, pieces: table.pieces, floor,
     intakes: intakes.filter((i) => i.t >= 0),
@@ -445,27 +489,33 @@ export function mergeSteps(steps) {
   return out;
 }
 
-/** Repeat a fitted pattern over days [from, to) as absolute intakes `{t, mg}`. */
-function pushPattern(into, fit, from, to) {
+/** Repeat a fitted pattern over days [from, to) as absolute intakes `{t, mg, mix?}`. */
+function pushPattern(into, fit, from, to, mix = null) {
   if (!fit.intakes.length) return;
   for (let d0 = Math.ceil(from); d0 < to; d0 += fit.cycle) {
     for (const i of fit.intakes) {
       const day = d0 + i.day;
-      if (day < to) into.push({ t: 24 * day + i.hour, mg: i.mg });
+      if (day < to) into.push(mix ? { t: 24 * day + i.hour, mg: i.mg, mix: mix(i.mg) }
+        : { t: 24 * day + i.hour, mg: i.mg });
     }
   }
 }
 
-/** Hourly `{t, c, occ}` from `t0` to `t1` hours (occ null without an ED50). */
+/**
+ * Hourly `{t, c, occ}` from `t0` to `t1` hours (occ null without an ED50). An intake
+ * stops counting after ten half-lives (plus ten absorption time constants) of the
+ * slowest rate any intake uses.
+ */
 export function trace(intakes, t0, t1, k, ed50) {
-  const horizon = 10 * LN2 / k.ke + (k.ka ? 10 / k.ka : 0);
+  const ks = [k, ...new Set(intakes.flatMap((i) => (i.mix ? i.mix.map((m) => m.k) : [])))];
+  const horizon = Math.max(...ks.map((r) => 10 * LN2 / r.ke + (r.ka ? 10 / r.ka : 0)));
   const out = [];
   let first = 0;
   for (let t = t0; t <= t1; t += 1) {
     while (first < intakes.length && t - intakes[first].t > horizon) first += 1;
     let c = 0;
     for (let i = first; i < intakes.length && intakes[i].t < t; i++) {
-      c += intakes[i].mg * kernel(t - intakes[i].t, k);
+      c += dosed(intakes[i], k, (kk) => kernel(t - intakes[i].t, kk));
     }
     out.push({ t, c, occ: ed50 ? occupancy(c, ed50) : null });
   }
