@@ -252,6 +252,9 @@ def _provenance_stats(structures: list[dict[str, Any]],
     # PET occupancy (data_generators/occupancy.py, BETA): ONE node per (drug, target,
     # measure, figures).
     occupancy_grades = [_node_grade(r) for d in drugs for r in d.get("occupancy", []) or []]
+    # Dose units (data_generators/dose_units.py, BETA): ONE node per (drug, unit, release,
+    # amount, parts).
+    dose_unit_grades = [_node_grade(r) for d in drugs for r in d.get("dose_units", []) or []]
     # Drug-level effect kinds (data_generators/drug_effect_kinds.py, BETA): ONE node per
     # (drug, effect).
     drug_effect_grades = {k.kind: [_node_grade(r) for d in drugs
@@ -476,6 +479,7 @@ def _provenance_stats(structures: list[dict[str, Any]],
         "drug_workup": tally(workup_grades),
         "drug_excretion": tally(excretion_grades),
         "drug_occupancy": tally(occupancy_grades),
+        "drug_dose_units": tally(dose_unit_grades),
         **{kind: tally(g) for kind, g in drug_effect_grades.items()},
         "drug_enzymes": tally(enzyme_grades),
         "drug_enzyme_strength": tally(enzyme_strength_grades),

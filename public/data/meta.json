@@ -415,6 +415,14 @@
     "single": "single dose",
     "repeated": "repeated dosing"
   },
+  "dose_unit_pers": {
+    "tablet": "tablet",
+    "capsule": "capsule",
+    "lyophilisate": "oral lyophilisate",
+    "lozenge": "lozenge",
+    "sachet": "sachet",
+    "drop": "drop"
+  },
   "drug_effect_kinds": [
     {
       "kind": "drug_sleep",
@@ -12500,6 +12508,16 @@
       "citation": "Hart XM, Gründer G, Hiemke C, et al. Consensus Guidelines for Therapeutic Drug Monitoring in Neuropsychopharmacology: Update 2026. Pharmacopsychiatry. 2026;59:166-295. doi:10.1055/a-2860-7861.",
       "url": "https://doi.org/10.1055/a-2860-7861",
       "pages_dir": "data_sources/books/agnp_tdm_2026/pages"
+    },
+    "bdpm_compo": {
+      "ref": "Base de données publique des médicaments (ANSM), composition and RCP",
+      "citation": "ANSM / Ministère de la Santé. Base de données publique des médicaments, composition table and résumé des caractéristiques du produit (RCP) of the cited product. base-donnees-publique.medicaments.gouv.fr (Licence Ouverte; CIS code pinned per citation).",
+      "url": "https://base-donnees-publique.medicaments.gouv.fr/",
+      "pages_dir": "data_sources/bdpm/pages_compo",
+      "machine": true,
+      "editable": true,
+      "page_kind": "cis",
+      "page_url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/{page}/extrait"
     }
   },
   "addon_slots": {
@@ -12893,6 +12911,16 @@
         "missing": 0,
         "unknown": 0
       },
+      "drug_dose_units": {
+        "total": 555,
+        "verified": 555,
+        "uncertain": 0,
+        "sourced": 0,
+        "llm": 0,
+        "nosource": 0,
+        "missing": 0,
+        "unknown": 0
+      },
       "drug_sleep": {
         "total": 51,
         "verified": 44,
@@ -13205,15 +13233,15 @@
       }
     },
     "nodes": {
-      "total": 12260,
-      "verified": 11392,
+      "total": 12815,
+      "verified": 11947,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 11841,
+      "backed": 12396,
       "pct_backed": 97
     },
     "ki_coverage": {

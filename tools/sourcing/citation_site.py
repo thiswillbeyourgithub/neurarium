@@ -47,6 +47,7 @@ from __future__ import annotations
 
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS
 from data_generators.occupancy import node_key as occupancy_key
+from data_generators.dose_units import node_key as dose_unit_key
 
 
 def site(kind: str, owner: str, facet: str | None = None,
@@ -351,6 +352,8 @@ def node_index(*, drugs=(), metabolites=(), receptors=(), targets=None,
             put(site("drug", did, f"excretion[{excretion_key(x)}]"), x)
         for x in d.get("occupancy") or []:
             put(site("drug", did, f"occupancy[{occupancy_key(x)}]"), x)
+        for x in d.get("dose_units") or []:
+            put(site("drug", did, f"dose_units[{dose_unit_key(x)}]"), x)
         for k in DRUG_EFFECT_KINDS:
             for x in d.get(k.field) or []:
                 put(site("drug", did, f"{k.field}[{effect_key(x)}]"), x)
@@ -400,6 +403,8 @@ def member_label(obj, index: int) -> str:
             return enzyme_key(obj)
         if "measure" in obj and "target" in obj:
             return occupancy_key(obj)
+        if "per" in obj and "parts" in obj:
+            return dose_unit_key(obj)
         if "target" in obj:
             return binding_key(obj)
         if "country" in obj and "year" in obj:

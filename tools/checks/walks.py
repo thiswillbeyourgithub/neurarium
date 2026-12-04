@@ -71,6 +71,10 @@ def iter_drug_sources(drug):
     for oi, x in enumerate(drug.get("occupancy", []) or []):
         yield from _listed(f"{did} occupancy[{oi}] sources", x.get("sources"), False,
                            "occupancy", x)
+    # A dose unit's form line ("Forme pharmaceutique: comprimé") is short by design.
+    for ui, x in enumerate(drug.get("dose_units", []) or []):
+        yield from _listed(f"{did} dose_units[{ui}] sources", x.get("sources"), True,
+                           "dose_units", x)
     for kind in DRUG_EFFECT_KINDS:
         for si, x in enumerate(drug.get(kind.field, []) or []):
             yield from _listed(f"{did} {kind.field}[{si}] sources", x.get("sources"),

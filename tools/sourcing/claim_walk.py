@@ -26,6 +26,7 @@ from lib.i18n_catalogue import catalogue as _catalogue  # noqa: E402
 from data_generators import workup as WORKUP  # noqa: E402
 from data_generators import excretion as EXCRETION  # noqa: E402
 from data_generators import occupancy as OCC  # noqa: E402
+from data_generators import dose_units as DU  # noqa: E402
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS  # noqa: E402
 from data_generators import formulations as FORM  # noqa: E402
 from data_generators import provenance as PROV  # noqa: E402
@@ -384,6 +385,11 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
             claim = OCC.claim_en(x, nm, target_names.get(x["target"], x["target"]))
             for q in _qids(x.get("sources", [])):
                 add(q, claim, CS.site("drug", d["id"], f"occupancy[{OCC.node_key(x)}]"))
+        kind["now"] = "drug_dose_units"
+        for x in d.get("dose_units", []):
+            claim = DU.claim_en(x, nm)
+            for q in _qids(x.get("sources", [])):
+                add(q, claim, CS.site("drug", d["id"], f"dose_units[{DU.node_key(x)}]"))
         for ek in DRUG_EFFECT_KINDS:
             kind["now"] = ek.kind
             for x in d.get(ek.field, []):
