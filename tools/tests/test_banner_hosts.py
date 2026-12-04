@@ -15,7 +15,8 @@ PUBLIC = Path(__file__).resolve().parents[2] / "public"
 NEEDS = {"js/dev-notice.js": ["dev-modal", "dev-title", "dev-body", "dev-close"],
          "js/error-banner.js": ["banners"]}
 # module entry -> the dev-notice import that makes its page show the popup
-ENTRIES = {"js/main.js": "js/boot/launch.js", "js/drugs-map-main.js": "js/drugs-map-main.js"}
+ENTRIES = {"js/main.js": "js/boot/launch.js", "js/drugs-map-main.js": "js/drugs-map-main.js",
+           "js/taper/main.js": "js/taper/main.js"}
 
 
 def _loads(html, script):
@@ -32,9 +33,9 @@ class BannerHostTest(unittest.TestCase):
     def test_pages_loading_a_banner_script_have_its_host(self):
         pages = sorted(PUBLIC.glob("*.html"))
         self.assertTrue(pages)
-        # Both pages show the WIP popup: guard the guard against a renamed caller.
+        # Every page shows the WIP popup: guard the guard against a renamed caller.
         self.assertEqual(sum(_loads(p.read_text(encoding="utf-8"), "js/dev-notice.js")
-                             for p in pages), 2)
+                             for p in pages), len(ENTRIES))
         for page in pages:
             html = page.read_text(encoding="utf-8")
             for script, ids in NEEDS.items():

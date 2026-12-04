@@ -1,0 +1,46 @@
+/* The taper planner page (taper.html, BETA): the form, the two plots and the written
+   schedule. The page chrome is drugs-map-page.css's `.dmp-*` (the same scrolling reading
+   page) and the plot ink is simulation.css's `.sim-*`; this file adds only the planner's
+   own pieces. Colours are tokens only (css/tokens.css), so both themes work. */
+.tp-form { display: flex; flex-direction: column; gap: 10px; margin: 6px 0 18px; padding: 12px 14px;
+  background: rgba(var(--ink), 0.04); border: 1px solid rgba(var(--ink), 0.10); border-radius: 10px; }
+.tp-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 18px; }
+.tp-field { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+.tp-label { color: var(--muted); font-weight: 600; letter-spacing: 0.02em; }
+.tp-hint { color: var(--muted); font-size: 11px; }
+.tp-input { font: inherit; font-size: 13px; color: var(--text); background: var(--page-bg);
+  border: 1px solid rgba(var(--ink), 0.18); border-radius: 6px; padding: 4px 6px; }
+.tp-num { width: 6.5em; }
+.tp-tiers { margin: 0; }
+.tp-tiers .seg-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+.tp-units { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 6px 10px 8px;
+  border: 1px solid rgba(var(--ink), 0.10); border-radius: 8px; font-size: 12px; }
+.tp-units legend { color: var(--muted); font-weight: 600; padding: 0 4px; }
+.tp-unit { display: flex; align-items: center; gap: 5px; }
+
+.tp-section { margin: 18px 0 0; }
+.tp-section h2 { font-size: 15px; margin: 0 0 4px; }
+.tp-note, .tp-empty { color: var(--muted); font-size: 12.5px; margin: 0 0 8px; line-height: 1.45; }
+.tp-error { color: var(--sem-missing); }
+.tp-tier { margin: 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--accent-soft);
+  border-radius: 0 8px 8px 0; font-size: 13px; }
+.tp-plot { margin: 6px 0 12px; }
+/* Plot ink: the modeled curve, the step targets (dashed), step boundaries, tier B's band. */
+.tp-conc { stroke: var(--accent-bright); }
+.tp-occ { stroke: var(--accent-bright); }
+.tp-target { stroke: rgba(var(--ink), 0.55); stroke-width: 1.2; stroke-dasharray: 5 4; }
+.tp-bound { stroke: rgba(var(--ink), 0.18); stroke-width: 1; stroke-dasharray: 2 3; }
+.tp-band { fill: var(--accent-soft); stroke: none; }
+
+.tp-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.tp-table th, .tp-table td { text-align: left; vertical-align: top; padding: 5px 8px;
+  border-bottom: 1px solid rgba(var(--ink), 0.10); }
+.tp-table th { color: var(--muted); font-weight: 600; }
+.tp-table td div + div { margin-top: 2px; }
+.tp-warnings { margin: 0; padding-left: 18px; font-size: 12.5px; line-height: 1.5; }
+.tp-warn { margin: 0 0 4px; }
+.tp-warn-notAdvice { font-weight: 600; }
+@media (max-width: 560px) {
+  .tp-table { font-size: 11.5px; }
+  .tp-table th, .tp-table td { padding: 4px 4px; }
+}

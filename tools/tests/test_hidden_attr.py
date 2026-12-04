@@ -9,8 +9,12 @@ in css/base.css (loaded by every page) fixes the whole class of bug; this pins i
 Built with the help of Claude Code.
 """
 import re
+import sys
 import unittest
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from viewer_source import PAGES  # noqa: E402
 
 PUBLIC = Path(__file__).resolve().parents[2] / "public"
 
@@ -21,9 +25,9 @@ class HiddenAttrTest(unittest.TestCase):
         self.assertRegex(css, r"(?m)^\[hidden\]\s*\{\s*display:\s*none\s*!important;\s*\}")
 
     def test_every_page_loads_base_css(self):
-        for page in ("index.html", "drugs-map.html"):
-            html = (PUBLIC / page).read_text(encoding="utf-8")
-            self.assertTrue(re.search(r'href="css/base\.css"', html), page)
+        for page in PAGES:
+            html = page.read_text(encoding="utf-8")
+            self.assertTrue(re.search(r'href="css/base\.css"', html), page.name)
 
 
 if __name__ == "__main__":

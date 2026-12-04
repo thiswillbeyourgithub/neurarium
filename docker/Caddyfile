@@ -164,8 +164,9 @@
 	# first link should land on the page it fetched, not on the viewer's overview. The
 	# links are root-relative so they resolve on drugsmap.olicorne.org too (the outer proxy
 	# rewrites its `/` to /drugs-map.html, so that host's root matches @map_shell here).
-	@shell path / /index.html /drugs-map /drugs-map.html
-	@viewer_shell path / /index.html
+	@shell path / /index.html /drugs-map /drugs-map.html /taper.html
+	# The taper planner (taper.html) has no README of its own: it points at the viewer's twin.
+	@viewer_shell path / /index.html /taper.html
 	@map_shell path /drugs-map /drugs-map.html
 	header @viewer_shell Link `</llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/>; rel="alternate"; type="text/markdown"; title="Markdown page per item"`
 	header @map_shell Link `</drugs-map.md>; rel="alternate"; type="text/markdown"; title="DrugsMap (Markdown)", </llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/drug/>; rel="alternate"; type="text/markdown"; title="Markdown page per drug"`
@@ -181,7 +182,7 @@
 	# tags and JSON-LD, and showing a search engine other content than browsers see is
 	# cloaking. A browser never matches, so no visitor ever gets the Markdown.
 	@agent_md {
-		path / /index.html /drugs-map.html
+		path / /index.html /drugs-map.html /taper.html
 		expression `header_regexp('Accept', '(?i)text/(x-)?markdown') || header_regexp('User-Agent', '(?i)(ChatGPT-User|OAI-SearchBot|GPTBot|Claude-User|Claude-SearchBot|ClaudeBot|Claude-Web|anthropic-ai|Perplexity-User|PerplexityBot|MistralAI-User|Google-NotebookLM|DuckAssistBot|cohere-ai|YouBot|Meta-ExternalFetcher|CCBot|^curl/|^Wget/|^python-requests/|^python-httpx/|^Python-urllib/|^aiohttp/|^node-fetch/|^undici|^node$|^axios/|^Go-http-client/|^HTTPie/|^Deno/|^Bun/)')`
 	}
 	handle @agent_md {

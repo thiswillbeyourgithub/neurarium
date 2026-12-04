@@ -8,6 +8,7 @@ browser, hence this test.
 
 import json
 import re
+import sys
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -15,6 +16,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
 SITE = "https://neurarium.olicorne.org"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from viewer_source import PAGES  # noqa: E402
+PAGE_NAMES = tuple(p.name for p in PAGES)
 
 
 class _Body(HTMLParser):
@@ -56,7 +60,7 @@ def _parse(name):
 
 class AgentNoteTest(unittest.TestCase):
     def test_note_is_first_in_body_and_not_display_none(self):
-        for name in ("index.html", "drugs-map.html"):
+        for name in PAGE_NAMES:
             with self.subTest(page=name):
                 text, page = _parse(name)
                 tag, attrs = page.first_in_body
@@ -71,7 +75,7 @@ class AgentNoteTest(unittest.TestCase):
                 self.assertIn(f"{SITE}/api/", note)
 
     def test_markdown_alternates(self):
-        for name in ("index.html", "drugs-map.html"):
+        for name in PAGE_NAMES:
             with self.subTest(page=name):
                 _, page = _parse(name)
                 md = {a["href"] for a in page.alternates if a.get("type") == "text/markdown"}
@@ -79,7 +83,7 @@ class AgentNoteTest(unittest.TestCase):
 
     def test_descriptions_name_llms_txt(self):
         # Title + description survive every HTML-to-text extractor, even one that drops the note.
-        for name in ("index.html", "drugs-map.html"):
+        for name in PAGE_NAMES:
             with self.subTest(page=name):
                 text, _ = _parse(name)
                 tags = re.findall(r'<meta (?:name|property)="(?:og:|twitter:)?description" content="([^"]*)"', text)
@@ -88,7 +92,7 @@ class AgentNoteTest(unittest.TestCase):
                     self.assertIn(f"{SITE}/llms.txt", content)
 
     def test_dataset_distribution_points_at_llms_txt(self):
-        for name in ("index.html", "drugs-map.html"):
+        for name in PAGE_NAMES:
             with self.subTest(page=name):
                 _, page = _parse(name)
                 datasets = [d for d in page.ld_json if d.get("@type") == "Dataset"]
@@ -98,7 +102,7 @@ class AgentNoteTest(unittest.TestCase):
 
     def test_noscript_links_the_markdown_twin(self):
         # A no-JS reader gets an empty canvas otherwise: the fallback must name llms.txt.
-        for name in ("index.html", "drugs-map.html"):
+        for name in PAGE_NAMES:
             with self.subTest(page=name):
                 text, _ = _parse(name)
                 noscript = re.search(r"<noscript>.*?</noscript>", text, re.S)

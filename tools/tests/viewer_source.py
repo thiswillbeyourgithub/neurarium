@@ -15,9 +15,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 JS_DIR = ROOT / "public" / "js"
 INDEX = ROOT / "public" / "index.html"
-# Every HTML page the site serves: the viewer, and the drugs map page that reuses its
-# stylesheets (public/drugs-map.html).
-PAGES = (INDEX, ROOT / "public" / "drugs-map.html")
+# Every HTML page the site serves: the viewer, and the pages that reuse its stylesheets
+# (the drugs map public/drugs-map.html, the taper planner public/taper.html).
+PAGES = (INDEX, ROOT / "public" / "drugs-map.html", ROOT / "public" / "taper.html")
 
 
 def viewer_js() -> str:
