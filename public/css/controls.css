@@ -551,27 +551,28 @@ input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent);
   z-index: 2;
   background: linear-gradient(var(--panel-bg), var(--panel-bg)), var(--page-bg);
 }
-/* The Tools section's entries (taper planner, simulation, drugs map): full-width accent
-   buttons, links and the in-page button alike. */
+/* The Tools section's entries (taper planner, simulation, drugs map): links and the
+   in-page button alike, in the neutral ink of the panel's other buttons (.tool-btn), not
+   an accent fill; only the icon takes the accent, on hover. */
 .tool-link {
   box-sizing: border-box;
   text-decoration: none;
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 6px;
+  gap: 8px;
   width: 100%;
-  margin: 0 0 8px;
-  padding: 6px 10px;
+  margin: 0 0 6px;
+  padding: 7px 10px;
   font: inherit;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 12.5px;
+  text-align: left;
   color: var(--text);
-  background: var(--accent-soft);
-  border: 1px solid var(--accent);
+  background: rgba(var(--ink), 0.04);
+  border: 1px solid rgba(var(--ink), 0.10);
   border-radius: 6px;
   cursor: pointer;
 }
-.tool-link:hover { background: rgba(var(--ink), 0.12); }
-.tool-link .beta-tag { margin-left: 0; }
-.tool-icon { width: 14px; height: 14px; fill: var(--accent); }
+.tool-link:hover { background: rgba(var(--ink), 0.10); border-color: rgba(var(--ink), 0.18); }
+.tool-link .beta-tag { margin-left: auto; }
+.tool-icon { width: 14px; height: 14px; flex: none; fill: var(--muted); }
+.tool-link:hover .tool-icon { fill: var(--accent-bright); }
