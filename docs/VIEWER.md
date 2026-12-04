@@ -118,6 +118,15 @@ both and indexes groups by `${mode}:${key}` (`projectionGroupsByKey`).
   (`circuit:` / `group:`) with a reopen thunk. `tabs.setOnEmpty` clears the focus when the last
   closes. i18n: `circuit.heading/structures/pathways`, `group.kindHeading/signHeading/pathways`.
 
+## Structure collectives
+
+A collective is a textbook name for several modeled structures (the striatum = caudate + putamen + accumbens). Searchable (EN, FR via `search_names.fr.json`, plus `aliases`), listed as a sub-group (`#collectives-legend`) at the top of the Structures legend body, and focusable like a network: `createOverlayFocus` in `boot/focus.js` lights its members (no area overlay) and opens `showCollective` (`collective:<id>` tab / deep link).
+
+- `showCollective` (`panel/views/collective.js`): heading with the membership pill, the live Wikipedia lead, the members (`structureList`, clickable), the `unmodeled` parts as plain text (the olfactory tubercle in the ventral striatum), then three `appendPathwayList` sections.
+- `partitionPathways` (`js/collective-pathways.js`, DOM-free, `tools/tests/collective_pathways.test.mjs`): a projection with both ends inside is *inside*, else *in* when it lands inside, *out* when it leaves; a bidirectional crossing pathway is listed under both.
+- The legend host survives the anatomy legend's colour-mode rebuild: `buildLegend` keeps `#structures-actions` and `#collectives-legend` when it clears `#structures-body`.
+- i18n: `panel.collectives`, `collectives.legendHint`, `collective.heading/structures/unmodeled/pathwaysIn/pathwaysOut/internal`, `search.tagCollective`.
+
 ## Receptors & targets
 
 A focusable section listing the merged `data.targets` = every receptor (`receptors.jsonl`, authored

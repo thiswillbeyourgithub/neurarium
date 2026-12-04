@@ -57,6 +57,7 @@ Wikipedia reference. CLAUDE.md ("Nodes") keeps a one-line-per-kind summary; the 
 **The full kind map** (the emitted collection -> the sourcing-tally kind in `meta.provenance_stats.by_kind`):
 - brain region -> `structures.jsonl` -> `structures`
 - projection (pathway) -> `projections.jsonl` -> `projections` (the route only), split from the two claims that ride the same arrow: its *transmitter* -> a projection's `claims.transmitter` -> `projection_transmitter` (on every pathway) and its *sign* (excit./inhib.) -> `claims.sign` -> `projection_sign` (on the glutamate/GABA arrows only: "modulatory" is the ABSENCE of a sign claim, not a third value). Each is graded by a closed word test over the arrow's own quotes (derived, `quotes/attestation.py`), so a sentence that only states the route no longer green-checks what it releases
+- structure collective -> `collectives.jsonl` -> `collectives` (one node per collective: its membership is the claim, backed by textbook quotes listing the members; its pathways are derived at runtime, never stored)
 - functional circuit -> `circuits.jsonl` -> `circuits`
 - projection group -> `projection_groups.jsonl` -> `projection_groups`
 - receptor classification -> `receptors.jsonl`, split into four independent graded sub-claims: neurotransmitter `family` -> `receptors`; mechanism `receptor_class` (GPCR/ionotropic) -> `receptor_class`; `sign` (excit./inhib.) -> `receptor_sign`; `synaptic` site (pre/post) -> `receptor_synaptic` (a receptor's `classification[attr]` each carry their own grade)
@@ -161,7 +162,7 @@ record lives in encodes its type, so there is no `type` field on the lines.
 `meta.json` is a single JSON object of presentation maps (colours, labels, the
 merged binding-target map) that makes the dataset self-describing; the rest are
 JSONL, one node per line, one file per kind: `structures.jsonl`, `projections.jsonl`,
-`circuits.jsonl`, `projection_groups.jsonl`, `receptors.jsonl`, `drugs.jsonl` (drugs
+`collectives.jsonl`, `circuits.jsonl`, `projection_groups.jsonl`, `receptors.jsonl`, `drugs.jsonl` (drugs
 authored in `tools/data/drugs_data.jsonl`, not the generator), plus vendored
 `molecules/<id>.svg` diagrams. The emitted data is **English-only**: every display
 string is serialized as its English text and the French is deduplicated into one side
