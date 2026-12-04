@@ -29,8 +29,10 @@
 //      applies with no clearance, volume or bioavailability needed.
 //   3. Equal occupancy decrements; receptor adaptation (why withdrawal symptoms lag
 //      the dose) is NOT modeled: step length is only checked against the half-life.
-//   4. The products are the ones marketed in France (BDPM), scored tablets split in
-//      equal parts, drops counted whole.
+//   4. The products are the ones marketed in France (BDPM), split in equal parts by the
+//      cutting rule of js/taper/units.js (any immediate-release tablet in 2 or 4 with a
+//      pill cutter, capsules and extended-release forms never beyond their label),
+//      drops counted whole.
 
 import { absorptionRate } from "../sim-model.js";
 
@@ -313,8 +315,9 @@ export function fitStep(target, { amounts, window, maxPerDay, maxCycle = MAX_CYC
 /**
  * A full taper. `opts`: `{d0, days, steps, ed50 (null = tier C), halfLifeH, tmaxH,
  * units, window: [startH, endH], maxPerDay}`. Returns `{targets, steps: [{from, to,
- * target, fit}], trace: [{t, c, occ}], floor}` with `from`/`to` in days (day 0 = the
- * first reduced day), `trace` hourly from 3 days before to the washout.
+ * target, fit}], intakes: [{t, mg}], trace: [{t, c, occ}], floor}` with `from`/`to` in
+ * days (day 0 = the first reduced day), `intakes` every taper intake from day 0 (hours),
+ * `trace` hourly from 3 days before to the washout.
  */
 export function planTaper(opts) {
   const { d0, days, steps, ed50 = null, halfLifeH, tmaxH, units, window, maxPerDay } = opts;
@@ -334,6 +337,7 @@ export function planTaper(opts) {
   for (const s of out) pushPattern(intakes, s.fit, s.from, s.to);
   const tail = Math.max(2, Math.ceil(5 * halfLifeH / 24));
   return { targets, steps: out, start, pieces: table.pieces, floor,
+    intakes: intakes.filter((i) => i.t >= 0),
     trace: trace(intakes, -Math.min(lead, 3) * 24, (days + tail) * 24, k, ed50) };
 }
 
