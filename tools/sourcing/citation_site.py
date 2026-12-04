@@ -296,7 +296,7 @@ def resolve(root: str, path: list) -> str | None:
 
 def node_index(*, drugs=(), metabolites=(), receptors=(), targets=None,
                projections=(), circuits=(), groups=(), structures=(),
-               functional_areas=(), networks=()):
+               functional_areas=(), networks=(), collectives=()):
     """``(nodes, ambiguous)``: every node-shaped site -> its dict, plus the sites two
     nodes share (a duplicated binding row), which no entry may name.
 
@@ -384,6 +384,8 @@ def node_index(*, drugs=(), metabolites=(), receptors=(), targets=None,
         put(site("functional_area", a["id"]), a)
     for n in networks:
         put(site("network", n["id"]), n)
+    for c in collectives:
+        put(site("collective", c["id"]), c)
     for g in groups:
         put(site("group", f"{g['mode']}:{g['key']}"), g)
     for s in structures:

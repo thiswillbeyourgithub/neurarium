@@ -183,6 +183,13 @@ FIELDS: dict[str, dict[str, Label]] = {
         "structures": Label("network.structures", section=True),
         "wikipedia": _REFERENCE,
     },
+    "collective": {
+        "sources": Label("collective.heading"),
+        "structures": Label("collective.structures", section=True),
+        "unmodeled": Label("collective.unmodeled", section=True),
+        "aliases": _ALIASES,
+        "wikipedia": _REFERENCE,
+    },
     "circuit": {
         "sources": Label("circuit.heading"),
         "structures": Label("circuit.structures", section=True),
@@ -255,6 +262,10 @@ VIEWER_ONLY: dict[str, str] = {
     "circuit.pathways": "member pathways are derived, never stored (projections with both "
                         "endpoints in the circuit)",
     "group.pathways": "member pathways are derived, never stored (projections of that kind/sign)",
+    "collective.pathwaysIn": "pathways into the set are derived, never stored (projections with "
+                             "exactly one endpoint in the collective)",
+    "collective.pathwaysOut": "pathways out of the set, derived the same way",
+    "collective.internal": "pathways inside the set, derived (both endpoints in the collective)",
     "group.actingDrugs": f"drugs acting on the system, {DERIVED}",
     "receptor.foundOther": "a grouping sub-heading of Regional distribution by brain group; the "
                            "Markdown lists the regions flat",
@@ -332,6 +343,7 @@ ALWAYS: dict[str, dict[str, Section]] = {
     "circuit": {"structures": Section("circuit.structures")},
     "area": {"structures": Section("area.structures")},
     "network": {"areas": Section("network.areas"), "structures": Section("network.structures")},
+    "collective": {"structures": Section("collective.structures")},
 }
 
 

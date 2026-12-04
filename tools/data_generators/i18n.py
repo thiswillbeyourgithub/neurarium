@@ -787,7 +787,7 @@ def externalize(obj):
 # per-hemisphere ``name`` is skipped where a ``base_name`` exists: search lists one
 # row per bilateral pair, under its base name.
 SEARCH_NAME_KEYS = ("name", "base_name", "label")
-SEARCH_NAME_COLLECTIONS = ("structures", "projections", "circuits",
+SEARCH_NAME_COLLECTIONS = ("structures", "collectives", "projections", "circuits",
                            "projection_groups", "receptors", "drugs")
 
 

@@ -1472,6 +1472,11 @@
       "Dosing and use",
       "Pharmacokinetics"
     ],
+    "q_322adbc60e8b": [
+      "61 Disorders of Mood and Anxiety",
+      "Major Depression and Anxiety Disorders Can Be Treated Effectively",
+      "Current Antidepressant Drugs Affect Monoaminergic Neural Systems"
+    ],
     "q_32645aa40ad3": [
       "13 Impulsivity, Compulsivity, and Addiction"
     ],
@@ -1716,6 +1721,9 @@
       "Therapeutics",
       "How the Drug Works"
     ],
+    "q_3afc57d9cafe": [
+      "9 Chronic Pain and Its Treatment"
+    ],
     "q_3b282236c244": [
       "Diazepam",
       "Dosing and use",
@@ -1952,6 +1960,11 @@
       "Therapeutics",
       "Class"
     ],
+    "q_42ef12893d09": [
+      "Part VI The Biology of Emotion, Motivation, and Homeostasis",
+      "41 The Hypothalamus: Autonomic, Hormonal, and Behavioral Control of Survival",
+      "Central Control of Autonomic Function Can Involve the Periaqueductal Gray, Medial Prefrontal Cortex, and Amygdala"
+    ],
     "q_439b9dfeccf3": [
       "Fluoxetine",
       "Therapeutics",
@@ -2090,6 +2103,11 @@
       "Therapeutics",
       "Brands"
     ],
+    "q_4a5c9607bae4": [
+      "16 Neurotransmitters",
+      "Only a Few Small-Molecule Substances Act as Transmitters",
+      "Biogenic Amine Transmitters"
+    ],
     "q_4aedabcd05fe": [
       "4 Psychosis, Schizophrenia, and the Neurotransmitter Networks Dopamine, Serotonin, and Glutamate"
     ],
@@ -2100,6 +2118,9 @@
       "19 Touch",
       "Tactile Information Is Processed in the Central Touch System",
       "The Somatosensory Cortex Is Organized Into Functionally Specialized Columns"
+    ],
+    "q_4bc4fb3e00f2": [
+      "13. Telencephalon Amygdala and Claustrum"
     ],
     "q_4be2a84acf63": [
       "Vilazodone",
@@ -2356,6 +2377,9 @@
       "Viloxazine",
       "Therapeutics",
       "Class"
+    ],
+    "q_5540ff51fbe9": [
+      "14. Telencephalon Basal Ganglia"
     ],
     "q_55636b5f2089": [
       "11 Attention Deficit Hyperactivity Disorder and Its Treatment"
@@ -2995,6 +3019,9 @@
     ],
     "q_6cee8019ee5f": [
       "7 Treatments for Mood Disorders: So-Called “Antidepressants” and “Mood Stabilizers”"
+    ],
+    "q_6cfdcba5ec5d": [
+      "10. Diencephalon Hypothalamus"
     ],
     "q_6d29e3cf2569": [
       "Quetiapine",
@@ -4000,6 +4027,11 @@
       "Therapeutics",
       "How the Drug Works"
     ],
+    "q_95a84b5a549d": [
+      "16 Neurotransmitters",
+      "Only a Few Small-Molecule Substances Act as Transmitters",
+      "Biogenic Amine Transmitters"
+    ],
     "q_96685000b46e": [
       "Brexanolone",
       "Therapeutics",
@@ -4632,6 +4664,9 @@
       "Blonanserin",
       "Dosing and use",
       "Pharmacokinetics"
+    ],
+    "q_a94e2b1cc0e8": [
+      "6. Topography of Spinal Cord, Brain Stem and Cerebellum"
     ],
     "q_a9acfd6fcda3": [
       "Vilazodone",
@@ -5761,6 +5796,11 @@
     "q_d74ef970c140": [
       "13 Impulsivity, Compulsivity, and Addiction"
     ],
+    "q_d79883c19b38": [
+      "38 The Basal Ganglia",
+      "The Basal Ganglia Network Consists of Three Principal Input Nuclei, Two Main Output Nuclei, and One Intrinsic Nucleus",
+      "The Striatum, Subthalamic Nucleus, and Substantia Nigra Pars Compacta/Ventral Tegmental Area Are the Three Principal Input Nuclei of the Basal Ganglia"
+    ],
     "q_d798befd745c": [
       "Ziprasidone",
       "Therapeutics",
@@ -5907,6 +5947,11 @@
       "Quazepam",
       "Therapeutics",
       "Class"
+    ],
+    "q_dd93a6a8b82b": [
+      "40 The Brain Stem",
+      "Monoaminergic Neurons in the Brain Stem Modulate Sensory, Motor, Autonomic, and Behavioral Functions",
+      "Monoaminergic Neurons Share Many Cellular Properties"
     ],
     "q_dd93dcb6541e": [
       "Mianserin",
@@ -6561,6 +6606,9 @@
       "Therapeutics",
       "Class"
     ],
+    "q_f45275e9b098": [
+      "14. Telencephalon Basal Ganglia"
+    ],
     "q_f49b52209e46": [
       "Loxapine",
       "Therapeutics",
@@ -6779,6 +6827,9 @@
       "Zonisamide",
       "Special populations",
       "Renal Impairment"
+    ],
+    "q_fb9b66cb03af": [
+      "23. Greater Limbic System"
     ],
     "q_fbab37dca617": [
       "Valproate",

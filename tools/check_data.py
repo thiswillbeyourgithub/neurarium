@@ -110,6 +110,7 @@ from checks.clinpgx_variants import check_clinpgx_variants
 from checks.common import DATA_DIR, Report, expand_mirrored, load_jsonl, load_meta
 from checks.functional_areas import check_functional_areas  # noqa: E402
 from checks.networks import check_networks  # noqa: E402
+from checks.collectives import check_collectives  # noqa: E402
 from checks.connectivity import check_connectivity
 from checks.duplicates import check_duplicates
 from checks.enzyme_variability import check_enzyme_variability
@@ -141,6 +142,7 @@ def main():
     circuits = load_jsonl(report, "circuits")
     functional_areas = load_jsonl(report, "functional_areas")
     networks = load_jsonl(report, "networks")
+    collectives = load_jsonl(report, "collectives")
     projection_groups = load_jsonl(report, "projection_groups")
     receptors = load_jsonl(report, "receptors")
     drugs = load_jsonl(report, "drugs")
@@ -153,12 +155,14 @@ def main():
     quotes_by_id = load_quotes(report)
     referenced, dangling = set(), []
     rehydrate_quotes([meta, structures, projections, circuits, projection_groups,
-                      receptors, drugs, metabolites, addons, functional_areas, networks],
+                      receptors, drugs, metabolites, addons, functional_areas, networks,
+                   collectives],
                      quotes_by_id, referenced,
                      dangling)
     check_quotes(report, quotes_by_id, referenced, dangling)
     collections = [meta, structures, projections, circuits, projection_groups,
-                   receptors, drugs, metabolites, addons, functional_areas, networks]
+                   receptors, drugs, metabolites, addons, functional_areas, networks,
+                   collectives]
     if only:
         check_freshness(report, meta, collections, metabolites=metabolites,
                         receptors=receptors)
@@ -176,6 +180,7 @@ def main():
     check_connectivity(report, structures, projections)
     check_functional_areas(report, structures, functional_areas)
     check_networks(report, structures, functional_areas, networks)
+    check_collectives(report, structures, collectives)
     check_ki_coverage(report, meta, drugs)
     check_flow_consistency(report, meta, drugs, projections, receptors)
     check_changelog(report)

@@ -191,6 +191,7 @@ from data_generators import dose_units  # noqa: E402 (BDPM dose units, corpus #2
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS  # noqa: E402 (sleep, seizure threshold)
 from data_generators import functional_areas as FUNCTIONAL_AREAS  # noqa: E402 (BETA)
 from data_generators import networks as NETWORKS  # noqa: E402 (BETA)
+from data_generators import collectives as COLLECTIVES  # noqa: E402 (structure collectives)
 from data_generators import page_links as PAGE_LINKS  # noqa: E402 (per-page source urls)
 from data_generators.unknown import apply_unknown  # noqa: E402
 
@@ -1617,6 +1618,27 @@ def _build_networks(structures: list[dict[str, Any]],
     return out
 
 
+def _build_collectives(structures: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Every structure collective record (data_generators/collectives.py): its member
+    base ids expanded to both hemispheres; aliases (search-only) and the unmodeled parts
+    only when present. Its pathways in / out are derived by the viewer, never stored."""
+    structure_ids = {r["id"] for r in structures}
+    out = []
+    for col in COLLECTIVES.COLLECTIVES:
+        what = f"collective {col['id']!r}"
+        record = {"id": col["id"], "name": col["name"],
+                  "structures": _expand_bases(col["structures"], structure_ids, what),
+                  "wikipedia": col["wikipedia"],
+                  "wikipedia_provenance": _wiki_provenance(col["id"]),
+                  "sources": _expand_sources(col["sources"], what)}
+        if col["aliases"]:
+            record["aliases"] = list(col["aliases"])
+        if col["unmodeled"]:
+            record["unmodeled"] = list(col["unmodeled"])
+        out.append(record)
+    return out
+
+
 def _build_circuits(structures: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Every circuit record, its base structure ids expanded (see _expand_bases)."""
     circuits: list[dict[str, Any]] = []
@@ -1743,7 +1765,8 @@ def _build_drugs(drug_targets: dict[str, dict[str, Any]], receptor_bases: set[st
 
 def _apply_uncertainty_passes(*, structures, projections, circuits, projection_groups,
                               receptors, drug_targets, drugs, metabolites,
-                              functional_areas=(), networks=()) -> None:
+                              functional_areas=(), networks=(),
+                              collectives=()) -> None:
     """The cross-node post-passes that flag claims (uncertain / unknown / contradicted /
     animal evidence), in their dependency order (each comment says why)."""
     # The "uncertain" badges: a post-pass, not part of _drug_record, because two of the
@@ -1802,6 +1825,7 @@ def build_records() -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
     circuits = _build_circuits(structures)
     functional_areas = _build_functional_areas(structures, shapes)
     networks = _build_networks(structures, functional_areas)
+    collectives = _build_collectives(structures)
     projection_groups = _build_projection_groups()
     # Receptors and drug-target regions reference structure *bases* like circuits do
     # (the viewer expands them to both hemispheres).
@@ -1812,7 +1836,7 @@ def build_records() -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
     drugs, metabolites, drug_ids = _build_drugs(drug_targets, receptor_bases)
     nodes = dict(structures=structures, projections=projections, circuits=circuits,
                  functional_areas=functional_areas, networks=networks,
-                 projection_groups=projection_groups, receptors=receptors,
+                 collectives=collectives, projection_groups=projection_groups, receptors=receptors,
                  drug_targets=drug_targets, drugs=drugs, metabolites=metabolites)
     _apply_uncertainty_passes(**nodes)
     INTEGRITY.validate_metabolite_enzyme_quotes(_METABOLITE_ENZYME_SEEN)
@@ -1829,6 +1853,7 @@ def build_records() -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
     return ({"meta": meta, "structures": structures,
              "projections": projections, "circuits": circuits,
              "functional_areas": functional_areas, "networks": networks,
+             "collectives": collectives,
              "projection_groups": projection_groups,
              "receptors": receptors, "drugs": drugs,
              "metabolites": metabolites, "addons": addons}, shapes)

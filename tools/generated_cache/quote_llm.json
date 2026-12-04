@@ -3,6 +3,9 @@
 "drug:citalopram/first_approval": "opus",
 "drug:citalopram/originator": "opus"
 },
+"q_000708e842cf": {
+"collective:diencephalon": "opus"
+},
 "q_000a8d69cdce": {
 "drug:phentermine/excretion[urine_ph:acidic_faster]": "opus"
 },
@@ -3117,6 +3120,9 @@
 "receptor:5ht2a/effects[antagonism:sws_increase]": "opus",
 "receptor:5ht6/effects[antagonism:sws_increase]": "opus"
 },
+"q_322adbc60e8b": {
+"collective:brainstem": "opus"
+},
 "q_32374364ed77": {
 "drug:desipramine/excretion[route:fecal]": "opus",
 "drug:desipramine/excretion[route:renal]": "opus"
@@ -4109,6 +4115,9 @@
 "drug:scopolamine/bindings[m3:antagonist]": "sonnet",
 "drug:scopolamine/bindings[m4:antagonist]": "sonnet"
 },
+"q_41ff4ddcc3f8": {
+"collective:diencephalon": "opus"
+},
 "q_4201cd19ad5b": {
 "drug:gabapentin/brands[Horizant]": "sonnet"
 },
@@ -4152,6 +4161,9 @@
 "q_42d29df72bf5": {
 "drug:ephedrine/bindings[net:releaser]": "sonnet",
 "drug:ephedrine/categories": "sonnet"
+},
+"q_42ef12893d09": {
+"collective:brainstem": "opus"
 },
 "q_42f0634a7195": {
 "drug:ziconotide/first_approval": "opus"
@@ -4469,6 +4481,9 @@
 "drug:pizotifen/seizure_threshold[lowers]": "opus",
 "drug:pizotifen/seizure_threshold[possibly_lowers]": "opus"
 },
+"q_480783d7bb84": {
+"collective:basal_ganglia": "opus"
+},
 "q_4808dd4a48f5": {
 "receptor:5ht2a/effects[agonism:hallucinations]": "opus",
 "receptor:5ht2a/effects[agonism:psychosis]": "opus"
@@ -4629,6 +4644,9 @@
 "drug:thiothixene/bindings[m4:antagonist]": "sonnet",
 "drug:thiothixene/bindings[m5:antagonist]": "sonnet"
 },
+"q_4a5c9607bae4": {
+"collective:brainstem": "opus"
+},
 "q_4a5fe9aa05ae": {
 "drug:ethanol/excretion[route:renal]": "opus"
 },
@@ -4725,6 +4743,10 @@
 },
 "q_4bb5f460b618": {
 "drug:hydromorphone/categories": "sonnet"
+},
+"q_4bc4fb3e00f2": {
+"collective:dorsal_striatum": "opus",
+"collective:ventral_striatum": "opus"
 },
 "q_4be2a84acf63": {
 "drug:vilazodone/nbn": "sonnet"
@@ -5290,6 +5312,9 @@
 "q_552c546e2e35": {
 "drug:viloxazine/nbn": "sonnet"
 },
+"q_5540ff51fbe9": {
+"collective:lentiform_nucleus": "opus"
+},
 "q_55441c2e7226": {
 "drug:eslicarbazepine_acetate/seizure_threshold[raises]": "opus"
 },
@@ -5587,6 +5612,9 @@
 },
 "q_5b65909be0e4": {
 "drug:rimonabant/first_approval": "opus"
+},
+"q_5b6e68aa6548": {
+"collective:striatum": "opus"
 },
 "q_5b718e31ee8b": {
 "drug:dothiepin/categories": "sonnet"
@@ -6701,6 +6729,9 @@
 "q_6cee8019ee5f": {
 "receptor:5ht2c/effects[antagonism:anxiety]": "opus"
 },
+"q_6cfdcba5ec5d": {
+"collective:brainstem": "opus"
+},
 "q_6d29e3cf2569": {
 "drug:quetiapine/categories": "sonnet"
 },
@@ -7631,6 +7662,9 @@
 },
 "q_7c886e180be6": {
 "drug:bromocriptine/categories": "opus"
+},
+"q_7c973121972c": {
+"collective:brainstem": "opus"
 },
 "q_7c98cd837703": {
 "receptor:m1/classification[synaptic]": "opus",
@@ -9226,6 +9260,9 @@
 "q_95956dd7fe11": {
 "drug:codeine/categories": "sonnet"
 },
+"q_95a84b5a549d": {
+"collective:brainstem": "opus"
+},
 "q_95cc74cc94bf": {
 "drug:cyclizine/bindings[h1:antagonist]": "opus"
 },
@@ -10570,6 +10607,9 @@
 },
 "q_a9216a393eff": {
 "drug:tizanidine/tmax": "opus"
+},
+"q_a94e2b1cc0e8": {
+"collective:corpus_striatum": "opus"
 },
 "q_a957f8d4011c": {
 "drug:nortriptyline/originator": "opus"
@@ -13361,6 +13401,9 @@
 "q_d7948d109d92": {
 "drug:methysergide/withdrawals[us:2002]": "opus"
 },
+"q_d79883c19b38": {
+"collective:striatum": "opus"
+},
 "q_d798befd745c": {
 "drug:ziprasidone/nbn": "sonnet"
 },
@@ -13707,6 +13750,9 @@
 },
 "q_dd72521ac999": {
 "drug:quazepam/nbn": "sonnet"
+},
+"q_dd93a6a8b82b": {
+"collective:diencephalon": "opus"
 },
 "q_dd93dcb6541e": {
 "drug:mianserin/half_life": "sonnet"
@@ -14707,6 +14753,9 @@
 "drug:buspirone/excretion[route:fecal]": "opus",
 "drug:buspirone/excretion[route:renal]": "opus"
 },
+"q_edc6afcb7321": {
+"collective:diencephalon": "opus"
+},
 "q_edcb0d1c4a18": {
 "drug:dihydroergotamine/originator": "opus"
 },
@@ -15135,6 +15184,9 @@
 "projection:mammillary_R->thalamus_R": "opus",
 "projection:mammillary_R->thalamus_R/transmitter": "opus"
 },
+"q_f45275e9b098": {
+"collective:ventral_striatum": "opus"
+},
 "q_f45813057a5c": {
 "drug:melatonin/excretion[route:renal]": "opus"
 },
@@ -15290,6 +15342,9 @@
 "drug:quetiapine/bindings[alpha1b:antagonist]": "sonnet",
 "drug:quetiapine/bindings[alpha1c:antagonist]": "sonnet",
 "drug:quetiapine/bindings[alpha1d:antagonist]": "sonnet"
+},
+"q_f670e3bfd6ea": {
+"collective:diencephalon": "opus"
 },
 "q_f676586a1500": {
 "drug:deutetrabenazine/brands[Austedo XR]": "sonnet"
@@ -15600,6 +15655,9 @@
 },
 "q_fb6eb6ef503c": {
 "drug:zonisamide/excretion[route:renal]": "opus"
+},
+"q_fb9b66cb03af": {
+"collective:ventral_striatum": "opus"
 },
 "q_fba4e5de7037": {
 "drug:furosemide/formulations[ir]/half_life": "opus",

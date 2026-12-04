@@ -155,6 +155,7 @@ KIND_LABELS = {
     "circuits": "Functional circuits",
     "functional_areas": "Functional areas (Brodmann, BETA)",
     "networks": "Large-scale networks (BETA)",
+    "collectives": "Structure collectives",
     "projection_groups": "Projection groups",
     "receptors": "Receptor system/family",
     "receptor_class": "Receptor mechanism class",

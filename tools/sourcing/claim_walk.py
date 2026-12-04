@@ -42,7 +42,8 @@ EXCLUDE_CORPUS = {"allen_ahba"}
 UNPLACED = "*"
 
 # The emitted collections the walk reads, as ``data`` keys (``meta`` is one object).
-COLLECTIONS = ("structures", "projections", "circuits", "functional_areas", "networks", "projection_groups",
+COLLECTIONS = ("structures", "projections", "circuits", "functional_areas", "networks", "collectives",
+               "projection_groups",
                "receptors", "drugs", "metabolites", "addons")
 
 
@@ -557,6 +558,13 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
             add(q, f"The {n['name']} spans Brodmann areas {', '.join(n['areas'])} "
                    f"(structures: {', '.join(n['structures'])}).",
                 CS.site("network", n["id"]))
+
+    kind["now"] = "collectives"
+    for c in data.get("collectives", []):
+        for q in _qids(c.get("sources", [])):
+            add(q, f"The {c['name']} is made up of (among the modeled structures): "
+                   f"{', '.join(c['structures'])}.",
+                CS.site("collective", c["id"]))
 
     kind["now"] = "projection_groups"
     for g in data["projection_groups"]:
