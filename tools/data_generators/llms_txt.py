@@ -20,6 +20,11 @@ from lib.i18n_catalogue import catalogue as _catalogue  # noqa: E402
 
 SITE_URL = "https://neurarium.olicorne.org"
 REPO_URL = "https://github.com/thiswillbeyourgithub/neurarium"
+# The `#tabs=<kind>:<id>` kinds the viewer opens (js/boot/url-bindings.js TAB_OPENERS,
+# minus the id-less `browser` / `simulation` tabs); tools/tests/test_llms_txt.py fails
+# when the two drift.
+DEEP_LINK_KINDS = ("drug", "target", "structure", "connection", "circuit", "collective",
+                   "area", "network", "group", "enzyme", "effect")
 # The author credit opening llms.txt and every /api/ page (render_api.with_byline),
 # matching the viewer's "by Olivier Cornelis" byline (index.html common.byline).
 AUTHOR, AUTHOR_URL = "Olivier Cornelis", "https://olicorne.org/en"
@@ -140,7 +145,7 @@ Static JSON Lines (one record per line) and JSON, regenerated from the repositor
 
 ## Linking a person to a view
 
-Hash deep links open detail panels: `{SITE_URL}/#tabs=drug:sertraline` (kinds `drug`, `target`, `structure`, `circuit`, `collective`, `group`, `enzyme`; several comma-separated, e.g. `#tabs=drug:sertraline,target:d2`).
+Hash deep links open detail panels: `{SITE_URL}/#tabs=drug:sertraline` (kinds {', '.join(f'`{k}`' for k in DEEP_LINK_KINDS)}; a `connection` is `<from>-><to>`, e.g. `connection:vta->accumbens`, an `area` a Brodmann id, e.g. `area:ba4`; several comma-separated, e.g. `#tabs=drug:sertraline,target:d2`).
 
 DrugsMap, every drug placed by a PCA of its binding profile (an example of a tool built on these data files alone), is at `https://drugsmap.olicorne.org/` (also `{SITE_URL}/drugs-map`), filterable by hash: `#dmcat=<category ids, comma-separated>`, `#dmyear=<from>-<to>`; its README: `{REPO_URL}/blob/main/public/drugs-map/README.md`.
 

@@ -5,6 +5,7 @@ Run: ``python -m unittest tools.tests.test_llms_txt``
 
 from __future__ import annotations
 
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -23,6 +24,18 @@ class RenderTest(unittest.TestCase):
         self.assertIn("7 source quotes", text)
         self.assertIn(llms_txt.CONTACT_URL, text)
         self.assertIn(llms_txt.REPO_URL, text)
+
+    def test_deep_link_kinds_match_the_viewer(self):
+        """Every `#tabs=` kind the viewer opens is listed, and only those: an `area:` link
+        an agent was never told about is as useless as a `receptor:` one that opens nothing."""
+        js = (Path(__file__).resolve().parents[2] / "public" / "js" / "boot"
+              / "url-bindings.js").read_text(encoding="utf-8")
+        block = js[js.index("const TAB_OPENERS = {"):js.index("const openTabKey")]
+        kinds = set(re.findall(r"^    (\w+): \(", block, re.M)) - {"browser", "simulation"}
+        self.assertEqual(kinds, set(llms_txt.DEEP_LINK_KINDS))
+        text = llms_txt.render("1.2.3", {}, [], 0)
+        for k in llms_txt.DEEP_LINK_KINDS:
+            self.assertIn(f"`{k}`", text)
 
     def test_undescribed_collection_raises(self):
         with self.assertRaises(KeyError):
