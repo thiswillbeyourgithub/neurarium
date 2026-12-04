@@ -162,7 +162,7 @@ export function oralDuration(drug, field) {
  * unreachable: the peak is then clamped just under that bound (a very short-lived
  * drug simply peaks early). Bisection on log(ka).
  */
-function absorptionRate(ke, tmax) {
+export function absorptionRate(ke, tmax) {
   const tCap = 0.99 / ke;
   const t = Math.min(tmax, tCap);
   let lo = Math.log(ke * 1.000001), hi = Math.log(ke * 1e6);

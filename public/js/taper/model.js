@@ -1,0 +1,365 @@
+// The taper planner model (BETA): pure functions, no DOM, so the maths is tested on
+// its own (node --test, tools/tests/taper_model.test.mjs) and the page
+// (js/taper/main.js) only draws what comes out of here. Built with the help of
+// Claude Code.
+//
+// WHAT IT DOES: given a drug, the daily dose taken now, the dose sizes that can be
+// made from the products on sale, the hours intakes are allowed and the total
+// duration, it proposes a stepwise withdrawal where every step removes the SAME
+// share of target occupancy (a "hyperbolic" taper: big cuts in mg early, tiny ones at
+// the end), then fits each step's ideal dose to what the products allow, using the
+// timing of intakes (two a day, one every other day, ...) to reach in-between
+// averages a single pill cannot.
+//
+// HOW THE OCCUPANCY CURVE IS KNOWN, the three tiers (the page always says which):
+//   A. a measured human PET / SPECT figure (node kind drug_occupancy): an ED50 in mg,
+//      or an occupancy at a dose, converted with `ed50FromAnchor`;
+//   B. an assumed anchor: "dose X occupies about Y%" (a reference dose and a class
+//      occupancy), same conversion, shown as an assumption the visitor can edit;
+//   C. no anchor: each step cuts the same FRACTION of the dose (`fractionTargets`),
+//      ending on the smallest dose that can be made.
+//
+// SHORTCUTS, every one of them (the page's warnings repeat them):
+//   1. One target, hyperbolic occupancy occ = C / (C + ED50) (Hill slope 1): no other
+//      receptor, no competition, no regional difference.
+//   2. One-compartment first-order kinetics with ONE half-life (parent or an active
+//      metabolite, the visitor picks), absorption from the sourced time-to-peak
+//      (sim-model `absorptionRate`). Concentration is expressed in "daily-dose
+//      equivalents": the steady-state mean of D mg/day reads D, so an ED50 in mg/day
+//      applies with no clearance, volume or bioavailability needed.
+//   3. Equal occupancy decrements; receptor adaptation (why withdrawal symptoms lag
+//      the dose) is NOT modeled: step length is only checked against the half-life.
+//   4. The products are the ones marketed in France (BDPM), scored tablets split in
+//      equal parts, drops counted whole.
+
+import { absorptionRate } from "../sim-model.js";
+
+const LN2 = Math.log(2);
+const SCALE = 1000;           // amounts are compared in integer micro-units of mg
+const MAX_CELLS = 40000;      // cap on the dose-combination table
+const SS_SAMPLES = 96;        // samples per day for a steady-state profile
+export const MAX_CYCLE_DAYS = 3;
+
+// ---- occupancy ----------------------------------------------------------------
+
+/** Share (0..1) of the target occupied at concentration `c` (same unit as `ed50`). */
+export function occupancy(c, ed50) {
+  return c > 0 ? c / (c + ed50) : 0;
+}
+
+/** The concentration (or steady daily dose) occupying share `p` (0..1). */
+export function doseForOccupancy(p, ed50) {
+  if (!(p > 0)) return 0;
+  return ed50 * p / (1 - p);
+}
+
+/** ED50 from one anchor "`dose` occupies `pct` %": dose·(100-pct)/pct. */
+export function ed50FromAnchor(dose, pct) {
+  if (!(dose > 0) || !(pct > 0) || !(pct < 100)) return null;
+  return dose * (100 - pct) / pct;
+}
+
+/**
+ * Tier A: the ED50 (mg) a drug's measured nodes imply for one target, the geometric
+ * mean of every mg ED50 and every at-dose figure converted (a range at its midpoint).
+ * Plasma EC50s are skipped (no clearance in the data to turn them into a dose).
+ * Returns `{ed50, used: [nodes]}` or null.
+ */
+export function measuredEd50(nodes, target) {
+  const used = [];
+  const logs = [];
+  for (const n of nodes || []) {
+    if (n.target !== target) continue;
+    const v = n.valueMax != null ? (n.value + n.valueMax) / 2 : n.value;
+    let e = null;
+    if (n.measure === "ed50" && n.unit === "mg") e = v;
+    else if (n.measure === "at_dose" && n.doseUnit === "mg") e = ed50FromAnchor(n.dose, v);
+    if (e > 0) { used.push(n); logs.push(Math.log(e)); }
+  }
+  if (!logs.length) return null;
+  return { ed50: Math.exp(logs.reduce((a, b) => a + b, 0) / logs.length), used };
+}
+
+/** The target with the most usable tier-A figures (first seen wins a tie), or null. */
+export function bestTarget(nodes) {
+  const counts = new Map();
+  for (const n of nodes || []) {
+    if (measuredEd50([n], n.target)) counts.set(n.target, (counts.get(n.target) || 0) + 1);
+  }
+  let best = null;
+  for (const [t, c] of counts) if (best === null || c > counts.get(best)) best = t;
+  return best;
+}
+
+// ---- step targets -------------------------------------------------------------
+
+/**
+ * Tier A/B: `steps` daily-dose targets removing equal occupancy shares, the last
+ * jump (to zero, after the plan) as big as the others. From 60 mg with ED50 7.9 and
+ * 7 steps: occupancy 88% -> 77, 66, 55, 44, 33, 22, 11% -> 0.
+ */
+export function occupancyTargets(d0, ed50, steps) {
+  const p0 = occupancy(d0, ed50);
+  const out = [];
+  for (let i = 0; i < steps; i++) {
+    const p = p0 * (steps - i) / (steps + 1);
+    out.push({ dose: doseForOccupancy(p, ed50), occ: p });
+  }
+  return out;
+}
+
+/**
+ * Tier C: `steps` targets cutting the same fraction each time, the last one being
+ * `floor` (the smallest dose that can be made), from which the plan stops.
+ */
+export function fractionTargets(d0, floor, steps) {
+  const f = Math.min(floor, d0);
+  const r = Math.pow(f / d0, 1 / steps);
+  const out = [];
+  for (let i = 1; i <= steps; i++) out.push({ dose: d0 * Math.pow(r, i), occ: null });
+  return out;
+}
+
+/**
+ * Default step count: one step per `minDays` (at least 5 half-lives so a step reaches
+ * its steady state, and at least 2 days), clamped to 1..12.
+ */
+export function defaultSteps(days, halfLifeH) {
+  const minDays = Math.max(2, Math.ceil(5 * (halfLifeH || 24) / 24));
+  return Math.max(1, Math.min(12, Math.floor(days / minDays)));
+}
+
+// ---- dose units ---------------------------------------------------------------
+
+/**
+ * The amounts (mg) one intake can hold, from the products' units, with the fewest
+ * pieces for each. `units`: `[{label, strength, parts}]`, `parts` = how many equal
+ * pieces it splits into (2 for a scored tablet, 1 otherwise). Returns
+ * `{amounts: [mg ascending, 0 first], pieces(mg) -> [{label, strength, parts, count}]}`.
+ * >>> doseTable([{label: "37.5 mg tablet", strength: 37.5, parts: 2}], 75).amounts
+ * [0, 18.75, 37.5, 56.25, 75]
+ */
+export function doseTable(units, maxMg) {
+  const portions = [];
+  for (const u of units || []) {
+    if (!(u.strength > 0)) continue;
+    const parts = Math.max(1, u.parts || 1);
+    for (let j = 1; j <= parts; j++) {
+      portions.push({ unit: u, frac: j / parts, size: Math.round(u.strength * j / parts * SCALE) });
+    }
+  }
+  if (!portions.length) return { amounts: [0], pieces: () => [] };
+  const g = portions.map((p) => p.size).reduce(gcd);
+  const cells = Math.min(MAX_CELLS, Math.floor(Math.round(maxMg * SCALE) / g));
+  const best = new Int32Array(cells + 1).fill(-1);   // fewest pieces, -1 = unreachable
+  const via = new Int32Array(cells + 1).fill(-1);
+  best[0] = 0;
+  for (let c = 1; c <= cells; c++) {
+    for (let i = 0; i < portions.length; i++) {
+      const s = portions[i].size / g;
+      if (s > c || best[c - s] < 0) continue;
+      const pieces = best[c - s] + 1;
+      if (best[c] < 0 || pieces < best[c]) { best[c] = pieces; via[c] = i; }
+    }
+  }
+  const amounts = [];
+  for (let c = 0; c <= cells; c++) if (best[c] >= 0) amounts.push(c * g / SCALE);
+  const pieces = (mg) => {
+    let c = Math.round(mg * SCALE / g);
+    if (Math.abs(c * g - mg * SCALE) > 1 || c < 0 || c > cells || best[c] < 0) return null;
+    const tally = new Map();
+    while (c > 0) {
+      const p = portions[via[c]];
+      const key = `${p.unit.label}|${p.frac}`;
+      const row = tally.get(key) || { label: p.unit.label, strength: p.unit.strength,
+        parts: p.unit.parts || 1, frac: p.frac, count: 0 };
+      row.count += 1;
+      tally.set(key, row);
+      c -= p.size / g;
+    }
+    return [...tally.values()];
+  };
+  return { amounts, pieces };
+}
+
+function gcd(a, b) {
+  while (b) [a, b] = [b, a % b];
+  return a;
+}
+
+/** `n` intake hours spread evenly over the allowed window `[start, end]` (hours). */
+export function slotHours(start, end, n) {
+  if (n <= 1) return [start];
+  const span = end - start;
+  return Array.from({ length: n }, (_, i) => start + span * i / (n - 1));
+}
+
+// ---- kinetics -----------------------------------------------------------------
+
+/** `{ke, ka}` per hour from a half-life and a time-to-peak (hours); ka null = bolus. */
+export function rates(halfLifeH, tmaxH) {
+  const ke = LN2 / halfLifeH;
+  if (!(tmaxH > 0)) return { ke, ka: null };
+  let ka = absorptionRate(ke, tmaxH);
+  if (Math.abs(ka - ke) < 1e-9 * ke) ka = ke * 1.001;
+  return { ke, ka };
+}
+
+/**
+ * Concentration (daily-dose equivalents, mg/day) `dt` hours after one intake of
+ * 1 mg: area-normalized so a steady mean of D mg/day reads D.
+ */
+function kernel(dt, { ke, ka }) {
+  if (dt <= 0) return 0;
+  const shape = ka ? ka / (ka - ke) * (Math.exp(-ke * dt) - Math.exp(-ka * dt))
+    : Math.exp(-ke * dt);
+  return 24 * ke * shape;
+}
+
+/** Steady-state version of `kernel` for a pattern repeating every `period` hours. */
+function kernelSteady(dt, period, { ke, ka }) {
+  const e = (k) => Math.exp(-k * dt) / (1 - Math.exp(-k * period));
+  const shape = ka ? ka / (ka - ke) * (e(ke) - e(ka)) : e(ke);
+  return 24 * ke * shape;
+}
+
+/**
+ * Steady-state profile of a repeating pattern: `intakes` `[{t, mg}]` within one
+ * `period` (hours). Returns `{mean, min, max}` of concentration, or of occupancy when
+ * `ed50` is given.
+ */
+export function steadyProfile(intakes, period, k, ed50 = null) {
+  const n = Math.round(SS_SAMPLES * period / 24);
+  let sum = 0, min = Infinity, max = -Infinity;
+  for (let s = 0; s < n; s++) {
+    const t = period * (s + 0.5) / n;   // mid-interval: a left sum would miss the peaks
+    let c = 0;
+    for (const it of intakes) {
+      const dt = ((t - it.t) % period + period) % period || period;
+      c += it.mg * kernelSteady(dt, period, k);
+    }
+    const v = ed50 ? occupancy(c, ed50) : c;
+    sum += v;
+    if (v < min) min = v;
+    if (v > max) max = v;
+  }
+  return { mean: sum / n, min, max };
+}
+
+// ---- fitting a step to the products -------------------------------------------
+
+/** Indices (of `n` slots) holding the `k` larger amounts, spread evenly (Bresenham). */
+function spread(n, k) {
+  const out = new Set();
+  for (let i = 0; i < k; i++) out.add(Math.floor((i + 0.5) * n / k));
+  return out;
+}
+
+/**
+ * The best way to take `target` mg/day with these amounts: over a cycle of 1..
+ * `maxCycle` days, with 1..`maxPerDay` intakes a day at evenly spread allowed hours,
+ * every intake one of two neighbouring amounts (so the doses stay even), placed
+ * evenly. Scored on the steady state: mean error first, then swing, then the number
+ * of intakes. `occTarget` + `ed50` score in occupancy, else in relative dose.
+ * Returns `{intakes: [{day, hour, mg}], cycle, perDay, mean, min, max}` (mean / min /
+ * max in occupancy, or mg/day without an ED50).
+ */
+export function fitStep(target, { amounts, window, maxPerDay, maxCycle = MAX_CYCLE_DAYS,
+  k, ed50 = null }) {
+  if (!(target > 0)) return { intakes: [], cycle: 1, perDay: 0, mean: 0, min: 0, max: 0 };
+  const goal = ed50 ? occupancy(target, ed50) : target;
+  const norm = ed50 ? 1 : target;
+  let best = null;
+  for (let cycle = 1; cycle <= maxCycle; cycle++) {
+    for (let perDay = 1; perDay <= maxPerDay; perDay++) {
+      const hours = slotHours(window[0], window[1], perDay);
+      const slots = cycle * perDay;
+      const each = target * cycle / slots;
+      let hi = amounts.findIndex((a) => a >= each);
+      if (hi < 0) hi = amounts.length - 1;
+      const lo = Math.max(0, amounts[hi] > each ? hi - 1 : hi);
+      const aLo = amounts[lo], aHi = amounts[hi];
+      const nHi = aHi > aLo
+        ? Math.max(0, Math.min(slots, Math.round((target * cycle - slots * aLo) / (aHi - aLo))))
+        : slots;
+      const big = spread(slots, nHi);
+      const intakes = [];
+      for (let s = 0; s < slots; s++) {
+        const mg = big.has(s) ? aHi : aLo;
+        if (mg > 0) intakes.push({ day: Math.floor(s / perDay), hour: hours[s % perDay], mg });
+      }
+      if (!intakes.length) continue;
+      const prof = steadyProfile(intakes.map((i) => ({ t: 24 * i.day + i.hour, mg: i.mg })),
+        24 * cycle, k, ed50);
+      const score = Math.abs(prof.mean - goal) / norm
+        + 0.5 * (prof.max - prof.min) / norm
+        + 0.002 * intakes.length / cycle;
+      if (!best || score < best.score) {
+        best = { score, intakes, cycle, perDay, ...prof };
+      }
+    }
+  }
+  if (!best) return { intakes: [], cycle: 1, perDay: 0, mean: 0, min: 0, max: 0 };
+  // Dropping the drug altogether beats a pattern that misses by more than it gives.
+  if (Math.abs(best.mean - goal) > goal) {
+    return { intakes: [], cycle: 1, perDay: 0, mean: 0, min: 0, max: 0 };
+  }
+  delete best.score;
+  return best;
+}
+
+// ---- the whole plan -----------------------------------------------------------
+
+/**
+ * A full taper. `opts`: `{d0, days, steps, ed50 (null = tier C), halfLifeH, tmaxH,
+ * units, window: [startH, endH], maxPerDay}`. Returns `{targets, steps: [{from, to,
+ * target, fit}], trace: [{t, c, occ}], floor}` with `from`/`to` in days (day 0 = the
+ * first reduced day), `trace` hourly from 3 days before to the washout.
+ */
+export function planTaper(opts) {
+  const { d0, days, steps, ed50 = null, halfLifeH, tmaxH, units, window, maxPerDay } = opts;
+  const k = rates(halfLifeH, tmaxH);
+  const table = doseTable(units, d0 * 2);
+  const floor = table.amounts.find((a) => a > 0) / MAX_CYCLE_DAYS;
+  const targets = ed50 ? occupancyTargets(d0, ed50, steps) : fractionTargets(d0, floor, steps);
+  const fitOpts = { amounts: table.amounts, window, maxPerDay, k, ed50 };
+  const len = days / steps;
+  const out = targets.map((tg, i) => ({
+    from: i * len, to: (i + 1) * len, target: tg, fit: fitStep(tg.dose, fitOpts),
+  }));
+  const start = fitStep(d0, fitOpts);
+  const intakes = [];
+  const lead = Math.max(3, Math.ceil(7 * halfLifeH / 24));
+  pushPattern(intakes, start, -lead, 0);
+  for (const s of out) pushPattern(intakes, s.fit, s.from, s.to);
+  const tail = Math.max(2, Math.ceil(5 * halfLifeH / 24));
+  return { targets, steps: out, start, pieces: table.pieces, floor,
+    trace: trace(intakes, -Math.min(lead, 3) * 24, (days + tail) * 24, k, ed50) };
+}
+
+/** Repeat a fitted pattern over days [from, to) as absolute intakes `{t, mg}`. */
+function pushPattern(into, fit, from, to) {
+  if (!fit.intakes.length) return;
+  for (let d0 = Math.ceil(from); d0 < to; d0 += fit.cycle) {
+    for (const i of fit.intakes) {
+      const day = d0 + i.day;
+      if (day < to) into.push({ t: 24 * day + i.hour, mg: i.mg });
+    }
+  }
+}
+
+/** Hourly `{t, c, occ}` from `t0` to `t1` hours (occ null without an ED50). */
+export function trace(intakes, t0, t1, k, ed50) {
+  const horizon = 10 * LN2 / k.ke + (k.ka ? 10 / k.ka : 0);
+  const out = [];
+  let first = 0;
+  for (let t = t0; t <= t1; t += 1) {
+    while (first < intakes.length && t - intakes[first].t > horizon) first += 1;
+    let c = 0;
+    for (let i = first; i < intakes.length && intakes[i].t < t; i++) {
+      c += intakes[i].mg * kernel(t - intakes[i].t, k);
+    }
+    out.push({ t, c, occ: ed50 ? occupancy(c, ed50) : null });
+  }
+  return out;
+}
