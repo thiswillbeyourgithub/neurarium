@@ -1,6 +1,26 @@
 {
   "versions": [
     {
+      "version": "3.195.4",
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "A pathway name that covers several routes (Striatopallidal runs from the caudate and from the putamen, on both sides) now shows once in search instead of once per route: picking it lights every route, and its panel lists each one",
+          "commits": [
+            "cacd29f8"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Structure collectives (striatum, basal ganglia...), large-scale networks and projection groups now show their Wikipedia illustration, and the nucleus basalis and the pineal gland got one too",
+          "commits": [
+            "b04f57cd"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.195.3",
       "date": "2026-12-04",
       "entries": [
