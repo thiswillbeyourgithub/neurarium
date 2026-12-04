@@ -27,7 +27,7 @@ export function buildCollectiveLegend(data, onPick) {
   h.textContent = t("panel.collectives");
   host.appendChild(h);
   const actions = document.getElementById("structures-actions");
-  body.insertBefore(host, actions ? actions.nextSibling : body.firstChild);
+  body.insertBefore(host, actions?.parentNode === body ? actions.nextSibling : body.firstChild);
   return appendBrowseRows(host, { captionKey: "collectives.legendHint", kind: "collective",
     items: collectives.map((c) => ({ ...c, label: c.name })),
     count: (c) => new Set(c.structures.map(stripSide)).size,
