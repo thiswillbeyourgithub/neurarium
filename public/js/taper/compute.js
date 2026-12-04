@@ -70,12 +70,14 @@ export const patternDose = (fit) =>
   fit.intakes.reduce((a, i) => a + i.mg, 0) / (fit.cycle || 1);
 
 /**
- * The page's caveats, `[{key, params}]` (i18n keys under `taper.warn.`), most specific
- * first; the shortcuts every plan shares close the list.
+ * The page's caveats, `[{key, params}]` (i18n keys under `taper.warn.`): the
+ * thought-experiment disclaimer heads the list, then the most specific ones; the
+ * shortcuts every plan shares close it.
  */
 export function warningsFor(drug, r) {
   const w = [];
   const add = (key, params = {}) => w.push({ key, params });
+  add("experiment");
   if (Math.abs(patternDose(r.plan.start) - r.d0) > START_TOLERANCE * r.d0) {
     add("startOff", { dose: r.d0, made: round(patternDose(r.plan.start)) });
   }

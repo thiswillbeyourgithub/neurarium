@@ -84,3 +84,7 @@ test("nonlinear kinetics: raised by the derived autoModulation or an authored ad
   const addons = new Map([["drug:venlafaxine:drug.metabolism", [{ id: "x" }]]]);
   assert.ok(keys(computeTaper(venlafaxine, {}, unitLabel, addons)).includes("nonlinear"));
 });
+
+test("the thought-experiment disclaimer heads every plan's caveats", () => {
+  assert.equal(keys(computeTaper(venlafaxine, {}, unitLabel))[0], "experiment");
+});

@@ -18,6 +18,10 @@
 .tp-units legend { color: var(--muted); font-weight: 600; padding: 0 4px; }
 .tp-unit { display: flex; align-items: center; gap: 5px; }
 
+/* The thought-experiment disclaimer, above the form so it is read before any plan. */
+.tp-experiment { margin: 0 0 12px; padding: 8px 12px; border-left: 3px solid var(--sem-missing);
+  background: rgba(var(--ink), 0.05); border-radius: 0 8px 8px 0; font-size: 13px; font-weight: 600; }
+
 .tp-section { margin: 18px 0 0; }
 .tp-section h2 { font-size: 15px; margin: 0 0 4px; }
 .tp-note, .tp-empty { color: var(--muted); font-size: 12.5px; margin: 0 0 8px; line-height: 1.45; }
@@ -39,7 +43,7 @@
 .tp-table td div + div { margin-top: 2px; }
 .tp-warnings { margin: 0; padding-left: 18px; font-size: 12.5px; line-height: 1.5; }
 .tp-warn { margin: 0 0 4px; }
-.tp-warn-notAdvice { font-weight: 600; }
+.tp-warn-notAdvice, .tp-warn-experiment { font-weight: 600; }
 @media (max-width: 560px) {
   .tp-table { font-size: 11.5px; }
   .tp-table th, .tp-table td { padding: 4px 4px; }
