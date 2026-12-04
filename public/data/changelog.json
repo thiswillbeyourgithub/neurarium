@@ -1,6 +1,30 @@
 {
   "versions": [
     {
+      "version": "3.192.0",
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "category": "added",
+          "text": "New beta panel section on 163 drugs, \"Dose units (France)\": the strengths French oral products are sold in (per tablet, capsule, sachet or drop), and whether the label lets a tablet split into 2 or 4 equal doses, each read off the official French drug database",
+          "commits": [
+            "fa3ea2e9",
+            "0677dd16",
+            "1c29314a"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "555 dose units over 163 drugs, each citing its product's composition line or the label sentence giving a drop's size or a tablet's splitting",
+          "commits": [
+            "74587ce3",
+            "44917ec4",
+            "7c25b954"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.191.0",
       "date": "2026-12-03",
       "entries": [
