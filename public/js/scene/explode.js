@@ -3,14 +3,7 @@
 // width under zoom, and the auto-spread that eases the slider.
 
 import * as THREE from "three";
-
-// Explode slider is 0..1; this is how much extra radial distance the most
-// outward regions travel at slider = 1 (as a multiple of their base distance
-// from the brain center). Large enough that full separation spreads the regions
-// well apart (the deep nuclei get plenty of room to be inspected); the camera
-// maxDistance (see initThree) is comfortably beyond the farthest region so the
-// user can zoom out to see the whole spread.
-export const EXPLODE_STRENGTH = 2.5;
+import { spreadDistance } from "./fit.js"; // the slider-to-distance scale (shared with the camera)
 
 /**
  * Position every region for a given explode amount, pushing each radially
@@ -25,7 +18,7 @@ export const EXPLODE_STRENGTH = 2.5;
 export function applyExplode(meshes, amount, arrows, fast = false) {
   for (const mesh of meshes) {
     const { base, dir } = mesh.userData;
-    const distance = base.length() * amount * EXPLODE_STRENGTH;
+    const distance = spreadDistance(base.length(), amount);
     mesh.position.copy(base).addScaledVector(dir, distance);
   }
   // Arrows follow the moved centers.

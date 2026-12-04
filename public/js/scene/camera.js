@@ -2,12 +2,15 @@
 // keys (applyViewParams, used by tools/shot.py).
 
 import * as THREE from "three";
-import { EXPLODE_STRENGTH } from "./explode.js";
+import { EXPLODE_STRENGTH, fitDepth, spreadCenter } from "./fit.js";
 import { QUERY, isFramedView } from "../boot/query.js";
 
 // Padding around the whole assembled brain when a load / the reset button frames it
 // (createCameraFocus fitAll): 1 would touch the viewport edge.
 const FIT_ALL_MARGIN = 1.15;
+// Padding around a framed set of structures (a connection's ends, a collective with
+// its pathway ends, a drug's regions): an exact vertex fit, so a little air is enough.
+const SET_MARGIN = 1.15;
 // Headings around the vertical axis the whole-brain fit must hold at (fitAll).
 const FIT_HEADINGS = 8;
 
@@ -95,6 +98,11 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
   // dialed in. The layout scales linearly with this (applyExplode pushes each
   // region to base * (1 + amount * EXPLODE_STRENGTH)).
   let lastExplode = 0;
+  // The spread amount a framing tween already framed for (frameSet), while the
+  // auto-spread that reaches it is still running, else null. Until it lands the
+  // explode handler neither re-aims nor auto-zooms: the framing holds the final
+  // layout's center + distance, and either would pull it off that.
+  let pendingExplode = null;
   const spreadScale = (a) => 1 + a * EXPLODE_STRENGTH;
   // A structure's own (fixed) radius in world units: its geometry bounding sphere
   // scaled by the mesh scale. Cached on first use (geometry never changes).
@@ -151,10 +159,13 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
     camera.setViewOffset(w, h, w / 2 - w * k * (0.5 + offset.x), h / 2 - h * k * (0.5 - offset.y), w * k, h * k);
   };
 
-  // Distance at which a bounding sphere of `radius` fits the vertical FOV,
-  // padded by `margin` (a bigger margin leaves more context around the target).
-  const fitDistance = (radius, margin) =>
-    (radius / Math.sin(THREE.MathUtils.degToRad(camera.fov) / 2)) * margin;
+  // Distance at which a bounding sphere of `radius` fits the narrower of the two
+  // FOVs (the horizontal one on a portrait phone), padded by `margin` (a bigger
+  // margin leaves more context around the target).
+  const fitDistance = (radius, margin) => {
+    const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2);
+    return (radius / Math.sin(Math.atan(tanV * Math.min(1, camera.aspect)))) * margin;
+  };
 
   // The present view direction (target -> camera, unit length).
   const viewDir = () => {
@@ -163,14 +174,15 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
     return dir.normalize();
   };
 
-  // Whole-brain fit, seen from `center` along each of `dirs`: the smallest distance at
-  // which every visible vertex lands inside the viewport on both axes from all of
-  // them, and inside the part the expanded panel leaves clear (the screen offset
-  // slides the brain there, so only that part counts), times `margin`. Exact rather
-  // than a bounding sphere: the sphere around the brain's box is much wider than the
-  // brain seen from any side, which left a desktop load framed far too loosely. One
-  // pass over the vertices, only on a load / reset, never per frame.
-  const measureFit = (center, dirs, margin) => {
+  // The smallest distance from `center` at which every vertex of `items` (default:
+  // every visible mesh, unmoved), each shifted by its `shift`, lands inside the
+  // viewport on both axes seen along each of `dirs`, and inside the part the expanded
+  // panel leaves clear (the screen offset slides the brain there, so only that part
+  // counts), times `margin`. Exact rather than a bounding sphere: the sphere around a
+  // set's box is much wider than the set seen from any side, which framed a whole
+  // brain or a spread collective far too loosely. One pass over the vertices, only on
+  // a load / reset / focus, never per frame.
+  const measureFit = (center, dirs, margin, items = null) => {
     const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2);
     const clearV = tanV * (1 - 2 * Math.abs(offsetTarget.y));
     const clearH = tanV * camera.aspect * (1 - 2 * Math.abs(offsetTarget.x));
@@ -178,18 +190,16 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
       const right = new THREE.Vector3().crossVectors(camera.up, dir).normalize();
       return { dir, right, up: new THREE.Vector3().crossVectors(dir, right) };
     });
+    const list = items || meshes.filter((m) => m.visible).map((mesh) => ({ mesh, shift: null }));
     const v = new THREE.Vector3();
     let dist = 0;
-    for (const mesh of meshes) {
-      if (!mesh.visible) continue;
+    for (const { mesh, shift } of list) {
       const pos = mesh.geometry.attributes.position;
       mesh.updateMatrixWorld();
       for (let i = 0; i < pos.count; i++) {
         v.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld).sub(center);
-        for (const a of axes) {
-          const z = v.dot(a.dir);
-          dist = Math.max(dist, z + Math.abs(v.dot(a.right)) / clearH, z + Math.abs(v.dot(a.up)) / clearV);
-        }
+        if (shift) v.add(shift);
+        for (const a of axes) dist = Math.max(dist, fitDepth(v, a, clearH, clearV));
       }
     }
     return Math.max(controls.minDistance, dist * margin);
@@ -226,6 +236,30 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
       start: performance.now(),
       duration: 500,
     };
+  }
+
+  // Frame `meshList` as it will sit at spread `explode` (the auto-spread target the
+  // caller just started) when that is past the present amount, else as it sits now.
+  // The spread runs alongside the tween, so framing the present (assembled) layout
+  // lands tight on the brain's center just before it blows apart past the frame
+  // edge. Each mesh is shifted from its present position to its predicted one
+  // (fit.js spreadCenter, the move applyExplode will make), then measureFit fits
+  // those shifted vertices exactly from the present view direction.
+  function frameSet(meshList, explode, margin) {
+    const amount = explode != null && explode > lastExplode + 1e-3 ? explode : lastExplode;
+    const items = [...new Set(meshList.filter(Boolean))].map((mesh) => {
+      const at = spreadCenter(mesh.userData.base, mesh.userData.dir, amount);
+      return { mesh, shift: new THREE.Vector3(at.x, at.y, at.z).sub(mesh.position) };
+    });
+    if (!items.length) return;
+    box.makeEmpty();
+    for (const { mesh, shift } of items) {
+      box.union(new THREE.Box3().setFromObject(mesh).translate(shift));
+    }
+    const center = box.getCenter(new THREE.Vector3());
+    tweenTo(center, 0, 0, measureFit(center, [viewDir()], margin, items));
+    pendingExplode = amount > lastExplode ? amount : null;
+    focused = null; // a set isn't a single structure to track
   }
 
   // The live center of whatever is currently focused (the dimmed-in set the viewer
@@ -265,15 +299,13 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
      * Frame a connection by fitting both of its endpoint structures, so picking
      * a pathway in the search recenters on the two regions it links.
      * @param {import("./arrows.js").ProjectionArrow} arrow
+     * @param {{explode?: number|null, siblings?: object[]}} [opts]  `explode` is the
+     *   auto-spread target just started (frameSet), so the frame fits the spread
+     *   layout rather than the present one; `siblings` the opposite-hemisphere twin
+     *   arrows lit with it, whose ends are framed too
      */
-    focusConnection(arrow) {
-      box.makeEmpty();
-      box.expandByObject(arrow.fromMesh);
-      box.expandByObject(arrow.toMesh);
-      box.getBoundingSphere(sphere);
-      tweenTo(sphere.center, sphere.radius, 1.8);
-      // A connection isn't a single structure to track, so stop following one.
-      focused = null;
+    focusConnection(arrow, { explode = null, siblings = [] } = {}) {
+      frameSet([arrow, ...siblings].flatMap((a) => [a.fromMesh, a.toMesh]), explode, SET_MARGIN);
     },
     /**
      * Frame an arbitrary set of structure meshes by fitting their combined
@@ -282,17 +314,10 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
      * a single structure (the set isn't one), so it clears `focused` like
      * focusConnection.
      * @param {THREE.Mesh[]} meshList
+     * @param {{explode?: number|null}} [opts]  as focusConnection
      */
-    focusMeshes(meshList) {
-      box.makeEmpty();
-      let any = false;
-      for (const m of meshList) {
-        if (m && m.visible) { box.expandByObject(m); any = true; }
-      }
-      if (!any) return;
-      box.getBoundingSphere(sphere);
-      tweenTo(sphere.center, sphere.radius, 1.8);
-      focused = null;
+    focusMeshes(meshList, { explode = null } = {}) {
+      frameSet(meshList.filter((m) => m && m.visible), explode, SET_MARGIN);
     },
     /** Recenter the pivot on the middle of the brain and frame the whole thing. */
     recenter() {
@@ -326,6 +351,7 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
      * is focused.
      */
     reaimFocused() {
+      if (pendingExplode != null) { trackPivot = false; return; } // see frameSet
       trackPivot = focusCenter(tmpVec);
       if (trackPivot && anim) anim.toTarget.copy(tmpVec);
     },
@@ -343,6 +369,10 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
     zoomForExplode(amount) {
       const ratio = boundingRadiusAt(amount) / boundingRadiusAt(lastExplode);
       lastExplode = amount;
+      if (pendingExplode != null) { // the framing already holds this spread (frameSet)
+        if (amount >= pendingExplode - 1e-3) pendingExplode = null;
+        return;
+      }
       if (Math.abs(ratio - 1) < 1e-6) return;
       tmpVec.copy(camera.position).sub(controls.target).multiplyScalar(ratio);
       camera.position.copy(controls.target).add(tmpVec);
@@ -369,9 +399,15 @@ export function createCameraFocus({ camera, controls, meshes, getFocusMeshes }) 
       offsetTarget.y = y;
       offsetTarget.k = k;
     },
+    /** The user took the Separate slider over from an auto-spread: re-aim and
+     *  auto-zoom follow the slider again (see frameSet). */
+    releaseSpreadFraming() {
+      pendingExplode = null;
+    },
     /** Abort any running tween (used when the user starts interacting). */
     cancel() {
       anim = null;
+      pendingExplode = null; // the auto-zoom resumes from wherever the user takes it
       trackPivot = false; // a manual camera grab wins over the pivot-follow
     },
     /** Advance the active tween; call once per frame before controls.update().

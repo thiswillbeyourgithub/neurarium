@@ -13,6 +13,7 @@ import { buildTargetLegend } from "../legend/targets.js";
 import { buildCollectiveLegend } from "../legend/anatomy.js";
 import { buildDrugLegend } from "../legend/drugs.js";
 import { TYPING_SETTLE_MS } from "./toolbar.js";
+import { withPathwayEnds } from "../scene/fit.js";
 
 const { t } = window.__I18N__;
 
@@ -75,16 +76,19 @@ export function wireFocus({
   // its legend row and open its tab, whose reopen thunk re-runs the focus. `watch`
   // (an animation controller) drops the row highlight the moment the focus stops
   // being exactly that region set; `buildLegend(toggle)` returns the row reflector.
-  const createSceneFocus = ({ kind, apply, show, title, watch = null, buildLegend = null, spread = false }) => {
+  // `frameOf(meshSet)` widens what a framing fits beyond the focused set (a
+  // collective's lit pathways reach regions outside it).
+  const createSceneFocus = ({ kind, apply, show, title, watch = null, buildLegend = null, spread = false,
+    frameOf = (meshSet) => meshSet }) => {
     let activeId = null;
     let reflect = () => {};
     const go = (item, opts = {}) => {
       const { frame = false, preview = false } = opts;
       const meshSet = apply(item);
       if (preview) return;
-      autoSpreadIfDeep(meshSet, { force: spread });
+      const spreadTo = autoSpreadIfDeep(meshSet, { force: spread });
       show(item, opts);
-      if (frame && meshSet.length) focus.focusMeshes(meshSet);
+      if (frame && meshSet.length) focus.focusMeshes(frameOf(meshSet), { explode: spreadTo });
       activeId = item.id;
       reflect(activeId);
       openDetailTab(`${kind}:${item.id}`, title(item), () => go(item));
@@ -298,7 +302,6 @@ export function wireFocus({
   // one was built; a pathway with no drawn arrow just re-renders the panel.
   const connectionKey = (proj) => `connection:${proj.from}->${proj.to}`;
   const selectConnection = (arrow, { frame = false, isolate = false, preview = false, siblings = [] } = {}) => {
-    if (frame && !preview) focus.focusConnection(arrow);
     // A search result or a detail-panel connection row puts the pathway "fully in
     // focus" like every other search pick: pin the arrow + its two endpoints opaque
     // and dim the rest of the brain (setCircuit), the same focus a projection-group
@@ -307,6 +310,7 @@ export function wireFocus({
     // `isolate` so re-activating the tab restores the dim. `siblings` are the
     // opposite-hemisphere twin arrow(s): a search pick collapses L/R twins into one
     // row and pins both sides, so "corticothalamic" lights both, not just the right.
+    let spreadTo = null;
     if (isolate && arrow.fromMesh && arrow.toMesh) {
       const ends = [arrow.fromMesh, arrow.toMesh];
       const pins = [arrow];
@@ -316,8 +320,10 @@ export function wireFocus({
         pins.push(sib);
       }
       selection.setCircuit(ends, pins);
-      if (!preview) autoSpreadIfDeep(ends);
+      if (!preview) spreadTo = autoSpreadIfDeep(ends);
     }
+    // Framed after the spread starts, so the frame fits the layout it heads for.
+    if (frame && !preview) focus.focusConnection(arrow, { explode: spreadTo, siblings });
     selection.selectArrow(arrow); // halo the arrow on top of the focus
     if (preview) return; // hover preview: scene focus only, no panel/tab
     const proj = arrow.projection;
@@ -406,6 +412,9 @@ export function wireFocus({
         return itemMeshes;
       },
       show, title: (item) => item.name, watch, buildLegend, spread,
+      // Lit pathways (setCircuit with no pin lights every arrow touching a member):
+      // frame their far ends too, or e.g. Striatum frames only the midline nuclei.
+      frameOf: pathways ? (meshSet) => withPathwayEnds(meshSet, arrows) : undefined,
     });
   };
   const focusArea = createOverlayFocus({

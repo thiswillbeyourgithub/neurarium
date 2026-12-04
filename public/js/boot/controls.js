@@ -222,15 +222,22 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   // blows the brain fully apart so the structure isn't buried under the cortex.
   // A manual slider grab cancels it (so the user always wins).
   const autoSpread = createAutoSpread({ slider: explode, apply: applyExplodeAmount });
-  explode.addEventListener("input", () => autoSpread.cancel());
+  explode.addEventListener("input", () => {
+    autoSpread.cancel();
+    focus.releaseSpreadFraming();
+  });
   // True when a focused set contains anything that isn't an outer lobe, i.e. a
   // structure that would otherwise sit hidden inside the assembled brain.
   const hasDeep = (meshList) =>
     meshList.some((m) => m && m.userData.structure && m.userData.structure.group !== "lobe");
   // `force` spreads whatever the set holds (a collective: its pathways run between
-  // structures the assembled brain hides, even when its members are lobes).
+  // structures the assembled brain hides, even when its members are lobes). Returns
+  // the spread amount it heads for (null when it leaves the layout alone), which the
+  // camera framing takes so it fits the spread brain, not the assembled one.
   const autoSpreadIfDeep = (meshList, { force = false } = {}) => {
-    if (force || hasDeep(meshList)) autoSpread.spreadTo(1);
+    if (!force && !hasDeep(meshList)) return null;
+    autoSpread.spreadTo(1);
+    return 1;
   };
 
   // Shift + wheel drives the Separate slider instead of zooming the camera. The
