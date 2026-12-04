@@ -1,0 +1,65 @@
+// Unit tests for public/js/taper/compute.js (the taper page's pure entry: form state ->
+// plan + prescription + warnings), run by `node --test tools/tests/taper_compute.test.mjs`
+// and, from the Python suite, by tools/tests/test_js_units.py.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { computeTaper, defaultDose, patternDose } from "../../public/js/taper/compute.js";
+import { unitLabel } from "../../public/js/taper/params.js";
+
+const unit = (per, release, amount) => ({ per, release, amount, unit: "mg", parts: 1,
+  perLabel: per, products: [] });
+
+const venlafaxine = {
+  id: "venlafaxine", label: "Venlafaxine",
+  halfLife: { hours: 3, hours_max: 7 },
+  formulations: [{ release: "ir", tmax: { hours: 2 } }, { release: "xr", tmax: null }],
+  metabolites: [{ id: "odv", name: "Desvenlafaxine", halfLife: { hours: 9, hours_max: 13 } }],
+  doseUnits: [unit("capsule", "xr", 37.5), unit("capsule", "xr", 75), unit("tablet", "ir", 50)],
+  enzymes: [{ enzyme: "cyp2d6", label: "CYP2D6", role: "substrate" }],
+  occupancy: [{ target: "sert", targetName: "SERT", measure: "ed50", unit: "mg", value: 10 }],
+};
+
+const keys = (r) => r.warnings.map((w) => w.key);
+
+test("defaults: IR first, largest unit, tier A from the PET node", () => {
+  const r = computeTaper(venlafaxine, {}, unitLabel);
+  assert.equal(r.release, "ir");
+  assert.equal(r.d0, 50);
+  assert.equal(r.ed.tier, "A");
+  assert.equal(r.days, 56);
+  assert.ok(r.plan.steps.length >= 1);
+  assert.ok(keys(r).includes("enzymes"));
+  assert.ok(keys(r).at(-1) === "notAdvice");
+});
+
+test("an extended-release plan has an assumed peak and counts capsules", () => {
+  const r = computeTaper(venlafaxine, { release: "xr", dose: 150, weeks: 4, steps: 4 }, unitLabel);
+  assert.equal(r.release, "xr");
+  assert.ok(keys(r).includes("tmaxAssumed"));
+  assert.equal(r.rx.unmade, 0);
+  assert.ok(r.rx.rows.every((row) => Number.isInteger(row.units)));
+  assert.equal(defaultDose(r.units), 75);
+});
+
+test("the metabolite half-life, tier C and dropped units", () => {
+  const r = computeTaper(venlafaxine, { release: "xr", hl: "odv", tier: "C",
+    skip: new Set(["capsule:xr:75"]) }, unitLabel);
+  assert.equal(r.choice.key, "odv");
+  assert.deepEqual(r.units.map((u) => u.strength), [37.5]);
+  assert.equal(r.allUnits.length, 2);
+  assert.ok(keys(r).includes("metabolite") && keys(r).includes("tierC"));
+  assert.equal(r.ed.ed50, null);
+});
+
+test("every unit dropped, or no half-life, is an error not a crash", () => {
+  assert.equal(computeTaper(venlafaxine, { release: "ir", skip: new Set(["tablet:ir:50"]) },
+    unitLabel).error, "noUnits");
+  assert.equal(computeTaper({ ...venlafaxine, halfLife: null, metabolites: [] }, {}, unitLabel)
+    .error, "noHalfLife");
+});
+
+test("a current dose the products cannot make is flagged", () => {
+  const r = computeTaper(venlafaxine, { release: "xr", dose: 20 }, unitLabel);
+  assert.ok(keys(r).includes("startOff"), keys(r).join());
+  assert.equal(patternDose({ intakes: [{ mg: 37.5 }, { mg: 37.5 }], cycle: 2 }), 37.5);
+});

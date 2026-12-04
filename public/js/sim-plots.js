@@ -44,7 +44,7 @@ export function formatKi(nM) {
  * durations a reader already thinks in (hours, then half-days, then days and weeks),
  * so a 10-day range is labelled every 2 days rather than every 38.4 hours.
  */
-function timeStep(span) {
+export function timeStep(span) {
   for (const c of [1, 2, 3, 6, 12, 24, 48, 72, 120, 168, 336, 720]) {
     if (span / c <= 8) return c;
   }
