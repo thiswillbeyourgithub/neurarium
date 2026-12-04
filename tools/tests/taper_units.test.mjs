@@ -71,3 +71,12 @@ test("describePieces writes fractions as glyphs, biggest piece first", () => {
 function close(a, b, tol = 1e-6) {
   assert.ok(Math.abs(a - b) <= tol, `${a} != ${b}`);
 }
+
+test("two products of one strength are two checkboxes: unticking one keeps the other", () => {
+  // Alprazolam's 0.25 mg comes as a plain tablet and a scored one: two rows, one strength.
+  const rows = [row("tablet", "ir", 0.25, 1), row("tablet", "ir", 0.25, 2)];
+  assert.notEqual(unitKey(rows[0]), unitKey(rows[1]));
+  const left = plannerUnits(rows, ["ir"], (r) => `${r.amount} ${r.per}`, new Set([unitKey(rows[0])]));
+  assert.equal(left.length, 1);
+  assert.equal(left[0].row, rows[1]);
+});

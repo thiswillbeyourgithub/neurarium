@@ -38,7 +38,7 @@ test("defaults: every release's units ticked, largest unit, tier A from the PET 
 
 test("an extended-release plan has an assumed peak and counts capsules", () => {
   const r = computeTaper(venlafaxine, { dose: 150, weeks: 4, steps: 4,
-    skip: new Set(["tablet:ir:50"]) }, unitLabel);
+    skip: new Set(["tablet:ir:50:1"]) }, unitLabel);
   assert.deepEqual(r.units.map((u) => u.release), ["xr", "xr"]);
   assert.ok(keys(r).includes("tmaxAssumed"));
   assert.equal(r.warnings.find((w) => w.key === "tmaxAssumed").params.form, "xr");
@@ -49,7 +49,7 @@ test("an extended-release plan has an assumed peak and counts capsules", () => {
 
 test("the metabolite half-life, tier C and dropped units", () => {
   const r = computeTaper(venlafaxine, { hl: "odv", tier: "C",
-    skip: new Set(["capsule:xr:75", "tablet:ir:50"]) }, unitLabel);
+    skip: new Set(["capsule:xr:75:1", "tablet:ir:50:1"]) }, unitLabel);
   assert.equal(r.choice.key, "odv");
   assert.deepEqual(r.units.map((u) => u.strength), [37.5]);
   assert.equal(r.allUnits.length, 3);
@@ -59,7 +59,7 @@ test("the metabolite half-life, tier C and dropped units", () => {
 
 test("every unit dropped, or no half-life, is an error not a crash", () => {
   assert.equal(computeTaper(venlafaxine,
-    { skip: new Set(["tablet:ir:50", "capsule:xr:37.5", "capsule:xr:75"]) }, unitLabel).error, "noUnits");
+    { skip: new Set(["tablet:ir:50:1", "capsule:xr:37.5:1", "capsule:xr:75:1"]) }, unitLabel).error, "noUnits");
   assert.equal(computeTaper({ ...venlafaxine, halfLife: null, metabolites: [] }, {}, unitLabel)
     .error, "noHalfLife");
 });
@@ -75,13 +75,13 @@ test("tier B takes its ED50 from the anchor, the current dose by default", () =>
 });
 
 test("a current dose the products cannot make is flagged", () => {
-  const r = computeTaper(venlafaxine, { dose: 20, skip: new Set(["tablet:ir:50"]) }, unitLabel);
+  const r = computeTaper(venlafaxine, { dose: 20, skip: new Set(["tablet:ir:50:1"]) }, unitLabel);
   assert.ok(keys(r).includes("startOff"), keys(r).join());
   assert.equal(patternDose({ intakes: [{ mg: 37.5 }, { mg: 37.5 }], cycle: 2 }), 37.5);
 });
 
 test("only the IR tablet ticked: no assumed peak, the plan uses only it", () => {
-  const r = computeTaper(venlafaxine, { skip: new Set(["capsule:xr:37.5", "capsule:xr:75"]) }, unitLabel);
+  const r = computeTaper(venlafaxine, { skip: new Set(["capsule:xr:37.5:1", "capsule:xr:75:1"]) }, unitLabel);
   assert.equal(r.assumedTmax, null);
   assert.ok(!keys(r).includes("tmaxAssumed"));
   assert.deepEqual(r.rx.rows.map((row) => row.strength), [50]);

@@ -26,8 +26,12 @@ export function releasesOf(rows) {
   return [...new Set((rows || []).map((r) => r.release))];
 }
 
-/** Stable key of one dose-unit row: "tablet:ir:25". */
-export const unitKey = (r) => `${r.per}:${r.release}:${Number(r.amount)}`;
+/**
+ * Stable key of one dose-unit row: "tablet:ir:25:2". The label split is part of it, since
+ * one strength can come as two rows (a plain and a scored 0.25 mg alprazolam tablet), and
+ * a shared key let unticking one silently drop the other.
+ */
+export const unitKey = (r) => `${r.per}:${r.release}:${Number(r.amount)}:${r.parts || 1}`;
 
 /**
  * The planner units of these releases, in their order: `[{key, label, strength, parts,
