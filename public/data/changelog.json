@@ -1,6 +1,53 @@
 {
   "versions": [
     {
+      "version": "3.193.0",
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "category": "added",
+          "text": "New beta page, the taper planner (linked from the Drugs section): pick a drug and your current dose, and it proposes a stepwise withdrawal that lowers brain target occupancy in even steps (hyperbolic dose cuts), from the measured PET occupancy where one is sourced, else from an occupancy you assume, else as a relative taper",
+          "commits": [
+            "932cdd02",
+            "9b312a7b",
+            "c6aecf7f",
+            "200390d8",
+            "32f220e4",
+            "1564a68d",
+            "1b3839c6",
+            "d2bad1da"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "Each step says which French product to take, how much and at what time, within the hours you allow and over the length you choose: plain tablets may be cut in 2 or 4 with a pill cutter, capsules and extended-release forms are never cut beyond their label, and the timing does the fine tuning when the dose cannot",
+          "commits": [
+            "932cdd02",
+            "9b312a7b",
+            "1564a68d"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "The page plots the modeled drug level and occupancy over the whole taper, counts how many of each product to prescribe, and lists its caveats (enzyme variability not modeled, linear kinetics assumed, not medical advice); the whole plan lives in the link, so it can be shared",
+          "commits": [
+            "32f220e4",
+            "1564a68d",
+            "78838162"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "The planner prefers one product per intake (19 drops rather than a quarter tablet plus 13 drops) and never writes an every-day pattern as a repeating multi-day one",
+          "commits": [
+            "7176407b",
+            "3ed2eec8",
+            "8256a09b"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.192.0",
       "date": "2026-12-04",
       "entries": [
