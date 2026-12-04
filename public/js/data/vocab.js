@@ -57,6 +57,8 @@ export function readVocab(metaRecord) {
   // PET occupancy vocabularies (BETA): measure / regimen id -> label.
   const occupancyMeasures = localizeMap(metaRecord.occupancy_measures);
   const occupancyRegimens = localizeMap(metaRecord.occupancy_regimens);
+  // Dose-unit kinds (BETA, BDPM #27): tablet / capsule / drop ... -> label.
+  const doseUnitPers = localizeMap(metaRecord.dose_unit_pers);
   // Drug-level effect kinds (BETA: sleep, seizure threshold), in panel order:
   // [{kind, field, section, labels: effect -> label}].
   const drugEffectKinds = (metaRecord.drug_effect_kinds || []).map((k) => ({
@@ -130,6 +132,7 @@ export function readVocab(metaRecord) {
     excretionAspects,
     occupancyMeasures,
     occupancyRegimens,
+    doseUnitPers,
     drugEffectKinds,
     releaseLabels,
     drugTargets,

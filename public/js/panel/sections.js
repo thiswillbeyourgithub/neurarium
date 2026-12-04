@@ -8,6 +8,7 @@ import { deriveReleaseChanges, transmitterVars } from "../release-modulation.js"
 import { formatConditions, groupWorkup } from "../workup.js";
 import { formatValue, groupExcretion } from "../excretion.js";
 import { formatOccupancy, groupOccupancy } from "../occupancy.js";
+import { formatDoseUnit, formatProducts, groupDoseUnits } from "../dose-units.js";
 import { groupByVariant, variantsForDrug } from "../receptor-variants.js";
 import { groupByMode } from "../receptor-effects.js";
 import { EFFECT_GROUPINGS, groupPossibleEffects, loadEffectGrouping, saveEffectGrouping }
@@ -457,6 +458,29 @@ export function makeSections(P) {
     close();
   };
 
+  // A drug panel's "Dose units (France)" section (BETA): one row per drug_dose_units
+  // node (a strength a French oral product offers), grouped by unit, the products
+  // offering it after the figure, each with its pill.
+  const appendDoseUnits = (drug) => {
+    const hasUnits = (d) => !!(d.doseUnits && d.doseUnits.length);
+    const has = hasUnits(drug);
+    const { group, close } = betaSection("doseUnits", "drug.doseUnits", "drug.doseUnitsHint",
+      { grouped: true, subKey: "drug.doseUnitsSub", empty: has ? null : "drug",
+        extra: otherFormsExtra(drug, "doseUnits", hasUnits) });
+    if (!has) return close();
+    for (const g of groupDoseUnits(drug.doseUnits)) {
+      const list = group(g.label);
+      for (const n of g.rows) {
+        const li = el("li", "eff-row");
+        li.appendChild(el("span", "loc-name", formatDoseUnit(n, t("drug.doseUnitsSplit"))));
+        li.appendChild(el("span", "workup-cond", formatProducts(n)));
+        li.appendChild(nodePill(n));
+        list.appendChild(li);
+      }
+    }
+    close();
+  };
+
   // A drug panel's section for one drug-level effect kind (BETA, meta
   // drug_effect_kinds, e.g. "Seizure threshold"): one row per node of kind `k`, keyed
   // by its `section` (tour anchor, icon, drug.<section>* i18n keys).
@@ -482,7 +506,7 @@ export function makeSections(P) {
   };
 
   return {
-    appendDemographics, appendExcretion, appendOccupancy, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,
+    appendDemographics, appendExcretion, appendOccupancy, appendDoseUnits, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,
     appendPossibleEffects, appendReleaseChanges, appendVariants, appendWorkup,
     betaHeading, betaSection, derivedRow, effectLink, inStructure, linkName,
     variantRow, viaChip,

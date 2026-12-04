@@ -51,6 +51,7 @@ export const KIND_GROUPS = [
     { label: "drug.workup", kinds: [["drug_workup", "nodes.k.drug_workup"]] },
     { label: "drug.excretion", kinds: [["drug_excretion", "nodes.k.drug_excretion"]] },
     { label: "drug.occupancy", kinds: [["drug_occupancy", "nodes.k.drug_occupancy"]] },
+    { label: "drug.doseUnits", kinds: [["drug_dose_units", "nodes.k.drug_dose_units"]] },
     { label: "drug.sleep", kinds: [["drug_sleep", "nodes.k.drug_sleep"]] },
     { label: "drug.seizure", kinds: [["drug_seizure_threshold", "nodes.k.drug_seizure_threshold"]] },
   ] },

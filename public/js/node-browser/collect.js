@@ -11,6 +11,7 @@ import { formatBbb, formatLogP, formatTpsa } from "../physchem.js";
 import { formatWorkup } from "../workup.js";
 import { formatExcretion } from "../excretion.js";
 import { formatOccupancy } from "../occupancy.js";
+import { formatDoseUnit } from "../dose-units.js";
 import { transmitterVars } from "../release-modulation.js";
 import { stripSide } from "../util.js";
 import { shownGrade } from "../grades.js";
@@ -370,6 +371,11 @@ export function collectNodes(data, deps, opts = {}) {
     for (const n of d.occupancy || []) {
       push("drug_occupancy", d.name,
         `${t("drug.occupancyShort")} ${n.targetName}, ${formatOccupancy(n, t("drug.occupancyAtDose"))}`,
+        n.provenance, go, n);
+    }
+    for (const n of d.doseUnits || []) {
+      push("drug_dose_units", d.name,
+        `${t("drug.doseUnitsShort")} ${n.perLabel}, ${formatDoseUnit(n, t("drug.doseUnitsSplit"))}`,
         n.provenance, go, n);
     }
     if (d.originator) {

@@ -48,6 +48,7 @@ export const SECTION_ICONS = {
   workup: "clipboard-check", // Monitoring (drug)
   excretion: "droplet", // Excretion (drug)
   occupancy: "crosshair", // Brain target occupancy (drug)
+  doseUnits: "pill", // Dose units sold in France (drug)
   sleep: "moon", // Sleep (drug)
   seizure: "activity", // Seizure threshold (drug)
   regions: "map-pin", // Regional distribution (receptor / target)

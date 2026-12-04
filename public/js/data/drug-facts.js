@@ -1,5 +1,5 @@
 // The per-drug scalar facts: description, NbN, class, kinetics, formulations,
-// regulatory history, TDM, physicochemistry, workup, excretion, PET occupancy, the drug-level effect
+// regulatory history, TDM, physicochemistry, workup, excretion, PET occupancy, dose units, the drug-level effect
 // kinds (sleep, seizure threshold). One graded node each.
 
 import { localize } from "./localize.js";
@@ -14,7 +14,7 @@ const pkValue = (v) => (v ? { ...v, uncertainty: mapUncertainty(v.uncertainty) }
 export function resolveDrugFacts(d, v) {
   const { drugCategoryLabels, releaseLabels, historyCountries, historyAgencies,
           historyScopes, withdrawalReasons, workupTests, workupTimings, excretionAspects,
-          occupancyMeasures, occupancyRegimens, drugTargets, drugEffectKinds } = v;
+          occupancyMeasures, occupancyRegimens, doseUnitPers, drugTargets, drugEffectKinds } = v;
   d.description = d.description ? localize(d.description) : "";
   // Provenance grade of the description (llm synthesis vs a sourced Wikipedia
   // lead); the panel shows a pill beside it.
@@ -178,6 +178,18 @@ export function resolveDrugFacts(d, v) {
       uncertainty: mapUncertainty(x.uncertainty),
     };
   });
+  // Dose units sold in France (kind drug_dose_units, BETA): one node per (unit, release,
+  // mg per unit, equal parts), rendered by js/dose-units.js + panel/sections.js
+  // appendDoseUnits, and read by the taper planner (taper.html).
+  d.doseUnits = (d.dose_units || []).map((x) => ({
+    per: x.per, perLabel: doseUnitPers[x.per] || x.per,
+    release: x.release, releaseLabel: releaseLabels[x.release] || x.release,
+    amount: x.amount, unit: x.unit, parts: x.parts,
+    products: x.products || [],
+    sources: mapSources(x.sources),
+    provenance: strongestGrade(x.sources),
+    uncertainty: mapUncertainty(x.uncertainty),
+  }));
   // Pre-prescription workup (kind drug_workup, BETA): one node per (test, timing) the
   // French label (RCP 4.2 / 4.3 / 4.4) asks for, rendered by js/workup.js + main.js.
   d.workup = (d.workup || []).map((w) => ({
