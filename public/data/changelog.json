@@ -1,6 +1,40 @@
 {
   "versions": [
     {
+      "version": "3.194.0",
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "category": "added",
+          "text": "Taper planner: every French product of every release is listed as a checkbox, all ticked by default; untick one (out of stock, not tolerated) and the plan is recomputed without it, and the choice is kept in the link. Immediate and extended release products may now share one intake, each absorbing at its own time to peak",
+          "commits": [
+            "bbff9467"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "Taper planner: a notice above the form says the page is purely a thought experiment so far, not a recommendation",
+          "commits": [
+            "91091314"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Taper planner: consecutive steps that take the same doses are merged into one longer step",
+          "commits": [
+            "3009f291"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "Taper planner: the nonlinear kinetics warning now uses the same test as the drug panel, so it fires for every drug the panel flags",
+          "commits": [
+            "e15523bd"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.193.0",
       "date": "2026-12-04",
       "entries": [
