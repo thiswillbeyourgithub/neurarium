@@ -236,11 +236,8 @@ export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, 
       keywords: effect.keywords || "",
       select: () => focusEffect(effect),
     })),
-    // Named circuits (the loops in the Projections section): a pick isolates the
-    // loop, plays its traveling pulse and opens its panel, exactly like its legend
-    // row, so search reaches them too (part of "anything from search == the panel").
     // Structure collectives ("striatum", "basal ganglia"): a pick lights every member,
-    // like a network; aliases ("neostriatum") are search-only, like a structure's.
+    // like a network, and spreads them; aliases ("neostriatum") are search-only, like a structure's.
     ...(data.collectives || []).map((col) => ({
       type: "collective",
       label: `${col.name} · ${t("search.tagCollective")}`,
@@ -268,6 +265,9 @@ export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, 
       select: () => focusNetwork(net, { frame: true }),
       preview: () => focusNetwork(net, { preview: true }),
     })),
+    // Named circuits (the loops in the Projections section): a pick isolates the
+    // loop, plays its traveling pulse and opens its panel, exactly like its legend
+    // row, so search reaches them too (part of "anything from search == the panel").
     ...(data.circuits || []).map((circuit) => ({
       type: "circuit",
       label: `${circuit.name} · ${t("search.tagCircuit")}`,

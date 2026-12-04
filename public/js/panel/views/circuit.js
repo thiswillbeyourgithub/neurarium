@@ -1,7 +1,7 @@
 // The Circuit view: a named circuit's member regions and the pathways between them.
 
-import { stripSide } from "../../util.js";
 import { emptySection } from "../dom.js";
+import { structureList } from "./area.js";
 
 const { t } = window.__I18N__;
 
@@ -17,7 +17,7 @@ const { t } = window.__I18N__;
 export function showCircuit(P, circuit) {
   const {
     appendPathwayList, appendReference, appendSourcedHeading, appendWikiImages, body,
-    clearBody, data, el, finishBody, locationList,
+    clearBody, data, el, finishBody,
   } = P;
   clearBody("circuit");
   body.appendChild(el("h2", "info-title", circuit.name));
@@ -43,29 +43,18 @@ export function showCircuit(P, circuit) {
   });
 
   // Structures in the loop, deduped to bases (so the two hemispheres collapse
-  // to one row), each rendered as a link that jumps to the region via
-  // onStructurePick (locationList wires the click; the `.info-locations` class
+  // to one row, structureList shared with the area / network / collective views),
+  // each a link that jumps to the region via onStructurePick (locationList wires the click; the `.info-locations` class
   // gives it the clickable link styling). No per-structure source pill: a
   // structure's membership in the loop is not a separate sourced claim, it is
   // part of the circuit node itself, which is already graded on the heading
   // above (`circuit.provenance`). Each linked structure carries its own anatomy
   // grade on its own panel.
-  const seen = new Set();
-  const names = [];
-  const bases = [];
-  for (const id of circuit.structures) {
-    const base = stripSide(id);
-    if (seen.has(base)) continue;
-    seen.add(base);
-    const s = data.byId.get(id);
-    names.push(s ? s.base_name : base);
-    bases.push(base);
-  }
-  if (bases.length) {
+  if (circuit.structures.length) {
     const where = el("div", "info-locations");
     where.dataset.tourSec = "structures"; // guided-tour section anchor
     where.appendChild(el("h3", null, t("circuit.structures")));
-    where.appendChild(locationList(names, bases));
+    where.appendChild(structureList(P, circuit.structures));
     body.appendChild(where);
   } else {
     body.appendChild(emptySection(el("h3", null, t("circuit.structures")), "circuit",
