@@ -16,7 +16,8 @@ Serving every response with ``Cache-Control: no-store`` makes the browser refetc
 each module on every load, so a plain reload always runs the code currently on
 disk. Use this instead of ``python -m http.server`` while developing.
 
-It also serves ``/derived/effects.json``, the viewer's effect index, which is never
+It serves the short page addresses (``/taper``, ``/drugs-map``, see ``CLEAN_PAGES``) as
+prod does. It also serves ``/derived/effects.json``, the viewer's effect index, which is never
 committed nor under ``public/``: rebuilt from ``<root>/data`` by
 ``render_api.write_effects`` (the same writer the Docker image runs at build time)
 whenever a file under ``<root>/data`` changed since the last build, so a fresh
@@ -49,6 +50,9 @@ import render_api  # noqa: E402 (write_effects: the build-time effect index)
 
 DERIVED = "/derived/"
 EFFECTS = "effects.json"
+# The pages served at a short address without their `.html`, as the prod Caddyfile's
+# `rewrite /<page> /<page>.html` lines do (tools/tests/test_serve.py holds the two in step).
+CLEAN_PAGES = ("drugs-map", "taper")
 
 
 class NoCacheHandler(SimpleHTTPRequestHandler):
@@ -119,6 +123,9 @@ class NoCacheHandler(SimpleHTTPRequestHandler):
         stock lookup under ``--root``."""
         if self.derived_dir is not None and self._derived_name(path) == EFFECTS:
             return str(self._effects())
+        clean = path.split("?", 1)[0].split("#", 1)[0]
+        if clean.lstrip("/") in CLEAN_PAGES:
+            path = f"{clean}.html"
         return super().translate_path(path)
 
     def end_headers(self) -> None:

@@ -139,6 +139,10 @@
 	# its own `rewrite / /drugs-map.html` in the OUTER proxy (public/drugs-map/README.md).
 	redir /drugs-map/ /drugs-map 308
 	rewrite /drugs-map /drugs-map.html
+	# The taper planner likewise at /taper (its scripts live under js/taper/, so no folder
+	# shadows it, but a trailing slash would still break its relative asset paths).
+	redir /taper/ /taper 308
+	rewrite /taper /taper.html
 
 	# ── The Markdown twin, made findable by any LLM or agent harness ──────────
 	# Both pages are a WebGL/JS app whose HTML holds almost no text, so an agent that
@@ -164,9 +168,9 @@
 	# first link should land on the page it fetched, not on the viewer's overview. The
 	# links are root-relative so they resolve on drugsmap.olicorne.org too (the outer proxy
 	# rewrites its `/` to /drugs-map.html, so that host's root matches @map_shell here).
-	@shell path / /index.html /drugs-map /drugs-map.html /taper.html
+	@shell path / /index.html /drugs-map /drugs-map.html /taper /taper.html
 	# The taper planner (taper.html) has no README of its own: it points at the viewer's twin.
-	@viewer_shell path / /index.html /taper.html
+	@viewer_shell path / /index.html /taper /taper.html
 	@map_shell path /drugs-map /drugs-map.html
 	header @viewer_shell Link `</llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/>; rel="alternate"; type="text/markdown"; title="Markdown page per item"`
 	header @map_shell Link `</drugs-map.md>; rel="alternate"; type="text/markdown"; title="DrugsMap (Markdown)", </llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/drug/>; rel="alternate"; type="text/markdown"; title="Markdown page per drug"`

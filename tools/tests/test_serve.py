@@ -89,5 +89,38 @@ class DerivedRouteTest(unittest.TestCase):
         self.assertFalse(out.with_name("effects.json.tmp").exists())
 
 
+class CleanPagesTest(unittest.TestCase):
+    """``/taper`` serves ``taper.html`` in dev exactly as the prod Caddyfile rewrites it, so a
+    link written with the short address works in both."""
+
+    CADDY = Path(__file__).resolve().parents[2] / "docker" / "Caddyfile"
+
+    def test_every_clean_page_is_rewritten_by_caddy_too(self):
+        caddy = self.CADDY.read_text(encoding="utf-8")
+        for page in serve.CLEAN_PAGES:
+            with self.subTest(page):
+                self.assertIn(f"rewrite /{page} /{page}.html", caddy)
+                self.assertIn(f"redir /{page}/ /{page} 308", caddy)
+
+    def test_the_short_address_serves_the_page(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        for page in serve.CLEAN_PAGES:
+            (root / f"{page}.html").write_text(f"<p>{page}</p>", encoding="utf-8")
+            (root / page).mkdir()  # a same-named folder (public/drugs-map/) must not win
+        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(serve.NoCacheHandler, directory=str(root)))
+        serve.NoCacheHandler.log_message = lambda *a, **k: None
+        self.addCleanup(delattr, serve.NoCacheHandler, "log_message")
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        for page in serve.CLEAN_PAGES:
+            with self.subTest(page):
+                url = f"http://127.0.0.1:{server.server_address[1]}/{page}"
+                with urllib.request.urlopen(url) as r:
+                    self.assertEqual(r.read().decode(), f"<p>{page}</p>")
+
+
 if __name__ == "__main__":
     unittest.main()

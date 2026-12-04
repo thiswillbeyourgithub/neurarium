@@ -23,7 +23,7 @@ export const REPO_URL = "https://github.com/thiswillbeyourgithub/neurarium";
 export const readmeUrl = (lang) =>
   `${REPO_URL}/blob/main/public/drugs-map/README${lang === "fr" ? ".fr" : ""}.md`;
 /** The map page's file, relative to the site root. */
-export const MAP_PAGE = "drugs-map.html";
+export const MAP_PAGE = "drugs-map";
 
 /** The map's dedicated host, where the viewer is not served. */
 const DRUGSMAP_HOST = "drugsmap.olicorne.org";
