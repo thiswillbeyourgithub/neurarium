@@ -74,17 +74,25 @@ test("defaultSteps leaves at least five half-lives per step", () => {
   assert.equal(defaultSteps(365, 6), 12);   // capped
 });
 
-test("doseTable: a scored 37.5 mg tablet and the fewest pieces for each amount", () => {
+test("doseTable: a scored 37.5 mg tablet and the cheapest handful for each amount", () => {
   const units = [{ label: "37.5 mg tablet", strength: 37.5, parts: 2 },
     { label: "75 mg tablet", strength: 75, parts: 1 }];
   const t = doseTable(units, 150);
   assert.deepEqual(t.amounts.slice(0, 5), [0, 18.75, 37.5, 56.25, 75]);
   assert.equal(t.amounts.at(-1), 150);
   assert.deepEqual(t.pieces(75), [{ label: "75 mg tablet", strength: 75, parts: 1, frac: 1, count: 1 }]);
-  const p = t.pieces(93.75);
-  assert.equal(p.reduce((a, r) => a + r.count, 0), 2);   // one 75 mg + one half tablet
+  // One box (2 1/2 x 37.5 mg) beats two (75 mg + 1/2 x 37.5 mg): a product costs more than a piece.
+  assert.deepEqual(t.pieces(93.75).map((r) => r.label), ["37.5 mg tablet", "37.5 mg tablet"]);
   assert.equal(t.pieces(10), null);
   assert.deepEqual(doseTable([], 10).amounts, [0]);
+});
+
+test("doseTable: a small dose is drops alone, whole tablets still carry a big one", () => {
+  const t = doseTable([{ label: "25 mg tablet", strength: 25, parts: 4, per: "tablet" },
+    { label: "drop", strength: 1, parts: 1, per: "drop" }], 100);
+  assert.deepEqual(t.pieces(19), [{ label: "drop", strength: 1, parts: 1, frac: 1, count: 19 }]);
+  assert.deepEqual(t.pieces(62).map((r) => [r.label, r.frac, r.count]).sort(),
+    [["25 mg tablet", 1, 2], ["drop", 1, 12]]);
 });
 
 test("doseTable: 1 mg drops reach every whole milligram", () => {
@@ -153,6 +161,16 @@ test("planTaper (tier C): no ED50, fraction targets down to the smallest makeabl
   close(p.floor, 18.75 / 3);
   close(p.targets.at(-1).dose, p.floor);
   assert.equal(p.trace[0].occ, null);
+});
+
+test("fitStep: a one-product handful beats a cut tablet plus drops that is a hair closer", () => {
+  const t = doseTable([{ label: "25 mg tablet", strength: 25, parts: 4, per: "tablet" },
+    { label: "drop", strength: 1, parts: 1, per: "drop" }], 100);
+  const fit = fitStep(38.6, { amounts: t.amounts, simple: t.simple, cost: t.cost,
+    window: [8, 22], maxPerDay: 2, k: rates(10, 2) });
+  for (const i of fit.intakes) {
+    assert.deepEqual(t.pieces(i.mg).map((r) => r.label), ["drop"], `intake ${i.mg} mg`);
+  }
 });
 
 test("fitStep: a dose one day already makes is never stretched over a longer cycle", () => {

@@ -134,44 +134,72 @@ export function defaultSteps(days, halfLifeH) {
 // ---- dose units ---------------------------------------------------------------
 
 /**
- * The amounts (mg) one intake can hold, from the products' units, with the fewest
- * pieces for each. `units`: `[{label, strength, parts}]`, `parts` = how many equal
- * pieces it splits into (2 for a scored tablet, 1 otherwise). Returns
- * `{amounts: [mg ascending, 0 first], pieces(mg) -> [{label, strength, parts, count}]}`.
+ * What preparing one intake costs, so the planner prefers the simplest handful: a fixed
+ * price per distinct product (opening a second box is the real nuisance), then per piece
+ * (a drop is counted, a whole tablet taken, a cut piece made). 19 drops (1 + 1.9) thus
+ * beat a quarter tablet + 13 drops (2 + 2.3), while 2 tablets + 12 drops (2 + 2.2) still
+ * beat 62 drops (1 + 6.2).
+ */
+const PRODUCT_COST = 1;
+const pieceCost = (unit, frac) => (unit.per === "drop" ? 0.1 : frac < 1 ? 1 : 0.5);
+/** Products one intake may mix (more is never practical; the full set is the fallback). */
+const MAX_PRODUCTS = 3;
+/** Score weight of a day's handful price in `fitStep`: a simpler handful may miss by ~1%. */
+const HANDLING = 0.005;
+
+/**
+ * The amounts (mg) one intake can hold, from the products' units, each with its cheapest
+ * handful (`PRODUCT_COST`, `pieceCost`). `units`: `[{label, strength, parts, per?}]`,
+ * `parts` = how many equal pieces it splits into (2 for a scored tablet, 1 otherwise),
+ * `per` = "drop" for a liquid. Returns `{amounts, simple, cost(mg), pieces(mg) ->
+ * [{label, strength, parts, frac, count}]}`: `amounts` every reachable mg ascending (0
+ * first), `simple` those one product alone makes, `cost` an amount's handful price.
  * >>> doseTable([{label: "37.5 mg tablet", strength: 37.5, parts: 2}], 75).amounts
  * [0, 18.75, 37.5, 56.25, 75]
  */
 export function doseTable(units, maxMg) {
-  const portions = [];
-  for (const u of units || []) {
-    if (!(u.strength > 0)) continue;
+  const list = (units || []).filter((u) => u.strength > 0);
+  const portions = list.flatMap((u, ui) => {
     const parts = Math.max(1, u.parts || 1);
-    for (let j = 1; j <= parts; j++) {
-      portions.push({ unit: u, frac: j / parts, size: Math.round(u.strength * j / parts * SCALE) });
-    }
-  }
+    return Array.from({ length: parts }, (_, j) => ({
+      unit: u, ui, frac: (j + 1) / parts, size: Math.round(u.strength * (j + 1) / parts * SCALE),
+      cost: pieceCost(u, (j + 1) / parts),
+    }));
+  });
   if (!portions.length) return { amounts: [0], pieces: () => [] };
   const g = portions.map((p) => p.size).reduce(gcd);
   const cells = Math.min(MAX_CELLS, Math.floor(Math.round(maxMg * SCALE) / g));
-  const best = new Int32Array(cells + 1).fill(-1);   // fewest pieces, -1 = unreachable
-  const via = new Int32Array(cells + 1).fill(-1);
-  best[0] = 0;
-  for (let c = 1; c <= cells; c++) {
-    for (let i = 0; i < portions.length; i++) {
-      const s = portions[i].size / g;
-      if (s > c || best[c - s] < 0) continue;
-      const pieces = best[c - s] + 1;
-      if (best[c] < 0 || pieces < best[c]) { best[c] = pieces; via[c] = i; }
-    }
+  const tables = productSubsets(list.length).map((mask) =>
+    cheapest(portions.filter((p) => mask & (1 << p.ui)), g, cells, PRODUCT_COST * popcount(mask)));
+  const pick = (c) => {
+    let best = null;
+    for (const tb of tables) if (tb.cost[c] < Infinity && (!best || tb.cost[c] < best.cost[c])) best = tb;
+    return best;
+  };
+  const single = tables.filter((tb) => tb.products === 1);
+  const amounts = [], simple = [];
+  for (let c = 0; c <= cells; c++) {
+    if (c === 0 || pick(c)) amounts.push(c * g / SCALE);
+    if (c === 0 || single.some((tb) => tb.cost[c] < Infinity)) simple.push(c * g / SCALE);
   }
-  const amounts = [];
-  for (let c = 0; c <= cells; c++) if (best[c] >= 0) amounts.push(c * g / SCALE);
+  const cell = (mg) => {
+    const c = Math.round(mg * SCALE / g);
+    return Math.abs(c * g - mg * SCALE) > 1 || c < 0 || c > cells ? -1 : c;
+  };
+  const cost = (mg) => {
+    const c = cell(mg);
+    const tb = c > 0 ? pick(c) : null;
+    return tb ? tb.cost[c] : 0;
+  };
   const pieces = (mg) => {
-    let c = Math.round(mg * SCALE / g);
-    if (Math.abs(c * g - mg * SCALE) > 1 || c < 0 || c > cells || best[c] < 0) return null;
+    let c = cell(mg);
+    if (c < 0) return null;
+    if (c === 0) return [];
+    const tb = pick(c);
+    if (!tb) return null;
     const tally = new Map();
     while (c > 0) {
-      const p = portions[via[c]];
+      const p = tb.portions[tb.via[c]];
       const key = `${p.unit.label}|${p.frac}`;
       const row = tally.get(key) || { label: p.unit.label, strength: p.unit.strength,
         parts: p.unit.parts || 1, frac: p.frac, count: 0 };
@@ -181,7 +209,38 @@ export function doseTable(units, maxMg) {
     }
     return [...tally.values()];
   };
-  return { amounts, pieces };
+  return { amounts, simple, cost, pieces };
+}
+
+/** Bit masks of every product subset of up to `MAX_PRODUCTS`, plus the full set. */
+function productSubsets(n) {
+  const all = (1 << n) - 1;
+  const out = [];
+  for (let m = 1; m <= all; m++) if (popcount(m) <= MAX_PRODUCTS || m === all) out.push(m);
+  return out;
+}
+
+function popcount(m) {
+  let k = 0;
+  for (; m; m &= m - 1) k++;
+  return k;
+}
+
+/** Cheapest handful per cell from these portions alone (unbounded knapsack on cost). */
+function cheapest(portions, g, cells, fixed) {
+  const cost = new Float64Array(cells + 1).fill(Infinity);
+  const via = new Int32Array(cells + 1).fill(-1);
+  cost[0] = 0;
+  for (let c = 1; c <= cells; c++) {
+    for (let i = 0; i < portions.length; i++) {
+      const s = portions[i].size / g;
+      if (s > c || cost[c - s] === Infinity) continue;
+      const v = cost[c - s] + portions[i].cost;
+      if (v < cost[c]) { cost[c] = v; via[c] = i; }
+    }
+  }
+  for (let c = 1; c <= cells; c++) cost[c] += fixed;
+  return { cost, via, portions, products: fixed / PRODUCT_COST };
 }
 
 function gcd(a, b) {
@@ -261,26 +320,31 @@ function spread(n, k) {
  * The best way to take `target` mg/day with these amounts: over a cycle of 1..
  * `maxCycle` days, with 1..`maxPerDay` intakes a day at evenly spread allowed hours,
  * every intake one of two neighbouring amounts (so the doses stay even), placed
- * evenly. Scored on the steady state: mean error first, then swing, then the number
- * of intakes and the cycle length. `occTarget` + `ed50` score in occupancy, else in relative dose.
+ * evenly, the neighbours taken on the full ladder and on `simple` (one product). Scored
+ * on the steady state: mean error first, then swing, then the number of intakes, the
+ * cycle length and the handful price (`cost(mg)`). `ed50` scores in occupancy, else in
+ * relative dose.
  * Returns `{intakes: [{day, hour, mg}], cycle, perDay, mean, min, max}` (mean / min /
  * max in occupancy, or mg/day without an ED50).
  */
-export function fitStep(target, { amounts, window, maxPerDay, maxCycle = MAX_CYCLE_DAYS,
-  k, ed50 = null }) {
+export function fitStep(target, { amounts, simple = null, cost = null, window, maxPerDay,
+  maxCycle = MAX_CYCLE_DAYS, k, ed50 = null }) {
   if (!(target > 0)) return { intakes: [], cycle: 1, perDay: 0, mean: 0, min: 0, max: 0 };
   const goal = ed50 ? occupancy(target, ed50) : target;
   const norm = ed50 ? 1 : target;
   let best = null;
-  for (let cycle = 1; cycle <= maxCycle; cycle++) {
+  // The one-product ladder is tried too: its two neighbours may miss by a hair yet need
+  // one box where the full ladder's need a cut tablet plus drops.
+  const ladders = simple && simple.length > 1 ? [amounts, simple] : [amounts];
+  for (const ladder of ladders) for (let cycle = 1; cycle <= maxCycle; cycle++) {
     for (let perDay = 1; perDay <= maxPerDay; perDay++) {
       const hours = slotHours(window[0], window[1], perDay);
       const slots = cycle * perDay;
       const each = target * cycle / slots;
-      let hi = amounts.findIndex((a) => a >= each);
-      if (hi < 0) hi = amounts.length - 1;
-      const lo = Math.max(0, amounts[hi] > each ? hi - 1 : hi);
-      const aLo = amounts[lo], aHi = amounts[hi];
+      let hi = ladder.findIndex((a) => a >= each);
+      if (hi < 0) hi = ladder.length - 1;
+      const lo = Math.max(0, ladder[hi] > each ? hi - 1 : hi);
+      const aLo = ladder[lo], aHi = ladder[hi];
       const nHi = aHi > aLo
         ? Math.max(0, Math.min(slots, Math.round((target * cycle - slots * aLo) / (aHi - aLo))))
         : slots;
@@ -298,7 +362,8 @@ export function fitStep(target, { amounts, window, maxPerDay, maxCycle = MAX_CYC
         + 0.002 * intakes.length / cycle
         // A longer cycle is harder to follow: it must beat a shorter one by more than float
         // noise (a 3-day repeat of an exact 1-day pattern otherwise won by 1e-16).
-        + 0.001 * (cycle - 1);
+        + 0.001 * (cycle - 1)
+        + HANDLING * (cost ? intakes.reduce((a, i) => a + cost(i.mg), 0) : 0) / cycle;
       if (!best || score < best.score) {
         best = { score, intakes, cycle, perDay, ...prof };
       }
@@ -328,7 +393,8 @@ export function planTaper(opts) {
   const table = doseTable(units, d0 * 2);
   const floor = table.amounts.find((a) => a > 0) / MAX_CYCLE_DAYS;
   const targets = ed50 ? occupancyTargets(d0, ed50, steps) : fractionTargets(d0, floor, steps);
-  const fitOpts = { amounts: table.amounts, window, maxPerDay, k, ed50 };
+  const fitOpts = { amounts: table.amounts, simple: table.simple, cost: table.cost,
+    window, maxPerDay, k, ed50 };
   const len = days / steps;
   const out = targets.map((tg, i) => ({
     from: i * len, to: (i + 1) * len, target: tg, fit: fitStep(tg.dose, fitOpts),
