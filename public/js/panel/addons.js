@@ -131,21 +131,25 @@ export function makeAddons(P) {
   // overlay's capped `weight` only scales the animation.
   const netTone = (drug, kind) => ((drug.flowSystems || {})[kind] || { sum: 0 }).sum;
 
-  // Caution box leading a drug-panel readout whose rows mix compounds: the drug's own
-  // bindings plus its active metabolites' (`contributors`, see metaboliteContributors).
-  // Derived from the drug's sourced metabolite nodes, so no pill of its own; the
-  // button jumps to Active metabolites, looked up at click time since it renders later.
-  const derivedActiveMetabolites = (drug, body, contributors) => {
-    const box = derivedBox("caution", t("drug.metabolites"));
-    const p = el("p", "addon-text",
-      `${t("drug.activeMetabMixed", { names: contributors.names.join(", ") })} `);
-    const go = btn("addon-jump", t("drug.activeMetabSee"));
-    go.addEventListener("click", () =>
-      flashRow(body.querySelector('[data-tour-sec="metabolites"]')));
+  // A derived box whose sentence ends in a button jumping to another section of the
+  // same panel (`selector` inside `body`, looked up at click time since that section
+  // may render later in the same pass). Shared by every "see X below" caveat.
+  const derivedJumpBox = (tone, title, text, jumpLabel, body, selector) => {
+    const box = derivedBox(tone, title);
+    const p = el("p", "addon-text", `${text} `);
+    const go = btn("addon-jump", jumpLabel);
+    go.addEventListener("click", () => flashRow(body.querySelector(selector)));
     p.appendChild(go);
     box.appendChild(p);
     return box;
   };
+
+  // Caution box leading a drug-panel readout whose rows mix compounds: the drug's own
+  // bindings plus its active metabolites' (`contributors`, see metaboliteContributors).
+  // Derived from the drug's sourced metabolite nodes, so no pill of its own.
+  const derivedActiveMetabolites = (drug, body, contributors) => derivedJumpBox("caution",
+    t("drug.metabolites"), t("drug.activeMetabMixed", { names: contributors.names.join(", ") }),
+    t("drug.activeMetabSee"), body, '[data-tour-sec="metabolites"]');
 
   // The compounds behind a derived readout's bindings (a slice of the drug's
   // `allBindings`, js/data/drugs.js): null when none comes from an active metabolite,
@@ -159,6 +163,6 @@ export function makeAddons(P) {
 
   return {
     ADDON_RENDERERS, addonBox, appendAddons, derivedActiveMetabolites,
-    derivedAutoModulation, derivedBox, fmtTone, metaboliteContributors, netTone,
+    derivedAutoModulation, derivedBox, derivedJumpBox, fmtTone, metaboliteContributors, netTone,
   };
 }

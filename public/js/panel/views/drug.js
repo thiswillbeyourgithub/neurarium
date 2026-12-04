@@ -47,7 +47,7 @@ export function showDrug(P, drug, opts = {}) {
     addFactRow, appendAddons, appendLookupLink,
     appendPossibleEffects, appendReference, appendReleaseChanges, appendWorkup, appendExcretion, appendOccupancy, appendDoseUnits, appendDrugEffects,
     bindingRow, body, clearBody, clinpgxSearchUrl, data, derivedActiveMetabolites,
-    derivedAutoModulation, derivedBox, directionArrow, drugById, drugNameLink,
+    derivedAutoModulation, derivedBox, derivedJumpBox, directionArrow, drugById, drugNameLink,
     drugVariantsSubsection, el,
     enzymeById, enzymeRow, fmtTone, finishBody, metaboliteContributors, netTone,
     nodePill, onDrugPick,
@@ -311,21 +311,20 @@ export function showDrug(P, drug, opts = {}) {
         label: t("drug.halfLife"), value: formatHalfLife(drug.halfLife),
         provenance: drug.halfLifeProvenance, sources: drug.halfLifeSources,
         uncertainty: drug.halfLife.uncertainty });
-      if (nonLinearPk) {
-        const warn = el("button", "hl-warn",
-          (data.meta.addonTones || {}).caution || "⚠");
-        warn.type = "button";
-        warn.title = t("drug.nonLinearPk");
-        warn.setAttribute("aria-label", t("drug.nonLinearPk"));
-        // Looked up at click time, not captured now: the Metabolism section is
-        // built further down this same render, so it does not exist yet here.
-        warn.addEventListener("click", () => {
-          const sec = body.querySelector('[data-tour-sec="metabolism"]');
-          if (sec) flashRow(sec);
-        });
-        chip.appendChild(warn);
-      }
       hlEl.appendChild(chip);
+    }
+    // The caveats on these numbers, each jumping to where it is spelled out: the
+    // active metabolites (their own T½ and bindings) and a clearance that does not
+    // scale with dose (the T½ above then only holds near one dose).
+    const metabNames = (drug.metabolites || []).map((m) => m.name);
+    if (metabNames.length) {
+      hlEl.appendChild(derivedJumpBox("caution", t("drug.metabolites"),
+        t("drug.activeMetabPk", { names: metabNames.join(", ") }), t("drug.activeMetabSee"),
+        body, '[data-tour-sec="metabolites"]'));
+    }
+    if (nonLinearPk) {
+      hlEl.appendChild(derivedJumpBox("caution", t("drug.nonLinearPkTitle"),
+        t("drug.nonLinearPk"), t("drug.nonLinearPkSee"), body, '[data-tour-sec="metabolism"]'));
     }
     // Addon slot: a caveat about what these two numbers measure (a serum
     // half-life the brain does not follow), right under the chips it qualifies.

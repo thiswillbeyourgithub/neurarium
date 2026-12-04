@@ -236,21 +236,6 @@
 .hl-chip > .help-icon { margin-left: 0; }
 .hl-chip .hl-val { font-weight: 600; color: var(--text); white-space: nowrap; }
 .hl-chip .hl-label { color: var(--muted); font-size: 11px; }
-/* The non-linear-kinetics warning beside a T½: the number above is only
-   meaningful while clearance is linear, so this says "there is a caveat" and
-   jumps to where it is written. It carries --sem-caution rather than a boxed
-   callout's --addon-ink: there is no tint behind it to say "caution" on its
-   behalf, so the glyph itself has to, in either theme. */
-.hl-warn {
-  border: 0;
-  background: none;
-  padding: 0 2px;
-  font: inherit;
-  line-height: 1;
-  cursor: pointer;
-  color: var(--sem-caution);
-}
-.hl-warn:hover, .hl-warn:focus-visible { filter: brightness(1.25); }
 /* Active-metabolites list: each row is a name (+ its identity pill) with its own
    T½ underneath, indented and dimmer so it reads as a sub-fact of the drug. */
 .info-metabolites .metab-row { margin-bottom: 6px; }
