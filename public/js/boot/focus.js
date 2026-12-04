@@ -14,6 +14,7 @@ import { buildCollectiveLegend } from "../legend/anatomy.js";
 import { buildDrugLegend } from "../legend/drugs.js";
 import { TYPING_SETTLE_MS } from "./toolbar.js";
 import { withPathwayEnds } from "../scene/fit.js";
+import { distinctRoutes } from "../util.js";
 
 const { t } = window.__I18N__;
 
@@ -327,7 +328,9 @@ export function wireFocus({
     selection.selectArrow(arrow); // halo the arrow on top of the focus
     if (preview) return; // hover preview: scene focus only, no panel/tab
     const proj = arrow.projection;
-    info.show(proj);
+    // One name over several routes (a search row merging Striatopallidal from the
+    // caudate and from the putamen) lists each route; mirror twins count once.
+    info.show(proj, distinctRoutes([arrow, ...siblings].map((a) => a.projection)));
     openDetailTab(connectionKey(proj), proj.label || t("info.connection"),
       () => selectConnection(arrow, { isolate, siblings }));
   };

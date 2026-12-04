@@ -26,6 +26,20 @@ export function stripSide(id) {
   return String(id == null ? "" : id).replace(/_[LR]$/, "");
 }
 
+/** A projection's route with the hemisphere dropped, so a pathway and its mirror
+ * twin share it: {from: "caudate_R", to: "globus_pallidus_R"} -> "caudate->globus_pallidus". */
+export const baseRoute = (proj) => `${stripSide(proj.from)}->${stripSide(proj.to)}`;
+
+/**
+ * The distinct routes among `projs`, one projection per baseRoute (the first seen,
+ * so the picked side leads): what a connection panel lists when one name covers
+ * several pathways (Striatopallidal runs from the caudate and from the putamen, each
+ * on both sides: four arrows, two routes).
+ * @param {object[]} projs
+ * @returns {object[]}
+ */
+export const distinctRoutes = (projs) => [...groupBy(projs, baseRoute).values()].map((g) => g[0]);
+
 /**
  * A structure id's left/right twin (a midline id, with no suffix, maps to
  * itself), following the data + viewer's `_R`/`_L` convention.

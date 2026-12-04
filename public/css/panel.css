@@ -13,6 +13,14 @@
   gap: 4px;
 }
 .info-route .conn-dir { color: var(--muted); }
+/* One route of a pathway name covering several (Striatopallidal from the caudate and
+   from the putamen): a hairline card per route so each description sits with its route. */
+.info-route-block {
+  border: 1px solid rgba(var(--ink), 0.12);
+  border-radius: 6px;
+  padding: 8px 10px 2px;
+  margin-bottom: 8px;
+}
 .info-meta {
   display: flex;
   align-items: center;

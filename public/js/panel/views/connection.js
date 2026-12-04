@@ -1,17 +1,33 @@
 // The Connection view: one projection (pathway) with its endpoints, transmitter, sign
-// and sources.
+// and sources, or every route one pathway name covers (Striatopallidal from the
+// caudate and from the putamen), each route its own block with its own pills.
 
 const { t } = window.__I18N__;
 
-export function show(P, proj) {
-  const {
-    body, clearBody, colourMeaningOf, finishBody, data, el, endpointEl, nodePill, sourceBackedPill,
-  } = P;
+/**
+ * @param {object} P  the panel context
+ * @param {object} proj  the picked projection
+ * @param {object[]} [routes]  every distinct route sharing its name, `proj` first
+ *   (util.js distinctRoutes); defaults to `proj` alone
+ */
+export function show(P, proj, routes = [proj]) {
+  const { body, clearBody, el, finishBody } = P;
   clearBody("connection");
   body.appendChild(el("h2", "info-title", proj.label || t("info.connection")));
   // Type line: the connection's analogue of a structure's group line ("Lobe"
   // etc.), stating plainly what this node is (a projection / neuron pathway).
   body.appendChild(el("div", "info-group", t("info.projectionType")));
+  for (const route of routes) appendRoute(P, route, routes.length > 1);
+  finishBody(); // no headed section to fold, but the footer still closes it
+}
+
+// One route's rows (endpoints, kind / transmitter, description), each with its own
+// pill. `boxed` frames the block when the panel lists several routes, so whose
+// description is whose stays plain.
+function appendRoute(P, proj, boxed) {
+  const { colourMeaningOf, data, el, endpointEl, nodePill, sourceBackedPill } = P;
+  const host = boxed ? el("div", "info-route-block") : P.body;
+  if (boxed) P.body.appendChild(host);
 
   // The pathway's one source grade (strongest over its citations), shown on
   // each data row below so every claim (route, transmitter, description) carries
@@ -26,7 +42,7 @@ export function show(P, proj) {
   route.appendChild(el("span", "conn-dir", proj.bidirectional ? "↔" : "→"));
   route.appendChild(endpointEl(proj.to));
   route.appendChild(provPill());
-  body.appendChild(route);
+  host.appendChild(route);
 
   // Kind swatch + kind/transmitter text + its source badge. The kind line used to
   // state two claims at once ("Excitatory · Glutamate") under the pathway's single
@@ -51,7 +67,7 @@ export function show(P, proj) {
     || proj.kind || "";
   meta.appendChild(el("span", null, claims.sign ? kindLabel : colourMeaningOf(proj)));
   meta.appendChild(claimPill(claims.sign || claims.transmitter));
-  body.appendChild(meta);
+  host.appendChild(meta);
   if (claims.sign && proj.neurotransmitter) {
     const nt = el("div", "info-meta");
     // An invisible swatch keeps this row aligned under the kind line above it
@@ -61,7 +77,7 @@ export function show(P, proj) {
     nt.appendChild(spacer);
     nt.appendChild(el("span", null, proj.neurotransmitter));
     nt.appendChild(claimPill(claims.transmitter));
-    body.appendChild(nt);
+    host.appendChild(nt);
   }
 
   // Short description + its source badge (inline at the end, like the receptor
@@ -70,7 +86,6 @@ export function show(P, proj) {
     const p = el("p", "info-desc", proj.description);
     p.appendChild(document.createTextNode(" "));
     p.appendChild(provPill());
-    body.appendChild(p);
+    host.appendChild(p);
   }
-  finishBody(); // no headed section to fold, but the footer still closes it
 }

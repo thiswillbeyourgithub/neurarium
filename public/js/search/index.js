@@ -6,7 +6,7 @@
 
 import { controlName, foldText } from "./query.js";
 import { flashRow } from "../panel/dom.js";
-import { stripSide } from "../util.js";
+import { groupBy, stripSide } from "../util.js";
 
 const { t } = window.__I18N__;
 
@@ -46,12 +46,11 @@ export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, 
     const base = stripSide(mesh.userData.structure.id);
     (meshesByBase.get(base) || meshesByBase.set(base, []).get(base)).push(mesh);
   }
-  const arrowsByBase = new Map();
-  for (const arrow of arrows) {
-    const p = arrow.projection;
-    const key = `${stripSide(p.from)}->${stripSide(p.to)}`;
-    (arrowsByBase.get(key) || arrowsByBase.set(key, []).get(key)).push(arrow);
-  }
+  // Connections group by their shown name, not their route: a mirror twin shares it,
+  // and so does a pathway several structures send under one name (Striatopallidal
+  // from the caudate and from the putamen), which would otherwise list twice under
+  // the same label. A pick lights every arrow of the group.
+  const arrowsByName = groupBy(arrows, (a) => a.projection.label);
   // Everything the panel can DO, listed beside everything it can show: the popups
   // (About, the Legend, Sources & provenance, the keyboard shortcuts, What's new),
   // the Data browser and the other browse sections, the view toggles and options, and
@@ -124,12 +123,13 @@ export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, 
         preview: () => selectStructure(rep, { isolate: true, preview: true }),
       };
     }),
-    ...[...arrowsByBase.values()].map((group) => {
+    ...[...arrowsByName.values()].map((group) => {
       const rep = group[0];
       const proj = rep.projection;
       const siblings = group.slice(1);
-      // A clean L/R pair needs no side tag; a lone / crossing pathway keeps its tag.
-      const tag = siblings.length ? "" : connectionSideTag(proj);
+      // A group spanning both sides needs no side tag; a lone / crossing pathway keeps its tag.
+      const tags = new Set(group.map((a) => connectionSideTag(a.projection)));
+      const tag = tags.size === 1 ? [...tags][0] : "";
       return {
         type: "connection",
         label: proj.label + (tag ? ` · ${tag}` : ""),
