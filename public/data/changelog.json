@@ -1,6 +1,40 @@
 {
   "versions": [
     {
+      "version": "3.195.1",
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "Focusing a structure collective (striatum, basal ganglia, ...) now spreads the brain apart when its members are deep and lights every pathway entering, leaving or inside the group",
+          "commits": [
+            "40caa9a2"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The Tools buttons take the panel's neutral button look instead of a purple fill, the icon lighting up on hover",
+          "commits": [
+            "246bd66c"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The agent guide (llms.txt) lists every deep-link kind the viewer opens, including connections, functional areas, networks and effects",
+          "commits": [
+            "a744bad2"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "Functional areas and networks can be found by their French names in the search",
+          "commits": [
+            "36dbcc98"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.195.0",
       "date": "2026-12-04",
       "entries": [
