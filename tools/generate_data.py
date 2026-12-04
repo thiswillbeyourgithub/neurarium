@@ -1558,8 +1558,9 @@ def _expand_bases(bases: list[str], structure_ids: set[str], what: str) -> list[
 
 
 def _attach_image(record: dict[str, Any], img: dict[str, Any] | None) -> None:
-    """Hot-linked Wikipedia illustration (hero + gallery) on a circuit or area record,
-    the treatment a structure gets; nothing when the item was not resolved."""
+    """Hot-linked Wikipedia illustration (hero + gallery) on a set record (circuit, area,
+    network, collective, projection group), the treatment a structure gets; nothing when
+    the item was not resolved."""
     if img and img.get("url"):
         record["structure_image"] = img["url"]
         gallery = [g["url"] for g in img.get("gallery", []) if g.get("url")]
@@ -1600,6 +1601,7 @@ def _build_networks(structures: list[dict[str, Any]],
     its own extra ones, so the viewer lights a network like an area."""
     area_by_id = {a["id"]: a for a in areas}
     structure_ids = {r["id"] for r in structures}
+    images = _load_image_sources("network_images_sources.json")
     out = []
     for net in NETWORKS.NETWORKS:
         what = f"network {net['id']!r}"
@@ -1614,6 +1616,7 @@ def _build_networks(structures: list[dict[str, Any]],
                   "wikipedia_provenance": _wiki_provenance(net["id"])}
         if net["sources"]:
             record["sources"] = _expand_sources(net["sources"], what)
+        _attach_image(record, images.get(net["id"]))
         out.append(record)
     return out
 
@@ -1623,6 +1626,7 @@ def _build_collectives(structures: list[dict[str, Any]]) -> list[dict[str, Any]]
     base ids expanded to both hemispheres; aliases (search-only) and the unmodeled parts
     only when present. Its pathways in / out are derived by the viewer, never stored."""
     structure_ids = {r["id"] for r in structures}
+    images = _load_image_sources("collective_images_sources.json")
     out = []
     for col in COLLECTIVES.COLLECTIVES:
         what = f"collective {col['id']!r}"
@@ -1635,6 +1639,7 @@ def _build_collectives(structures: list[dict[str, Any]]) -> list[dict[str, Any]]
             record["aliases"] = list(col["aliases"])
         if col["unmodeled"]:
             record["unmodeled"] = list(col["unmodeled"])
+        _attach_image(record, images.get(col["id"]))
         out.append(record)
     return out
 
@@ -1675,6 +1680,7 @@ def _build_circuits(structures: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def _build_projection_groups() -> list[dict[str, Any]]:
     """Every projection-group record (the legend's per-pathway rows)."""
     projection_groups: list[dict[str, Any]] = []
+    images = _load_image_sources("projection_group_images_sources.json")
     # Projection groups: the legend's per-pathway rows as a sourced data structure
     # (see PROJECTION_GROUPS). One record per group, in BOTH colour modes; the
     # member pathways are derived in the viewer (the projections whose kind / sign
@@ -1716,6 +1722,7 @@ def _build_projection_groups() -> list[dict[str, Any]]:
         if group.get("sources"):
             record["sources"] = _expand_sources(
                 group["sources"], f"projection group {gid!r}")
+        _attach_image(record, images.get(gid))
         projection_groups.append(record)
     return projection_groups
 

@@ -304,9 +304,12 @@ Two third-party image sources, handled differently on purpose.
   infobox/lead; pdf/djvu lead -> first-page JPG) + a **gallery** (`gather_gallery`: the other gif/svg
   on the base's EN+FR articles, chrome excluded via `_is_gallery_chrome`, capped `MAX_GALLERY`) into
   `tools/generated_cache/structure_images_sources.json`, downloading no bytes (`IMAGE_OVERRIDES` wins for the hero).
-  The **same resolver** runs over wiki-linked **circuits** (`--target circuits`) into
-  `tools/generated_cache/circuit_images_sources.json`. `generate_data.py` emits `structure_image` + `_gallery` for
-  both (loaded by `_load_image_sources`). `showStructure`/`showCircuit` render them via the shared
+  The **same resolver** runs over every other wiki-linked kind in its `TARGETS` table (circuits, areas,
+  collectives, networks, projection groups; `--target <kind>`), each into its own
+  `tools/generated_cache/<kind>_images_sources.json` with its own override map (a `None` override means no
+  image, for a lead image unrelated to the node). `generate_data.py` emits `structure_image` + `_gallery` for
+  all (loaded by `_load_image_sources`, attached by `_attach_image`; the viewer maps them in `withImage`). Every
+  such panel renders them via the shared
   `appendWikiImages(heroUrl, gallery, altName)`: the hero lazily with a spinner (`error` removes the
   figure), then a "show more" toggle that builds the gallery **lazily on first expand**. Needs the
   `img-src https://upload.wikimedia.org` CSP allowance.

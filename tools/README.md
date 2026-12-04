@@ -168,11 +168,10 @@ network, idempotent, polite; each touches only what changed). Always finish with
 
 1. `python tools/fetch/fetch_molecules.py` — new per-drug molecule SVGs into
    `public/data/molecules/` (only drugs missing one); writes `tools/generated_cache/molecules_sources.json`.
-2. `python tools/fetch/fetch_structure_images.py` — re-resolve each structure's **and**
-   wiki-linked circuit's Wikipedia hero + gallery image **urls** into
-   `tools/generated_cache/structure_images_sources.json` + `tools/generated_cache/circuit_images_sources.json` (no bytes
-   downloaded; the gif/svg is hot-linked at runtime). `--target structures|circuits`
-   scopes to one.
+2. `python tools/fetch/fetch_structure_images.py`: re-resolve the Wikipedia hero + gallery image
+   **urls** of every wiki-linked structure, circuit, functional area, collective, network and
+   projection group into one `tools/generated_cache/<kind>_images_sources.json` per kind (no bytes
+   downloaded; the gif/svg is hot-linked at runtime). `--target <kind>` scopes to one (`TARGETS`).
 3. **PDSP Ki**: `python tools/fetch/fetch_ki.py --download` re-downloads the whole-DB CSV from
    `https://pdspdb.unc.edu/databases/kiDownload/download.php` over
    `data_sources/books/pdsp_ki/KiDatabase.csv` (author-side; see that dir's `README.md`), paging
@@ -710,9 +709,10 @@ python tools/sourcing/recheck_quotes.py build --out <dir> --unstamped   # indepe
   (and the headline %) from `meta`; `--check` exits 1 if stale (CI). Idempotent.
 - `tools/fetch/fetch_molecules.py` — downloads each drug's molecule SVG into `public/data/molecules/`;
   writes `tools/generated_cache/molecules_sources.json`. See docs/VIEWER.md Images.
-- `tools/fetch/fetch_structure_images.py` — resolves the *url* of each structure's (and wiki-linked
-  circuit's) Wikipedia hero + gallery images into `tools/{structure,circuit}_images_sources.json`
-  (`--target structures|circuits|all`); downloads no bytes. See docs/VIEWER.md Images.
+- `tools/fetch/fetch_structure_images.py`: resolves the *url* of the Wikipedia hero + gallery images
+  of each structure, circuit, area, collective, network and projection group into one
+  `tools/generated_cache/<kind>_images_sources.json` per kind (`--target <kind>|all`, the `TARGETS`
+  table, each with its own override map); downloads no bytes. See docs/VIEWER.md Images.
 - `tools/generated_cache/{molecules,structure_images,circuit_images}_sources.json` — provenance/attribution for
   the fetch tools (the image ones are read by `generate_data.py` offline; not served).
 - `tools/git-hooks/` — repo-tracked git hooks (see CLAUDE.md Git hooks).

@@ -1,0 +1,72 @@
+{
+  "kind_cholinergic": {
+    "file": "File:Acetylcholine_structure.svg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Acetylcholine_structure.svg",
+    "title": "(manual override)",
+    "kind": "svg",
+    "gallery": []
+  },
+  "kind_dopaminergic": {
+    "file": "File:Mesocorticolimbic_Circuit.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Mesocorticolimbic_Circuit.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Dopaminergic pathways",
+    "kind": "raster",
+    "gallery": []
+  },
+  "kind_excitatory": {
+    "file": "File:L-Glutamate_Structural_Formulae.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/L-Glutamate_Structural_Formulae.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Glutamate (neurotransmitter)",
+    "kind": "raster",
+    "gallery": []
+  },
+  "kind_histaminergic": {
+    "file": "File:Histamine_structure.svg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Histamine_structure.svg",
+    "title": "(manual override)",
+    "kind": "svg",
+    "gallery": []
+  },
+  "kind_inhibitory": {
+    "file": "File:GABA_3D_ball.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/GABA_3D_ball.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Gamma-Aminobutyric acid",
+    "kind": "raster",
+    "gallery": []
+  },
+  "kind_melatonergic": {
+    "file": "File:Melatonin_molecule_ball.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Melatonin_molecule_ball.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Melatonin",
+    "kind": "raster",
+    "gallery": []
+  },
+  "kind_noradrenergic": {
+    "file": "File:Noradrenaline-from-xtal-view-1-3D-bs-17.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Noradrenaline-from-xtal-view-1-3D-bs-17.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Norepinephrine",
+    "kind": "raster",
+    "gallery": []
+  },
+  "kind_serotonergic": {
+    "file": "File:Serotonin-2D-skeletal.svg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Serotonin-2D-skeletal.svg",
+    "title": "(manual override)",
+    "kind": "svg",
+    "gallery": []
+  },
+  "sign_excitatory": {
+    "file": "File:Synapse_diag6.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Synapse_diag6.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Excitatory postsynaptic potential",
+    "kind": "raster",
+    "gallery": []
+  },
+  "sign_inhibitory": {
+    "file": "File:IPSPflowchart.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/IPSPflowchart.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Inhibitory postsynaptic potential",
+    "kind": "raster",
+    "gallery": []
+  }
+}

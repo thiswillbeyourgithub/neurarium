@@ -39,8 +39,9 @@ those with a ``wikipedia`` link): each circuit's hero + gallery is resolved exac
 like a structure and written, keyed by circuit id, to ``tools/generated_cache/circuit_images_sources.json``
 (its own file so the two key namespaces never mix), read by ``generate_data.py``'s
 ``_load_circuit_images`` to emit the circuit panel's ``structure_image`` /
-``structure_image_gallery``. ``--target structures|circuits|all`` (default ``all``)
-picks which pass to run.
+``structure_image_gallery``. Functional areas, structure collectives, networks and
+projection groups get the same pass (see ``TARGETS``, one sources file each).
+``--target <kind>|all`` (default ``all``) picks which pass to run.
 
 This is an *authoring* tool (it hits the network), kept separate from the offline,
 stdlib-only ``generate_data.py``. It reuses the polite-fetch helpers from the sibling
@@ -150,6 +151,25 @@ IMAGE_OVERRIDES = {
         "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/"
         "Hypothalamus.gif/330px-Hypothalamus.gif"
     ),
+}
+
+
+_COMMONS = "https://upload.wikimedia.org/wikipedia/commons/"
+
+# Overrides for the set kinds, same contract as IMAGE_OVERRIDES (a None value means
+# "no image"): the lead image of a transmitter article is often a drug or a
+# dissection unrelated to the pathway group (the "Histamine" page led with diazepam).
+COLLECTIVE_OVERRIDES = {
+    # The chain's pick was an embryo section; this one marks the parts in an adult head.
+    "diencephalon": _COMMONS + "4/4e/Illu_diencephalon.jpg",
+}
+PROJECTION_GROUP_OVERRIDES = {
+    "kind_histaminergic": _COMMONS + "4/4e/Histamine_structure.svg",
+    "kind_cholinergic": _COMMONS + "e/ee/Acetylcholine_structure.svg",
+    "kind_serotonergic": _COMMONS + "c/c4/Serotonin-2D-skeletal.svg",
+    # Neuromodulation's article shows motor neurons and a hippocampus dissection,
+    # neither of which illustrates a modulatory projection.
+    "sign_modulatory": None,
 }
 
 
@@ -404,7 +424,7 @@ def load_circuit_bases(path: Path | None = None) -> list[tuple[str, str]]:
 
 
 def resolve_list(items: list[tuple[str, str]], sources: dict[str, dict],
-                 overrides: dict[str, str], args) -> None:
+                 overrides: dict[str, str | None], args) -> None:
     """Resolve the hero + gallery for each ``(key, wiki)`` in ``items`` into
     ``sources`` (mutated in place). Shared by the structure and circuit passes: the
     only per-pass difference is the input list, the sources dict and the override map
@@ -432,6 +452,15 @@ def resolve_list(items: list[tuple[str, str]], sources: dict[str, dict],
         # (so adding an override and re-running fixes a wrong pick immediately). The
         # gallery still comes from the article: reuse an already-gathered one unless
         # --force, else fetch it.
+        if base in overrides and overrides[base] is None:
+            # An override of None means "no image": the article's pick was wrong and
+            # nothing better illustrates the node, so drop any recorded entry.
+            if sources.pop(base, None) is not None:
+                resolved.append(base)
+                print(f"[{i}/{len(items)}] {base}: [override] no image")
+            else:
+                skipped.append(base)
+            continue
         if base in overrides:
             entry = _override_entry(overrides[base])
             prev = sources.get(base) or {}
@@ -499,6 +528,24 @@ def _persist(sources: dict[str, dict], path: Path) -> None:
     print(f"resolved urls -> {path}")
 
 
+# One pass per node kind: (loader of ``(key, wikipedia_url)`` pairs, its sources JSON,
+# its manual overrides). Each kind keeps its own file so key namespaces never mix
+# (a collective ``striatum`` and a structure base could otherwise collide); each is read
+# by generate_data.py's ``_load_image_sources``. Each target names its own override map.
+_DATA = STRUCTURES_JSONL.parent
+_CACHE = SOURCES_JSON.parent
+TARGETS = {
+    "structures": (load_structure_bases, SOURCES_JSON, IMAGE_OVERRIDES),
+    "circuits": (load_circuit_bases, CIRCUIT_SOURCES_JSON, {}),
+    "areas": (lambda: load_circuit_bases(AREAS_JSONL), AREA_SOURCES_JSON, {}),
+    "collectives": (lambda: load_circuit_bases(_DATA / "collectives.jsonl"),
+                    _CACHE / "collective_images_sources.json", COLLECTIVE_OVERRIDES),
+    "networks": (lambda: load_circuit_bases(_DATA / "networks.jsonl"),
+                 _CACHE / "network_images_sources.json", {}),
+    "projection_groups": (lambda: load_circuit_bases(_DATA / "projection_groups.jsonl"),
+                          _CACHE / "projection_group_images_sources.json", PROJECTION_GROUP_OVERRIDES),
+}
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--force", action="store_true",
@@ -509,8 +556,7 @@ def main() -> None:
                     help="only process the first N items per target (smoke test)")
     ap.add_argument("--delay", type=float, default=0.2,
                     help="seconds to sleep between items (politeness)")
-    ap.add_argument("--target", choices=("structures", "circuits", "areas", "all"),
-                    default="all",
+    ap.add_argument("--target", choices=(*TARGETS, "all"), default="all",
                     help="which node kind's images to resolve (default: all)")
     args = ap.parse_args()
 
@@ -521,31 +567,15 @@ def main() -> None:
             items = [b for b in items if b[0] in only]
         return items[:args.limit] if args.limit else items
 
-    if args.target in ("structures", "all"):
+    for target, (load, path, overrides) in TARGETS.items():
+        if args.target not in (target, "all"):
+            continue
         sources: dict[str, dict] = {}
-        if SOURCES_JSON.exists():
-            sources = json.loads(SOURCES_JSON.read_text(encoding="utf-8"))
-        print("--- structures ---")
-        resolve_list(filtered(load_structure_bases()), sources, IMAGE_OVERRIDES, args)
-        _persist(sources, SOURCES_JSON)
-
-    if args.target in ("circuits", "all"):
-        csources: dict[str, dict] = {}
-        if CIRCUIT_SOURCES_JSON.exists():
-            csources = json.loads(CIRCUIT_SOURCES_JSON.read_text(encoding="utf-8"))
-        print("\n--- circuits ---")
-        # Circuits carry no manual overrides (empty map); everything else is identical.
-        resolve_list(filtered(load_circuit_bases()), csources, {}, args)
-        _persist(csources, CIRCUIT_SOURCES_JSON)
-
-    if args.target in ("areas", "all"):
-        asources: dict[str, dict] = {}
-        if AREA_SOURCES_JSON.exists():
-            asources = json.loads(AREA_SOURCES_JSON.read_text(encoding="utf-8"))
-        print("\n--- functional areas ---")
-        resolve_list(filtered(load_circuit_bases(AREAS_JSONL)), asources, {}, args)
-        _persist(asources, AREA_SOURCES_JSON)
-
+        if path.exists():
+            sources = json.loads(path.read_text(encoding="utf-8"))
+        print(f"\n--- {target} ---")
+        resolve_list(filtered(load()), sources, overrides, args)
+        _persist(sources, path)
 
 if __name__ == "__main__":
     main()

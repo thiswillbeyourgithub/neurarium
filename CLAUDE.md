@@ -226,7 +226,7 @@ Full detail: [`docs/VIEWER.md`](docs/VIEWER.md).
 
 ## Images
 
-Molecule images are **vendored** same-origin (`tools/fetch/fetch_molecules.py` -> `public/data/molecules/<id>.svg`, CSP `img-src 'self'`); structure + circuit images are **hot-linked** from Wikimedia (only the url is stored, via `tools/fetch/fetch_structure_images.py`), which needs the `img-src https://upload.wikimedia.org` CSP allowance. Full detail (resolver, gallery, lightbox): [`docs/VIEWER.md`](docs/VIEWER.md).
+Molecule images are **vendored** same-origin (`tools/fetch/fetch_molecules.py` -> `public/data/molecules/<id>.svg`, CSP `img-src 'self'`); structure, circuit, area, collective, network and projection-group images are **hot-linked** from Wikimedia (only the url is stored, via `tools/fetch/fetch_structure_images.py`), which needs the `img-src https://upload.wikimedia.org` CSP allowance. Full detail (resolver, gallery, lightbox): [`docs/VIEWER.md`](docs/VIEWER.md).
 
 ## Source provenance
 

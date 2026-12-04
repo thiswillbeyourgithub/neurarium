@@ -1,0 +1,58 @@
+{
+  "basal_ganglia": {
+    "file": "File:Cortical_surface_with_an_overlay_of_the_basal_ganglia_and_thalamus.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Cortical_surface_with_an_overlay_of_the_basal_ganglia_and_thalamus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Basal ganglia",
+    "kind": "raster",
+    "gallery": []
+  },
+  "brainstem": {
+    "file": "File:Human_brain_frontal_(coronal)_section_description.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Human_brain_frontal_%28coronal%29_section_description.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Brainstem",
+    "kind": "raster",
+    "gallery": []
+  },
+  "corpus_striatum": {
+    "file": "File:Striatum.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Striatum.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Corpus striatum",
+    "kind": "raster",
+    "gallery": []
+  },
+  "diencephalon": {
+    "file": "File:Illu_diencephalon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Illu_diencephalon.jpg",
+    "title": "(manual override)",
+    "kind": "infobox",
+    "gallery": []
+  },
+  "dorsal_striatum": {
+    "file": "File:Striatum.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Striatum.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Dorsal striatum",
+    "kind": "raster",
+    "gallery": []
+  },
+  "lentiform_nucleus": {
+    "file": "File:Gray678.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Gray678.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Lentiform nucleus",
+    "kind": "raster",
+    "gallery": []
+  },
+  "striatum": {
+    "file": "File:Striatum.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Striatum.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Striatum",
+    "kind": "raster",
+    "gallery": []
+  },
+  "ventral_striatum": {
+    "file": "File:Striatum.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Striatum.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Ventral striatum",
+    "kind": "raster",
+    "gallery": []
+  }
+}

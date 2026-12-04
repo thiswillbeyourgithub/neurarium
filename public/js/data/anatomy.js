@@ -24,6 +24,17 @@ export function mirrorProjections(projections) {
 }
 
 /**
+ * The hot-linked Wikipedia illustration on any node with one (structure, circuit, area,
+ * network, collective, projection group): `structureImage` is the hero url (null when
+ * none was fetched), `structureImageGallery` the further gif/svg of its EN + FR articles
+ * behind the panel's "show more" (always an array). Not localized: raster art.
+ */
+function withImage(rec) {
+  rec.structureImage = rec.structure_image || null;
+  rec.structureImageGallery = rec.structure_image_gallery || [];
+}
+
+/**
  * Resolve projection colours + every anatomy display string; returns the
  * projection groups indexed by `${mode}:${key}`.
  */
@@ -61,26 +72,21 @@ export function resolveAnatomy({ projections, structures, circuits, functionalAr
   for (const s of structures) {
     s.name = localize(s.name);
     s.base_name = localize(s.base_name);
-    // Hot-linked Wikipedia hero image for the structure panel (null when none was
-    // fetched), mirroring a drug's molecule image. Not localized (raster art).
-    s.structureImage = s.structure_image || null;
-    // Further gif/svg from the structure's EN+FR articles, revealed by the panel's
-    // "show more" (always an array, so the viewer can test .length).
-    s.structureImageGallery = s.structure_image_gallery || [];
+    withImage(s);
   }
   // Functional areas (BETA): a set of structures like a circuit, with no description of
   // its own (the panel live-fetches the Wikipedia lead) and no pathways.
   for (const a of functionalAreas) {
     a.name = localize(a.name);
     a.provenance = strongestGrade(a.sources);
-    a.structureImage = a.structure_image || null;
-    a.structureImageGallery = a.structure_image_gallery || [];
+    withImage(a);
   }
   // Networks (BETA): sets of functional areas, lit like an area (their member areas'
   // structures, emitted resolved in `structures`).
   for (const n of networks) {
     n.name = localize(n.name);
     n.provenance = strongestGrade(n.sources);
+    withImage(n);
   }
   // Structure collectives: a textbook name for a set of modeled structures (the
   // striatum), lit like a network; `unmodeled` lists the parts the viewer does not draw.
@@ -88,6 +94,7 @@ export function resolveAnatomy({ projections, structures, circuits, functionalAr
     c.name = localize(c.name);
     c.provenance = strongestGrade(c.sources);
     c.unmodeled = (c.unmodeled || []).map(localize);
+    withImage(c);
   }
   for (const c of circuits) {
     c.name = localize(c.name);
@@ -96,10 +103,7 @@ export function resolveAnatomy({ projections, structures, circuits, functionalAr
     // raw `wikipedia` field passes through untouched for appendReference to consume.
     c.description = c.description ? localize(c.description) : "";
     c.provenance = strongestGrade(c.sources);
-    // Hot-linked Wikipedia illustration (hero + gallery), same shape as a structure's,
-    // so the circuit panel reuses appendWikiImages.
-    c.structureImage = c.structure_image || null;
-    c.structureImageGallery = c.structure_image_gallery || [];
+    withImage(c);
   }
 
   // Projection groups: the legend's per-pathway rows promoted to a sourced data
@@ -114,6 +118,7 @@ export function resolveAnatomy({ projections, structures, circuits, functionalAr
     g.name = localize(g.name);
     g.description = g.description ? localize(g.description) : "";
     g.provenance = strongestGrade(g.sources);
+    withImage(g);
     projectionGroupsByKey.set(`${g.mode}:${g.key}`, g);
   }
   return projectionGroupsByKey;

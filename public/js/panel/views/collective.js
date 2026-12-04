@@ -9,18 +9,19 @@ const { t } = window.__I18N__;
 
 /**
  * Populate the panel for a collective (a Collectives legend row / search): name, the
- * membership quotes' grade on the heading line, the live Wikipedia lead, the member
+ * membership quotes' grade on the heading line, the Wikipedia illustration + live lead, the member
  * structures (each clickable), the unmodeled parts as plain text, then the pathways
  * derived from the projections (see partitionPathways), never stored.
  */
 export function showCollective(P, col) {
   const {
-    appendPathwayList, appendReference, appendSourcedHeading, body, clearBody, data, el,
-    finishBody,
+    appendPathwayList, appendReference, appendSourcedHeading, appendWikiImages, body,
+    clearBody, data, el, finishBody,
   } = P;
   clearBody("collective");
   body.appendChild(el("h2", "info-title", col.name));
   appendSourcedHeading(t("collective.heading"), col.provenance, col.sources, true);
+  appendWikiImages(col.structureImage, col.structureImageGallery, col.name, "wiki");
   appendReference({ url: col.wikipedia, description: "", descriptionProvenance: null });
 
   const where = el("div", "info-locations");

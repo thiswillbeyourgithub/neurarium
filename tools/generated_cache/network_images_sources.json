@@ -1,0 +1,37 @@
+{
+  "central_executive": {
+    "file": "File:Fnbeh-08-00171-g002.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Fnbeh-08-00171-g002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Central executive network",
+    "kind": "raster",
+    "gallery": []
+  },
+  "default_mode": {
+    "file": "File:Default_mode_network-WRNMMC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Default_mode_network-WRNMMC.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Default mode network",
+    "kind": "raster",
+    "gallery": []
+  },
+  "dorsal_attention": {
+    "file": "File:Dorsal_and_ventral_attention_systems.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dorsal_and_ventral_attention_systems.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Dorsal attention network",
+    "kind": "raster",
+    "gallery": []
+  },
+  "salience": {
+    "file": "File:Fnbeh-08-00171-g002.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Fnbeh-08-00171-g002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Salience network",
+    "kind": "raster",
+    "gallery": []
+  },
+  "visual": {
+    "file": "File:Boerger2023LSBN.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Boerger2023LSBN.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Large-scale brain network",
+    "kind": "raster",
+    "gallery": []
+  }
+}

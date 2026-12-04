@@ -15,8 +15,9 @@ const { t } = window.__I18N__;
  */
 export function showProjectionGroup(P, group) {
   const {
-    appendPathwayList, appendReference, appendSourcedHeading, body, clearBody, data,
-    el, fmtTone, finishBody, netTone, nodePill, onDrugPick, strongestBindingForKind,
+    appendPathwayList, appendReference, appendSourcedHeading, appendWikiImages, body,
+    clearBody, data, el, fmtTone, finishBody, netTone, nodePill, onDrugPick,
+    strongestBindingForKind,
   } = P;
   clearBody("group");
   body.appendChild(el("h2", "info-title", group.name));
@@ -28,6 +29,7 @@ export function showProjectionGroup(P, group) {
     group.provenance, group.sources, true,
     group.mode === "sign" ? t("group.signHeadingSub") : null);
 
+  appendWikiImages(group.structureImage, group.structureImageGallery, group.name, "wiki");
   // Description (LLM-authored) + the Wikipedia reference below it, then the live
   // lead refresh (upgrades the paragraph to the current WP lead when reachable),
   // via the same shared appendReference every panel uses.

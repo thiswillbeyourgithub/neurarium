@@ -298,6 +298,13 @@
       }
     ]
   },
+  "nucleus_basalis": {
+    "file": "File:Nucleus_basalis_of_Meynert_-l-_very_low_mag.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nucleus_basalis_of_Meynert_-l-_very_low_mag.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Nucleus basalis",
+    "kind": "raster",
+    "gallery": []
+  },
   "occipital": {
     "file": "File:Occipital_lobe_animation_small.gif",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Occipital_lobe_animation_small.gif",
@@ -350,6 +357,13 @@
     "file": "File:Gray678.png",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Gray678.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "title": "Periaqueductal gray",
+    "kind": "raster",
+    "gallery": []
+  },
+  "pineal": {
+    "file": "File:Gray715.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Gray715.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "title": "Pineal gland",
     "kind": "raster",
     "gallery": []
   },
