@@ -69,7 +69,8 @@ function scheduleTable(r, t) {
   r.plan.steps.forEach((s, i) => rows.push([
     // A step may span a fractional number of days (8 weeks / 6 steps): days shown rounded.
     t("taper.sched.days", { i: i + 1, from: Math.round(s.from) + 1, to: Math.round(s.to) }),
-    t("taper.chart.mgDay", { n: round(s.target.dose) }) + occ(s.target),
+    // A merged step lists each target it covers, one per line.
+    s.parts.map((p) => t("taper.chart.mgDay", { n: round(p.target.dose) }) + occ(p.target)),
     s.fit.intakes.length ? t("taper.chart.mgDay", { n: round(patternDose(s.fit)) }) : "0",
     s.fit.intakes.length ? [cycleNote(s.fit), ...patternLines(s.fit, r.plan.pieces, t)]
       : patternLines(s.fit, r.plan.pieces, t),

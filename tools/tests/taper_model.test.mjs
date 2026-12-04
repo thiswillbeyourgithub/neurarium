@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import {
   occupancy, doseForOccupancy, ed50FromAnchor, measuredEd50, bestTarget,
   occupancyTargets, fractionTargets, defaultSteps, doseTable, slotHours, rates,
-  steadyProfile, fitStep, planTaper, trace,
+  steadyProfile, fitStep, planTaper, trace, mergeSteps,
 } from "../../public/js/taper/model.js";
 
 const close = (a, b, tol = 1e-6) => assert.ok(Math.abs(a - b) <= tol, `${a} != ${b} (tol ${tol})`);
@@ -181,4 +181,23 @@ test("fitStep: a dose one day already makes is never stretched over a longer cyc
   const fit = fitStep(100, { amounts, window: [8, 22], maxPerDay: 2, maxCycle: 3, k: rates(10, 2) });
   assert.equal(fit.cycle, 1);
   assert.deepEqual(fit.intakes.map((i) => i.mg), [50, 50]);
+});
+
+test("mergeSteps: two steps making the same pattern read as one longer step", () => {
+  const fit = (mg) => ({ cycle: 1, intakes: [{ day: 0, hour: 8, mg }] });
+  const steps = [
+    { from: 0, to: 25, target: { dose: 30 }, fit: fit(37.5) },
+    { from: 25, to: 50, target: { dose: 26 }, fit: fit(25) },
+    { from: 50, to: 75, target: { dose: 24 }, fit: fit(25) },
+    { from: 75, to: 100, target: { dose: 10 }, fit: fit(12.5) },
+  ];
+  const m = mergeSteps(steps);
+  assert.deepEqual(m.map((s) => [s.from, s.to]), [[0, 25], [25, 75], [75, 100]]);
+  assert.deepEqual(m[1].parts.map((p) => p.target.dose), [26, 24]);
+  assert.equal(m[1].target.dose, 26);
+  // The same dose at another hour merges (keeping the first timing); another cycle does not.
+  const at20 = mergeSteps([steps[1], { ...steps[2], fit: { cycle: 1, intakes: [{ day: 0, hour: 20, mg: 25 }] } }]);
+  assert.equal(at20.length, 1);
+  assert.equal(at20[0].fit.intakes[0].hour, 8);
+  assert.equal(mergeSteps([steps[1], { ...steps[2], fit: { cycle: 2, intakes: [{ day: 0, hour: 8, mg: 25 }] } }]).length, 2);
 });

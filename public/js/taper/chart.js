@@ -48,10 +48,12 @@ const polyline = (pts, cls, title) => {
   return el;
 };
 
-/** Each step's target as a horizontal segment, the current dose before day 0. */
+/** Each target as a horizontal segment (a merged step keeps all of its own), the current dose before day 0. */
 function targetSegments(r, valueOf) {
   const segs = [{ x0: r.plan.trace[0].t, x1: 0, v: valueOf({ dose: r.d0, occ: null }, true) }];
-  for (const s of r.plan.steps) segs.push({ x0: s.from * 24, x1: s.to * 24, v: valueOf(s.target, false) });
+  for (const s of r.plan.steps) {
+    for (const p of s.parts) segs.push({ x0: p.from * 24, x1: p.to * 24, v: valueOf(p.target, false) });
+  }
   return segs;
 }
 

@@ -383,9 +383,10 @@ export function fitStep(target, { amounts, simple = null, cost = null, window, m
 /**
  * A full taper. `opts`: `{d0, days, steps, ed50 (null = tier C), halfLifeH, tmaxH,
  * units, window: [startH, endH], maxPerDay}`. Returns `{targets, steps: [{from, to,
- * target, fit}], intakes: [{t, mg}], trace: [{t, c, occ}], floor}` with `from`/`to` in
- * days (day 0 = the first reduced day), `intakes` every taper intake from day 0 (hours),
- * `trace` hourly from 3 days before to the washout.
+ * target, fit, parts}], intakes: [{t, mg}], trace: [{t, c, occ}], floor}` with
+ * `from`/`to` in days (day 0 = the first reduced day), `intakes` every taper intake from
+ * day 0 (hours), `trace` hourly from 3 days before to the washout. Steps that make the
+ * same pattern are merged (see mergeSteps), so `steps.length` may be below `opts.steps`.
  */
 export function planTaper(opts) {
   const { d0, days, steps, ed50 = null, halfLifeH, tmaxH, units, window, maxPerDay } = opts;
@@ -396,9 +397,9 @@ export function planTaper(opts) {
   const fitOpts = { amounts: table.amounts, simple: table.simple, cost: table.cost,
     window, maxPerDay, k, ed50 };
   const len = days / steps;
-  const out = targets.map((tg, i) => ({
+  const out = mergeSteps(targets.map((tg, i) => ({
     from: i * len, to: (i + 1) * len, target: tg, fit: fitStep(tg.dose, fitOpts),
-  }));
+  })));
   const start = fitStep(d0, fitOpts);
   const intakes = [];
   const lead = Math.max(3, Math.ceil(7 * halfLifeH / 24));
@@ -408,6 +409,40 @@ export function planTaper(opts) {
   return { targets, steps: out, start, pieces: table.pieces, floor,
     intakes: intakes.filter((i) => i.t >= 0),
     trace: trace(intakes, -Math.min(lead, 3) * 24, (days + tail) * 24, k, ed50) };
+}
+
+/**
+ * Do two fitted patterns take the same doses over the same cycle? Hours and days are
+ * ignored: the fitter may place one 12.5 mg intake at 08:00 for one target and at 22:00
+ * for the next by a hair of score, which is not a change worth a new step.
+ */
+function samePattern(a, b) {
+  const doses = (f) => f.intakes.map((i) => i.mg).sort((x, y) => x - y);
+  const da = doses(a), db = doses(b);
+  return a.cycle === b.cycle && da.length === db.length
+    && da.every((mg, n) => Math.abs(mg - db[n]) < 1e-9);
+}
+
+/**
+ * Fold consecutive steps whose fitted pattern is identical into one longer step: two
+ * 25-day steps that both make 25 mg/day read as one 50-day step, since the patient does
+ * the same thing throughout (and a multi-day cycle then runs on across the old boundary
+ * instead of restarting). The merged step follows the first step's timing and keeps its
+ * original targets as `parts: [{from, to, target}]`; `target` is the first part's.
+ */
+export function mergeSteps(steps) {
+  const out = [];
+  for (const s of steps) {
+    const part = { from: s.from, to: s.to, target: s.target };
+    const prev = out.at(-1);
+    if (prev && samePattern(prev.fit, s.fit)) {
+      prev.to = s.to;
+      prev.parts.push(part);
+    } else {
+      out.push({ ...s, parts: [part] });
+    }
+  }
+  return out;
 }
 
 /** Repeat a fitted pattern over days [from, to) as absolute intakes `{t, mg}`. */
