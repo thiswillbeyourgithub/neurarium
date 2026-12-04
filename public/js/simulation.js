@@ -20,6 +20,7 @@
 
 import { loadFlag, saveFlag } from "./prefs.js";
 import { el, btn } from "./panel/dom.js";
+import { wireHitList } from "./search-hits.js";
 import { feedbackFooter } from "./panel/feedback.js";
 import { buildEffectSiteSwitch, filterBySite, loadEffectSite } from "./effect-site.js";
 import {
@@ -244,10 +245,9 @@ export function createSimulation({ body, data, deps, ui }) {
   // ---- a reusable inline search picker -----------------------------------
   /**
    * The "Add drug" / "Add receptor" affordance: a button that swaps itself for a
-   * text input with up to `MAX_HITS` matching buttons under it. One implementation so
+   * text input with up to `MAX_HITS` matching buttons under it (js/search-hits.js). One implementation so
    * the two lists behave identically (same folding, same Escape, same re-collapse).
    */
-  const MAX_HITS = 12;
   const makePicker = ({ label, placeholder, items, onPick }) => {
     const wrap = el("div", "sim-picker");
     const open = button("sim-add", label);
@@ -268,49 +268,15 @@ export function createSimulation({ body, data, deps, ui }) {
       boxWrap.hidden = true;
       open.hidden = false;
       input.value = "";
-      hits.textContent = "";
+      list.clear();
     };
-    const refresh = () => {
-      const q = fold(input.value.trim());
-      hits.textContent = "";
-      const pool = items();
-      const found = (q ? pool.filter((it) => it.folded.includes(q)) : pool)
-        .slice(0, MAX_HITS);
-      if (!found.length) {
-        hits.appendChild(el("div", "sim-nohit", t("sim.noMatch")));
-        return;
-      }
-      for (const it of found) {
-        const b = button("sim-hit", it.label);
-        b.addEventListener("click", () => { onPick(it); close(); });
-        hits.appendChild(b);
-      }
-      setActive(0);
-    };
-    // Enter picks the highlighted hit (the first one until an arrow key moves it).
-    let active = -1;
-    const hitButtons = () => [...hits.querySelectorAll(".sim-hit")];
-    const setActive = (i) => {
-      const all = hitButtons();
-      active = all.length ? (i + all.length) % all.length : -1;
-      all.forEach((b, j) => b.classList.toggle("active", j === active));
-    };
+    const list = wireHitList({ input, hits, items, fold, noMatch: t("sim.noMatch"),
+      onPick: (it) => { onPick(it); close(); }, onEscape: close });
     open.addEventListener("click", () => {
       open.hidden = true;
       boxWrap.hidden = false;
-      refresh();
+      list.refresh();
       input.focus();
-    });
-    input.addEventListener("input", refresh);
-    input.addEventListener("keydown", (ev) => {
-      if (ev.key === "Escape") { ev.stopPropagation(); close(); }
-      else if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
-        ev.preventDefault();
-        setActive(active + (ev.key === "ArrowDown" ? 1 : -1));
-      } else if (ev.key === "Enter") {
-        ev.preventDefault();
-        hitButtons()[active]?.click();
-      }
     });
     return wrap;
   };

@@ -5,6 +5,8 @@
 
 import { el, button } from "../drug-map/dom.js";
 import { LIST_SEP } from "../url-state.js";
+import { foldText } from "../search/query.js";
+import { wireHitList } from "../search-hits.js";
 import { plannableDrugs, drugReleases, halfLifeChoices, hasMeasured, unitLabel, DEFAULT_ANCHOR_PCT } from "./params.js";
 import { plannerUnits } from "./units.js";
 import { DEFAULTS, defaultTier } from "./compute.js";
@@ -64,12 +66,34 @@ export function createTaperForm(host, drugs, { t, onChange }) {
     state.drug = byId.has(id) ? id : null;
   };
 
-  const field = (label, control, hint) => {
-    const f = el("label", "tp-field");
+  // Every field is label / control / hint, the hint line kept (blank) when there is none,
+  // so the controls of one row share a baseline whichever fields carry a hint.
+  const field = (label, control, hint, tag = "label") => {
+    const f = el(tag, "tp-field");
     f.appendChild(el("span", "tp-label", label));
     f.appendChild(control);
-    if (hint) f.appendChild(el("span", "tp-hint", hint));
+    f.appendChild(el("span", "tp-hint", hint || "\u00a0"));
     return f;
+  };
+
+  /** The drug field: type to filter (js/search-hits.js), nothing listed while empty. */
+  const items = list.map((x) => ({ id: x.id, label: x.label, folded: foldText(`${x.label} ${x.id}`) }));
+  const drugField = (d) => {
+    const wrap = el("div", "tp-drug");
+    const input = wrap.appendChild(el("input", "tp-input tp-drug-input"));
+    input.type = "search";
+    input.placeholder = t("taper.form.pick");
+    input.autocomplete = "off";
+    input.setAttribute("aria-label", t("taper.form.drug"));
+    input.value = d ? d.label : "";
+    const hits = wrap.appendChild(el("div", "sim-hits tp-drug-hits"));
+    const restore = () => { input.value = d ? d.label : ""; picker.clear(); };
+    const picker = wireHitList({ input, hits, items: () => items, fold: foldText, minChars: 1,
+      noMatch: t("sim.noMatch"), onEscape: () => { restore(); input.blur(); },
+      onPick: (it) => { setDrug(it.id); changed(true); } });
+    input.addEventListener("focus", () => input.select());
+    input.addEventListener("blur", restore);
+    return field(t("taper.form.drug"), wrap, null, "div");
   };
   const select = (options, value, onPick) => {
     const s = el("select", "tp-input");
@@ -94,9 +118,7 @@ export function createTaperForm(host, drugs, { t, onChange }) {
     host.replaceChildren();
     const d = drug();
     const top = host.appendChild(el("div", "tp-row"));
-    top.appendChild(field(t("taper.form.drug"), select(
-      [["", t("taper.form.pick")], ...list.map((x) => [x.id, x.label])], state.drug || "",
-      (v) => { setDrug(v || null); changed(true); })));
+    top.appendChild(drugField(d));
     if (!d) return;
 
     const releases = drugReleases(d);
