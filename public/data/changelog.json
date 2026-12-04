@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.195.2",
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "A drug with active metabolites now says so in an amber box under its half-life, with a link that jumps to the metabolites section; the non-linear kinetics warning, which was a small triangle on the half-life chip, is now a box of its own linking to Metabolism",
+          "commits": [
+            "43e5df3b"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.195.1",
       "date": "2026-12-04",
       "entries": [
