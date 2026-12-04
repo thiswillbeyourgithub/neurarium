@@ -14,11 +14,8 @@ the `#lang-switch` (EN/FR) + a keyboard-shortcuts / reset / search / legend / so
   **animation-speed** slider (`#anim-speed-row`, hidden unless an animation is on screen), the
   **Auto-rotate** / **Show all names** / **Show projections** / **See inside** checkboxes, and the
   **arrow colour-mode** switch (`#color-mode`). Ships open; toggles independently of the accordion.
-- Five **single-open-accordion** sections (opening one closes the others), in on-screen order
-  **Drugs** (`#drugs`, with `#drugs-filter`, `#drugs-sort` and the `#drugs-map` link to the drugs map page, see docs/DRUGS.md "Drug map"), **Receptors & targets** (`#receptors`), **Metabolising
-  enzymes** (`#enzymes`), **Brain structures**
-  (`#structures`, headed by the `panel.structures` string), **Projections** (`#projections`, "Projections & Circuits"). Markup order in
-  `index.html` sets the order (see the browse-section comment there).
+- The **single-open-accordion** sections (opening one closes the others), in on-screen order **Drugs** (`#drugs`, with `#drugs-filter` and `#drugs-sort`), **Receptors & targets** (`#receptors`), **Metabolising enzymes** (`#enzymes`), **Brain structures** (`#structures`, headed by the `panel.structures` string), **Projections** (`#projections`, "Projections & Circuits"), the **Data browser** row (`#nodes`), then the BETA group **Effects** (`#effects`), **Functional areas** (`#areas`), **Networks** (`#networks`) and, always last, **Tools** (`#tools`, BETA tag: `a#taper-link` to `/taper` and `a#drugs-map` to `/drugs-map` in a new tab, `button#simulation-toggle` opening the Simulation tab). The markup order in `index.html` is the only list: `js/boot/sections.js` `browseSections()` reads it off the DOM (every consumer, `controls.js` and `shortcuts.js`, goes through it).
+- Opening a section collapses the Controls pane and smooth-scrolls the section header to the top of the panel; while its list scrolls, the open header stays `position: sticky` at the top (`css/controls.css`), so the current section and its collapse click stay in view.
 - Three **toolbar-icon popups** (all `.modal-overlay`, via `wireModal`): **Legend**
   (`#legend-modal`), **Sources & provenance** (`#sourcing-modal`), **About** (`#about-modal`).
 
