@@ -61,6 +61,7 @@ window.__I18N_MESSAGES__.en = {
   "panel.effects": "Effects",
   "panel.nodes": "Data browser",
   "panel.simulation": "Simulation",
+  "panel.tools": "Tools",
   "panel.about": "About",
   // The Data browser section (js/node-browser.js): one flat list of every
   // graded fact, with a filter box and three selects over it.
@@ -325,13 +326,13 @@ window.__I18N_MESSAGES__.en = {
     "The other way round: click the <b>neurarium</b> header to fold the panel down to a single line and leave the brain alone on screen. Try it, then <b>Next</b>.",
   "tour.browse.title": "Browse the data",
   "tour.browse.body":
-    "Everything sits in six lists, in panel order: <b>Drugs</b> ({drugs}+), <b>Receptors &amp; targets</b> ({receptors}+), <b>Enzymes</b>, <b>Effects</b> (beta), <b>Brain structures</b> ({structures}+) and <b>Projections &amp; Circuits</b> ({projections}+). We'll open a few next.",
+    "The sourced data sits in five lists, in panel order: <b>Drugs</b> ({drugs}+), <b>Receptors &amp; targets</b> ({receptors}+), <b>Enzymes</b>, <b>Brain structures</b> ({structures}+) and <b>Projections &amp; Circuits</b> ({projections}+). Below them sit the beta lists (<b>Effects</b>, <b>Functional areas</b>, <b>Networks</b>) and, last, <b>Tools</b>. We'll open a few next.",
   "tour.openDrugs.title": "Open a list",
   "tour.openDrugs.body":
     "Start with a drug. Click <b>Drugs</b> to open the list.",
-  "tour.drugsMap.title": "DrugsMap",
-  "tour.drugsMap.body":
-    "This button opens <b>DrugsMap</b> in a new tab: every drug placed by how alike its receptor binding profile is, filterable by class or approval year. A group heading in the list can also carry a small <b>map</b> link showing just that group.",
+  "tour.tools.title": "Tools (beta)",
+  "tour.tools.body":
+    "The last section gathers the tools: the <b>taper planner</b> and <b>DrugsMap</b> (every drug placed by how alike its receptor binding profile is) each open in a new tab, and the <b>Simulation</b> of a drug combination opens here as a tab. All three are beta.",
   "tour.drugTap.title": "Focus a drug",
   "tour.drugTap.body":
     "Click <b>Olanzapine</b>. The brain dims and its effects animate on the regions it reaches.",
@@ -510,8 +511,8 @@ window.__I18N_MESSAGES__.en = {
   "info.kindThis.circuit": "this circuit",
   "info.kindThis.group": "this projection group",
   "info.kindThis.enzyme": "this enzyme",
-  "info.connections": "Connectivity",
   "info.kindThis.collective": "this structure collective",
+  "info.connections": "Connectivity",
   "info.connectionsSub": "Afferent (inputs) and efferent (outputs) projections",
   "search.filterConnections": "Connections",
 
@@ -631,7 +632,7 @@ window.__I18N_MESSAGES__.en = {
   "panel.drugs": "Drugs",
   "drugs.filter": "Filter drugs…",
   "drugs.none": "No matching drug.",
-  "drugmap.open": "Show on a map",
+  "drugmap.open": "Drugs map",
   "drugmap.title": "DrugsMap",
   "drugmap.page.intro": "Visualize the relationships between all psychopharmacological substances, based on data from <a href=\"{url}\">neurarium</a>, the 3D brain atlas. Click a drug to open it there, right-click (long-press) to hide it.",
   "drugmap.page.viewer": "Open neurarium, the 3D brain atlas",
@@ -1115,7 +1116,7 @@ window.__I18N_MESSAGES__.en = {
   "about.dataIntro":
     "The whole dataset is plain JSONL / JSON, kept separate from the rendering and " +
     "free to reuse (for an example of what can be built on these files alone, see the " +
-    "<a href=\"drugs-map.html\" target=\"_blank\" rel=\"noopener\">DrugsMap</a> and " +
+    "<a href=\"drugs-map\" target=\"_blank\" rel=\"noopener\">DrugsMap</a> and " +
     "<a href=\"https://github.com/thiswillbeyourgithub/neurarium/blob/main/public/drugs-map/README.md\" target=\"_blank\" rel=\"noopener\">its README</a>). " +
     "Each file below is served directly from this site (one JSON " +
     "object per line, self-describing, every row graded and sourced):",

@@ -1,5 +1,6 @@
 // Keyboard shortcuts (the ? help overlay lists them).
 import { wireFindInPanel } from "../panel/find-in-panel.js";
+import { browseSections, openSection } from "./sections.js";
 
 /**
  * Global single-key shortcuts (no modifier), ignored while typing in a field.
@@ -46,10 +47,8 @@ export function wireShortcuts(help, tabs, selection, lightbox, aboutModal, legen
   const collapseOpen = () => {
     const search = document.getElementById("search");
     if (search && !search.hidden) click("search-toggle");
-    for (const id of ["drugs-toggle", "receptors-toggle", "enzymes-toggle", "effects-toggle",
-                      "structures-toggle", "areas-toggle", "networks-toggle", "projections-toggle"]) {
-      const tg = document.getElementById(id);
-      if (tg && tg.getAttribute("aria-expanded") === "true") tg.click();
+    for (const s of browseSections()) {
+      if (s.toggle.getAttribute("aria-expanded") === "true") s.toggle.click();
     }
     sectionNav.reset(); // a closed section keeps no stale keyboard highlight
   };
@@ -78,29 +77,11 @@ export function wireShortcuts(help, tabs, selection, lightbox, aboutModal, legen
   // when the open section changes or closes. No-op when no section is open, so
   // the arrow/Enter keys keep their default behaviour elsewhere.
   const sectionNav = (() => {
-    const BODIES = [
-      ["drugs-toggle", "drugs-body"],
-      ["receptors-toggle", "receptors-body"],
-      ["enzymes-toggle", "enzymes-body"],
-      ["effects-toggle", "effects-body"],
-      ["structures-toggle", "structures-body"],
-      ["areas-toggle", "areas-body"],
-      ["networks-toggle", "networks-body"],
-      ["projections-toggle", "projections-body"],
-    ];
     let activeEl = null;
     let lastBody = null;
-    const openBody = () => {
-      for (const [tid, bid] of BODIES) {
-        const tg = document.getElementById(tid);
-        if (tg && tg.getAttribute("aria-expanded") === "true") {
-          return document.getElementById(bid);
-        }
-      }
-      return null;
-    };
+    const openBody = () => openSection()?.body ?? null;
     const rows = (body) =>
-      [...body.querySelectorAll("button, .clickable")]
+      [...body.querySelectorAll("button, a[href], .clickable")]
         .filter((el) => el.offsetParent !== null && !el.disabled);
     const setActive = (el, list) => {
       for (const r of list) r.classList.toggle("kbd-active", r === el);
@@ -137,13 +118,8 @@ export function wireShortcuts(help, tabs, selection, lightbox, aboutModal, legen
       // keyboard, so opening/closing/switching a section never leaves a stale
       // outline behind on a now-hidden body).
       reset() {
-        for (const [, bid] of BODIES) {
-          const body = document.getElementById(bid);
-          if (body) {
-            for (const r of body.querySelectorAll(".kbd-active")) {
-              r.classList.remove("kbd-active");
-            }
-          }
+        for (const { body } of browseSections()) {
+          for (const r of body.querySelectorAll(".kbd-active")) r.classList.remove("kbd-active");
         }
         activeEl = null;
         lastBody = null;

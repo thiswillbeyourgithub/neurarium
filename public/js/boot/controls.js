@@ -9,6 +9,7 @@ import { openControlsBody } from "../panel/tabs.js";
 import { isWebUrl, issuesUrl } from "../web-url.js";
 import { wirePanelResize } from "./panel-resize.js";
 import { autohideScrollbars } from "./autohide-scrollbars.js";
+import { browseSections, openSection } from "./sections.js";
 
 // url-state priorities (a higher number is applied later, see js/url-state.js). The
 // default 0 carries the focus views; scene state that a focus would otherwise override
@@ -34,22 +35,6 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   const controlsBody = document.getElementById("controls-body");
   const controlsSettingsToggle = document.getElementById("controls-settings-toggle");
   const controlsSettingsBody = document.getElementById("controls-settings-body");
-  const structuresToggle = document.getElementById("structures-toggle");
-  const structuresBody = document.getElementById("structures-body");
-  const projectionsToggle = document.getElementById("projections-toggle");
-  const areasToggle = document.getElementById("areas-toggle");
-  const areasBody = document.getElementById("areas-body");
-  const networksToggle = document.getElementById("networks-toggle");
-  const networksBody = document.getElementById("networks-body");
-  const projectionsBody = document.getElementById("projections-body");
-  const receptorsToggle = document.getElementById("receptors-toggle");
-  const receptorsBody = document.getElementById("receptors-body");
-  const drugsToggle = document.getElementById("drugs-toggle");
-  const drugsBody = document.getElementById("drugs-body");
-  const enzymesToggle = document.getElementById("enzymes-toggle");
-  const enzymesBody = document.getElementById("enzymes-body");
-  const effectsToggle = document.getElementById("effects-toggle");
-  const effectsBody = document.getElementById("effects-body");
 
   // One collapse-header behaviour shared by the panel, the Controls section and
   // the accordion sections: toggle aria-expanded + the body's hidden flag. The
@@ -134,39 +119,34 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
     wireCollapse(controlsSettingsToggle, controlsSettingsBody);
   }
 
-  // Structures, Projections, Receptors and Drugs behave as an accordion among
-  // themselves: only one open at a time (Controls, above, is exempt; the Legend,
-  // Sources & provenance and About are now popups, not sections). The panel top
-  // (language switch + reset/search row) stays visible throughout; the open section grows to
-  // fill the tall sidebar via the :has(...) CSS in css/controls.css, so no JS layout
-  // class is needed here anymore.
-  // Order mirrors the on-screen section order (Drugs / Receptors / Structures /
-  // Projections, set by the markup in index.html). This array only drives the
-  // single-open accordion + keyboard nav, so it is order-agnostic, but keeping it
-  // aligned avoids surprises when reading the two together. The Data browser row
-  // sits with them in the markup but is NOT here: it opens a detail tab instead of
-  // expanding in place (wired in main()).
-  const sections = [
-    { toggle: drugsToggle, body: drugsBody },
-    { toggle: receptorsToggle, body: receptorsBody },
-    { toggle: enzymesToggle, body: enzymesBody },
-    { toggle: effectsToggle, body: effectsBody },
-    { toggle: structuresToggle, body: structuresBody },
-    { toggle: areasToggle, body: areasBody },
-    { toggle: networksToggle, body: networksBody },
-    { toggle: projectionsToggle, body: projectionsBody },
-  ];
+  // The browse sections (read off the markup by js/boot/sections.js) are an accordion:
+  // one open at a time (Controls, above, is exempt). Opening one also folds the Controls
+  // settings away and scrolls the panel so the section's header lands at the top, its
+  // list filling the rest; the open header is sticky (css/controls.css), so the way back
+  // out stays in view while the list scrolls under it.
+  const sections = browseSections();
+  const main = document.getElementById("controls-main");
+  // A running tour owns the panel's scroll (its scrollTo steps glide their own target
+  // into view): a second smooth scroll launched by the section it just opened raced it
+  // and left the ring trailing the row it points at.
+  const tourRunning = () => {
+    const root = document.getElementById("tour-root");
+    return !!root && !root.hidden;
+  };
+  const scrollToSection = (el) => {
+    if (!main || tourRunning()) return;
+    const top = el.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    main.scrollTo({ top, behavior: reduce ? "auto" : "smooth" });
+  };
   for (const s of sections) {
-    if (!s.toggle || !s.body) continue;
     wireCollapse(s.toggle, s.body, (open) => {
-      // Opening one section closes the others (single-open accordion).
-      if (open) {
-        for (const other of sections) {
-          if (other !== s && other.toggle && other.body) {
-            setSection(other.toggle, other.body, false);
-          }
-        }
+      if (!open) return;
+      for (const other of sections) if (other !== s) setSection(other.toggle, other.body, false);
+      if (controlsSettingsToggle && controlsSettingsBody) {
+        setSection(controlsSettingsToggle, controlsSettingsBody, false);
       }
+      scrollToSection(s.el);
     });
   }
 
@@ -397,18 +377,11 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
       write: (v) => setSection(controlsSettingsToggle, controlsSettingsBody, v !== "0"),
     });
   }
-  const sectionId = (s) => s.toggle.id.replace(/-toggle$/, "");
   urlState.register("section", {
-    read: () => {
-      const open = sections.find(
-        (s) => s.toggle && s.toggle.getAttribute("aria-expanded") === "true");
-      return open ? sectionId(open) : null;
-    },
+    read: () => openSection()?.id ?? null,
     // An empty value closes them all, which is the accordion's own resting state.
     write: (v) => {
-      for (const s of sections) {
-        if (s.toggle && s.body) setSection(s.toggle, s.body, sectionId(s) === v);
-      }
+      for (const s of sections) setSection(s.toggle, s.body, s.id === v);
     },
   });
   for (const s of [{ toggle: controlsToggle }, { toggle: controlsSettingsToggle }, ...sections]) {

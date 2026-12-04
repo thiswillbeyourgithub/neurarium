@@ -61,6 +61,7 @@ window.__I18N_MESSAGES__.fr = {
   "panel.effects": "Effets",
   "panel.nodes": "Explorateur de données",
   "panel.simulation": "Simulation",
+  "panel.tools": "Outils",
   "panel.about": "À propos",
   "nodes.filter": "Filtrer les faits…",
   "nodes.gradeLabel": "Sources",
@@ -323,13 +324,13 @@ window.__I18N_MESSAGES__.fr = {
     "Et l'inverse : cliquez sur l'en-tête <b>neurarium</b> pour replier le panneau en une seule ligne et laisser le cerveau seul à l'écran. Essayez, puis <b>Suivant</b>.",
   "tour.browse.title": "Parcourir les données",
   "tour.browse.body":
-    "Tout tient en six listes, dans l'ordre du panneau : <b>Substances</b> ({drugs}+), <b>Récepteurs et cibles</b> ({receptors}+), <b>Enzymes</b>, <b>Effets</b> (bêta), <b>Structures cérébrales</b> ({structures}+) et <b>Projections et circuits</b> ({projections}+). On en ouvre quelques-unes ensuite.",
+    "Les données sourcées tiennent en cinq listes, dans l'ordre du panneau : <b>Substances</b> ({drugs}+), <b>Récepteurs et cibles</b> ({receptors}+), <b>Enzymes</b>, <b>Structures cérébrales</b> ({structures}+) et <b>Projections et circuits</b> ({projections}+). En dessous viennent les listes bêta (<b>Effets</b>, <b>Aires fonctionnelles</b>, <b>Réseaux</b>) puis, en dernier, <b>Outils</b>. On en ouvre quelques-unes ensuite.",
   "tour.openDrugs.title": "Ouvrir une liste",
   "tour.openDrugs.body":
     "Commençons par une substance. Cliquez sur <b>Substances</b> pour ouvrir la liste.",
-  "tour.drugsMap.title": "DrugsMap",
-  "tour.drugsMap.body":
-    "Ce bouton ouvre <b>DrugsMap</b> dans un nouvel onglet : chaque substance placée selon la ressemblance de son profil de liaison aux récepteurs, filtrable par classe ou année d'autorisation. Un titre de groupe de la liste peut aussi porter un petit lien <b>carte</b> qui ne montre que ce groupe.",
+  "tour.tools.title": "Outils (bêta)",
+  "tour.tools.body":
+    "La dernière section regroupe les outils : le <b>planificateur de sevrage</b> et <b>DrugsMap</b> (chaque substance placée selon la ressemblance de son profil de liaison aux récepteurs) s'ouvrent chacun dans un nouvel onglet, et la <b>Simulation</b> d'une association de substances s'ouvre ici dans un onglet. Les trois sont en bêta.",
   "tour.drugTap.title": "Mettre une substance en avant",
   "tour.drugTap.body":
     "Cliquez sur <b>olanzapine</b>. Le cerveau s'assombrit et ses effets s'animent sur les régions qu'elle atteint.",
@@ -508,8 +509,8 @@ window.__I18N_MESSAGES__.fr = {
   "info.kindThis.circuit": "ce circuit",
   "info.kindThis.group": "ce groupe de projections",
   "info.kindThis.enzyme": "cette enzyme",
-  "info.connections": "Connectivité",
   "info.kindThis.collective": "cet ensemble de structures",
+  "info.connections": "Connectivité",
   "info.connectionsSub": "Projections afférentes (entrées) et efférentes (sorties)",
   "search.filterConnections": "Connexions",
 
@@ -629,7 +630,7 @@ window.__I18N_MESSAGES__.fr = {
   "panel.drugs": "Substances",
   "drugs.filter": "Filtrer les substances…",
   "drugs.none": "Aucune substance correspondante.",
-  "drugmap.open": "Afficher sur une carte",
+  "drugmap.open": "Carte des substances",
   "drugmap.title": "DrugsMap",
   "drugmap.page.intro": "Visualisez les relations entre toutes les substances psychopharmacologiques, à partir des données de <a href=\"{url}\">neurarium</a>, l'atlas 3D du cerveau. Cliquez sur une substance pour l'y ouvrir, clic droit (appui long) pour la masquer.",
   "drugmap.page.viewer": "Ouvrir neurarium, l'atlas 3D du cerveau",
@@ -1122,7 +1123,7 @@ window.__I18N_MESSAGES__.fr = {
   "about.dataIntro":
     "L’ensemble des données est du simple JSONL / JSON, séparé du rendu et libre de " +
     "réutilisation (pour un exemple de ce que l’on peut construire avec ces seuls fichiers, voir la " +
-    "<a href=\"drugs-map.html\" target=\"_blank\" rel=\"noopener\">DrugsMap</a> et " +
+    "<a href=\"drugs-map\" target=\"_blank\" rel=\"noopener\">DrugsMap</a> et " +
     "<a href=\"https://github.com/thiswillbeyourgithub/neurarium/blob/main/public/drugs-map/README.fr.md\" target=\"_blank\" rel=\"noopener\">son README</a>). Chaque fichier ci-dessous est servi directement depuis ce site " +
     "(un objet JSON par ligne, auto-descriptif, chaque ligne graduée et sourcée) :",
   "about.dataRepo": "Ou parcourez-les dans le dépôt du code source →",

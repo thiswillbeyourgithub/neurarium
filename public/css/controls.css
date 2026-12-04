@@ -172,11 +172,11 @@ body.no-3d #controls:has(#controls-body:not([hidden])) {
   from { opacity: 0; transform: translateY(-10px); }
   to   { opacity: 1; transform: translateY(0); }
 }
-#controls-settings-body, #structures-body, #projections-body, #receptors-body, #enzymes-body, #effects-body, #drugs-body, #nodes-body, #simulation-body, #about-body {
+#controls-settings-body, .browse-section > [id$="-body"], #nodes-body, #simulation-body, #about-body {
   animation: section-slide-in 200ms ease-out;
 }
 @media (prefers-reduced-motion: reduce) {
-  #controls-settings-body, #structures-body, #projections-body, #receptors-body, #enzymes-body, #effects-body, #drugs-body, #nodes-body, #simulation-body, #about-body { animation: none; }
+  #controls-settings-body, .browse-section > [id$="-body"], #nodes-body, #simulation-body, #about-body { animation: none; }
 }
 /* Hide the native scrollbar on the scrollable panels (they still scroll
    via wheel / touch / drag); the chunky bar looks out of place over the
@@ -541,3 +541,37 @@ input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent);
 }
 #controls-settings .collapse-header,
 .browse-section .collapse-header { padding: 10px 0 4px; }
+/* The open section's header sticks to the top of the scrolling panel, so the section
+   you are in, and the click that folds it, stay in view down a long list. The panel
+   glass is translucent, so the header paints the panel tint over the opaque page colour
+   or the rows scrolling under it would show through. */
+.browse-section > .collapse-header[aria-expanded="true"] {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: linear-gradient(var(--panel-bg), var(--panel-bg)), var(--page-bg);
+}
+/* The Tools section's entries (taper planner, simulation, drugs map): full-width accent
+   buttons, links and the in-page button alike. */
+.tool-link {
+  box-sizing: border-box;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  margin: 0 0 8px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.tool-link:hover { background: rgba(var(--ink), 0.12); }
+.tool-link .beta-tag { margin-left: 0; }
+.tool-icon { width: 14px; height: 14px; fill: var(--accent); }

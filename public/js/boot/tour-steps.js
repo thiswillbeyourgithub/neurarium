@@ -4,6 +4,7 @@
 
 import { applyExplode } from "../scene/explode.js";
 import { createTour } from "../tour.js";
+import { browseSections } from "./sections.js";
 
 const { t, tHtml } = window.__I18N__;
 
@@ -52,12 +53,11 @@ export function createViewerTour({
     const body = tourEl(`${name}-body`);
     if (body && !body.hidden) tourEl(`${name}-toggle`)?.click();
   };
-  // The browse sections the tour rings as one group (the "Browse the data" step) and
-  // collapses beforehand. In on-screen order, which is also the order the caption
-  // names them in, so the ring and the sentence read as one list. Enzymes is in it
-  // because it sits BETWEEN the others in the panel: the group ring spans them all
-  // whether or not it is named, so leaving it out would ring an unnamed section.
-  const TOUR_SECTIONS = ["drugs", "receptors", "enzymes", "effects", "structures", "projections"];
+  // The sourced lists the tour rings as one group (the "Browse the data" step). In
+  // on-screen order, which is also the order the caption names them in, so the ring and
+  // the sentence read as one list; they sit together at the top of the panel, above the
+  // Data browser and the beta group, so the ring spans exactly these.
+  const TOUR_SECTIONS = ["drugs", "receptors", "enzymes", "structures", "projections"];
   // Collapsing a list is only half of "put it back": a filter the visitor typed
   // survives the fold, so the next step's "tap Olanzapine" can ring a row that the
   // reopened list no longer contains. Cleared through the input's own event, which
@@ -74,10 +74,7 @@ export function createViewerTour({
   };
   const tourCollapseSections = () => {
     tourClearFilters();
-    for (const name of TOUR_SECTIONS) {
-      const b = tourEl(`${name}-body`);
-      if (b && !b.hidden) tourEl(`${name}-toggle`)?.click();
-    }
+    for (const { toggle, body } of browseSections()) if (!body.hidden) toggle.click();
   };
   // Clear any focus / isolate / tab / open sourcing modal a previous step left, so
   // each demo starts from a clean scene (idempotent: steps re-run on Back too).
@@ -338,11 +335,6 @@ export function createViewerTour({
     { title: t("tour.openDrugs.title"), body: tHtml("tour.openDrugs.body"),
       target: "#drugs-toggle", interactive: true, scrollTo: true,
       before: () => { tourReset(); tourCloseSection("drugs"); } },
-    // The drugs map link at the top of the list: pointed at, never clicked, since it
-    //    opens another page (drugs-map.html) in a new tab and would leave the tour.
-    { title: t("tour.drugsMap.title"), body: tHtml("tour.drugsMap.body"),
-      target: "#drugs-map", scrollTo: true,
-      before: () => tourOpenSection("drugs") },
     { title: t("tour.drugTap.title"), body: tHtml("tour.drugTap.body"),
       target: '[data-tour-id="drug:olanzapine"]', interactive: true, scrollTo: true,
       before: () => tourOpenSection("drugs") },
@@ -417,7 +409,16 @@ export function createViewerTour({
     { title: t("tour.search.title"), body: tHtml("tour.search.body"),
       target: "#search .search-modal", dim: false, clickThrough: "#search",
       before: () => { tourExpandPanel(); toolbar.openSearchWithQuery(""); } },
-    // 32. Wrap (spotlight the About button, where the tour can be replayed).
+    // 32. The Tools section, always last in the panel: shown open, never clicked into,
+    //    since two of its entries open another page in a new tab and would leave the tour.
+    { title: t("tour.tools.title"), body: tHtml("tour.tools.body"),
+      target: ["#tools-toggle", "#tools-body"], scrollTo: true,
+      before: () => {
+        const sb = tourEl("search");
+        if (sb && !sb.hidden) tourEl("search-toggle")?.click();
+        tourOpenSection("tools");
+      } },
+    // 33. Wrap (spotlight the About button, where the tour can be replayed).
     { title: t("tour.wrap.title"), body: tHtml("tour.wrap.body"),
       target: "#about-toggle", before: () => { tourReset(); tourEnsurePanel(); } },
   ];
