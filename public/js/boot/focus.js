@@ -75,14 +75,14 @@ export function wireFocus({
   // its legend row and open its tab, whose reopen thunk re-runs the focus. `watch`
   // (an animation controller) drops the row highlight the moment the focus stops
   // being exactly that region set; `buildLegend(toggle)` returns the row reflector.
-  const createSceneFocus = ({ kind, apply, show, title, watch = null, buildLegend = null }) => {
+  const createSceneFocus = ({ kind, apply, show, title, watch = null, buildLegend = null, spread = false }) => {
     let activeId = null;
     let reflect = () => {};
     const go = (item, opts = {}) => {
       const { frame = false, preview = false } = opts;
       const meshSet = apply(item);
       if (preview) return;
-      autoSpreadIfDeep(meshSet);
+      autoSpreadIfDeep(meshSet, { force: spread });
       show(item, opts);
       if (frame && meshSet.length) focus.focusMeshes(meshSet);
       activeId = item.id;
@@ -386,9 +386,11 @@ export function wireFocus({
   // A functional area or a network (BETA): its structures isolated, no arrow lit (even
   // those touching them), no pulse, its drawn areas overlaid. Its legend row stays lit
   // while the isolate set is exactly those structures. One overlay serves both kinds:
-  // a new focus isolates first, which fires the previous watcher's hide.
+  // a new focus isolates first, which fires the previous watcher's hide. `pathways`
+  // lights every arrow touching the set instead (in, out and inside) and `spread`
+  // always blows the brain apart.
   const areaOverlay = createAreaOverlay({ meshById });
-  const createOverlayFocus = ({ kind, areasOf, show, buildLegend }) => {
+  const createOverlayFocus = ({ kind, areasOf, show, buildLegend, pathways = false, spread = false }) => {
     const watch = { active: false, meshes: new Set(),
       matches: (iso) => !!iso && iso.size === watch.meshes.size
         && [...watch.meshes].every((m) => iso.has(m)),
@@ -397,13 +399,13 @@ export function wireFocus({
       kind,
       apply: (item) => {
         const itemMeshes = meshesOfIds(item.structures);
-        selection.setCircuit(itemMeshes, [], [], { noArrows: true });
+        selection.setCircuit(itemMeshes, [], [], { noArrows: !pathways });
         watch.meshes = new Set(itemMeshes);
         watch.active = true;
         areaOverlay.show(areasOf(item));
         return itemMeshes;
       },
-      show, title: (item) => item.name, watch, buildLegend,
+      show, title: (item) => item.name, watch, buildLegend, spread,
     });
   };
   const focusArea = createOverlayFocus({
@@ -420,9 +422,11 @@ export function wireFocus({
     buildLegend: (onPick) => buildNetworkLegend(data, onPick),
   });
   // A structure collective (the striatum) lights its members like a network, with no
-  // area overlay; its legend rows sit atop the Structures section.
+  // area overlay, plus the pathways entering, leaving and inside it (the ones its panel
+  // lists, js/collective-pathways.js), on a spread brain; its legend rows sit atop the
+  // Structures section.
   const focusCollective = createOverlayFocus({
-    kind: "collective", areasOf: () => [],
+    kind: "collective", areasOf: () => [], pathways: true, spread: true,
     show: (col) => info.showCollective(col),
     buildLegend: (onPick) => buildCollectiveLegend(data, onPick),
   });

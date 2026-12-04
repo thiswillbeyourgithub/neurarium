@@ -227,8 +227,10 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   // structure that would otherwise sit hidden inside the assembled brain.
   const hasDeep = (meshList) =>
     meshList.some((m) => m && m.userData.structure && m.userData.structure.group !== "lobe");
-  const autoSpreadIfDeep = (meshList) => {
-    if (hasDeep(meshList)) autoSpread.spreadTo(1);
+  // `force` spreads whatever the set holds (a collective: its pathways run between
+  // structures the assembled brain hides, even when its members are lobes).
+  const autoSpreadIfDeep = (meshList, { force = false } = {}) => {
+    if (force || hasDeep(meshList)) autoSpread.spreadTo(1);
   };
 
   // Shift + wheel drives the Separate slider instead of zooming the camera. The

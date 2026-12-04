@@ -120,7 +120,7 @@ both and indexes groups by `${mode}:${key}` (`projectionGroupsByKey`).
 
 ## Structure collectives
 
-A collective is a textbook name for several modeled structures (the striatum = caudate + putamen + accumbens). Searchable (EN, FR via `search_names.fr.json`, plus `aliases`), listed as a sub-group (`#collectives-legend`) at the top of the Structures legend body, and focusable like a network: `createOverlayFocus` in `boot/focus.js` lights its members (no area overlay) and opens `showCollective` (`collective:<id>` tab / deep link).
+A collective is a textbook name for several modeled structures (the striatum = caudate + putamen + accumbens). Searchable (EN, FR via `search_names.fr.json`, plus `aliases`), listed as a sub-group (`#collectives-legend`) at the top of the Structures legend body, and focusable like a network: `createOverlayFocus` in `boot/focus.js` lights its members plus every arrow touching them (`pathways: true`, the same in / out / inside set its panel lists), always spreads the brain (`spread: true`, forced past `autoSpreadIfDeep`, since an all-lobe collective has nothing "deep") and opens `showCollective` (`collective:<id>` tab / deep link).
 
 - `showCollective` (`panel/views/collective.js`): heading with the membership pill, the live Wikipedia lead, the members (`structureList`, clickable), the `unmodeled` parts as plain text (the olfactory tubercle in the ventral striatum), then three `appendPathwayList` sections.
 - `partitionPathways` (`js/collective-pathways.js`, DOM-free, `tools/tests/collective_pathways.test.mjs`): a projection with both ends inside is *inside*, else *in* when it lands inside, *out* when it leaves; a bidirectional crossing pathway is listed under both.
