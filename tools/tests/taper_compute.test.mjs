@@ -58,6 +58,16 @@ test("every unit dropped, or no half-life, is an error not a crash", () => {
     .error, "noHalfLife");
 });
 
+test("tier B takes its ED50 from the anchor, the current dose by default", () => {
+  // 50 mg occupying 80% -> ED50 = 50 * (1 - 0.8) / 0.8 = 12.5 mg.
+  const dflt = computeTaper(venlafaxine, { tier: "B" }, unitLabel);
+  assert.equal(dflt.ed.tier, "B");
+  assert.ok(Math.abs(dflt.ed.ed50 - 12.5) < 1e-9, String(dflt.ed.ed50));
+  assert.ok(keys(dflt).includes("tierB"));
+  const set = computeTaper(venlafaxine, { tier: "B", anchor: { dose: 150, pct: 80 } }, unitLabel);
+  assert.ok(Math.abs(set.ed.ed50 - 37.5) < 1e-9, String(set.ed.ed50));
+});
+
 test("a current dose the products cannot make is flagged", () => {
   const r = computeTaper(venlafaxine, { release: "xr", dose: 20 }, unitLabel);
   assert.ok(keys(r).includes("startOff"), keys(r).join());

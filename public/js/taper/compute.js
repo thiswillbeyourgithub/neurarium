@@ -51,7 +51,8 @@ export function computeTaper(drug, state, labelOf) {
   const days = Math.round((state.weeks > 0 ? state.weeks : DEFAULTS.weeks) * 7);
   const steps = state.steps > 0 ? Math.round(state.steps) : defaultSteps(days, choice.hours);
   const anchor = state.anchor || { dose: d0, pct: DEFAULT_ANCHOR_PCT };
-  const ed = resolveEd50(drug, state.tier || defaultTier(drug), anchor);
+  const ed = resolveEd50(drug, state.tier || defaultTier(drug),
+    { anchorDose: anchor.dose, anchorPct: anchor.pct });
   const window = state.window || DEFAULTS.window;
   const plan = planTaper({
     d0, days, steps, ed50: ed.ed50, halfLifeH: choice.hours, tmaxH: tmax.hours, units,
