@@ -1492,6 +1492,20 @@
     ]
    }
   ],
+  "metopimazine": [
+   {
+    "percent": 22.3,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "8799530",
+      "provenance": "verified",
+      "quote": "The bioavailability of MPZ given orally and as enemas was 22.3 and 19.5% respectively."
+     }
+    ]
+   }
+  ],
   "mianserin": [
    {
     "percent": 20,
