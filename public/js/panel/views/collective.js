@@ -30,7 +30,7 @@ export function showCollective(P, col) {
 
   if (col.unmodeled.length) {
     const extra = panelSection(t("collective.unmodeled"), t("collective.unmodeledSub"),
-      { key: "unmodeled", icon: "structures", cls: "info-locations" });
+      { key: "unmodeled", cls: "info-locations" });
     const ul = el("ul");
     for (const part of col.unmodeled) ul.appendChild(el("li", null, part));
     extra.appendChild(ul);

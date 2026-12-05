@@ -29,11 +29,12 @@ NOT_A_SECTION = {
 
 KEY_PATTERNS = [
     r'tourSec = "([^"]+)"', r'tourSec: "([^"]+)"', r'betaSection\("([^"]+)"',
+    r'(?m)(?:[{,]\s*|^\s+)key: "([^"]+)"',  # dom.js panelSection / nestedSection option
     r'dataset\.icon = "([^"]+)"', r'icon: "([^"]+)"',
     # helpers taking the tour anchor positionally (pathways.js, expression.js); an
     # argument never spans a `;` or a line, or a 2-arg call would borrow the next
     # statement's string ("appendFoundIn(t, x);\n appendVariants(v, "target");")
-    r'appendPathwayList\([^,;\n]+, [^,;\n]+, [^,;\n]+, "([^"]+)"\);',
+    r'appendPathwayList\([^,;]+, [^,;]+, [^,;]+, [^,;]+,\s*"([^"]+)"\);',  # 5th = anchor
     r'appendFoundIn\([^,;\n]+, [^,;\n]+, "([^"]+)"\);',
 ]
 

@@ -279,7 +279,7 @@ export function makeBindings(P) {
       .map(interactorsOf)
       .filter((s) => s.list.length || s.borrowed.length);
     const wrap = panelSection(t("targets.bySubtype"), t("targets.bySubtypeSub"), {
-      key: "bySubtype", icon: "drugs", cls: "info-bindings info-interactors info-subtype-interactors",
+      key: "bySubtype", cls: "info-bindings info-interactors info-subtype-interactors",
       empty: withDrugs.length ? null : "target",
     });
     if (!withDrugs.length) { body.appendChild(wrap); return; }
