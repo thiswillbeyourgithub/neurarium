@@ -1,6 +1,31 @@
 {
   "versions": [
     {
+      "version": "3.199.2",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Pharmacokinetic studies from Europe PMC fill gaps left by the labels and books: time to peak for alimemazine (4.5 h), nefopam (1.6 h), tianeptine (0.9 h) and indalpine (2.1 h), indalpine's half-life (10.4 h), metopimazine's oral bioavailability (22%), carpipramine's excretion in urine and faeces, and the 3% of indalpine excreted unchanged in urine",
+          "commits": [
+            "af9d9760",
+            "01cffd11",
+            "680bf1db",
+            "e03e9a64",
+            "6be1e391"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The half-life, time-to-peak, excretion and bioavailability scans now also read hand-routed Europe PMC studies, with a parser for an abstract's terse figures (\"0.94 +/- 0.47 h\" is 0.94 h, never a range)",
+          "commits": [
+            "e5b2e8d4",
+            "86c73a86"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.199.1",
       "date": "2026-12-05",
       "entries": [
