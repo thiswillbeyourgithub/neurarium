@@ -17,6 +17,7 @@ import re
 
 from data_generators import formulations
 from lib.corpora import bdpm
+from lib.parse.numbers import number
 
 # Head noun of the BDPM product form -> the countable unit. The composition line's
 # reference must name the same noun ("un comprimé"), which drops the table's glitches (a
@@ -41,10 +42,6 @@ _VOLUME = re.compile(rf"^({_NUM})\s*ml\b", re.IGNORECASE)
 # Drops per ml a dropper bottle can plausibly deliver; a derived figure outside it means
 # the sentence was misread (or is about another substance), so nothing is published.
 DROPS_PER_ML = (10.0, 60.0)
-
-
-def number(text: str) -> float:
-    return float(text.replace(",", "."))
 
 
 def amount_mg(strength: str) -> float | None:

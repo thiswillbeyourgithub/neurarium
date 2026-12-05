@@ -59,6 +59,7 @@ from lib.quote_match import normalize_for_match                     # noqa: E402
 from lib import worklist_io  # noqa: E402 (the one judged / worklist reader)
 from pipeline.judged import resolve  # noqa: E402
 from lib import drugs_io                                                # noqa: E402
+from lib.parse.numbers import number  # noqa: E402
 from fetch_europepmc import (ARTICLE_URL, FULL_TEXT_MARKER, KI_PROSE_WORKLIST,  # noqa: E402
                              PAGES_DIR)
 
@@ -73,7 +74,7 @@ UNITS = {"μM": (1000.0, ("μM", "µM", "uM", "microM")), "pM": (0.001, ("pM",))
 
 def _numbers(text: str) -> set[float]:
     """Every number written in ``text`` (thousands commas dropped: "3,900" -> 3900)."""
-    return {float(m.replace(",", "")) for m in re.findall(r"\d[\d,]*(?:\.\d+)?", text)}
+    return {number(m, comma="thousands") for m in re.findall(r"\d[\d,]*(?:\.\d+)?", text)}
 
 
 def check_pick(pick: dict, cand: dict | None, page: str, missing: set[str]) -> str | None:

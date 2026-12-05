@@ -10,6 +10,8 @@ from __future__ import annotations
 
 import re
 
+from .numbers import number
+
 
 # One number, with a decimal point or a decimal comma ("1,5"; one or two digits after the
 # comma, so a "1,000" thousands separator is never read as 1.0; written `\d\d?`, not `{1,2}`,
@@ -48,18 +50,13 @@ _UNIT_HOURS = {
 }
 
 
-def _number(text: str) -> float:
-    """One matched ``_NUM``, decimal comma or point."""
-    return float(text.replace(",", "."))
-
-
 def _record(m: re.Match) -> dict:
     """One ``_range_re`` match as ``{hours, hours_max?}`` (a reversed range keeps its low end)."""
     unit = _UNIT_HOURS[m.group("unit").lower()]
-    lo = _number(m.group("lo")) * unit
+    lo = number(m.group("lo")) * unit
     rec = {"hours": round(lo, 3)}
     if m.group("hi"):
-        hi = _number(m.group("hi")) * unit
+        hi = number(m.group("hi")) * unit
         if hi >= lo:
             rec["hours_max"] = round(hi, 3)
     return rec
@@ -162,7 +159,7 @@ def durations_in_abstract(line: str) -> list[dict]:
         if _BETWEEN_BEFORE.search(text, 0, m.start()):         # "between 1 and 2 h": a range
             continue
         unit = _UNIT_HOURS[m.group("unit").lower()]
-        found += [(m.start() + n.start(), {"hours": round(_number(n.group()) * unit, 3)})
+        found += [(m.start() + n.start(), {"hours": round(number(n.group()) * unit, 3)})
                   for n in re.finditer(_NUM, m.group("nums"))]
         text = text[:m.start()] + " " * (m.end() - m.start()) + text[m.end():]
     found += [(m.start(), _record(m)) for m in _DURATION_ABSTRACT.finditer(text)]
@@ -200,7 +197,7 @@ def _hours_fr(m, g: str, unit: str | None) -> float | None:
     unit = (m.group(f"{g}u") or unit or "").lower().rstrip("s")
     if not unit:
         return None
-    return _number(m.group(f"{g}n")) * _UNIT_HOURS_FR[unit]
+    return number(m.group(f"{g}n")) * _UNIT_HOURS_FR[unit]
 
 
 def durations_in_fr(line: str) -> list[dict]:

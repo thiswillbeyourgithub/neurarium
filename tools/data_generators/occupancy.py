@@ -33,6 +33,7 @@ from typing import Any, Callable
 
 from . import caches
 from .caches import attests, labels
+from lib.parse.numbers import fmt_number, fmt_range, number
 
 CACHE = caches.CACHE_DIR / "drug_occupancy.json"
 
@@ -89,7 +90,7 @@ def numbers_in(text: str | None) -> set[float]:
     >>> sorted(numbers_in("ED50 of 5,8 mg (range 76-85%)"))
     [5.8, 76.0, 85.0]
     """
-    return {float(m.replace(",", ".")) for m in _NUMBER.findall(text or "")}
+    return {number(m) for m in _NUMBER.findall(text or "")}
 
 
 def says_unit(unit: str, text: str | None) -> bool:
@@ -142,14 +143,9 @@ def node_error(node: dict, quote: str | None, targets: set[str] | None = None) -
     return None
 
 
-def _num(v: float) -> str:
-    return f"{v:g}"
-
-
 def _fig(node: dict) -> str:
     """``value`` or ``value-value_max``, unitless: ``76-85``."""
-    return _num(node["value"]) + (f"-{_num(node['value_max'])}"
-                                  if node.get("value_max") is not None else "")
+    return fmt_range(node["value"], node.get("value_max"))
 
 
 def node_key(node: dict) -> str:
@@ -157,7 +153,7 @@ def node_key(node: dict) -> str:
     ``sert:ed50:5.8mg``, ``d2:at_dose:60-70%@2mg:repeated``."""
     key = f"{node['target']}:{node['measure']}:{_fig(node)}{node['unit']}"
     if node.get("dose") is not None:
-        key += f"@{_num(node['dose'])}{node['dose_unit']}"
+        key += f"@{fmt_number(node['dose'])}{node['dose_unit']}"
     if node.get("regimen"):
         key += f":{node['regimen']}"
     return key
@@ -181,7 +177,7 @@ def claim_en(node: dict, drug: str, target: str) -> str:
     """
     m = node["measure"]
     if m == "at_dose":
-        body = (f"drug {drug} at {_num(node['dose'])} {node['dose_unit']} occupies "
+        body = (f"drug {drug} at {fmt_number(node['dose'])} {node['dose_unit']} occupies "
                 f"{figure_en(node)} of target {target}")
     else:
         what = "dose" if m == "ed50" else "plasma concentration"

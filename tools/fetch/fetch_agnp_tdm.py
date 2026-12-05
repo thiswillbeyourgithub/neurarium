@@ -60,6 +60,7 @@ from lib import cache_io  # noqa: E402
 from lib.page_file import read_page, read_page_file  # noqa: E402
 from lib.quote_match import normalize_for_match  # noqa: E402  (the gate's own normalizer)
 from lib.text_fold import alnum_key  # noqa: E402
+from lib.parse.numbers import number  # noqa: E402
 from pipeline.gate import PageGate  # noqa: E402 (the one quote gate)
 
 CORPUS = "agnp_tdm"
@@ -147,8 +148,8 @@ def clean(cell: str | None) -> str:
 
 
 def _num(s: str) -> float:
-    v = float(s.replace(",", ""))
-    return int(v) if v.is_integer() else v
+    """A table figure: "1,200" is twelve hundred, a whole figure stays an int."""
+    return number(s, comma="thousands", integral=True)
 
 
 def _unit(s: str) -> str:

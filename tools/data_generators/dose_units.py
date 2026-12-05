@@ -24,6 +24,7 @@ from __future__ import annotations
 from typing import Any, Callable
 
 from . import caches, formulations
+from lib.parse.numbers import fmt_number
 
 CACHE = caches.CACHE_DIR / "bdpm_dose_units.json"
 
@@ -84,14 +85,10 @@ def drug_dose_units(drug_id: str, quote_sources: Callable, data: dict | None = N
     return {"dose_units": out} if out else {}
 
 
-def _num(x: float) -> str:
-    return f"{x:g}"
-
-
 def node_key(node: dict) -> str:
     """The node's identity within a drug, e.g. ``capsule:xr:37.5mg``,
     ``tablet:ir:25mg/2`` (a scored tablet splitting in two)."""
-    key = f"{node['per']}:{node['release']}:{_num(node['amount'])}{node['unit']}"
+    key = f"{node['per']}:{node['release']}:{fmt_number(node['amount'])}{node['unit']}"
     return key + (f"/{node['parts']}" if node["parts"] > 1 else "")
 
 
@@ -102,4 +99,4 @@ def claim_en(node: dict, drug_name: str) -> str:
     rel = formulations.RELEASES[node["release"]]["en"].lower()
     split = (f", scored to split into {node['parts']} equal doses" if node["parts"] > 1 else "")
     return (f"Drug {drug_name} is sold in France as a {PERS[node['per']]['en']} of "
-            f"{_num(node['amount'])} {node['unit']} ({rel}){split}.")
+            f"{fmt_number(node['amount'])} {node['unit']} ({rel}){split}.")

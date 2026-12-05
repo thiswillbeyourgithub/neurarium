@@ -42,6 +42,7 @@ from typing import Any, Callable
 from . import caches
 from .caches import attests, labels
 from .occupancy import numbers_in
+from lib.parse.numbers import fmt_range
 from lib.parse.durations import SPREAD as _SPREAD  # stripped before reading figures
 
 CACHE = caches.CACHE_DIR / "bioavailability.json"
@@ -166,8 +167,7 @@ def node_error(node: dict, quote: str | None, header: str | None = None) -> str 
 
 def figure(node: dict) -> str:
     """``percent`` or ``percent-percent_max``, with the % sign: ``76.1%``, ``60-80%``."""
-    hi = node.get("percent_max")
-    return f"{node['percent']:g}" + (f"-{hi:g}" if hi is not None else "") + "%"
+    return fmt_range(node["percent"], node.get("percent_max")) + "%"
 
 
 def claim_en(node: dict, name: str, quote_of=lambda r: r.get("quote")) -> str:

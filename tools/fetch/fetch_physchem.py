@@ -74,6 +74,7 @@ from lib import cache_io  # noqa: E402
 from lib import drugs_io  # noqa: E402
 from lib import polite_http  # noqa: E402 (the one polite GET)
 from lib.corpora.wikipedia import page_for  # noqa: E402
+from lib.parse.numbers import number  # noqa: E402
 
 PUBCHEM_DIR = ROOT / "data_sources" / "pubchem" / "pages"
 B3DB_DIR = ROOT / "data_sources" / "b3db"
@@ -203,13 +204,6 @@ def b3db_page_key(row: dict) -> str:
     return re.sub(r"[^a-z0-9]+", "_", _norm(row.get("compound_name"))).strip("_") or "unnamed"
 
 
-def _num(s: str) -> float | None:
-    try:
-        return float(s)
-    except (TypeError, ValueError):
-        return None
-
-
 def row_line(row: dict) -> str:
     """One flattened B3DB row, the quote: ``B3DB row 923: olanzapine | CID 135398745 |
     logBB 0.8 | BBB+ | group A | references R18, R26``."""
@@ -230,7 +224,7 @@ def bbb_claim(kept: list[dict], page: str):
     if len(labels) != 1:
         return None, "conflict"
     claim = {"label": labels.pop()}
-    vals = sorted({v for r in kept if (v := _num(r.get("logBB"))) is not None})
+    vals = sorted({v for r in kept if (v := number(r.get("logBB"), comma=None, default=None)) is not None})
     if vals:
         claim["logbb"] = vals[0]
         if vals[-1] != vals[0]:
