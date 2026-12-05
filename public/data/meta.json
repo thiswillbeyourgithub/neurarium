@@ -12181,9 +12181,11 @@
         "20421986": "https://doi.org/10.1371/journal.pone.0010306",
         "21035624": "https://doi.org/10.1016/j.biopsych.2010.08.026",
         "21849982": "https://doi.org/10.1038/npp.2011.163",
+        "22123270": "https://doi.org/10.1159/000333560",
         "22357796": "https://doi.org/10.1152/jn.00850.2011",
         "22451652": "https://doi.org/10.1074/jbc.m112.343681",
         "23067569": "https://doi.org/10.1017/s1461145712001009",
+        "2341111": "https://doi.org/10.1111/j.1472-8206.1990.tb01021.x",
         "23417515": "https://doi.org/10.1007/s00213-013-3012-1",
         "23422369": "https://doi.org/10.1097/jcp.0b013e3182825bce",
         "23428337": "https://doi.org/10.1016/j.euroneuro.2013.01.002",
@@ -12206,6 +12208,7 @@
         "27525990": "https://doi.org/10.1007/s00213-016-4382-y",
         "2808769": "https://doi.org/10.1002/cne.902890210",
         "28599217": "https://doi.org/10.1016/j.neurobiolaging.2017.05.006",
+        "2871150": "https://doi.org/10.1111/j.2042-7158.1986.tb04539.x",
         "2896323": "https://doi.org/10.1016/0304-3940(88)90174-7",
         "29016875": "https://doi.org/10.1093/ijnp/pyx069",
         "29016993": "https://doi.org/10.1093/ijnp/pyx066",
@@ -12228,6 +12231,7 @@
         "33196868": "https://doi.org/10.1007/s00228-020-03021-9",
         "3394585": "https://doi.org/10.1007/bf02142579",
         "34204205": "https://doi.org/10.3390/pharmaceutics13060894",
+        "3427208": "https://doi.org/10.1002/bdd.2510080603",
         "34308528": "https://doi.org/10.1007/s12350-021-02736-1",
         "35001424": "https://doi.org/10.1002/mds.28897",
         "36653189": "https://doi.org/10.1523/jneurosci.1359-22.2023",
@@ -12239,6 +12243,7 @@
         "39289358": "https://doi.org/10.1038/s41467-024-52429-9",
         "40151398": "https://doi.org/10.1002/trc2.70073",
         "40185102": "https://doi.org/10.1016/j.cell.2025.02.037",
+        "4036167": "https://doi.org/10.3109/00498258509045013",
         "40831207": "https://doi.org/10.1177/02698811251365177",
         "40992411": "https://doi.org/10.1055/a-2695-0263",
         "41270648": "https://doi.org/10.1016/j.ejmech.2025.118361",
@@ -12256,6 +12261,7 @@
         "8053661": "https://doi.org/10.1002/ana.410360218",
         "8684263": "https://doi.org/10.1016/0024-3205(96)00262-7",
         "8797238": "https://doi.org/10.1016/0925-4927(96)02809-0",
+        "8799530": "https://doi.org/10.1046/j.1365-2125.1996.35220.x",
         "9067327": "https://doi.org/10.1016/s0022-3565(24)36535-8",
         "9133571": "https://doi.org/10.1002/(sici)1096-9861(19970512)381:3<320::aid-cne5>3.0.co;2-4",
         "9330975": "https://doi.org/10.1016/s0197-4580(97)00037-7",
@@ -12755,8 +12761,8 @@
         "unknown": 0
       },
       "drug_half_life": {
-        "total": 324,
-        "verified": 313,
+        "total": 325,
+        "verified": 314,
         "uncertain": 6,
         "sourced": 0,
         "llm": 0,
@@ -12765,8 +12771,8 @@
         "unknown": 0
       },
       "drug_tmax": {
-        "total": 196,
-        "verified": 196,
+        "total": 200,
+        "verified": 200,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12915,8 +12921,8 @@
         "unknown": 0
       },
       "drug_excretion": {
-        "total": 604,
-        "verified": 604,
+        "total": 607,
+        "verified": 607,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12925,8 +12931,8 @@
         "unknown": 0
       },
       "drug_bioavailability": {
-        "total": 184,
-        "verified": 184,
+        "total": 185,
+        "verified": 185,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13276,15 +13282,15 @@
       }
     },
     "nodes": {
-      "total": 13031,
-      "verified": 12163,
+      "total": 13040,
+      "verified": 12172,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 12612,
+      "backed": 12621,
       "pct_backed": 97
     },
     "ki_coverage": {

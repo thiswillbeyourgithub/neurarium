@@ -1204,6 +1204,9 @@
 "q_12995e6b2c41": {
 "drug:nefazodone/withdrawals[most_markets:2004]": "opus"
 },
+"q_12a95f3ac664": {
+"drug:metopimazine/bioavailability[oral]": "opus"
+},
 "q_12b933af4dc7": {
 "drug:sertraline/bindings[dat:reuptake_inhibitor]": "sonnet"
 },
@@ -5514,6 +5517,9 @@
 "q_557d363f358f": {
 "drug:cannabidiol/bioavailability[inhaled]": "opus"
 },
+"q_557f9c163078": {
+"drug:alimemazine/tmax": "opus"
+},
 "q_55835bcf6c7a": {
 "receptor:sigma1/classification[family]": "sonnet"
 },
@@ -6823,6 +6829,9 @@
 "q_6ac14e313170": {
 "drug:brexanolone/excretion[unchanged:urine]": "opus"
 },
+"q_6aca503acb9b": {
+"drug:indalpine/tmax": "opus"
+},
 "q_6add534b5585": {
 "drug:olanzapine/bindings[d2:antagonist]": "sonnet"
 },
@@ -6834,6 +6843,9 @@
 },
 "q_6b0f1b519ecb": {
 "drug:rasagiline/first_approval": "opus"
+},
+"q_6b1158eaa30a": {
+"drug:tianeptine/tmax": "opus"
 },
 "q_6b35c271c012": {
 "drug:propofol/excretion[unchanged:urine]": "opus"
@@ -8245,6 +8257,9 @@
 },
 "q_81db7571f900": {
 "receptor:5ht2a/effects[agonism:psychosis]": "opus"
+},
+"q_81dbb8fc11e0": {
+"drug:nefopam/tmax": "opus"
 },
 "q_81ee2d668c40": {
 "drug:nortriptyline/categories": "sonnet"
@@ -10336,6 +10351,10 @@
 "q_9f74c6c0363f": {
 "drug:nortriptyline/excretion[route:renal]": "opus"
 },
+"q_9f7e9082dab0": {
+"drug:carpipramine/excretion[route:fecal]": "opus",
+"drug:carpipramine/excretion[route:renal]": "opus"
+},
 "q_9f7fc06f0b30": {
 "receptor:kappa/release_modulation[heteroreceptor:frontal:presynaptic_terminal:gaba:decrease]": "opus"
 },
@@ -12007,6 +12026,9 @@
 "q_b9fde1eb34fc": {
 "drug:promethazine/excretion[route:fecal]": "opus",
 "drug:promethazine/excretion[route:renal]": "opus"
+},
+"q_ba2091342bf1": {
+"drug:indalpine/half_life": "opus"
 },
 "q_ba22c54535e3": {
 "drug:ketanserin/sleep[rem_suppression]": "opus",
@@ -15921,6 +15943,9 @@
 },
 "q_f720870e8b15": {
 "drug:cannabidiol/first_approval": "opus"
+},
+"q_f724d5c7df71": {
+"drug:indalpine/excretion[unchanged:urine]": "opus"
 },
 "q_f728f21e9193": {
 "drug:lisdexamfetamine/first_approval": "opus"
