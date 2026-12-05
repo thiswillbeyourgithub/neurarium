@@ -18,7 +18,7 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | `projection_sign` | 42 | 17 | 13 | 0 | 12 | 0 | 0 |
 | `drug_categories` | 362 | 351 | 0 | 0 | 11 | 0 | 0 |
 | `functional_areas` | 43 | 35 | 0 | 0 | 0 | 8 | 0 |
-| `drug_half_life` | 325 | 314 | 6 | 0 | 0 | 5 | 0 |
+| `drug_half_life` | 327 | 316 | 6 | 0 | 0 | 5 | 0 |
 | `receptor_sign` | 57 | 52 | 0 | 0 | 5 | 0 | 0 |
 | `projections` | 123 | 88 | 34 | 0 | 0 | 1 | 0 |
 | `drug_brands` | 622 | 621 | 0 | 0 | 0 | 1 | 0 |
@@ -31,8 +31,8 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 
 Facts no stored source states yet (absent, so outside the tally), over the 362 roster drugs:
 
-- 165 carry no time-to-peak (`tmax`).
-- 39 carry no half-life (`half_life`).
+- 163 carry no time-to-peak (`tmax`).
+- 37 carry no half-life (`half_life`).
 - 91 carry no first approval (`first_approval`).
 - 64 of 81 drug -> active-metabolite links name no forming enzyme.
 - 19 of 24 modeled enzymes carry no metabolizer-phenotype profile.
