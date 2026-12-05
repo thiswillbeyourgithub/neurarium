@@ -895,7 +895,8 @@
         "page": 175,
         "line": "Parent drug has 23–45-hour half-life",
         "parsed": {
-          "hours": 45.0
+          "hours": 23.0,
+          "hours_max": 45.0
         }
       }
     ],
@@ -1772,7 +1773,8 @@
         "page": 331,
         "line": "Parent drug has 2–3-day half-life",
         "parsed": {
-          "hours": 72.0
+          "hours": 48.0,
+          "hours_max": 72.0
         }
       },
       {
@@ -3124,7 +3126,8 @@
         "page": 595,
         "line": "Parent drug has 21–54-hour half-life",
         "parsed": {
-          "hours": 54.0
+          "hours": 21.0,
+          "hours_max": 54.0
         }
       }
     ],
@@ -3162,14 +3165,16 @@
         "page": 604,
         "line": "Olanzapine metabolites are inactive; parent drug has 35–52-hour half-life",
         "parsed": {
-          "hours": 52.0
+          "hours": 35.0,
+          "hours_max": 52.0
         }
       },
       {
         "page": 605,
         "line": "agonist and antagonist, respectively; parent drug has 7–11-hour half-life",
         "parsed": {
-          "hours": 11.0
+          "hours": 7.0,
+          "hours_max": 11.0
         }
       }
     ],
@@ -3743,7 +3748,8 @@
         "page": 713,
         "line": "Parent drug has 6–7-hour half-life",
         "parsed": {
-          "hours": 7.0
+          "hours": 6.0,
+          "hours_max": 7.0
         }
       }
     ],
@@ -4017,7 +4023,8 @@
         "page": 770,
         "line": "Parent drug has 22–36-hour half-life",
         "parsed": {
-          "hours": 36.0
+          "hours": 22.0,
+          "hours_max": 36.0
         }
       },
       {
@@ -4665,14 +4672,16 @@
         "page": 890,
         "line": "Parent drug has 3–7-hour half-life",
         "parsed": {
-          "hours": 7.0
+          "hours": 3.0,
+          "hours_max": 7.0
         }
       },
       {
         "page": 890,
         "line": "Active metabolite has 9–13-hour half-life",
         "parsed": {
-          "hours": 13.0
+          "hours": 9.0,
+          "hours_max": 13.0
         }
       }
     ],
