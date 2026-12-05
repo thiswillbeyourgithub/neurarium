@@ -12973,8 +12973,8 @@
         "unknown": 0
       },
       "drug_metabolites": {
-        "total": 80,
-        "verified": 77,
+        "total": 81,
+        "verified": 78,
         "uncertain": 2,
         "sourced": 1,
         "llm": 0,
@@ -13244,15 +13244,15 @@
       }
     },
     "nodes": {
-      "total": 12826,
-      "verified": 11958,
+      "total": 12827,
+      "verified": 11959,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 12407,
+      "backed": 12408,
       "pct_backed": 97
     },
     "ki_coverage": {

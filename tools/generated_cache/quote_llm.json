@@ -10391,6 +10391,9 @@
 "q_a5c6464617e9": {
 "drug:zimelidine/originator/now": "opus"
 },
+"q_a5d06502868a": {
+"drug:tropatepine/metabolites[nortropatepine]": "opus"
+},
 "q_a5e568141426": {
 "drug:lacosamide/first_approval": "opus"
 },
@@ -12999,6 +13002,9 @@
 "q_cf9aa68587c1": {
 "drug:naratriptan/excretion[route:renal]": "opus",
 "drug:naratriptan/excretion[unchanged:urine]": "opus"
+},
+"q_cfae2d0a62ca": {
+"metabolite:nortropatepine/half_life": "opus"
 },
 "q_cfd8f134b48b": {
 "drug:istradefylline/bindings[a2a:antagonist]": "sonnet"

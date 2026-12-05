@@ -7375,6 +7375,7 @@
 {"id": "q_a5c6464617e9", "corpus": "wikipedia_pharm", "page": "astra_ab", "quote": "Astra was formed in 1913 and merged with the British Zeneca Group in 1999 to form AstraZeneca .", "llm": "opus", "fetched": "2026-10-15"}
 {"id": "q_a5c65699f5c5", "corpus": "bdpm_compo", "page": "63268887", "quote": "Composition: gélule | RIVASTIGMINE | 1,5 mg | une gélule | FT", "fetched": "2026-10-10"}
 {"id": "q_a5c7bb1120e6", "corpus": "bdpm", "page": "63958849", "quote": "SCOPODERM TTS 1 mg/72 heures, dispositif transdermique", "fetched": "2026-10-10"}
+{"id": "q_a5d06502868a", "corpus": "papers", "page": "bun1997", "quote": "Tropatepine S-oxide is the main metabolite found in the bile and urine of rats, [9] but desmethylated tropatepine (nortropatepine) is the active metabolite.", "llm": "opus"}
 {"id": "q_a5e3f510c202", "corpus": "clinpgx", "page": "1450823791", "quote": "Patients with the AA genotype may be at an increased risk of developing cannabis dependence as compared to patients with the AG or GG genotypes. However, this association was not significant. Other genetic or clinical factors may also affect a patient's risk of developing cannabis dependence.", "fetched": "2026-10-13"}
 {"id": "q_a5e568141426", "corpus": "wikipedia_pharm", "page": "lacosamide", "quote": "The drug was approved in the EU on September 3, 2008.", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_a5ec0ae0f73a", "corpus": "drugsfda", "page": "NDA012380", "quote": "Drugs@FDA application NDA012380 (PARKE DAVIS)", "fetched": "2026-10-12"}
@@ -9229,6 +9230,7 @@
 {"id": "q_cfa152a9d574", "corpus": "gtopdb_ki", "page": "rotigotine", "quote": "rotigotine at D5 receptor (DRD5, Human): Agonist / Full agonist, pKi 6 [PMID 1826762]", "species": "Human", "fetched": "2026-10-12"}
 {"id": "q_cfa71d58e8d1", "corpus": "clinpgx", "page": "1451351260", "quote": "Patients with the rs79910351 TT genotype may have a decreased response to remifentanil as compared to patients with the CC genotype. Other genetic and clinical factors may also affect response to remifentanil.", "fetched": "2026-10-13"}
 {"id": "q_cfa7fd1e8a0a", "corpus": "bdpm_compo", "page": "66801066", "quote": "Composition: comprimé | ALIMÉMAZINE | 5,00 mg | un comprimé | FT", "fetched": "2026-10-10"}
+{"id": "q_cfae2d0a62ca", "corpus": "papers", "page": "bun1997", "quote": "Since the half-life of nortropatepine is long (65.5 ± 7.95 hours), the range of variations in plasma concentration was smaller than that of tropatepine, i.e. between a Cmin of 6.5 ± 1.5 μg/L and a Cmax of 9.5 ± 3.2 μg/L.", "llm": "opus"}
 {"id": "q_cfb96771a61e", "corpus": "bdpm_compo", "page": "69071035", "quote": "Forme pharmaceutique: comprimé sécable", "fetched": "2026-10-10"}
 {"id": "q_cfbf5aa0f36c", "corpus": "drugsfda", "page": "NDA005010", "quote": "NDA005010 | DEMEROL | MEPERIDINE HYDROCHLORIDE | TABLET | ORIG approved 1942-11-10", "fetched": "2026-10-12"}
 {"id": "q_cfc49c148679", "corpus": "bdpm_compo", "page": "67917629", "quote": "Composition: comprimé | LORAZÉPAM | 1 mg | un comprimé | SA", "fetched": "2026-07-22"}

@@ -1752,5 +1752,21 @@
     }
    }
   ]
+ },
+ "tropatepine": {
+  "metabolites": [
+   {
+    "name": "Nortropatepine",
+    "corpus": "papers",
+    "page": "bun1997",
+    "quote": "Tropatepine S-oxide is the main metabolite found in the bile and urine of rats, [9] but desmethylated tropatepine (nortropatepine) is the active metabolite.",
+    "half_life": {
+     "hours": 65.5,
+     "corpus": "papers",
+     "page": "bun1997",
+     "quote": "Since the half-life of nortropatepine is long (65.5 ± 7.95 hours), the range of variations in plasma concentration was smaller than that of tropatepine, i.e. between a Cmin of 6.5 ± 1.5 μg/L and a Cmax of 9.5 ± 3.2 μg/L."
+    }
+   }
+  ]
  }
 }
