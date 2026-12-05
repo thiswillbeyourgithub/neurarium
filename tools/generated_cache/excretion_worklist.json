@@ -3979,6 +3979,36 @@
      "route:renal"
     ],
     "qid": "0e8535d6"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "However, more recent work (Eustace et al., 1975; Mahon et al., 1976; Sellman et al., 1977) on the biliary elimination of diazepam casts doubt on this proposition.",
+    "named": [
+     "route:fecal"
+    ],
+    "pdf_page": 6,
+    "qid": "1261f782"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "Biliary elimination of diazepam in man.",
+    "named": [
+     "route:fecal"
+    ],
+    "pdf_page": 7,
+    "qid": "5dcdca76"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "149, 423-435 (1965) Sellman, R., Hurme, M., Kanto, J.: Biliary excretion of diazepam",
+    "named": [
+     "route:fecal"
+    ],
+    "pdf_page": 7,
+    "qid": "35f61fdc"
    }
   ]
  },
@@ -9866,6 +9896,16 @@
      "route:renal"
     ],
     "qid": "9deb6756"
+   },
+   {
+    "corpus": "papers",
+    "page": "potgieter2002",
+    "line": "This included a physical examination, hematological and clinical chemistry evaluation, a 12-lead ECG, vital signs, urinalysis, and a urine screen for drugs of abuse, nicotine and cotinine.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "89190709"
    }
   ]
  },
@@ -10104,6 +10144,16 @@
      "route:renal"
     ],
     "qid": "256ea6c5"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "1 biotransformation mechanism of prazepam was 3hydroxylation, since 3-hydroxyprazepam glucuronide appeared in urine before oxazepam glucuronide (Fig.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "1beca8d4"
    }
   ]
  },

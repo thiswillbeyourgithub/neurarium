@@ -1892,6 +1892,17 @@
      "sublingual"
     ],
     "qid": "855cd969"
+   },
+   {
+    "corpus": "papers",
+    "page": "benvenuti1989",
+    "line": "Scavone JM, Greenblatt DJ, Friedman H, Shader RI (1986) Enhanced bioavailability of triazolam following sublingual versus oral administration.",
+    "named": [
+     "oral",
+     "sublingual"
+    ],
+    "pdf_page": 3,
+    "qid": "93c26b8d"
    }
   ]
  },
