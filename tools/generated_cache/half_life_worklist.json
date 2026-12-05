@@ -3216,6 +3216,71 @@
    }
   ]
  },
+ "tropatepine": {
+  "name": "Tropatepine",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "This delay and the half-life of tropatepine (around 40 hours) were long enough to allow daily administration.",
+    "durations": [
+     {
+      "hours": 40.0
+     }
+    ],
+    "pdf_page": 1,
+    "qid": "cf8b3d1e"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "Since the half-life of nortropatepine is long (65.5 ± 7.95 hours), the range of variations in plasma concentration was smaller than that of tropatepine, i.e. between a Cmin of 6.5 ± 1.5 μg/L and a Cmax of 9.5 ± 3.2 μg/L.",
+    "durations": [
+     {
+      "hours": 7.95
+     }
+    ],
+    "pdf_page": 1,
+    "qid": "c78ce8da"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "However, it was possible to obtain a global value of AUC (740, 513 and 361 μg/L after oral administration of 20, 15 and 10mg of tropatepine, respectively) that enabled the calculation of clearance of 27, 29 and 28 L/h, respectively, with a half-life of 48 and 46 hours for tropatepine 20mg and 15mg, respectively.",
+    "durations": [
+     {
+      "hours": 46.0
+     }
+    ],
+    "pdf_page": 4,
+    "qid": "366db698"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "These periods covered the duration of 3 halflives, and we propose that tropatepine has a mean elimination half-life of around 40 hours in healthy subjects.",
+    "durations": [
+     {
+      "hours": 40.0
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "adb084fb"
+   },
+   {
+    "corpus": "papers",
+    "page": "nigam2021",
+    "line": "Tropatepine has a long half-life (40 hours), which may be an advantage compared with venlafaxine’s short half-life, which can result in rebound cataplexy when a single dose is forgotten.",
+    "durations": [
+     {
+      "hours": 40.0
+     }
+    ],
+    "pdf_page": 3,
+    "qid": "3c120b70"
+   }
+  ]
+ },
  "valbenazine": {
   "name": "Valbenazine",
   "candidates": [
@@ -7708,71 +7773,6 @@
      }
     ],
     "qid": "4342277a"
-   }
-  ]
- },
- "tropatepine": {
-  "name": "Tropatepine",
-  "candidates": [
-   {
-    "corpus": "papers",
-    "page": "bun1997",
-    "line": "This delay and the half-life of tropatepine (around 40 hours) were long enough to allow daily administration.",
-    "durations": [
-     {
-      "hours": 40.0
-     }
-    ],
-    "pdf_page": 1,
-    "qid": "cf8b3d1e"
-   },
-   {
-    "corpus": "papers",
-    "page": "bun1997",
-    "line": "Since the half-life of nortropatepine is long (65.5 ± 7.95 hours), the range of variations in plasma concentration was smaller than that of tropatepine, i.e. between a Cmin of 6.5 ± 1.5 μg/L and a Cmax of 9.5 ± 3.2 μg/L.",
-    "durations": [
-     {
-      "hours": 7.95
-     }
-    ],
-    "pdf_page": 1,
-    "qid": "c78ce8da"
-   },
-   {
-    "corpus": "papers",
-    "page": "bun1997",
-    "line": "However, it was possible to obtain a global value of AUC (740, 513 and 361 μg/L after oral administration of 20, 15 and 10mg of tropatepine, respectively) that enabled the calculation of clearance of 27, 29 and 28 L/h, respectively, with a half-life of 48 and 46 hours for tropatepine 20mg and 15mg, respectively.",
-    "durations": [
-     {
-      "hours": 46.0
-     }
-    ],
-    "pdf_page": 4,
-    "qid": "366db698"
-   },
-   {
-    "corpus": "papers",
-    "page": "bun1997",
-    "line": "These periods covered the duration of 3 halflives, and we propose that tropatepine has a mean elimination half-life of around 40 hours in healthy subjects.",
-    "durations": [
-     {
-      "hours": 40.0
-     }
-    ],
-    "pdf_page": 6,
-    "qid": "adb084fb"
-   },
-   {
-    "corpus": "papers",
-    "page": "nigam2021",
-    "line": "Tropatepine has a long half-life (40 hours), which may be an advantage compared with venlafaxine’s short half-life, which can result in rebound cataplexy when a single dose is forgotten.",
-    "durations": [
-     {
-      "hours": 40.0
-     }
-    ],
-    "pdf_page": 3,
-    "qid": "3c120b70"
    }
   ]
  }
