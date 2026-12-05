@@ -1,6 +1,27 @@
 {
   "versions": [
     {
+      "version": "3.199.6",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "data",
+          "text": "New pharmacokinetic figures for drugs mostly sold in France, read from the original studies: cyamemazine reaches its peak in about 2.25 hours, rimonabant in 3.3 to 3.7 hours, 12 to 20% of a meprobamate dose leaves unchanged in the urine, and pipamperone's half-life is 22 hours, from its French label",
+          "commits": [
+            "7c4e89aa"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Under the hood: a pharmacokinetic study the author holds can now be tied to the drug it measures, so its figures are found even when the sentence never names the drug",
+          "commits": [
+            "17c7b7b2",
+            "a4208bf9"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.199.5",
       "date": "2026-12-05",
       "entries": [

@@ -31,7 +31,7 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 
 Facts no stored source states yet (absent, so outside the tally), over the 362 roster drugs:
 
-- 163 carry no time-to-peak (`tmax`).
+- 161 carry no time-to-peak (`tmax`).
 - 37 carry no half-life (`half_life`).
 - 91 carry no first approval (`first_approval`).
 - 64 of 81 drug -> active-metabolite links name no forming enzyme.
