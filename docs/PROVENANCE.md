@@ -235,6 +235,7 @@ The corpora (`SOURCE_CORPORA`), each quote-gated author-side as above unless not
   emits a candidate-sentence worklist; an LLM extracts each drug's ordered trade names, and
   `apply_brand_names.py` quote-gates every name verbatim on the FR page (the hallucination backstop),
   writing the first as `fr` and the rest as `eu`. A brand source's `quote` is the brand name.
+  It is also the fallback source for a drug's **originator** (`drug_originator`, `drug_originator_country`): `fetch_originator.py` offers the FR article's lead / history sentences after the EN ones, so a French-lab drug the EN article leaves silent (milnacipran: "développé par les laboratoires Pierre Fabre") can be sourced, never the FR infobox `Laboratoire` row (today's marketers), and reads a French company article (`FR_COMPANIES`, stored by `fetch_wikipedia_pharmacology.py --lang fr`) for a company with no EN article (Synthélabo). LLM-picked by index, judged by `recheck_quotes.py` like the EN picks.
 - **#11 GtoPdb ligand interactions** (`gtopdb_ki`, `page` = the GtoPdb ligand slug) is GtoPdb's
   *other* half (#7 is its tissue API) and complements PDSP (#5) where a radioligand panel
   structurally cannot reach: **targets PDSP does not assay** (the GABA-A benzodiazepine site,
