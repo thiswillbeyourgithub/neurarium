@@ -6471,5 +6471,29 @@
    "qid": "7d966633",
    "value": "fecal"
   }
- ]
+ ],
+ "carpipramine": [
+  {
+   "index": 0,
+   "qid": "a51265c2",
+   "aspect": "route",
+   "value": "renal"
+  },
+  {
+   "index": 0,
+   "qid": "a51265c2",
+   "aspect": "route",
+   "value": "fecal"
+  }
+ ],
+ "indalpine": [
+  {
+   "index": 3,
+   "qid": "08ddc62c",
+   "aspect": "unchanged",
+   "value": "urine",
+   "amount": "3 per cent"
+  }
+ ],
+ "alimemazine": []
 }

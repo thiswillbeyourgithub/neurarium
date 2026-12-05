@@ -1692,6 +1692,32 @@
     "value": "renal"
    }
   ],
+  "carpipramine": [
+   {
+    "aspect": "route",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "4036167",
+      "provenance": "verified",
+      "quote": "Carpipramine administered orally is excreted via the urine and faeces in rat, rabbit, dog and man."
+     }
+    ],
+    "value": "renal"
+   },
+   {
+    "aspect": "route",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "4036167",
+      "provenance": "verified",
+      "quote": "Carpipramine administered orally is excreted via the urine and faeces in rat, rabbit, dog and man."
+     }
+    ],
+    "value": "fecal"
+   }
+  ],
   "cenobamate": [
    {
     "amount": "87.8%",
@@ -4190,6 +4216,21 @@
      }
     ],
     "value": "fecal"
+   }
+  ],
+  "indalpine": [
+   {
+    "amount": "3 per cent",
+    "aspect": "unchanged",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "3427208",
+      "provenance": "verified",
+      "quote": "In a 12 h urine collection 3 per cent of I was excreted unchanged."
+     }
+    ],
+    "value": "urine"
    }
   ],
   "iproniazid": [

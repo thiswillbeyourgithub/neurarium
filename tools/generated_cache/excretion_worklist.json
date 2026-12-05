@@ -7477,6 +7477,42 @@
      "route:renal"
     ],
     "qid": "68f92ccd"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "43806",
+    "line": "Measurements of total radioactivity showed that the drug was absorbed completely and eliminated almost exclusively by the renal route.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "3a146dc4"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "43806",
+    "line": "After both treatments the terminal half-life of total radioactivity and lormetazepam glucuronide in plasma corresponded to the half-life of elimination in urine of about 13 hours.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "cdd20d1b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "43806",
+    "line": "After enzymatic hydrolysis with beta-glucuronidase/arylsulphatase, an average of 90% of total radioactivity from various urine and plasma samples was extractable with ether.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "8f31b667"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "43806",
+    "line": "Extracts from urine could be separated into lormetazepam and its N-demethylation derivative lorazepam.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "38c8eee6"
    }
   ]
  },
@@ -12507,6 +12543,33 @@
      "route:renal"
     ],
     "qid": "9b8fcf41"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "2341111",
+    "line": "Tianeptine was eliminated from plasma with a half-life of 2.5 +/- 1.1 h, mainly via extrarenal route since its renal clearance averaged 0.38 +/- 0.47 ml.min-1.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "d25d600c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3180120",
+    "line": "Elimination of tianeptine is characterized by a short mean half-life of 2 h 30 min (2.5 +/- 1.1 h) and by renal excretion of 0.4 ml/min (0.4 +/- 0.4 ml/min).",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "b0727289"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3180120",
+    "line": "In renal failure, and in the elderly, studies have revealed a 1-h prolongation of elimination half-life which suggests that the dosage should be limited to two tablets per day in such cases.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "789b8e09"
    }
   ]
  },
@@ -18158,6 +18221,25 @@
      "urine_ph:acidic_faster"
     ],
     "qid": "d39ea538"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "MPZ is also a low muscarinic cholinergic antagonist which can generate urine retention, visual disorder, constipation or dry mouth (Herrstedt et al.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "bdb3455d"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "The mobile phase for sample elution and separation, delivered by pump 2 at 0.3 mL/min, consisted of 20 mmol/L ammonium formate aqueous solution adjusted to pH 2.8 with formic acid (solvent A) and acetonitrile/solvent A (90:10, v/v) [solvent B].",
+    "named": [
+     "urine_ph:dependent",
+     "urine_ph:acidic_faster"
+    ],
+    "qid": "eb7a5577"
    }
   ]
  },
@@ -19856,6 +19938,95 @@
      "route:renal"
     ],
     "qid": "cbdacf02"
+   }
+  ]
+ },
+ "alimemazine": {
+  "name": "Alimemazine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "2871150",
+    "line": "The apparent hexane-water partition coefficient varied from 1.50 (at pH 4.83) to over 100 (at pH 10.54).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "4d54569d"
+   }
+  ]
+ },
+ "indalpine": {
+  "name": "Indalpine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "the same procedure was used to measure, in urine, levels of I and of the metabolite, either conjugated or unconjugated.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "aa973cde"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "The sensitivity of the assay is 5 ng ml-1 of plasma or urine for both I and PK.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "5087652b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "Mean recovery from urine for I was 82.5%.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "dde6d428"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "In a 12 h urine collection 3 per cent of I was excreted unchanged.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "qid": "08ddc62c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "No conjugated or unconjugated metabolite was found in urine samples.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "ce06df26"
+   }
+  ]
+ },
+ "carpipramine": {
+  "name": "Carpipramine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "4036167",
+    "line": "Carpipramine administered orally is excreted via the urine and faeces in rat, rabbit, dog and man.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "qid": "a51265c2"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "4036167",
+    "line": "Many metabolites are formed, including several conjugates in the urine.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "377710f9"
    }
   ]
  }
