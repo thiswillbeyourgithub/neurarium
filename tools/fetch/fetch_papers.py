@@ -38,6 +38,8 @@ PDF_DIR = ROOT / "data_sources" / "papers" / "pdf"
 PAGES_DIR = ROOT / "data_sources" / "papers" / "pages"
 
 # key -> metadata. `ocr` = the PDF has no usable text layer (pdf_to_pages --layout).
+# `drugs` = drug ids the paper is a study OF: the PK scans offer all its sentences for
+# them, not only those naming the drug (fetch_tmax.papers_candidates, routed).
 # `url` = the page a quote links to when the DOI landing page is not the best one
 # (a free PMC copy); default https://doi.org/<doi>.
 PAPERS: dict[str, dict] = {
@@ -79,6 +81,72 @@ PAPERS: dict[str, dict] = {
         "journal": "Journal of Clinical Sleep Medicine 17(4):849-851, 2021",
         "doi": "10.5664/jcsm.9030", "pmid": "33231168",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8020693/"},
+    "nandi2011": {
+        "title": "Bioequivalence study of two tablet formulations containing rimonabant 20 mg in healthy Indian subjects",
+        "authors": "Nandi U, Bhaumik U, Chakrabarty US, Das A, Pal TK.",
+        "journal": "Arzneimittelforschung 61(2):80-84, 2011",
+        "doi": "10.1055/s-0031-1296171", "pmid": "21428241",
+        "drugs": ("rimonabant",)},
+    "agranoff1957": {
+        "title": "Determination and physiologic disposition of meprobamate",
+        "authors": "Agranoff BW, Bradley RM, Axelrod J.",
+        "journal": "Proceedings of the Society for Experimental Biology and Medicine 96(1):261-264, 1957",
+        "doi": "10.3181/00379727-96-23449", "pmid": "13485074",
+        "drugs": ("meprobamate",)},
+    "seyberth1983": {
+        "title": "Pharmacokinetics and biotransformation of the new benzodiazepine, lormetazepam, in man. "
+                 "III. Repeated administration and transfer to neonates via breast milk",
+        "authors": "Seyberth HW.",
+        "journal": "European Journal of Clinical Pharmacology 24(1):139-140, 1983",
+        "doi": "10.1007/bf00613941", "pmid": "6131824",
+        "drugs": ("lormetazepam",)},
+    "potgieter2002": {
+        "title": "Pharmacokinetics of pipamperone from three different tablet formulations",
+        "authors": "Potgieter GE, Groenewoud G, Jordaan PJ, Hundt HK, Schall R, Kummer M, Sewarte-Ross G.",
+        "journal": "Arzneimittelforschung 52(6):430-434, 2002",
+        "doi": "10.1055/s-0031-1299910", "pmid": "12109042",
+        "drugs": ("pipamperone",)},
+    "smith1979": {
+        "title": "Pharmacokinetics of prazepam in man",
+        "authors": "Smith MT, Evans LE, Eadie MJ, Tyrer JH.",
+        "journal": "European Journal of Clinical Pharmacology 16(2):141-147, 1979",
+        "doi": "10.1007/bf00563121", "pmid": "387419",
+        "drugs": ("prazepam",)},
+    "bourin2004": {
+        "title": "Preclinical and clinical pharmacology of cyamemazine: anxiolytic effects and "
+                 "prevention of alcohol and benzodiazepine withdrawal syndrome",
+        "authors": "Bourin M, Dailly E, Hascoet M.",
+        "journal": "CNS Drug Reviews 10(3):219-229, 2004",
+        "doi": "10.1111/j.1527-3458.2004.tb00023.x", "pmid": "15492772",
+        "drugs": ("cyamemazine",)},
+    "jenner1973": {
+        "title": "Preliminary investigation of the metabolism of piribedil (ET 495); a new central "
+                 "dopaminergic agonist and potential anti-parkinson agent",
+        "authors": "Jenner P, Taylor AR, Campbell DB.",
+        "journal": "Journal of Pharmacy and Pharmacology 25(9):749-750, 1973",
+        "doi": "10.1111/j.2042-7158.1973.tb10060.x", "pmid": "4148514",
+        "drugs": ("piribedil",)},
+    "schmitt1989": {
+        "title": "Preparative high-performance liquid chromatographic method for the 2-hydroxy "
+                 "metabolite of carpipramine, excreted by isolated perfused liver",
+        "authors": "Schmitt P, Batt AM, Decouvelaere B, Gaillot J, Siest G.",
+        "journal": "Journal of Chromatography 491(2):495-500, 1989",
+        "doi": "10.1016/s0378-4347(00)82871-6", "pmid": "2808634",
+        "drugs": ("carpipramine",)},
+    "mckay1982": {
+        "title": "Simple and sensitive high-performance liquid chromatographic procedure with "
+                 "electrochemical detection for the determination of plasma concentrations of "
+                 "trimeprazine following single oral doses",
+        "authors": "McKay G, Cooper JK, Midha KK, Hall K, Hawes EM.",
+        "journal": "Journal of Chromatography 233:417-422, 1982",
+        "doi": "10.1016/s0378-4347(00)81778-8", "pmid": "7161357",
+        "drugs": ("alimemazine",)},
+    "benvenuti1989": {
+        "title": "The pharmacokinetics of clotiazepam after oral and sublingual administration to volunteers",
+        "authors": "Benvenuti C, Botta V, Broggini M, Gambaro V, Lodi F, Valenti M.",
+        "journal": "European Journal of Clinical Pharmacology 37(6):617-619, 1989",
+        "doi": "10.1007/bf00562556", "pmid": "2575522",
+        "drugs": ("clotiazepam",)},
 }
 
 

@@ -197,7 +197,7 @@ def _paper_sentences(key: str) -> tuple[tuple[int, str], ...]:
 
 
 def papers_candidates(drug: dict, name: re.Pattern | None, pattern=PEAK_RE,
-                      values=None, titled: bool = False) -> list[dict]:
+                      values=None, titled: bool = False, routed: bool = False) -> list[dict]:
     """Candidates from the held full-text papers (corpus #25, ``page`` = paper key) whose
     sentence names the drug (its unique INN, whole word: ``nortropatepine`` is not
     tropatepine), papers in ``fetch_papers.PAPERS`` order. A paper is about whatever it
@@ -206,15 +206,25 @@ def papers_candidates(drug: dict, name: re.Pattern | None, pattern=PEAK_RE,
     ``titled`` also offers every sentence of a paper whose title names the drug, since
     a single-drug study states its figures without repeating the name ("The
     bioavailability was 76.1 ± 24%" in "Pharmacokinetics of Tropatepine ..."). Opt-in:
-    turning it on for an existing pass would shift that pass's judged indices."""
-    if name is None:
-        return []
+    turning it on for an existing pass would shift that pass's judged indices.
+
+    A paper whose ``drugs`` lists the drug is a study OF it (hand-routed, like
+    ``fetch_europepmc.PK_PAPERS``, and the only way in for a paper naming it by another
+    INN: trimeprazine is alimemazine): ``routed=True`` offers every sentence of exactly
+    those papers, ``routed=False`` skips them, so no sentence is offered twice. A routed paper is a PK
+    study written like an abstract ("10.99 h"), so it is parsed by ``durations_in_abstract``
+    as :func:`europepmc_candidates` is."""
     out: list[dict] = []
     for key, paper in fetch_papers.PAPERS.items():
-        whole = titled and bool(name.search(paper.get("title") or ""))
+        if (drug["id"] in paper.get("drugs", ())) != routed:
+            continue
+        if name is None and not routed:
+            continue
+        whole = routed or (titled and bool(name.search(paper.get("title") or "")))
         rows = [(pg, s) for pg, s in _paper_sentences(key) if whole or name.search(s)]
         pdf_page = dict((s, pg) for pg, s in reversed(rows))
-        out += scan_lines([s for _, s in rows], "papers", key, pattern, values=values,
+        out += scan_lines([s for _, s in rows], "papers", key, pattern,
+                          durations_in_abstract if routed else durations_in, values,
                           extra=lambda s: {"pdf_page": pdf_page[s]})
     return out
 
@@ -267,7 +277,10 @@ def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None,
                  + papers_candidates(drug, names.get(drug["id"]), pattern, values,
                                      titled)
                  # Routed Europe PMC studies after them, for the same reason.
-                 + europepmc_candidates(drug, pattern, values))
+                 + europepmc_candidates(drug, pattern, values)
+                 # Held papers routed to the drug last of all, likewise.
+                 + papers_candidates(drug, names.get(drug["id"]), pattern, values,
+                                     routed=True))
         if cands:
             worklist[drug["id"]] = {"name": drug.get("name") or drug["id"],
                                     "candidates": cands}
