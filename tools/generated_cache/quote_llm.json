@@ -81,8 +81,14 @@
 "projection:hippocampus_R->septal_nuclei_R": "opus",
 "projection:hippocampus_R->septal_nuclei_R/sign": "opus"
 },
+"q_0166df20aca5": {
+"drug:cocaine/bioavailability[oral]": "opus"
+},
 "q_0198a5d59747": {
 "drug:opicapone/first_approval": "opus"
+},
+"q_01a94879b5af": {
+"drug:asenapine/bioavailability[sublingual]": "opus"
 },
 "q_01af50fcd075": {
 "drug:bromocriptine/half_life": "opus"
@@ -432,6 +438,9 @@
 "q_07048706745c": {
 "drug:agomelatine/brands[Thymanax]": "sonnet"
 },
+"q_070ba5c67b31": {
+"drug:esketamine/bioavailability[intranasal]": "opus"
+},
 "q_072b75a13d10": {
 "drug:etomidate/categories": "sonnet"
 },
@@ -524,6 +533,9 @@
 },
 "q_0854d7cfb067": {
 "drug:brexanolone/excretion[route:fecal]": "opus"
+},
+"q_085816860fcc": {
+"drug:domperidone/bioavailability[intramuscular]": "opus"
 },
 "q_0860d1740b9a": {
 "drug:deutetrabenazine/bindings[vmat2:vesicular_inhibitor]": "sonnet"
@@ -692,6 +704,9 @@
 "q_0b14d3a41a96": {
 "drug:trihexyphenidyl/first_approval": "opus"
 },
+"q_0b1e1bc4000e": {
+"drug:zopiclone/bioavailability[oral]": "opus"
+},
 "q_0b4abb2c15cb": {
 "drug:pimozide/half_life": "sonnet"
 },
@@ -739,6 +754,9 @@
 "q_0bf2797fc947": {
 "drug:amantadine/bindings[nmda:antagonist]": "sonnet"
 },
+"q_0c0626480071": {
+"drug:aprepitant/bioavailability[oral]": "opus"
+},
 "q_0c10093165d0": {
 "drug:promethazine/categories": "sonnet"
 },
@@ -774,6 +792,9 @@
 },
 "q_0c6b09869365": {
 "drug:nortriptyline/brands[Allegron]": "sonnet"
+},
+"q_0c6f64b537b7": {
+"drug:naratriptan/bioavailability[oral]": "opus"
 },
 "q_0c715866b964": {
 "drug:flunitrazepam/bindings[gaba_a:pam]": "sonnet"
@@ -1093,6 +1114,9 @@
 "drug:desipramine/bindings[m4:antagonist]": "sonnet",
 "drug:desipramine/bindings[m5:antagonist]": "sonnet"
 },
+"q_117fadd01681": {
+"drug:flunitrazepam/bioavailability[rectal]": "opus"
+},
 "q_1187aa2d93a6": {
 "receptor:kappa/effects[agonism:dysphoria]": "opus"
 },
@@ -1193,6 +1217,9 @@
 "q_132d9cc7a2dc": {
 "drug:oxycodone/formulations[ir]/release": "opus"
 },
+"q_135e0a55dfc6": {
+"drug:vilazodone/bioavailability[oral]": "opus"
+},
 "q_136f9623b613": {
 "metabolite:meta_chlorophenylpiperazine/bindings[5ht1b:agonist]": "opus"
 },
@@ -1267,6 +1294,9 @@
 "q_144e9dd4910c": {
 "drug:sertraline/brands[Lustral]": "sonnet"
 },
+"q_149243f19b8d": {
+"drug:sufentanil/bioavailability[sublingual]": "opus"
+},
 "q_149bfda32410": {
 "drug:rasagiline/categories": "opus"
 },
@@ -1339,6 +1369,9 @@
 "receptor:m1/effects[agonism:antipsychotic]": "opus",
 "receptor:m1/effects[agonism:pro_cognitive]": "opus"
 },
+"q_15d73e06802f": {
+"drug:amphetamine_dl/bioavailability[oral]": "opus"
+},
 "q_15dbb009a613": {
 "receptor:h1/effects[antagonism:sedation]": "opus",
 "receptor:h1/effects[antagonism:weight_gain]": "opus"
@@ -1367,11 +1400,17 @@
 "drug:dmt/enzymes[cyp2d6:substrate]": "opus",
 "drug:dmt/enzymes[cyp2d6:substrate]/strength": "opus"
 },
+"q_161cacfdc2df": {
+"drug:levomilnacipran/bioavailability[oral]": "opus"
+},
 "q_161df51f022a": {
 "drug:methaqualone/half_life": "sonnet"
 },
 "q_1685b804fbbd": {
 "drug:stiripentol/first_approval": "opus"
+},
+"q_168f240c3eb7": {
+"drug:erenumab/bioavailability[subcutaneous]": "opus"
 },
 "q_16c8732270c3": {
 "addon:drug:loxapine": "opus",
@@ -1443,6 +1482,12 @@
 "q_17907a37530d": {
 "group:kind:serotonergic": "sonnet"
 },
+"q_179c0ab0ec31": {
+"drug:fentanyl/bioavailability[sublingual]": "opus"
+},
+"q_17b0eab8cc8f": {
+"drug:lsd/bioavailability[oral]": "opus"
+},
 "q_17b76f5da561": {
 "drug:eslicarbazepine_acetate/seizure_threshold[withdrawal]": "opus"
 },
@@ -1480,6 +1525,9 @@
 },
 "q_186c1bc266ce": {
 "receptor:d2/effects[antagonism:akathisia]": "opus"
+},
+"q_187bbc96db1f": {
+"drug:solriamfetol/bioavailability[oral]": "opus"
 },
 "q_187d9ac4cff5": {
 "drug:zuclopenthixol/formulations[injection]/release": "opus"
@@ -1585,6 +1633,12 @@
 "q_19db223a037b": {
 "functional_area:ba22": "opus"
 },
+"q_19db9ecc9ad3": {
+"drug:naloxone/bioavailability[intramuscular]": "opus",
+"drug:naloxone/bioavailability[intranasal]": "opus",
+"drug:naloxone/bioavailability[oral]": "opus",
+"drug:naloxone/bioavailability[subcutaneous]": "opus"
+},
 "q_19deb0cf25dc": {
 "drug:viloxazine/bindings[5ht2b:antagonist]": "sonnet",
 "drug:viloxazine/bindings[5ht2c:agonist]": "sonnet"
@@ -1657,6 +1711,9 @@
 "q_1ad6a720caa0": {
 "receptor:d2/demographics[age:decrease:-]": "opus"
 },
+"q_1ad8490b0e2e": {
+"drug:tramadol/bioavailability[oral]": "opus"
+},
 "q_1ae1f3b058ee": {
 "drug:zonisamide/seizure_threshold[raises]": "opus"
 },
@@ -1719,6 +1776,9 @@
 "q_1be51895d81b": {
 "drug:loflazepate/formulations[ir]/tmax": "opus",
 "drug:loflazepate/tmax": "opus"
+},
+"q_1bf81bf68d9d": {
+"drug:mirtazapine/bioavailability[oral]": "opus"
 },
 "q_1bf982ddb011": {
 "drug:pimavanserin/half_life": "sonnet",
@@ -2269,6 +2329,9 @@
 "projection:olfactory_bulb_R->insula_R": "opus",
 "projection:olfactory_bulb_R->insula_R/transmitter": "opus"
 },
+"q_2356a2076611": {
+"drug:ketamine/bioavailability[intramuscular]": "opus"
+},
 "q_236721543310": {
 "drug:fluvoxamine/first_approval": "opus",
 "drug:fluvoxamine/originator": "opus"
@@ -2278,6 +2341,12 @@
 },
 "q_237c5a748c81": {
 "drug:desvenlafaxine/bindings[sert:reuptake_inhibitor]": "sonnet"
+},
+"q_2389bc3b174f": {
+"drug:furosemide/bioavailability[oral]": "opus"
+},
+"q_23afd5bd26d5": {
+"drug:lacosamide/bioavailability[oral]": "opus"
 },
 "q_23bec8731086": {
 "drug:ondansetron/brands[Zophren]": "sonnet"
@@ -2348,6 +2417,9 @@
 "q_24a7ca7baff4": {
 "drug:tapentadol/formulations[ir]/tmax": "opus",
 "drug:tapentadol/tmax": "sonnet"
+},
+"q_24b7568c1d8b": {
+"drug:agomelatine/bioavailability[oral]": "opus"
 },
 "q_24bf29a8e0dd": {
 "drug:methysergide/bindings[5ht1a:partial_agonist]": "opus",
@@ -2436,6 +2508,9 @@
 "q_260ba673161c": {
 "drug:phenterminetopiramate/bindings[carbonic_anhydrase:enzyme_inhibitor]": "sonnet"
 },
+"q_260de9f3dc18": {
+"drug:nalmefene/bioavailability[oral]": "opus"
+},
 "q_261b9bdf31ef": {
 "drug:viloxazine/excretion[route:fecal]": "opus",
 "drug:viloxazine/excretion[route:renal]": "opus"
@@ -2476,6 +2551,9 @@
 "q_26fa03d2f7ba": {
 "drug:baclofen/excretion[route:renal]": "opus"
 },
+"q_2700cf2e1f08": {
+"drug:sildenafil/bioavailability[oral]": "opus"
+},
 "q_27073f05497f": {
 "drug:nimetazepam/originator": "opus"
 },
@@ -2497,6 +2575,9 @@
 "q_274e71e7c745": {
 "drug:phentermine/excretion[route:renal]": "opus",
 "drug:phentermine/excretion[unchanged:urine]": "opus"
+},
+"q_27581e3e0a65": {
+"drug:midazolam/bioavailability[oral]": "opus"
 },
 "q_275a68d5014d": {
 "metabolite:3_4_methylenedioxyamphetamine/bindings[5ht2a:agonist]": "opus"
@@ -2602,6 +2683,10 @@
 "q_28f8e8173034": {
 "drug:zuclopenthixol/brands[Clopixol]": "sonnet"
 },
+"q_2902030f33bb": {
+"drug:ketamine/bioavailability[rectal]": "opus",
+"drug:ketamine/bioavailability[sublingual]": "opus"
+},
 "q_29024a5a7546": {
 "receptor:gaba_a/effects[agonism:sleep_promotion]": "opus"
 },
@@ -2678,6 +2763,11 @@
 "projection:accumbens_R->globus_pallidus_R/sign": "opus",
 "projection:accumbens_R->globus_pallidus_R/transmitter": "opus"
 },
+"q_297eecf13b19": {
+"drug:buprenorphine/bioavailability[buccal]": "opus",
+"drug:buprenorphine/bioavailability[intranasal]": "opus",
+"drug:buprenorphine/bioavailability[sublingual]": "opus"
+},
 "q_2982038f68e8": {
 "drug:milnacipran/bindings[net:reuptake_inhibitor]": "sonnet"
 },
@@ -2691,6 +2781,9 @@
 },
 "q_2991ad6d65b8": {
 "drug:amobarbital/categories": "opus"
+},
+"q_2998680b47aa": {
+"drug:thc/bioavailability[oral]": "opus"
 },
 "q_299915597827": {
 "drug:estazolam/brands[Nuctalon]": "sonnet"
@@ -3328,6 +3421,9 @@
 "q_3505d80e2342": {
 "drug:prochlorperazine/first_approval": "opus"
 },
+"q_351239a56b52": {
+"drug:domperidone/bioavailability[oral]": "opus"
+},
 "q_351c03f5ef8e": {
 "drug:zaleplon/nbn": "sonnet"
 },
@@ -3498,6 +3594,11 @@
 "q_3853a0b2c6e1": {
 "drug:donepezil/brands[Namzaric (in combination with memantine)]": "sonnet"
 },
+"q_386041f2e43a": {
+"drug:fentanyl/bioavailability[inhaled]": "opus",
+"drug:fentanyl/bioavailability[oral]": "opus",
+"drug:fentanyl/bioavailability[transdermal]": "opus"
+},
 "q_386d94b850b0": {
 "drug:naltrexone/originator": "opus"
 },
@@ -3520,6 +3621,9 @@
 "q_3899252add6f": {
 "drug:flunitrazepam/originator": "opus"
 },
+"q_38c3694e62d9": {
+"drug:haloperidol/bioavailability[oral]": "opus"
+},
 "q_38d7ec9dcd6b": {
 "drug:vigabatrin/workup[eye_exam:before]": "opus",
 "drug:vigabatrin/workup[eye_exam:during]": "opus"
@@ -3538,6 +3642,9 @@
 },
 "q_39097506a125": {
 "drug:olanzapine/bindings[h1:antagonist]": "sonnet"
+},
+"q_390dd9f83425": {
+"drug:guanfacine/bioavailability[oral]": "opus"
 },
 "q_390e55c2f845": {
 "drug:baclofen/excretion[route:renal]": "opus",
@@ -3672,6 +3779,9 @@
 "q_3b39bf8a462e": {
 "drug:aprepitant/tmax": "opus"
 },
+"q_3b3c91b62b65": {
+"drug:fentanyl/bioavailability[intranasal]": "opus"
+},
 "q_3b45aed355a2": {
 "receptor:5ht1b/effects[antagonism:antidepressant]": "opus"
 },
@@ -3778,6 +3888,9 @@
 "q_3c68dbbf6b73": {
 "drug:amitriptyline/enzymes[cyp3a4:substrate]": "opus",
 "drug:amitriptyline/enzymes[cyp3a4:substrate]/strength": "opus"
+},
+"q_3c6d86a6c89d": {
+"drug:hydromorphone/bioavailability[intranasal]": "opus"
 },
 "q_3c7ced40abbc": {
 "drug:amphetamine_dl/formulations[xr]/release": "opus"
@@ -4057,6 +4170,10 @@
 "q_4109689d730c": {
 "drug:brotizolam/brands[Dormex]": "sonnet"
 },
+"q_410ad6b0993b": {
+"drug:phenytoin/bioavailability[oral]": "opus",
+"drug:phenytoin/bioavailability[rectal]": "opus"
+},
 "q_411c1f3e6b9c": {
 "drug:etomidate/excretion[route:renal]": "opus"
 },
@@ -4228,6 +4345,9 @@
 "q_43d523cb52bc": {
 "drug:oxycodone/originator": "opus"
 },
+"q_43d8f4d1505a": {
+"drug:almotriptan/bioavailability[oral]": "opus"
+},
 "q_43db47959c6c": {
 "drug:disulfiram/workup[liver_function:before]": "opus",
 "drug:disulfiram/workup[liver_function:during]": "opus"
@@ -4284,6 +4404,9 @@
 "q_449484fdef3e": {
 "receptor:mt2/effects[agonism:circadian_shift]": "opus",
 "receptor:mt2/effects[agonism:sleep_promotion]": "opus"
+},
+"q_449c0b1e0635": {
+"drug:biperiden/bioavailability[oral]": "opus"
 },
 "q_44ac0410d205": {
 "drug:naltrexonebupropion/first_approval": "opus",
@@ -4364,6 +4487,9 @@
 },
 "q_45f6edaf81e3": {
 "drug:dextromethorphanbupropion/categories": "sonnet"
+},
+"q_45fe374e3d80": {
+"drug:chlorpromazine/bioavailability[oral]": "opus"
 },
 "q_461a60717e4f": {
 "drug:temazepam/formulations[ir]/tmax": "opus",
@@ -4605,6 +4731,9 @@
 "q_49d7073f2e94": {
 "drug:eszopiclone/brands[Lunesta]": "sonnet"
 },
+"q_49db9cbf0a98": {
+"drug:methysergide/bioavailability[oral]": "opus"
+},
 "q_49df83d5503c": {
 "drug:mdma/half_life": "opus"
 },
@@ -4712,6 +4841,9 @@
 },
 "q_4b083826e5e5": {
 "drug:levomepromazine/brands[Neurocil]": "sonnet"
+},
+"q_4b18a8fba9c6": {
+"drug:fluphenazine/bioavailability[oral]": "opus"
 },
 "q_4b1d418c27c1": {
 "drug:baclofen/formulations[ir]/tmax": "opus",
@@ -4828,6 +4960,9 @@
 },
 "q_4d0150c4ae1a": {
 "drug:methylphenidate_dl/workup[weight:during]": "opus"
+},
+"q_4d01e9372788": {
+"drug:metoclopramide/bioavailability[oral]": "opus"
 },
 "q_4d3c29dc988a": {
 "drug:dexmedetomidine/first_approval": "opus"
@@ -5133,6 +5268,10 @@
 "q_51c1e3245cd5": {
 "receptor:d2/effects[agonism:antiparkinsonian]": "opus"
 },
+"q_51ca5f3e7cfb": {
+"drug:diazepam/bioavailability[oral]": "opus",
+"drug:diazepam/bioavailability[rectal]": "opus"
+},
 "q_51d8fad772b0": {
 "projection:raphe->medulla": "opus",
 "projection:raphe->medulla/transmitter": "opus"
@@ -5162,6 +5301,9 @@
 },
 "q_5258d704562f": {
 "drug:vigabatrin/excretion[route:renal]": "opus"
+},
+"q_528e59f137cc": {
+"drug:clobazam/bioavailability[oral]": "opus"
 },
 "q_5296bde20c86": {
 "drug:fluoxetine/tmax": "sonnet"
@@ -5221,6 +5363,9 @@
 },
 "q_53b77399f993": {
 "drug:tiagabine/tmax": "sonnet"
+},
+"q_53be8fcc55c3": {
+"drug:amisulpride/bioavailability[oral]": "opus"
 },
 "q_53c4f6466c56": {
 "drug:alprazolam/brands[Xanax]": "sonnet"
@@ -5327,6 +5472,9 @@
 },
 "q_556830f85008": {
 "drug:opipramol/categories": "sonnet"
+},
+"q_557d363f358f": {
+"drug:cannabidiol/bioavailability[inhaled]": "opus"
 },
 "q_55835bcf6c7a": {
 "receptor:sigma1/classification[family]": "sonnet"
@@ -5719,6 +5867,9 @@
 "q_5d8a151410ed": {
 "drug:gabapentin/first_approval": "opus"
 },
+"q_5d9e4de11f52": {
+"drug:pentazocine/bioavailability[oral]": "opus"
+},
 "q_5dae12d3a253": {
 "drug:clobazam/brands[Frisium]": "sonnet"
 },
@@ -5749,6 +5900,9 @@
 },
 "q_5e0867371947": {
 "drug:opipramol/half_life": "sonnet"
+},
+"q_5e0bd64edda4": {
+"drug:cyclobenzaprine/bioavailability[oral]": "opus"
 },
 "q_5e112e104b89": {
 "drug:heroin/categories": "sonnet"
@@ -5935,6 +6089,9 @@
 "drug:lorazepam/formulations[ir]/tmax": "opus",
 "drug:lorazepam/tmax": "sonnet"
 },
+"q_6072836359b6": {
+"drug:entacapone/bioavailability[oral]": "opus"
+},
 "q_6076ce76318b": {
 "drug:safinamide/bindings[sert:reuptake_inhibitor]": "opus"
 },
@@ -5969,6 +6126,9 @@
 },
 "q_60e244d1a47d": {
 "drug:flupenthixol/bindings[h1:antagonist]": "sonnet"
+},
+"q_60f2eb4a6f5e": {
+"drug:doxepin/bioavailability[oral]": "opus"
 },
 "q_60faba97776d": {
 "drug:lurasidone/bindings[alpha1a:antagonist]": "opus"
@@ -6098,6 +6258,10 @@
 "receptor:alpha2c/locations[caudate]": "sonnet",
 "receptor:alpha2c/locations[putamen]": "sonnet"
 },
+"q_62ceeab65c9b": {
+"drug:ergotamine/bioavailability[oral]": "opus",
+"drug:ergotamine/bioavailability[rectal]": "opus"
+},
 "q_62e3f80502e2": {
 "receptor:m4/locations[accumbens]": "sonnet",
 "receptor:m4/locations[caudate]": "sonnet",
@@ -6108,6 +6272,9 @@
 },
 "q_62f79aba0860": {
 "drug:vortioxetine/first_approval": "opus"
+},
+"q_6310a0c9aa6d": {
+"drug:amphetamine_d/bioavailability[oral]": "opus"
 },
 "q_6323580aa74c": {
 "drug:tofisopam/excretion[route:renal]": "opus"
@@ -6130,6 +6297,9 @@
 "q_6363a43c7b15": {
 "drug:granisetron/excretion[route:fecal]": "opus",
 "drug:granisetron/excretion[route:renal]": "opus"
+},
+"q_63675c4c5e60": {
+"drug:codeine/bioavailability[oral]": "opus"
 },
 "q_636eeefa3831": {
 "receptor:kappa/effects[agonism:dysphoria]": "opus",
@@ -6325,6 +6495,9 @@
 "q_6602560c406d": {
 "drug:aripiprazole/categories": "sonnet"
 },
+"q_6605556497c7": {
+"drug:hydromorphone/bioavailability[oral]": "opus"
+},
 "q_661a52bea1e7": {
 "receptor:5ht2a/locations[temporal]": "sonnet"
 },
@@ -6355,6 +6528,12 @@
 "q_66c13abb2f9e": {
 "drug:escitalopram/categories": "sonnet"
 },
+"q_66c31b2d3158": {
+"drug:dexmedetomidine/bioavailability[buccal]": "opus",
+"drug:dexmedetomidine/bioavailability[oral]": "opus",
+"drug:dexmedetomidine/bioavailability[sublingual]": "opus",
+"drug:dexmedetomidine/bioavailability[transdermal]": "opus"
+},
 "q_66c481ff1bbc": {
 "drug:paliperidone/formulations[depot]/release": "opus"
 },
@@ -6379,6 +6558,9 @@
 },
 "q_6739932d771e": {
 "drug:agomelatine/nbn": "sonnet"
+},
+"q_673a840a548e": {
+"drug:oxycodone/bioavailability[oral]": "opus"
 },
 "q_6745313906b1": {
 "drug:loxapine/formulations[ir]/tmax": "opus",
@@ -6799,6 +6981,11 @@
 "q_6e69c87ff53d": {
 "drug:flupenthixol/formulations[depot]/release": "opus"
 },
+"q_6e726c998cca": {
+"drug:methamphetamine/bioavailability[inhaled]": "opus",
+"drug:methamphetamine/bioavailability[intranasal]": "opus",
+"drug:methamphetamine/bioavailability[oral]": "opus"
+},
 "q_6e7afe6a95a6": {
 "receptor:5ht2a/effects[agonism:anxiety]": "opus",
 "receptor:5ht2a/effects[agonism:insomnia]": "opus",
@@ -7095,6 +7282,9 @@
 "q_7235c3d07cea": {
 "receptor:nachr_muscle/classification[synaptic]": "opus"
 },
+"q_723a3a76f441": {
+"drug:clomipramine/bioavailability[oral]": "opus"
+},
 "q_723c7a3fadea": {
 "drug:dimenhydrinate/constituents": "opus"
 },
@@ -7108,8 +7298,15 @@
 "q_728bc2eb2116": {
 "drug:cyamemazine/workup[ecg:before]": "opus"
 },
+"q_72a0b7f18dfa": {
+"drug:cannabidiol/bioavailability[sublingual]": "opus"
+},
 "q_72e34bba6ba7": {
 "drug:benztropine/excretion[route:renal]": "opus"
+},
+"q_72f0645ad048": {
+"drug:doxylamine/bioavailability[intranasal]": "opus",
+"drug:doxylamine/bioavailability[oral]": "opus"
 },
 "q_72fc8a9363e0": {
 "receptor:5ht3/effects[antagonism:antiemetic]": "opus"
@@ -7541,6 +7738,9 @@
 "q_79ddb82aa080": {
 "receptor:glycine/effects[antagonism:exaggerated_startle]": "opus"
 },
+"q_79e0c4b1ea8c": {
+"drug:perphenazine/bioavailability[oral]": "opus"
+},
 "q_79e3c3abc583": {
 "drug:lorazepam/categories": "sonnet"
 },
@@ -7564,9 +7764,15 @@
 "drug:molindone/formulations[ir]/tmax": "opus",
 "drug:molindone/tmax": "sonnet"
 },
+"q_7a4fc323a727": {
+"drug:ondansetron/bioavailability[oral]": "opus"
+},
 "q_7a53f5d5233f": {
 "drug:valpromide/workup[liver_function:before]": "opus",
 "drug:valpromide/workup[liver_function:during]": "opus"
+},
+"q_7a587ddb1214": {
+"drug:pseudoephedrine/bioavailability[oral]": "opus"
 },
 "q_7a69dd90c53c": {
 "drug:quazepam/brands[Doral]": "sonnet"
@@ -7647,6 +7853,9 @@
 },
 "q_7c5363034c5a": {
 "drug:cocaine/categories": "opus"
+},
+"q_7c6040b8c6d6": {
+"drug:propranolol/bioavailability[oral]": "opus"
 },
 "q_7c61a8d2a28d": {
 "drug:zolmitriptan/tmax": "opus"
@@ -8151,6 +8360,9 @@
 "q_844f864d990e": {
 "drug:mdma/originator": "opus"
 },
+"q_845fa90b7622": {
+"drug:lorazepam/bioavailability[oral]": "opus"
+},
 "q_84683291b942": {
 "projection:occipital_R->thalamus_R": "opus",
 "projection:occipital_R->thalamus_R/sign": "opus"
@@ -8313,6 +8525,9 @@
 "q_870f8e3e778e": {
 "drug:pregabalin/tmax": "sonnet"
 },
+"q_871d4597199c": {
+"drug:fosphenytoin/bioavailability[intramuscular]": "opus"
+},
 "q_872bc3c21d34": {
 "structure:accumbens_L": "sonnet",
 "structure:accumbens_R": "sonnet"
@@ -8326,6 +8541,9 @@
 "q_8759a88f72d7": {
 "drug:citalopram/occupancy[sert:at_dose:40%@4mg]": "opus",
 "drug:citalopram/occupancy[sert:at_dose:80%@16mg]": "opus"
+},
+"q_875b1f2b3ac2": {
+"drug:duloxetine/bioavailability[oral]": "opus"
 },
 "q_8766bab545f4": {
 "drug:cannabidiol/workup[liver_function:during]": "opus"
@@ -8423,6 +8641,9 @@
 },
 "q_88aa9c785a59": {
 "drug:loxapine/brands[Adasuve]": "sonnet"
+},
+"q_88bf439adf61": {
+"drug:levetiracetam/bioavailability[oral]": "opus"
 },
 "q_88c198f29523": {
 "drug:olanzapine/first_approval": "opus"
@@ -8527,6 +8748,9 @@
 },
 "q_8a3efe8ac7b0": {
 "receptor:5ht3/classification[sign]": "opus"
+},
+"q_8a4f1a845727": {
+"drug:sulpiride/bioavailability[oral]": "opus"
 },
 "q_8a6976e3104b": {
 "receptor:5ht1a/classification[family]": "sonnet",
@@ -8744,8 +8968,14 @@
 "q_8d58423f89cc": {
 "drug:duloxetine/excretion[unchanged:urine]": "opus"
 },
+"q_8d5d52670d8d": {
+"drug:methohexital/bioavailability[rectal]": "opus"
+},
 "q_8d6bda1b754b": {
 "drug:varenicline/nbn": "sonnet"
+},
+"q_8d71d644cc83": {
+"drug:paliperidone/bioavailability[oral]": "opus"
 },
 "q_8d79801cc707": {
 "drug:levetiracetam/half_life": "sonnet"
@@ -8767,6 +8997,9 @@
 "q_8d993ffae6d2": {
 "drug:zaleplon/enzymes[cyp3a4:substrate]": "opus",
 "drug:zaleplon/enzymes[cyp3a4:substrate]/strength": "opus"
+},
+"q_8da080c71017": {
+"drug:sumatriptan/bioavailability[oral]": "opus"
 },
 "q_8da1114cd208": {
 "projection:locus_coeruleus_R->midbrain": "opus",
@@ -8885,6 +9118,9 @@
 "q_8f6ed71dbb65": {
 "drug:armodafinil/brands[Nuvigil]": "sonnet"
 },
+"q_8f79d29df910": {
+"drug:flupenthixol/bioavailability[oral]": "opus"
+},
 "q_8f9b959b347d": {
 "drug:chlorphenamine/bindings[h1:inverse_agonist]": "opus"
 },
@@ -8928,6 +9164,9 @@
 },
 "q_905e2ad5b844": {
 "drug:suvorexant/tmax": "sonnet"
+},
+"q_9067c8dc8d91": {
+"drug:galantamine/bioavailability[oral]": "opus"
 },
 "q_9070da903e0d": {
 "drug:rasagiline/half_life": "opus"
@@ -8981,6 +9220,10 @@
 "q_90fd485852ea": {
 "projection:vta_R->locus_coeruleus_R": "opus",
 "projection:vta_R->raphe": "opus"
+},
+"q_90fe35a56066": {
+"drug:melperone/bioavailability[intramuscular]": "opus",
+"drug:melperone/bioavailability[oral]": "opus"
 },
 "q_9132241f3bae": {
 "drug:diphenhydramine/categories": "sonnet"
@@ -9124,6 +9367,9 @@
 "q_9380ab096870": {
 "drug:pentazocine/excretion[route:renal]": "opus"
 },
+"q_938d39daf030": {
+"drug:cannabinol/bioavailability[inhaled]": "opus"
+},
 "q_938d835b7c1d": {
 "receptor:kappa/effects[agonism:dysphoria]": "opus",
 "receptor:kappa/effects[agonism:hallucinations]": "opus"
@@ -9209,6 +9455,9 @@
 "q_94d38ed81ef0": {
 "receptor:5ht1a/effects[agonism:bradycardia]": "opus"
 },
+"q_94db4a01e99c": {
+"drug:granisetron/bioavailability[oral]": "opus"
+},
 "q_94f0d5d49b76": {
 "drug:etifoxine/bindings[gaba_a:pam]": "opus"
 },
@@ -9228,6 +9477,9 @@
 },
 "q_951930ad2364": {
 "drug:felbamate/seizure_threshold[withdrawal]": "opus"
+},
+"q_951e4b1eb4ba": {
+"drug:bremelanotide/bioavailability[subcutaneous]": "opus"
 },
 "q_952a42076feb": {
 "drug:mianserin/bindings[kappa:partial_agonist]": "opus"
@@ -9377,6 +9629,9 @@
 "q_9722d46da7cc": {
 "drug:amphetamine_dl/bindings[vmat2:vesicular_releaser]": "opus"
 },
+"q_972b0bc3659f": {
+"drug:thc/bioavailability[inhaled]": "opus"
+},
 "q_974debd39c0b": {
 "drug:vortioxetine/bindings[5ht1a:agonist]": "sonnet",
 "drug:vortioxetine/bindings[5ht1b:partial_agonist]": "sonnet",
@@ -9440,8 +9695,17 @@
 "q_9836c0353811": {
 "drug:esketamine/first_approval": "opus"
 },
+"q_984097441b71": {
+"drug:butorphanol/bioavailability[oral]": "opus"
+},
 "q_98435feb7377": {
 "drug:amphetamine_dl/brands[Attentin]": "sonnet"
+},
+"q_9845e953b372": {
+"drug:melatonin/bioavailability[oral]": "opus"
+},
+"q_9849484203c5": {
+"drug:imipramine/bioavailability[oral]": "opus"
 },
 "q_9868710b0f22": {
 "network:salience": "opus"
@@ -9624,6 +9888,9 @@
 "q_9a571577c217": {
 "receptor:m2/locations[pons]": "sonnet"
 },
+"q_9a5a0c731b33": {
+"drug:apomorphine/bioavailability[subcutaneous]": "opus"
+},
 "q_9a6a1a7cc2aa": {
 "drug:benperidol/bindings[5ht2a:antagonist]": "sonnet",
 "drug:benperidol/bindings[d2:antagonist]": "sonnet",
@@ -9631,6 +9898,12 @@
 },
 "q_9a6bf2394d59": {
 "drug:clozapine/brands[Versacloz (oral suspension)]": "sonnet"
+},
+"q_9a800ad91091": {
+"drug:oxymorphone/bioavailability[buccal]": "opus",
+"drug:oxymorphone/bioavailability[intranasal]": "opus",
+"drug:oxymorphone/bioavailability[oral]": "opus",
+"drug:oxymorphone/bioavailability[sublingual]": "opus"
 },
 "q_9a91daeb45d8": {
 "addon:drug:loxapine": "opus",
@@ -9675,6 +9948,9 @@
 "q_9b15883578fa": {
 "drug:indalpine/bindings[h1:antagonist]": "sonnet",
 "drug:indalpine/bindings[sert:reuptake_inhibitor]": "sonnet"
+},
+"q_9b196b5501ed": {
+"drug:eletriptan/bioavailability[oral]": "opus"
 },
 "q_9b2234c0a457": {
 "group:kind:neuroendocrine": "sonnet"
@@ -9753,6 +10029,9 @@
 },
 "q_9bfee90e80cb": {
 "drug:zolpidem/excretion[route:renal]": "opus"
+},
+"q_9c0cd077d03f": {
+"drug:lurasidone/bioavailability[oral]": "opus"
 },
 "q_9c124920d6c8": {
 "drug:brivaracetam/excretion[unchanged:urine]": "opus"
@@ -9943,6 +10222,10 @@
 "q_9ea6e77f8ccf": {
 "drug:phenelzine/excretion[route:renal]": "opus"
 },
+"q_9ea8d21ea688": {
+"drug:tramadol/bioavailability[intramuscular]": "opus",
+"drug:tramadol/bioavailability[rectal]": "opus"
+},
 "q_9ea98befe2a4": {
 "drug:varenicline/excretion[route:renal]": "opus"
 },
@@ -9991,6 +10274,9 @@
 },
 "q_9f53bc541050": {
 "drug:phenelzine/categories": "sonnet"
+},
+"q_9f60a70ba6fa": {
+"drug:tapentadol/bioavailability[oral]": "opus"
 },
 "q_9f6857c65b21": {
 "drug:brivaracetam/first_approval": "opus"
@@ -10065,6 +10351,7 @@
 "drug:clonidine/bindings[alpha2:agonist]": "sonnet"
 },
 "q_a0c29b5c05c9": {
+"drug:rizatriptan/bioavailability[oral]": "opus",
 "drug:rizatriptan/tmax": "sonnet"
 },
 "q_a0c51dd6f92d": {
@@ -10098,6 +10385,9 @@
 "drug:clozapine/bindings[m2:antagonist]": "sonnet",
 "drug:clozapine/bindings[m4:antagonist]": "sonnet",
 "drug:clozapine/bindings[m5:antagonist]": "sonnet"
+},
+"q_a10f177eaef7": {
+"drug:clozapine/bioavailability[oral]": "opus"
 },
 "q_a1136cb11307": {
 "drug:bremelanotide/brands[Vyleesi]": "sonnet"
@@ -10167,6 +10457,9 @@
 "q_a245a8276095": {
 "drug:olanzapine/workup[weight:before]": "opus",
 "drug:olanzapine/workup[weight:during]": "opus"
+},
+"q_a2480cab969d": {
+"drug:zolpidem/bioavailability[oral]": "opus"
 },
 "q_a2482c8ec8c7": {
 "drug:meclizine/bindings[h1:antagonist]": "sonnet",
@@ -10249,6 +10542,9 @@
 },
 "q_a358177d1ddb": {
 "drug:zotepine/brands[Zoleptil]": "sonnet"
+},
+"q_a35fefe169f4": {
+"drug:milnacipran/bioavailability[oral]": "opus"
 },
 "q_a375473087c6": {
 "receptor:d5/classification[family]": "sonnet",
@@ -10541,6 +10837,9 @@
 "q_a7c9d5926eb4": {
 "drug:midazolam/seizure_threshold[raises]": "opus"
 },
+"q_a7d1f2c313b4": {
+"drug:lisdexamfetamine/bioavailability[oral]": "opus"
+},
 "q_a7d7535fdd1c": {
 "drug:phenytoin/formulations[xr]/tmax": "opus"
 },
@@ -10665,6 +10964,9 @@
 },
 "q_a9e924f3da5e": {
 "drug:xenon/bindings[5ht3:antagonist]": "sonnet"
+},
+"q_aa1858a29cd4": {
+"drug:heroin/bioavailability[inhaled]": "opus"
 },
 "q_aa188545b66e": {
 "drug:daridorexant/excretion[route:fecal]": "opus",
@@ -10800,6 +11102,11 @@
 "q_acd76e69c1b9": {
 "drug:azacyclonol/categories": "opus"
 },
+"q_ace924436b11": {
+"drug:butorphanol/bioavailability[buccal]": "opus",
+"drug:butorphanol/bioavailability[intranasal]": "opus",
+"drug:butorphanol/bioavailability[sublingual]": "opus"
+},
 "q_aceefc3d6eab": {
 "drug:istradefylline/occupancy[a2a:ed50:10.8mg]": "opus",
 "drug:istradefylline/occupancy[a2a:ed50:14.8mg]": "opus",
@@ -10926,6 +11233,9 @@
 "q_af023216efbb": {
 "drug:solriamfetol/half_life": "sonnet"
 },
+"q_af1514126271": {
+"drug:methylphenidate_dl/bioavailability[oral]": "opus"
+},
 "q_af3360ee299c": {
 "drug:buprenorphine/brands[Suboxone (with naloxone)]": "sonnet"
 },
@@ -10980,6 +11290,9 @@
 "q_afd59ce85ff3": {
 "drug:piribedil/half_life": "opus"
 },
+"q_afe3beba4b46": {
+"drug:risperidone/bioavailability[oral]": "opus"
+},
 "q_afeb1ea8f69b": {
 "drug:methylphenidate_dl/brands[Cotempla XR-ODT]": "sonnet"
 },
@@ -11015,6 +11328,10 @@
 "drug:guanfacine/workup[blood_pressure:during]": "opus",
 "drug:guanfacine/workup[heart_rate:before]": "opus",
 "drug:guanfacine/workup[heart_rate:during]": "opus"
+},
+"q_b069d2683ca4": {
+"drug:selegiline/bioavailability[oral]": "opus",
+"drug:selegiline/bioavailability[transdermal]": "opus"
 },
 "q_b079d09d689b": {
 "drug:lumateperone/bindings[d2:antagonist]": "sonnet"
@@ -11292,6 +11609,9 @@
 "q_b51e04e0d2bd": {
 "drug:felbamate/excretion[unchanged:urine]": "opus"
 },
+"q_b524da502d89": {
+"drug:tiagabine/bioavailability[oral]": "opus"
+},
 "q_b524f6c6a176": {
 "drug:baclofen/excretion[route:renal]": "opus"
 },
@@ -11424,6 +11744,10 @@
 "q_b6d0c96c3615": {
 "drug:venlafaxine/excretion[route:renal]": "opus"
 },
+"q_b6d30669ae88": {
+"drug:pentobarbital/bioavailability[oral]": "opus",
+"drug:pentobarbital/bioavailability[rectal]": "opus"
+},
 "q_b70dad10fa61": {
 "drug:lamotrigine/excretion[route:renal]": "opus"
 },
@@ -11456,6 +11780,7 @@
 "drug:tizanidine/half_life": "opus"
 },
 "q_b77a32c405f3": {
+"drug:diphenhydramine/bioavailability[oral]": "opus",
 "drug:diphenhydramine/tmax": "sonnet"
 },
 "q_b7810bb2de72": {
@@ -11489,6 +11814,9 @@
 "q_b7ebeb51c870": {
 "drug:oxcarbazepine/seizure_threshold[raises]": "opus"
 },
+"q_b7ed7702ea80": {
+"drug:trazodone/bioavailability[oral]": "opus"
+},
 "q_b7f69573e679": {
 "drug:clozapine/workup[blood_pressure:during]": "opus"
 },
@@ -11513,11 +11841,17 @@
 "q_b81d143deacf": {
 "drug:cyamemazine/bindings[h1:antagonist]": "sonnet"
 },
+"q_b81ea564356e": {
+"drug:lofexidine/bioavailability[oral]": "opus"
+},
 "q_b82b4e2f5f81": {
 "drug:lisdexamfetamine/nbn": "sonnet"
 },
 "q_b82cfc7e64b0": {
 "drug:tolcapone/excretion[unchanged:urine]": "opus"
+},
+"q_b843358be875": {
+"drug:aripiprazole/bioavailability[oral]": "opus"
 },
 "q_b84e7c440527": {
 "drug:mirtazapine/excretion[route:fecal]": "opus",
@@ -11563,6 +11897,9 @@
 },
 "q_b979034a91c5": {
 "receptor:nmda/classification[sign]": "opus"
+},
+"q_b9790972aa60": {
+"drug:palonosetron/bioavailability[oral]": "opus"
 },
 "q_b993dc88daa5": {
 "drug:modafinil/enzymes[cyp2c9:inhibitor]/uncertainty[contradicted]": "opus"
@@ -11795,6 +12132,9 @@
 "q_bca6dd4a69a9": {
 "drug:fenfluramine/bindings[sigma1:pam]": "opus"
 },
+"q_bcabf54c2934": {
+"drug:oxycodone/bioavailability[intranasal]": "opus"
+},
 "q_bcaf9b8ea271": {
 "drug:temazepam/excretion[route:renal]": "opus"
 },
@@ -11810,6 +12150,9 @@
 },
 "q_bd1ce8dfb57b": {
 "drug:chloral_hydrate/metabolites[trichloroethanol]/formed_by[adh]": "sonnet"
+},
+"q_bd210931c397": {
+"drug:buspirone/bioavailability[oral]": "opus"
 },
 "q_bd2b69296a86": {
 "drug:bumetanide/workup[electrolytes:during]": "opus"
@@ -11859,6 +12202,11 @@
 },
 "q_bdccdbcdd0ee": {
 "receptor:m1/effects[antagonism:sedation]": "opus"
+},
+"q_bdddadc48070": {
+"drug:nicotine/bioavailability[inhaled]": "opus",
+"drug:nicotine/bioavailability[intranasal]": "opus",
+"drug:nicotine/bioavailability[transdermal]": "opus"
 },
 "q_bde949a9f67c": {
 "drug:ketanserin/half_life": "opus"
@@ -12056,6 +12404,9 @@
 },
 "q_c10fe432f427": {
 "drug:alfentanil/bindings[mu:agonist]": "opus"
+},
+"q_c12cd46c3de9": {
+"drug:zotepine/bioavailability[oral]": "opus"
 },
 "q_c131432adf3f": {
 "drug:serdexmethylphenidate/brands[Azstarys]": "sonnet"
@@ -12261,6 +12612,9 @@
 },
 "q_c3970c15ab85": {
 "drug:trimipramine/categories": "sonnet"
+},
+"q_c3bd79eb1b25": {
+"drug:oxetorone/bioavailability[oral]": "opus"
 },
 "q_c3cafb4b366e": {
 "drug:zolpidem/brands[Ambien]": "sonnet"
@@ -12502,6 +12856,10 @@
 "q_c7ade881d563": {
 "drug:zonisamide/bindings[nav:modulator]": "sonnet"
 },
+"q_c7b997b9ca11": {
+"drug:ziprasidone/bioavailability[intramuscular]": "opus",
+"drug:ziprasidone/bioavailability[oral]": "opus"
+},
 "q_c7c7a0f666dc": {
 "receptor:d3/effects[antagonism:antidepressant]": "opus",
 "receptor:d3/effects[antagonism:antipsychotic]": "opus"
@@ -12550,6 +12908,9 @@
 "drug:mesoridazine/bindings[d2:antagonist]": "sonnet",
 "drug:mesoridazine/bindings[m1:antagonist]": "sonnet"
 },
+"q_c8689ea1c555": {
+"drug:ramelteon/bioavailability[oral]": "opus"
+},
 "q_c86b903d7c40": {
 "drug:pseudoephedrine/excretion[urine_ph:acidic_faster]": "opus",
 "drug:pseudoephedrine/excretion[urine_ph:dependent]": "opus"
@@ -12581,6 +12942,9 @@
 "q_c922d44517fc": {
 "drug:palonosetron/bindings[5ht3:antagonist]": "opus"
 },
+"q_c92817e6825e": {
+"drug:oxycodone/bioavailability[buccal]": "opus"
+},
 "q_c9429e83cd86": {
 "drug:thiothixene/bindings[alpha1a:antagonist]": "sonnet",
 "drug:thiothixene/bindings[alpha1b:antagonist]": "sonnet",
@@ -12588,6 +12952,7 @@
 "drug:thiothixene/bindings[alpha1d:antagonist]": "sonnet"
 },
 "q_c94551d54b88": {
+"drug:methadone/bioavailability[oral]": "opus",
 "drug:methadone/formulations[ir]/tmax": "opus",
 "drug:methadone/tmax": "sonnet"
 },
@@ -12709,6 +13074,9 @@
 },
 "q_cb5883425fe1": {
 "drug:diphenhydramine/brands[Sominex]": "sonnet"
+},
+"q_cb5c7ce15a64": {
+"drug:naltrexone/bioavailability[oral]": "opus"
 },
 "q_cb7aa35bf4a0": {
 "drug:daridorexant/brands[Quvivq]": "sonnet"
@@ -12984,6 +13352,10 @@
 "q_cf7f3baf21c7": {
 "drug:prazepam/seizure_threshold[withdrawal]": "opus"
 },
+"q_cf83735537d8": {
+"drug:clonidine/bioavailability[oral]": "opus",
+"drug:clonidine/bioavailability[transdermal]": "opus"
+},
 "q_cf8a228730b4": {
 "drug:atropine/categories": "sonnet"
 },
@@ -13055,6 +13427,10 @@
 "projection:cerebellum->thalamus_R": "opus",
 "projection:cerebellum->thalamus_R/sign": "opus"
 },
+"q_d0c0056e75fc": {
+"drug:ketamine/bioavailability[intranasal]": "opus",
+"drug:ketamine/bioavailability[oral]": "opus"
+},
 "q_d0d35aef12f1": {
 "drug:caffeine/bindings[ache:enzyme_inhibitor]": "opus"
 },
@@ -13124,8 +13500,14 @@
 "q_d219f938fe67": {
 "drug:memantine/brands[Namenda]": "sonnet"
 },
+"q_d221266125ab": {
+"drug:pethidine/bioavailability[oral]": "opus"
+},
 "q_d25335e43c1e": {
 "drug:vilazodone/categories": "sonnet"
+},
+"q_d2585a4c3249": {
+"drug:tasimelteon/bioavailability[oral]": "opus"
 },
 "q_d258806361f8": {
 "drug:nortriptyline/bindings[h1:antagonist]": "sonnet"
@@ -13160,6 +13542,9 @@
 },
 "q_d3392fdbb282": {
 "drug:quetiapine/bindings[alpha2:antagonist]": "opus"
+},
+"q_d33e75216424": {
+"drug:sumatriptan/bioavailability[subcutaneous]": "opus"
 },
 "q_d342029d33b0": {
 "drug:phenobarbital/enzymes[cyp2c19:substrate]": "opus",
@@ -13244,6 +13629,7 @@
 "drug:sertraline/excretion[route:fecal]": "opus"
 },
 "q_d4c93eed8ccc": {
+"drug:tiapride/bioavailability[oral]": "opus",
 "drug:tiapride/tmax": "sonnet"
 },
 "q_d4f1be826101": {
@@ -13349,6 +13735,10 @@
 "q_d663d47f6116": {
 "drug:trimipramine/bindings[d1:antagonist]": "opus"
 },
+"q_d6652d60d4ca": {
+"drug:triazolam/bioavailability[oral]": "opus",
+"drug:triazolam/bioavailability[sublingual]": "opus"
+},
 "q_d66572dd2fe3": {
 "drug:perphenazine/bindings[d2:antagonist]": "sonnet"
 },
@@ -13394,6 +13784,9 @@
 "q_d71c9bd848d7": {
 "drug:blonanserin/occupancy[d2:at_dose:73.3%@12mg:single]": "opus",
 "drug:blonanserin/occupancy[d2:at_dose:74.3%@12mg:single]": "opus"
+},
+"q_d72d59f5bfae": {
+"drug:acamprosate/bioavailability[oral]": "opus"
 },
 "q_d749b6423126": {
 "drug:cannabidiol/workup[weight:during]": "opus"
@@ -13494,6 +13887,9 @@
 "q_d8b0e95b294a": {
 "drug:amitriptyline/brands[Trepiline]": "sonnet"
 },
+"q_d8c99f5097dc": {
+"drug:zaleplon/bioavailability[oral]": "opus"
+},
 "q_d8e09ea33fa5": {
 "receptor:alpha2d/classification[receptor_class]": "opus",
 "receptor:alpha2d/classification[sign]": "opus"
@@ -13581,6 +13977,9 @@
 "receptor:mglur4/locations[cerebellum]": "sonnet",
 "receptor:mglur4/locations[putamen]": "sonnet",
 "receptor:mglur4/locations[thalamus]": "sonnet"
+},
+"q_da26507c59f6": {
+"drug:vortioxetine/bioavailability[oral]": "opus"
 },
 "q_da435f586403": {
 "drug:amphetamine_dl/categories": "sonnet"
@@ -13705,6 +14104,9 @@
 },
 "q_dc8dd3808801": {
 "receptor:h1/effects[antagonism:anxiolytic]": "opus"
+},
+"q_dc9011642ebb": {
+"drug:zuclopenthixol/bioavailability[oral]": "opus"
 },
 "q_dc90313b279d": {
 "drug:methamphetamine/bindings[dat:releaser]": "opus",
@@ -13945,6 +14347,9 @@
 "q_e027b16e6711": {
 "drug:sertraline/brands[Gladem]": "sonnet"
 },
+"q_e02cc6bb1775": {
+"drug:memantine/bioavailability[oral]": "opus"
+},
 "q_e02d8e2c615d": {
 "drug:amitriptyline/brands[Redomex]": "sonnet"
 },
@@ -14013,6 +14418,9 @@
 },
 "q_e1d60c321adc": {
 "drug:ethosuximide/excretion[route:renal]": "opus"
+},
+"q_e1db73b91986": {
+"drug:flibanserin/bioavailability[oral]": "opus"
 },
 "q_e1eb0eff0da9": {
 "drug:methaqualone/brands[Malsed]": "sonnet"
@@ -14138,6 +14546,9 @@
 "q_e3a1b1ac191c": {
 "drug:olanzapine/nbn": "sonnet"
 },
+"q_e3a72cee36d0": {
+"drug:flunitrazepam/bioavailability[oral]": "opus"
+},
 "q_e3b6c1caee67": {
 "drug:isoflurane/first_approval": "opus"
 },
@@ -14161,6 +14572,10 @@
 },
 "q_e405bac123cc": {
 "drug:amphetamine_d/formulations[xr]/release": "opus"
+},
+"q_e40e483a5d46": {
+"drug:propranolol/bioavailability[intranasal]": "opus",
+"drug:propranolol/bioavailability[sublingual]": "opus"
 },
 "q_e412f82cba93": {
 "drug:venlafaxine/categories": "sonnet"
@@ -14218,6 +14633,9 @@
 "q_e4a022177f6b": {
 "drug:oxetorone/excretion[route:renal]": "opus"
 },
+"q_e4b3d53a8c72": {
+"drug:zolmitriptan/bioavailability[oral]": "opus"
+},
 "q_e4c28a257c28": {
 "drug:diazepam/formulations[ir]/tmax": "opus",
 "drug:diazepam/tmax": "sonnet"
@@ -14255,6 +14673,9 @@
 },
 "q_e52014920fa6": {
 "drug:clonazepam/bindings[gaba_a:pam]": "sonnet"
+},
+"q_e525c3707d0a": {
+"drug:dihydrocodeine/bioavailability[oral]": "opus"
 },
 "q_e5323e9e6e06": {
 "receptor:5ht1a/effects[agonism:hypothermia]": "opus",
@@ -14417,6 +14838,10 @@
 },
 "q_e737faa7835e": {
 "drug:zopiclone/excretion[route:renal]": "opus"
+},
+"q_e743a79f90f8": {
+"drug:methadone/bioavailability[rectal]": "opus",
+"drug:methadone/bioavailability[subcutaneous]": "opus"
 },
 "q_e74c1c4da72c": {
 "receptor:d4/locations[amygdala]": "sonnet",
@@ -14943,6 +15368,9 @@
 "drug:furosemide/excretion[renal_process:tubular_secretion]": "opus",
 "drug:furosemide/excretion[route:renal]": "opus"
 },
+"q_f005aa323407": {
+"drug:rivastigmine/bioavailability[oral]": "opus"
+},
 "q_f007ac98d282": {
 "drug:fosphenytoin/formulations[injection]/half_life": "opus",
 "drug:fosphenytoin/half_life": "opus"
@@ -14980,6 +15408,9 @@
 },
 "q_f08cc23e7b57": {
 "drug:buspirone/tmax": "sonnet"
+},
+"q_f092f9d8b3ec": {
+"drug:nabilone/bioavailability[oral]": "opus"
 },
 "q_f0b6e3d11eae": {
 "drug:amitriptyline/bindings[alpha1a:antagonist]": "sonnet",
@@ -15161,6 +15592,9 @@
 "q_f3cbff6efbf8": {
 "drug:propofol/workup[lipids:during]": "opus"
 },
+"q_f3d5dcd14a49": {
+"drug:rotigotine/bioavailability[transdermal]": "opus"
+},
 "q_f3e3f320443d": {
 "drug:cyproheptadine/first_approval": "opus"
 },
@@ -15259,6 +15693,9 @@
 },
 "q_f4f3c56700af": {
 "receptor:alpha2a/classification[synaptic]": "opus"
+},
+"q_f4f91fb031b2": {
+"drug:rasagiline/bioavailability[oral]": "opus"
 },
 "q_f4fa666ae07d": {
 "drug:nortriptyline/bindings[sert:reuptake_inhibitor]": "sonnet"
@@ -15394,6 +15831,9 @@
 },
 "q_f6e9580cc2d5": {
 "drug:lurasidone/bindings[5ht2a:antagonist]": "sonnet"
+},
+"q_f6f2eba545ea": {
+"drug:ephedrine/bioavailability[oral]": "opus"
 },
 "q_f713c96ca883": {
 "drug:bumetanide/categories": "opus"
@@ -15726,6 +16166,9 @@
 "q_fc4997263b25": {
 "drug:lithium/brands[Lithobid slow-release tablets]": "sonnet"
 },
+"q_fc4d6f67233d": {
+"drug:tizanidine/bioavailability[oral]": "opus"
+},
 "q_fc4f661b6cf9": {
 "drug:flurazepam/half_life": "opus",
 "metabolite:n_desalkylflurazepam/half_life": "opus"
@@ -15946,6 +16389,9 @@
 },
 "q_ff1fb40e4e28": {
 "drug:venlafaxine/bindings[dat:reuptake_inhibitor]": "sonnet"
+},
+"q_ff1fdee88020": {
+"drug:phenobarbital/bioavailability[oral]": "opus"
 },
 "q_ff27fe65ceae": {
 "drug:meclizine/tmax": "sonnet"
