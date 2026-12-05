@@ -55,7 +55,7 @@ export function uniqueKey(base, taken) {
  * (`open=` and `sec=`, see boot/url-bindings.js). foldSections stamps it once as
  * `data-sec-key` (made unique within its host, see uniqueKey); before that it is the
  * tour anchor, else the icon key, else the slugged heading (slugKey). A nested section
- * (nestedSection) is prefixed by its parent's key: "by-subtype/5-ht2a".
+ * (nestedSection) is prefixed by its parent's key: "bySubtype/5ht2a".
  * @param {HTMLElement} det
  * @returns {string}
  */

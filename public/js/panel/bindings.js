@@ -272,7 +272,7 @@ export function makeBindings(P) {
   // drugs, list each subtype that has drugs of its own in a collapsed <details>
   // dropdown, so from the coarse α2 panel you can reach (and expand) the drugs that
   // bind α2A/B/C/D specifically (e.g. asenapine at α2A). Subtypes with no interacting
-  // drug are skipped; the whole section is omitted when none qualify.
+  // drug are skipped; the section is its greyed empty bar when none qualify.
   const appendSubtypeInteractors = (subtypes) => {
     if (!Array.isArray(subtypes) || !subtypes.length) return;
     const withDrugs = subtypes
