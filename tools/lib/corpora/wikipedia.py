@@ -28,6 +28,11 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.a
 DATA_DIR = os.path.join(REPO, "data_sources", "wikipedia")
 RAW_DIR = os.path.join(DATA_DIR, "raw")
 PAGES_DIR = os.path.join(DATA_DIR, "pages")
+# Corpus #10 (French Wikipedia) sits beside it: its own quote-gate tree, plus the brand
+# pass's worklist, which records each drug's FR article slug (resolved from the EN langlink).
+PAGES_FR_DIR = os.path.join(DATA_DIR, "pages_fr")
+RAW_FR_DIR = os.path.join(DATA_DIR, "raw_fr")
+BRAND_WORKLIST = os.path.join(REPO, "tools", "generated_cache", "brand_worklist.json")
 META_PATH = os.path.join(REPO, "public", "data", "meta.json")
 
 from lib.page_file import page_path  # noqa: E402 (refuses a path-like page)
@@ -95,6 +100,32 @@ def page_for(drug: dict) -> str | None:
         return None
     path = page_path(PAGES_DIR, slug)
     return path if os.path.exists(path) else None
+
+
+def load_brand_worklist() -> dict:
+    """The brand pass's worklist (``{drug id: {fr_title, fr_slug, ...}}``), ``{}`` if absent."""
+    if not os.path.exists(BRAND_WORKLIST):
+        return {}
+    with open(BRAND_WORKLIST, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def fr_slug_for(drug: dict, brand: dict) -> str | None:
+    """The stored French article slug of ``drug`` (the one FR resolver), or ``None``.
+
+    The brand pass's recorded ``fr_slug`` first (it followed the EN langlink, so
+    ``tropatepine`` -> ``tropat_pine``), else the EN slug when a FR page of that name is
+    stored. ``brand`` is :func:`load_brand_worklist`'s dict, passed in so a loop reads it once.
+    """
+    slug = (brand.get(drug["id"]) or {}).get("fr_slug")
+    if slug and page_path(PAGES_FR_DIR, slug).exists():
+        return slug
+    en = page_for(drug)
+    if en:
+        guess = os.path.splitext(os.path.basename(en))[0]
+        if page_path(PAGES_FR_DIR, guess).exists():
+            return guess
+    return None
 
 
 def load_valid_ids() -> set[str]:

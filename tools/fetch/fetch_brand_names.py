@@ -68,9 +68,9 @@ from lib import cache_io  # noqa: E402
 from lib import drugs_io  # noqa: E402
 
 DATA_DIR = wikistore.DATA_DIR                                    # data_sources/wikipedia
-PAGES_FR = os.path.join(DATA_DIR, "pages_fr")
-RAW_FR = os.path.join(DATA_DIR, "raw_fr")
-WORKLIST = os.path.join(REPO, "tools", "generated_cache", "brand_worklist.json")
+PAGES_FR = wikistore.PAGES_FR_DIR
+RAW_FR = wikistore.RAW_FR_DIR
+WORKLIST = wikistore.BRAND_WORKLIST
 
 # A sentence that states one or more commercial names. Deliberately broad on the
 # recall side (the applier's quote gate + the LLM judge trim false positives).

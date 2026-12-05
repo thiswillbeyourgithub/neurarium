@@ -40,8 +40,7 @@ from lib import drugs_io  # noqa: E402
 from lib import worklist_io  # noqa: E402
 from pipeline.judged import ECHO_QID  # noqa: E402
 from lib.worklist_io import merge_scoped  # noqa: E402
-from lib.corpora import wikipedia as wikistore  # noqa: E402 (page_for)
-import fetch_category_worklist as catwl  # noqa: E402 (_fr_slug, PAGES_FR, BRAND_WORKLIST)
+from lib.corpora import wikipedia as wikistore  # noqa: E402 (page_for, fr_slug_for)
 from lib.parse import durations  # noqa: E402
 from data_generators import history  # noqa: E402
 
@@ -115,17 +114,16 @@ def candidates(drug: dict, brand: dict) -> list[dict]:
     if text is not None:
         slug = os.path.splitext(os.path.basename(en))[0]
         out += candidates_in(text, "wikipedia_pharm", slug)
-    fr = catwl._fr_slug(drug, brand)
+    fr = wikistore.fr_slug_for(drug, brand)
     if fr:
-        out += candidates_in(read_page(catwl.PAGES_FR, fr),
+        out += candidates_in(read_page(wikistore.PAGES_FR_DIR, fr),
                              "wikipedia_fr", fr)
     return out
 
 
 def build(only: set[str] | None = None) -> dict:
     """``{vocabulary: {...}, drugs: {id: {name, candidates[]}}}``."""
-    brand = (json.loads(catwl.BRAND_WORKLIST.read_text("utf-8"))
-             if catwl.BRAND_WORKLIST.exists() else {})
+    brand = wikistore.load_brand_worklist()
     drugs: dict[str, dict] = {}
     for drug in drugs_io.load_drugs():
         if only and drug["id"] not in only:

@@ -59,11 +59,11 @@ from data_generators import history  # noqa: E402
 from pipeline.gate import PageGate  # noqa: E402 (the applier's page gate)
 from pipeline.judged import resolve  # noqa: E402
 import fetch_drug_history  # noqa: E402
-import fetch_category_worklist as catwl  # noqa: E402 (PAGES_FR)
+from lib.corpora import wikipedia as wikistore  # noqa: E402 (PAGES_DIR, PAGES_FR_DIR)
 
 JUDGED_PATH = ROOT / "tools" / "generated_cache" / "drug_history_judged.json"
-PAGES = {"wikipedia_pharm": ROOT / "data_sources" / "wikipedia" / "pages",
-         "wikipedia_fr": catwl.PAGES_FR}
+PAGES = {"wikipedia_pharm": Path(wikistore.PAGES_DIR),
+         "wikipedia_fr": Path(wikistore.PAGES_FR_DIR)}
 
 
 def _year(rec: dict, quote: str) -> int | None:

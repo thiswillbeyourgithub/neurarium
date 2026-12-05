@@ -203,7 +203,7 @@ def build(drugs: list[dict], only: set[str] | None = None) -> tuple[list[dict], 
 # ---------------------------------------------------------------------------
 SEARCH_WORKLIST = os.path.join(REPO, "tools", "generated_cache",
                                "binding_directions_search_worklist.json")
-FR_PAGES = os.path.join(REPO, "data_sources", "wikipedia", "pages_fr")
+FR_PAGES = wikistore.PAGES_FR_DIR
 EN_PAGES = os.path.join(REPO, "data_sources", "wikipedia", "pages")
 # A direction word, narrower than `mb.ACTION_RE` (which also takes "affinity", "binds"):
 # a sentence that only says the ligand binds cannot state a direction.
@@ -248,16 +248,13 @@ def _offered(lines, aliases, direction_re, must_mention=None) -> list[str]:
 def build_search(drugs: list[dict], metabolites: list[dict] = ()) -> list[dict]:
     """The search worklist: one record per direction-less binding (see above)."""
     sys.path.insert(0, os.path.join(REPO, "tools", "fetch"))
-    import fetch_category_worklist as catwl          # FR slug resolver
     import fetch_europepmc as epmc                    # the search ledger + pages
     import fetch_gtopdb_ki as gk                      # the GtoPdb join
     import fetch_ki                                   # the PDSP join
     from data_generators import unknown
 
     aliases, names = ta.aliases_by_target(), ta.target_names()
-    with open(os.path.join(REPO, "tools", "generated_cache", "brand_worklist.json"),
-              encoding="utf-8") as f:
-        brand = json.load(f)
+    brand = wikistore.load_brand_worklist()
     with open(WORKLIST, encoding="utf-8") as f:       # what the prose pass already showed
         shown = {r["drug"]: {c["line"] for c in r["candidates"]} for r in json.load(f)}
     with open(os.path.join(REPO, "tools", "generated_cache",
@@ -321,7 +318,7 @@ def build_search(drugs: list[dict], metabolites: list[dict] = ()) -> list[dict]:
                     ": Ki-table Action column + prose sentences naming the target with a "
                     "direction word", "hits": en_hits + len(t_acts)})
         # Wikipedia FR (#10): the prose.
-        fr = catwl._fr_slug(drug, brand)
+        fr = wikistore.fr_slug_for(drug, brand)
         fr_lines = _offered(_lines(page_path(FR_PAGES, fr)) if fr else [], al,
                             FR_DIRECTION_RE, must_mention=metab)
         cands += [{"corpus": "wikipedia_fr", "page": fr, "line": ln} for ln in fr_lines]

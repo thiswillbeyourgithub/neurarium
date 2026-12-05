@@ -40,18 +40,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent   # repo root
 sys.path.insert(0, str(ROOT / "tools"))
-from lib.page_file import page_path, read_page, read_page_file  # noqa: E402 (refuses a path-like page)
+from lib.page_file import read_page, read_page_file  # noqa: E402 (refuses a path-like page)
 from lib import drugs_io  # noqa: E402
 from lib import worklist_io  # noqa: E402
 from lib.worklist_io import merge_scoped  # noqa: E402
-from lib.corpora import wikipedia as wikistore  # noqa: E402 (page_for, SENTENCE_SPLIT)
+from lib.corpora import wikipedia as wikistore  # noqa: E402 (page_for, SENTENCE_SPLIT, fr_slug_for)
 from data_generators.drugs import DRUG_CATEGORY_LABELS  # noqa: E402
 
 OUT_PATH = ROOT / "tools" / "generated_cache" / "category_worklist.json"
-PAGES_FR = ROOT / "data_sources" / "wikipedia" / "pages_fr"
-# The brand pass already resolved each drug's FR article (via the EN langlink) and
-# recorded its slug; reuse that rather than guessing a French title.
-BRAND_WORKLIST = ROOT / "tools" / "generated_cache" / "brand_worklist.json"
 
 MIN_LINE = 30    # shorter lead lines are infobox captions ("Identification", "modifier")
 MAX_LINE = 600
@@ -89,18 +85,6 @@ def drug_class_rows(text: str) -> list[str]:
     return [ln.strip() for ln in text.splitlines() if ln.strip().startswith("Drug class |")]
 
 
-def _fr_slug(drug: dict, brand: dict) -> str | None:
-    slug = (brand.get(drug["id"]) or {}).get("fr_slug")
-    if slug and page_path(PAGES_FR, slug).exists():
-        return slug
-    en = wikistore.page_for(drug)
-    if en:
-        guess = os.path.splitext(os.path.basename(en))[0]
-        if page_path(PAGES_FR, guess).exists():
-            return guess
-    return None
-
-
 def candidates(drug: dict, brand: dict) -> list[dict]:
     out: list[dict] = []
     en = wikistore.page_for(drug)
@@ -109,9 +93,9 @@ def candidates(drug: dict, brand: dict) -> list[dict]:
         slug = os.path.splitext(os.path.basename(en))[0]
         for line in drug_class_rows(text) + lead_sentences(text):
             out.append({"corpus": "wikipedia_pharm", "page": slug, "line": line})
-    fr = _fr_slug(drug, brand)
+    fr = wikistore.fr_slug_for(drug, brand)
     if fr:
-        text = read_page(PAGES_FR, fr)
+        text = read_page(wikistore.PAGES_FR_DIR, fr)
         for line in lead_sentences(text):
             out.append({"corpus": "wikipedia_fr", "page": fr, "line": line})
     seen: set[tuple] = set()
@@ -126,7 +110,7 @@ def candidates(drug: dict, brand: dict) -> list[dict]:
 
 def build(only: set[str] | None = None) -> dict:
     """``{vocabulary: {cat: en label}, drugs: {id: {name, categories, labels, candidates}}}``."""
-    brand = json.loads(BRAND_WORKLIST.read_text(encoding="utf-8")) if BRAND_WORKLIST.exists() else {}
+    brand = wikistore.load_brand_worklist()
     drugs: dict[str, dict] = {}
     for drug in drugs_io.load_drugs():
         if (only and drug["id"] not in only) or _verified(drug):

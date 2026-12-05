@@ -55,14 +55,15 @@ from lib import worklist_io  # noqa: E402 (the one judged / worklist reader)
 from pipeline.judged import resolve  # noqa: E402
 from lib.text_fold import alnum_key  # noqa: E402
 from lib import stahl_index  # noqa: E402 (the one INDEX.md reader + span search)
+from lib.corpora import wikipedia as wikistore  # noqa: E402 (PAGES_DIR, PAGES_FR_DIR)
 DRUGS_JSON = drugs_io.DRUGS_PATH
 CACHE = ROOT / "tools" / "generated_cache"
 WORKLIST = CACHE / "category_worklist.json"
 JUDGED = CACHE / "category_judged.json"
 # The stored-article trees the Wikipedia mode may cite, keyed by corpus.
 WIKI_PAGES = {
-    "wikipedia_pharm": ROOT / "data_sources" / "wikipedia" / "pages",
-    "wikipedia_fr": ROOT / "data_sources" / "wikipedia" / "pages_fr",
+    "wikipedia_pharm": Path(wikistore.PAGES_DIR),
+    "wikipedia_fr": Path(wikistore.PAGES_FR_DIR),
 }
 
 # Reuse the exact normalization the checker uses, so "accepted here" == "passes

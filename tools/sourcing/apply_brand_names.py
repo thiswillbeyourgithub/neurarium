@@ -40,9 +40,10 @@ from lib import worklist_io  # noqa: E402 (the one judged / worklist reader)
 from data_generators.provenance import brand_regions  # noqa: E402
 from data_generators import formulations as F  # noqa: E402 (placed: brands already on a formulation)
 from lib.text_fold import ascii_key, strip_accents  # noqa: E402
+from lib.corpora import wikipedia as wikistore  # noqa: E402 (PAGES_FR_DIR, BRAND_WORKLIST)
 
-PAGES_FR = ROOT / "data_sources" / "wikipedia" / "pages_fr"
-WORKLIST = ROOT / "tools" / "generated_cache" / "brand_worklist.json"
+PAGES_FR = Path(wikistore.PAGES_FR_DIR)
+WORKLIST = Path(wikistore.BRAND_WORKLIST)
 JUDGED = ROOT / "tools" / "generated_cache" / "brand_judged.json"
 
 # Reuse the checker's normalization so "accepted here" == "passes check_data".

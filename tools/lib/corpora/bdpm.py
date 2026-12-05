@@ -17,6 +17,7 @@ from pathlib import Path
 
 from lib import chirality
 from lib.text_fold import strip_accents
+from lib.corpora import wikipedia as wikistore  # BRAND_WORKLIST (the brand pass's FR titles)
 
 ROOT = Path(__file__).resolve().parents[3]                      # repo root
 
@@ -48,7 +49,7 @@ COMPO_FILE = "CIS_COMPO_bdpm.txt"
 CACHE_PATH = ROOT / "tools" / "generated_cache" / "bdpm_labels.json"
 
 
-BRAND_WORKLIST = ROOT / "tools" / "generated_cache" / "brand_worklist.json"
+BRAND_WORKLIST = Path(wikistore.BRAND_WORKLIST)
 
 
 # A French INN the folded English name and the FR Wikipedia title both miss. Values are
