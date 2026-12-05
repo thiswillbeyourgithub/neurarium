@@ -38,6 +38,8 @@ PDF_DIR = ROOT / "data_sources" / "papers" / "pdf"
 PAGES_DIR = ROOT / "data_sources" / "papers" / "pages"
 
 # key -> metadata. `ocr` = the PDF has no usable text layer (pdf_to_pages --layout).
+# `url` = the page a quote links to when the DOI landing page is not the best one
+# (a free PMC copy); default https://doi.org/<doi>.
 PAPERS: dict[str, dict] = {
     "wichniak2017": {
         "title": "Effects of Antidepressants on Sleep",
@@ -65,6 +67,18 @@ PAPERS: dict[str, dict] = {
         "authors": "Monti JM.",
         "journal": "Sleep Medicine Reviews 15(4):269-281, 2011",
         "doi": "10.1016/j.smrv.2010.11.003", "pmid": "21459634", "ocr": True},
+    "bun1997": {
+        "title": "Pharmacokinetics of Tropatepine in Healthy Volunteers",
+        "authors": "Bun H, Monjanel-Mouterde S, Audebert C, Vincent Du Laurier M, Durand A, Cano JP.",
+        "journal": "Clinical Drug Investigation 14(1):53-60, 1997",
+        "doi": "10.2165/00044011-199714010-00007", "pmid": None,
+        "url": "https://link.springer.com/article/10.2165/00044011-199714010-00007"},
+    "nigam2021": {
+        "title": "Successful treatment of drug-resistant cataplexy with the anticholinergic drug tropatepine",
+        "authors": "Nigam M, Leu-Semenescu S, Arnulf I.",
+        "journal": "Journal of Clinical Sleep Medicine 17(4):849-851, 2021",
+        "doi": "10.5664/jcsm.9030", "pmid": "33231168",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8020693/"},
 }
 
 
@@ -83,7 +97,7 @@ def page_text(key: str, meta: dict, pages: list[str], fetched: str) -> str:
             f"journal: {meta['journal']}", f"doi: {meta['doi']}"]
     if meta.get("pmid"):
         head.append(f"pmid: {meta['pmid']}")
-    head += [f"source: https://doi.org/{meta['doi']}", f"key: {key}", f"fetched: {fetched}", ""]
+    head += [f"source: {meta.get('url') or 'https://doi.org/' + meta['doi']}", f"key: {key}", f"fetched: {fetched}", ""]
     body = []
     for n, text in enumerate(pages, 1):
         body += [f"## PDF page {n}", "", text.strip(), ""]

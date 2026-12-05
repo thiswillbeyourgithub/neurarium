@@ -51,6 +51,16 @@ class HeaderTest(unittest.TestCase):
                          "https://doi.org/10.1038/x.1")
         self.assertIsNone(self.read("europepmc", "# T\npmid: 1\ndoi: None\n"))
 
+    def test_held_paper_links_its_source_line(self):
+        """A held paper's `source:` is doi.org by default, or the PAPERS `url` (a PMC copy)."""
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "fetch"))
+        import fetch_papers
+        meta = {"title": "T", "authors": "A", "journal": "J", "doi": "10.1/x", "pmid": None}
+        head = fetch_papers.page_text("k", meta, [], "2026-01-01")
+        self.assertEqual(self.read("papers", head), "https://doi.org/10.1/x")
+        head = fetch_papers.page_text("k", dict(meta, url="https://pmc.example/P1/"), [], "d")
+        self.assertEqual(self.read("papers", head), "https://pmc.example/P1/")
+
 
 class LedgerLoadTest(unittest.TestCase):
     """A missing ledger reads as {}; a corrupt one raises instead of being rebuilt from
