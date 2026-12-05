@@ -54,6 +54,8 @@ export function readVocab(metaRecord) {
   const workupTimings = localizeMap(metaRecord.workup_timings);
   // Excretion aspects (BETA): aspect -> {label, values: {value -> label}}.
   const excretionAspects = localizeAspects(metaRecord.excretion_aspects, localize);
+  // Bioavailability routes (BETA): route id -> label ("oral").
+  const bioavailabilityRoutes = localizeMap(metaRecord.bioavailability_routes);
   // PET occupancy vocabularies (BETA): measure / regimen id -> label.
   const occupancyMeasures = localizeMap(metaRecord.occupancy_measures);
   const occupancyRegimens = localizeMap(metaRecord.occupancy_regimens);
@@ -130,6 +132,7 @@ export function readVocab(metaRecord) {
     workupTests,
     workupTimings,
     excretionAspects,
+    bioavailabilityRoutes,
     occupancyMeasures,
     occupancyRegimens,
     doseUnitPers,

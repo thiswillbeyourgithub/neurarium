@@ -7,6 +7,7 @@ import { extLink, btn, emptySection, heading, withSubtitle } from "./dom.js";
 import { deriveReleaseChanges, transmitterVars } from "../release-modulation.js";
 import { formatConditions, groupWorkup } from "../workup.js";
 import { formatValue, groupExcretion } from "../excretion.js";
+import { formatBioavailability } from "../bioavailability.js";
 import { formatOccupancy, groupOccupancy } from "../occupancy.js";
 import { formatDoseUnit, formatProducts, groupDoseUnits } from "../dose-units.js";
 import { groupByVariant, variantsForDrug } from "../receptor-variants.js";
@@ -441,6 +442,10 @@ export function makeSections(P) {
     section: "excretion", nodesOf: field("excretion"),
     groups: (ns) => groupExcretion(ns, data.meta.excretionAspects), name: formatValue,
   });
+  // "Bioavailability": one row per administration route ("Oral: 76.1%").
+  const appendBioavailability = (drug) => drugNodeSection(drug, {
+    section: "bioavailability", nodesOf: field("bioavailability"), name: formatBioavailability,
+  });
   // "Brain target occupancy": one human PET / SPECT figure per row, grouped by target.
   const appendOccupancy = (drug) => drugNodeSection(drug, {
     section: "occupancy", nodesOf: field("occupancy"), groups: groupOccupancy,
@@ -460,7 +465,7 @@ export function makeSections(P) {
   });
 
   return {
-    appendDemographics, appendExcretion, appendOccupancy, appendDoseUnits, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,
+    appendDemographics, appendExcretion, appendBioavailability, appendOccupancy, appendDoseUnits, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,
     appendPossibleEffects, appendReleaseChanges, appendVariants, appendWorkup,
     betaHeading, betaSection, derivedRow, effectLink, inStructure, linkName,
     variantRow, viaChip,

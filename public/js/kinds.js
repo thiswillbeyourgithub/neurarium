@@ -64,6 +64,7 @@ export const KINDS = [
   { kind: "drug_bbb", label: "about.kindDrugBbb", example: "olanzapine" },
   { kind: "drug_workup", label: "about.kindDrugWorkup", example: "olanzapine" },
   { kind: "drug_excretion", label: "about.kindDrugExcretion", example: "lithium" },
+  { kind: "drug_bioavailability", label: "about.kindDrugBioavailability", example: "tropatepine" },
   { kind: "drug_occupancy", label: "about.kindDrugOccupancy", example: "duloxetine" },
   { kind: "drug_dose_units", label: "about.kindDrugDoseUnits", example: "cyamemazine" },
   { kind: "drug_sleep", label: "about.kindDrugSleep", example: "mirtazapine" },

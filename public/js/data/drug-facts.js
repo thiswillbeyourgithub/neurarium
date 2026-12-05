@@ -13,7 +13,7 @@ const pkValue = (v) => (v ? { ...v, uncertainty: mapUncertainty(v.uncertainty) }
 /** Resolve one drug's fact fields in place. */
 export function resolveDrugFacts(d, v) {
   const { drugCategoryLabels, releaseLabels, historyCountries, historyAgencies,
-          historyScopes, withdrawalReasons, workupTests, workupTimings, excretionAspects,
+          historyScopes, withdrawalReasons, workupTests, workupTimings, excretionAspects, bioavailabilityRoutes,
           occupancyMeasures, occupancyRegimens, doseUnitPers, drugTargets, drugEffectKinds } = v;
   d.description = d.description ? localize(d.description) : "";
   // Provenance grade of the description (llm synthesis vs a sourced Wikipedia
@@ -162,6 +162,16 @@ export function resolveDrugFacts(d, v) {
       provenance: strongestGrade(x.sources),
     };
   });
+  // Bioavailability (kind drug_bioavailability, BETA): one node per route, rendered by
+  // js/bioavailability.js + panel/sections.js appendBioavailability.
+  d.bioavailability = (d.bioavailability || []).map((x) => ({
+    route: x.route,
+    routeLabel: (bioavailabilityRoutes || {})[x.route] || x.route,
+    percent: x.percent,
+    percentMax: x.percent_max ?? null,
+    sources: mapSources(x.sources),
+    provenance: strongestGrade(x.sources),
+  }));
   // PET / SPECT target occupancy (kind drug_occupancy, BETA): one node per (target,
   // measure, figures), rendered by js/occupancy.js + panel/sections.js appendOccupancy.
   d.occupancy = (d.occupancy || []).map((x) => {

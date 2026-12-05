@@ -45,7 +45,7 @@ function metabolitePicker(on, onChange) {
 export function showDrug(P, drug, opts = {}) {
   const {
     addFactRow, appendAddons, appendLookupLink,
-    appendPossibleEffects, appendReference, appendReleaseChanges, appendWorkup, appendExcretion, appendOccupancy, appendDoseUnits, appendDrugEffects,
+    appendPossibleEffects, appendReference, appendReleaseChanges, appendWorkup, appendExcretion, appendBioavailability, appendOccupancy, appendDoseUnits, appendDrugEffects,
     bindingRow, body, clearBody, clinpgxSearchUrl, data, derivedActiveMetabolites,
     derivedAutoModulation, derivedBox, derivedJumpBox, directionArrow, drugById, drugNameLink,
     drugVariantsSubsection, el,
@@ -659,6 +659,7 @@ export function showDrug(P, drug, opts = {}) {
   appendDoseUnits(drug);
   appendWorkup(drug);
   appendExcretion(drug);
+  appendBioavailability(drug);
   for (const k of data.meta.drugEffectKinds || []) appendDrugEffects(drug, k);
   // Every headed section starts collapsed (a drug panel is long). Arrived from another
   // stereo form's empty section (panel/other-forms.js): open and flash the section
