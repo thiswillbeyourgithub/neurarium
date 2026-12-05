@@ -2329,6 +2329,29 @@
      }
     ],
     "qid": "81d498fa"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60068034",
+    "line": "Le pic de concentration plasmatique (Cmax) est atteint environ 2 heures (Tmax) après administration par voie orale.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "2aa51f3e"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60068034",
+    "line": "Après prises répétées, l'état d'équilibre est atteint en 2 à 3 jours avec une augmentation des concentrations de l'ordre de 70% à 100% par rapport à la prise unique (Cmax = 216 ng/ml).",
+    "durations": [
+     {
+      "hours": 48.0,
+      "hours_max": 72.0
+     }
+    ],
+    "qid": "b1f544c0"
    }
   ]
  },
@@ -2937,6 +2960,18 @@
      }
     ],
     "qid": "32f153e8"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60227166",
+    "line": "La variabilité interindividuelle est plutôt élevée (Geom CV% de 59,2 et 86,3 pour la Cmax et l’ASC0-24h respectivement), certains volontaires montrant un profil élevé aberrant (sans problèmes de tolérance).",
+    "durations": [
+     {
+      "hours": 0.0,
+      "hours_max": 24.0
+     }
+    ],
+    "qid": "63c0b920"
    }
   ]
  },
@@ -5376,6 +5411,22 @@
      }
     ],
     "qid": "4bab2bfc"
+   }
+  ]
+ },
+ "stiripentol": {
+  "name": "Stiripentol",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "61501691",
+    "line": "Il atteint sa concentration plasmatique maximale au bout d’environ 1,5 heures.",
+    "durations": [
+     {
+      "hours": 1.5
+     }
+    ],
+    "qid": "0884d704"
    }
   ]
  },

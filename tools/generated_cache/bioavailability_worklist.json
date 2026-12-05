@@ -38,6 +38,16 @@
      "oral"
     ],
     "qid": "7b3a73bc"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60019927",
+    "line": "La biodisponibilité absolue est de 48 %.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "d15a7de7"
    }
   ]
  },
@@ -211,6 +221,21 @@
      "oral"
     ],
     "qid": "42718583"
+   }
+  ]
+ },
+ "bromazepam": {
+  "name": "Bromazepam",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "66796142",
+    "line": "La biodisponibilité est de l'ordre de 65%.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "f128e90e"
    }
   ]
  },
@@ -762,6 +787,16 @@
      "oral"
     ],
     "qid": "bd7ab312"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "67117128",
+    "line": "La biodisponibilité de l'imipramine est variable d'un sujet à l'autre (de 25 à 50% environ).",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "dfc6b4c5"
    }
   ]
  },
@@ -849,6 +884,21 @@
    }
   ]
  },
+ "levomepromazine": {
+  "name": "Levomepromazine",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "67348996",
+    "line": "La biodisponibilité est de 50 %.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "490dde15"
+   }
+  ]
+ },
  "levomilnacipran": {
   "name": "Levomilnacipran",
   "candidates": [
@@ -888,6 +938,21 @@
      "oral"
     ],
     "qid": "f73c788a"
+   }
+  ]
+ },
+ "loprazolam": {
+  "name": "Loprazolam",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "69071035",
+    "line": "La biodisponibilité est élevée, de l'ordre de 80 %.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "d3cdbfdf"
    }
   ]
  },
@@ -1081,6 +1146,16 @@
      "oral"
     ],
     "qid": "0d676776"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60854845",
+    "line": "La biodisponibilité est d’environ 20 %.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "8925df0b"
    }
   ]
  },
@@ -1128,6 +1203,16 @@
      "oral"
     ],
     "qid": "adfbdfed"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60068034",
+    "line": "La biodisponibilité est de l’ordre de 85%.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "ca06daa1"
    }
   ]
  },
@@ -1240,6 +1325,16 @@
      "oral"
     ],
     "qid": "e38123ac"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60530882",
+    "line": "La biodisponibilité absolue est approximativement de 60 %.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "04112c29"
    }
   ]
  },
@@ -1769,6 +1864,21 @@
    }
   ]
  },
+ "venlafaxine": {
+  "name": "Venlafaxine",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "68880233",
+    "line": "La biodisponibilité absolue est de 40 % à 45 % en raison d’un métabolisme présystémique.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "ee663c0d"
+   }
+  ]
+ },
  "vilazodone": {
   "name": "Vilazodone",
   "candidates": [
@@ -2009,6 +2119,16 @@
      "oral"
     ],
     "qid": "a9150084"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60328261",
+    "line": "Le faible niveau de biodisponibilité absolue (20 % - 40 %) est dû à un effet de premier passage important.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "affc4ef7"
    }
   ]
  },
@@ -2157,6 +2277,16 @@
      "sublingual"
     ],
     "qid": "9de66fa0"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60282999",
+    "line": "La biodisponibilité absolue d’ABSTRAL est de 54 %.",
+    "named": [
+     "sublingual"
+    ],
+    "route_line": "route: sublinguale",
+    "qid": "9fa06eb6"
    }
   ]
  },
@@ -2512,6 +2642,40 @@
      "oral"
     ],
     "qid": "c2de13a1"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "67890598",
+    "line": "La biodisponibilité absolue du comprimé de tiapride est de 75 %.",
+    "named": [
+     "oral"
+    ],
+    "qid": "d4fa9fcc"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "67890598",
+    "line": "En cas de prise immédiatement avant le repas, la biodisponibilité est augmentée de 20 %, le pic plasmatique est augmenté de 40%.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "5e4d2ce3"
+   }
+  ]
+ },
+ "eslicarbazepine_acetate": {
+  "name": "Eslicarbazepine acetate",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "63927729",
+    "line": "On présume une biodisponibilité élevée, car la quantité de métabolites récupérés dans les urines correspondait à plus de 90 % d’une dose d’acétate d’eslicarbazépine.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "b265ecf4"
    }
   ]
  },
@@ -2526,6 +2690,20 @@
      "oral"
     ],
     "qid": "f1b2ab08"
+   }
+  ]
+ },
+ "stiripentol": {
+  "name": "Stiripentol",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "61501691",
+    "line": "La biodisponibilité relative entre les gélules et la poudre pour suspension buvable en sachet a été étudiée chez des hommes sains après une administration orale unique de 1 000 mg.",
+    "named": [
+     "oral"
+    ],
+    "qid": "0c02fd89"
    }
   ]
  },
@@ -2749,6 +2927,21 @@
    }
   ]
  },
+ "riluzole": {
+  "name": "Riluzole",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "68413596",
+    "line": "La biodisponibilité absolue du riluzole est de 60 % ± 18 %.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "b098a8c8"
+   }
+  ]
+ },
  "aprepitant": {
   "name": "Aprepitant",
   "candidates": [
@@ -2769,6 +2962,21 @@
      "oral"
     ],
     "qid": "4dd1be00"
+   }
+  ]
+ },
+ "dantrolene": {
+  "name": "Dantrolene",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "60385682",
+    "line": "La biodisponibilité absolue était de 83,6 % en moyenne.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "49a5f944"
    }
   ]
  },
@@ -2875,6 +3083,16 @@
      "oral"
     ],
     "qid": "84382f54"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60435263",
+    "line": "L'alimentation n'a aucun effet significatif sur la biodisponibilité du frovatriptan, mais allonge légèrement le tmax d'environ 1 heure.",
+    "named": [
+     "oral"
+    ],
+    "route_line": "route: orale",
+    "qid": "d2b05ee2"
    }
   ]
  },
@@ -2924,6 +3142,16 @@
      "intranasal"
     ],
     "qid": "a0017cfa"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "62455371",
+    "line": "Sa biodisponibilité absolue est d’environ 43 ± 24 %.",
+    "named": [
+     "intranasal"
+    ],
+    "route_line": "route: nasale",
+    "qid": "eb067907"
    }
   ]
  },

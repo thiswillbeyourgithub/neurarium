@@ -5790,6 +5790,20 @@
      }
     ],
     "qid": "47d08a1b"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "67890598",
+    "line": "La demi-vie d'élimination plasmatique est de 2,9 h chez la femme et de 3,6 h chez l'homme.",
+    "durations": [
+     {
+      "hours": 2.9
+     },
+     {
+      "hours": 3.6
+     }
+    ],
+    "qid": "5905a042"
    }
   ]
  },
@@ -6154,6 +6168,37 @@
      }
     ],
     "qid": "2e8cc713"
+   }
+  ]
+ },
+ "stiripentol": {
+  "name": "Stiripentol",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "61501691",
+    "line": "La demi-vie d’élimination a été de 4,5 à 13 heures et a augmenté avec la dose.",
+    "durations": [
+     {
+      "hours": 4.5,
+      "hours_max": 13.0
+     }
+    ],
+    "qid": "319c722b"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "61501691",
+    "line": "En conséquence, la demi-vie d'élimination augmentait de 8,5 h (pour un poids de 10 kg) à 23,5 h (pour 60 kg).",
+    "durations": [
+     {
+      "hours": 8.5
+     },
+     {
+      "hours": 23.5
+     }
+    ],
+    "qid": "efb08c9c"
    }
   ]
  },
