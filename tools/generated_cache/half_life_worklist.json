@@ -1320,6 +1320,36 @@
    }
   ]
  },
+ "indalpine": {
+  "name": "Indalpine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "The mean absorption t1/2 of I was 0.8 h, the mean Vda 878 l and the mean clearance 58 l h-1.",
+    "durations": [
+     {
+      "hours": 0.8
+     }
+    ],
+    "qid": "76b7f9ad"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "The mean t1/2 for I and PK was 10.4 and 11.9 h, respectively.",
+    "durations": [
+     {
+      "hours": 10.4
+     },
+     {
+      "hours": 11.9
+     }
+    ],
+    "qid": "1926333a"
+   }
+  ]
+ },
  "isocarboxazid": {
   "name": "Isocarboxazid",
   "candidates": [
@@ -7908,36 +7938,6 @@
      }
     ],
     "qid": "4342277a"
-   }
-  ]
- },
- "indalpine": {
-  "name": "Indalpine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "3427208",
-    "line": "The mean absorption t1/2 of I was 0.8 h, the mean Vda 878 l and the mean clearance 58 l h-1.",
-    "durations": [
-     {
-      "hours": 0.8
-     }
-    ],
-    "qid": "76b7f9ad"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "3427208",
-    "line": "The mean t1/2 for I and PK was 10.4 and 11.9 h, respectively.",
-    "durations": [
-     {
-      "hours": 10.4
-     },
-     {
-      "hours": 11.9
-     }
-    ],
-    "qid": "1926333a"
    }
   ]
  }

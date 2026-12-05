@@ -27,6 +27,20 @@
    }
   ]
  },
+ "alimemazine": {
+  "name": "Alimemazine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "2871150",
+    "line": "The mean relative bioavailability for the tablets was approximately 70% with respect to the syrup.",
+    "named": [
+     "oral"
+    ],
+    "qid": "f9375b33"
+   }
+  ]
+ },
  "amisulpride": {
   "name": "Amisulpride",
   "candidates": [
@@ -2664,6 +2678,20 @@
    }
   ]
  },
+ "nefopam": {
+  "name": "Nefopam",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "22123270",
+    "line": "This validated LC/MS method was applied to a pharmacokinetic and bioavailability study in 12 fasting healthy Pakistani male subjects from the blood samples taken up to 24 h after an oral dose of one tablet of 30 mg nefopam in a double-blind, randomized, cross-over design.",
+    "named": [
+     "oral"
+    ],
+    "qid": "f5f2e092"
+   }
+  ]
+ },
  "eslicarbazepine_acetate": {
   "name": "Eslicarbazepine acetate",
   "candidates": [
@@ -2736,6 +2764,29 @@
      "oral"
     ],
     "qid": "a36b12f4"
+   }
+  ]
+ },
+ "metopimazine": {
+  "name": "Metopimazine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "(1996) the oral bioavailability of MPZ was approximately 22.3%.",
+    "named": [
+     "oral"
+    ],
+    "qid": "7a1ee1a4"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "8799530",
+    "line": "The bioavailability of MPZ given orally and as enemas was 22.3 and 19.5% respectively.",
+    "named": [
+     "oral"
+    ],
+    "qid": "422a414a"
    }
   ]
  },
@@ -2910,6 +2961,29 @@
      "oral"
     ],
     "qid": "af397b24"
+   }
+  ]
+ },
+ "thiocolchicoside": {
+  "name": "Thiocolchicoside",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "8983937",
+    "line": "The comparative pharmacokinetic and bioavailability profile of two different formulations (tablets and capsules) of thiocolchicoside was investigated in 8 healthy male volunteers after administration of single oral 8 mg doses.",
+    "named": [
+     "oral"
+    ],
+    "qid": "c51d2989"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "8983937",
+    "line": "Relative to the tablet formulation, the oral bioavailability of the capsule formulation was 1.06 +/- 0.39.",
+    "named": [
+     "oral"
+    ],
+    "qid": "8d5d5640"
    }
   ]
  },
@@ -3166,80 +3240,6 @@
      "oral"
     ],
     "qid": "92c931a6"
-   }
-  ]
- },
- "alimemazine": {
-  "name": "Alimemazine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "2871150",
-    "line": "The mean relative bioavailability for the tablets was approximately 70% with respect to the syrup.",
-    "named": [
-     "oral"
-    ],
-    "qid": "f9375b33"
-   }
-  ]
- },
- "nefopam": {
-  "name": "Nefopam",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "22123270",
-    "line": "This validated LC/MS method was applied to a pharmacokinetic and bioavailability study in 12 fasting healthy Pakistani male subjects from the blood samples taken up to 24 h after an oral dose of one tablet of 30 mg nefopam in a double-blind, randomized, cross-over design.",
-    "named": [
-     "oral"
-    ],
-    "qid": "f5f2e092"
-   }
-  ]
- },
- "metopimazine": {
-  "name": "Metopimazine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "(1996) the oral bioavailability of MPZ was approximately 22.3%.",
-    "named": [
-     "oral"
-    ],
-    "qid": "7a1ee1a4"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "8799530",
-    "line": "The bioavailability of MPZ given orally and as enemas was 22.3 and 19.5% respectively.",
-    "named": [
-     "oral"
-    ],
-    "qid": "422a414a"
-   }
-  ]
- },
- "thiocolchicoside": {
-  "name": "Thiocolchicoside",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "8983937",
-    "line": "The comparative pharmacokinetic and bioavailability profile of two different formulations (tablets and capsules) of thiocolchicoside was investigated in 8 healthy male volunteers after administration of single oral 8 mg doses.",
-    "named": [
-     "oral"
-    ],
-    "qid": "c51d2989"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "8983937",
-    "line": "Relative to the tablet formulation, the oral bioavailability of the capsule formulation was 1.06 +/- 0.39.",
-    "named": [
-     "oral"
-    ],
-    "qid": "8d5d5640"
    }
   ]
  }

@@ -103,6 +103,20 @@
    }
   ]
  },
+ "alimemazine": {
+  "name": "Alimemazine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "2871150",
+    "line": "The apparent hexane-water partition coefficient varied from 1.50 (at pH 4.83) to over 100 (at pH 10.54).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "4d54569d"
+   }
+  ]
+ },
  "alpidem": {
   "name": "Alpidem",
   "candidates": [
@@ -6063,6 +6077,57 @@
      "route:renal"
     ],
     "qid": "1509871c"
+   }
+  ]
+ },
+ "indalpine": {
+  "name": "Indalpine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "the same procedure was used to measure, in urine, levels of I and of the metabolite, either conjugated or unconjugated.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "aa973cde"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "The sensitivity of the assay is 5 ng ml-1 of plasma or urine for both I and PK.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "5087652b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "Mean recovery from urine for I was 82.5%.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "dde6d428"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "In a 12 h urine collection 3 per cent of I was excreted unchanged.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "qid": "08ddc62c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "No conjugated or unconjugated metabolite was found in urine samples.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "ce06df26"
    }
   ]
  },
@@ -17570,6 +17635,30 @@
    }
   ]
  },
+ "carpipramine": {
+  "name": "Carpipramine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "4036167",
+    "line": "Carpipramine administered orally is excreted via the urine and faeces in rat, rabbit, dog and man.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "qid": "a51265c2"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "4036167",
+    "line": "Many metabolites are formed, including several conjugates in the urine.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "377710f9"
+   }
+  ]
+ },
  "iproniazid": {
   "name": "Iproniazid",
   "candidates": [
@@ -19938,95 +20027,6 @@
      "route:renal"
     ],
     "qid": "cbdacf02"
-   }
-  ]
- },
- "alimemazine": {
-  "name": "Alimemazine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "2871150",
-    "line": "The apparent hexane-water partition coefficient varied from 1.50 (at pH 4.83) to over 100 (at pH 10.54).",
-    "named": [
-     "urine_ph:dependent"
-    ],
-    "qid": "4d54569d"
-   }
-  ]
- },
- "indalpine": {
-  "name": "Indalpine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "3427208",
-    "line": "the same procedure was used to measure, in urine, levels of I and of the metabolite, either conjugated or unconjugated.",
-    "named": [
-     "route:renal"
-    ],
-    "qid": "aa973cde"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "3427208",
-    "line": "The sensitivity of the assay is 5 ng ml-1 of plasma or urine for both I and PK.",
-    "named": [
-     "route:renal"
-    ],
-    "qid": "5087652b"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "3427208",
-    "line": "Mean recovery from urine for I was 82.5%.",
-    "named": [
-     "route:renal"
-    ],
-    "qid": "dde6d428"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "3427208",
-    "line": "In a 12 h urine collection 3 per cent of I was excreted unchanged.",
-    "named": [
-     "route:renal",
-     "unchanged:urine"
-    ],
-    "qid": "08ddc62c"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "3427208",
-    "line": "No conjugated or unconjugated metabolite was found in urine samples.",
-    "named": [
-     "route:renal"
-    ],
-    "qid": "ce06df26"
-   }
-  ]
- },
- "carpipramine": {
-  "name": "Carpipramine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "4036167",
-    "line": "Carpipramine administered orally is excreted via the urine and faeces in rat, rabbit, dog and man.",
-    "named": [
-     "route:renal",
-     "route:fecal"
-    ],
-    "qid": "a51265c2"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "4036167",
-    "line": "Many metabolites are formed, including several conjugates in the urine.",
-    "named": [
-     "route:renal"
-    ],
-    "qid": "377710f9"
    }
   ]
  }

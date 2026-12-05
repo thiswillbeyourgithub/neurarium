@@ -35,6 +35,25 @@
    }
   ]
  },
+ "alimemazine": {
+  "name": "Alimemazine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "2871150",
+    "line": "The mean (+/- s.e.m.) times for peak blood concentrations were 3.5 +/- 0.22 h for the syrup and 4.5 +/- 0.43 h for the tablets.",
+    "durations": [
+     {
+      "hours": 3.5
+     },
+     {
+      "hours": 4.5
+     }
+    ],
+    "qid": "5349ca8a"
+   }
+  ]
+ },
  "alpidem": {
   "name": "Alpidem",
   "candidates": [
@@ -1599,6 +1618,25 @@
      }
     ],
     "qid": "56c27011"
+   }
+  ]
+ },
+ "indalpine": {
+  "name": "Indalpine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "Peak plasma concentrations for I and PK were obtained in an average time of 2.1 and 2.6 h (tmax), respectively.",
+    "durations": [
+     {
+      "hours": 2.1
+     },
+     {
+      "hours": 2.6
+     }
+    ],
+    "qid": "39ff308e"
    }
   ]
  },
@@ -3805,6 +3843,33 @@
      }
     ],
     "qid": "80d081cf"
+   }
+  ]
+ },
+ "tianeptine": {
+  "name": "Tianeptine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "2341111",
+    "line": "When given orally, tianeptine was absorbed rapidly (tmax = 0.94 +/- 0.47 h).",
+    "durations": [
+     {
+      "hours": 0.94
+     }
+    ],
+    "qid": "446e7306"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3180120",
+    "line": "Maximum plasma concentration is obtained by the first hour following administration (0.94 +/- 0.47 h).",
+    "durations": [
+     {
+      "hours": 0.94
+     }
+    ],
+    "qid": "aa866a7a"
    }
   ]
  },
@@ -6307,71 +6372,6 @@
      }
     ],
     "qid": "70179ef4"
-   }
-  ]
- },
- "alimemazine": {
-  "name": "Alimemazine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "2871150",
-    "line": "The mean (+/- s.e.m.) times for peak blood concentrations were 3.5 +/- 0.22 h for the syrup and 4.5 +/- 0.43 h for the tablets.",
-    "durations": [
-     {
-      "hours": 3.5
-     },
-     {
-      "hours": 4.5
-     }
-    ],
-    "qid": "5349ca8a"
-   }
-  ]
- },
- "indalpine": {
-  "name": "Indalpine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "3427208",
-    "line": "Peak plasma concentrations for I and PK were obtained in an average time of 2.1 and 2.6 h (tmax), respectively.",
-    "durations": [
-     {
-      "hours": 2.1
-     },
-     {
-      "hours": 2.6
-     }
-    ],
-    "qid": "39ff308e"
-   }
-  ]
- },
- "tianeptine": {
-  "name": "Tianeptine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "2341111",
-    "line": "When given orally, tianeptine was absorbed rapidly (tmax = 0.94 +/- 0.47 h).",
-    "durations": [
-     {
-      "hours": 0.94
-     }
-    ],
-    "qid": "446e7306"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "3180120",
-    "line": "Maximum plasma concentration is obtained by the first hour following administration (0.94 +/- 0.47 h).",
-    "durations": [
-     {
-      "hours": 0.94
-     }
-    ],
-    "qid": "aa866a7a"
    }
   ]
  }
