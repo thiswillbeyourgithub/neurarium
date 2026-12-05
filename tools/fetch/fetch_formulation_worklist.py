@@ -54,7 +54,7 @@ from lib.worklist_io import merge_scoped  # noqa: E402
 from data_generators import formulations as F  # noqa: E402
 from data_generators.provenance import corpus_page_path  # noqa: E402
 from lib.corpora import wikipedia as wikistore  # noqa: E402
-from lib.parse import durations as dur  # noqa: E402  (sentences(), durations_in / durations_in_fr)
+from lib.parse import durations as dur  # noqa: E402  (sentences(), durations_for)
 from lib.corpora import bdpm  # noqa: E402  (the product table, its folding)
 import fetch_dailymed  # noqa: E402  (spl_routes: a label's route codes)
 
@@ -71,8 +71,7 @@ MULTI_BRAND = re.compile(r",|/|\bor\b")
 
 def durations(corpus: str, line: str) -> list[dict]:
     """The durations a quote states, parsed in its page's language."""
-    fr = corpus in ("bdpm", "wikipedia_fr")
-    return (dur.durations_in_fr if fr else dur.durations_in)(line)
+    return dur.durations_for(corpus)(line)
 
 
 def product_line(corpus: str, page) -> tuple[str, str] | None:

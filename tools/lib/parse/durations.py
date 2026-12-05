@@ -11,20 +11,62 @@ from __future__ import annotations
 import re
 
 
-# One number, optionally a range "X-Y" / "X to Y", then a time unit. Handles the en
-# dash Stahl uses for ranges ("24-48") and decimals ("2.7 hours").
-_DURATION = re.compile(
-    r"(?P<lo>\d+(?:\.\d+)?)\s*(?:[-–]|to)?\s*(?P<hi>\d+(?:\.\d+)?)?\s*"
-    r"(?P<unit>minute|min|hour|hr|day|week)s?\b",
-    re.IGNORECASE,
-)
+# One number, with a decimal point or a decimal comma ("1,5"; one or two digits after the
+# comma, so a "1,000" thousands separator is never read as 1.0; written `\d\d?`, not `{1,2}`,
+# because `_AMOUNT_FR` is a `str.format` template). It never starts or ends
+# inside another number: "1,5 hours" is 1.5 h, never its "5" (a truncated figure is a
+# wrong figure, and ``tools/tests/test_durations.py`` checks every returned value is a
+# whole number of its input).
+_INT = r"(?<!\d)(?<!\d[.,])\d+"
+_NUM = _INT + r"(?:\.\d+|,\d\d?(?!\d))?(?![.,]?\d)"
+
+# A ± spread ("± 24%", "+/- 0.47", "±24,5 %"): never a range and never a figure of its own,
+# so a reader strips it first (shared with ``data_generators.bioavailability``).
+SPREAD = re.compile(r"(?:±|\+/-|\+-)\s*\d+(?:[.,]\d+)?\s*%?")
+
+
+def _range_re(units: str) -> re.Pattern:
+    """One English duration: a number, optionally a range, then one of ``units``.
+
+    A range is "X-Y" (the en dash Stahl uses, "24–48"), "X to Y", or "between X and Y";
+    a bare "X and Y" is a list, never a range.
+    """
+    return re.compile(
+        rf"(?P<between>\bbetween\s+)?(?P<lo>{_NUM})\s*"
+        rf"(?:[-–]|to|(?(between)and|(?!)))?\s*(?P<hi>{_NUM})?\s*(?P<unit>{units})s?\b",
+        re.IGNORECASE)
+
+
+_DURATION = _range_re(r"minute|min|hour|hr|day|week")
 
 
 _UNIT_HOURS = {
     "minute": 1 / 60, "min": 1 / 60,
-    "hour": 1.0, "hr": 1.0,
+    "hour": 1.0, "hr": 1.0, "h": 1.0,
     "day": 24.0, "week": 168.0,
 }
+
+
+def _number(text: str) -> float:
+    """One matched ``_NUM``, decimal comma or point."""
+    return float(text.replace(",", "."))
+
+
+def _record(m: re.Match) -> dict:
+    """One ``_range_re`` match as ``{hours, hours_max?}`` (a reversed range keeps its low end)."""
+    unit = _UNIT_HOURS[m.group("unit").lower()]
+    lo = _number(m.group("lo")) * unit
+    rec = {"hours": round(lo, 3)}
+    if m.group("hi"):
+        hi = _number(m.group("hi")) * unit
+        if hi >= lo:
+            rec["hours_max"] = round(hi, 3)
+    return rec
+
+
+def _unspread(line: str) -> str:
+    """``line`` with each ± spread blanked, offsets kept ("6.5 ± 1.5 h" states 6.5 h only)."""
+    return SPREAD.sub(lambda m: " " * len(m.group()), line)
 
 
 def parse_duration(line: str) -> dict | None:
@@ -44,17 +86,7 @@ def parse_duration(line: str) -> dict | None:
     dict or None
         ``{"hours": float, "hours_max": float?}`` or None.
     """
-    m = _DURATION.search(line)
-    if not m:
-        return None
-    unit = _UNIT_HOURS[m.group("unit").lower()]
-    lo = float(m.group("lo")) * unit
-    rec = {"hours": round(lo, 3)}
-    if m.group("hi"):
-        hi = float(m.group("hi")) * unit
-        if hi >= lo:
-            rec["hours_max"] = round(hi, 3)
-    return rec
+    return next(iter(durations_in(line)), None)
 
 
 # A line worth offering: it names a PEAK. Kept permissive on purpose (a worklist
@@ -80,8 +112,13 @@ def durations_in(line: str) -> list[dict]:
     """Every ``{hours, hours_max?}`` duration stated in one line, left to right.
 
     The applier gates a judged Tmax against this list, so a number the quote does not
-    contain cannot be written. Reuses :func:`parse_duration`'s unit table rather
-    than restating it, since the two passes must agree on what "2-4 h" means.
+    contain cannot be written. :func:`parse_duration` is its first record, since the two
+    passes must agree on what "2-4 h" means.
+
+    >>> durations_in("maximal concentration between 1.5 and 3 hours after a dose")
+    [{'hours': 1.5, 'hours_max': 3.0}]
+    >>> durations_in("a half-life of 6.5 ± 1.5 hours")
+    [{'hours': 6.5}]
 
     Parameters
     ----------
@@ -93,32 +130,16 @@ def durations_in(line: str) -> list[dict]:
     list of dict
         One record per duration found; empty when the line states none.
     """
-    out: list[dict] = []
-    for m in _DURATION.finditer(line):
-        unit = _UNIT_HOURS[m.group("unit").lower()]
-        lo = float(m.group("lo")) * unit
-        rec = {"hours": round(lo, 3)}
-        hi = m.group("hi")
-        if hi:
-            hi_h = float(hi) * unit
-            if hi_h >= lo:
-                rec["hours_max"] = round(hi_h, 3)
-        out.append(rec)
-    return out
+    return [_record(m) for m in _DURATION.finditer(_unspread(line))]
 
-
-# A ± spread ("± 24%", "+/- 0.47", "±24,5 %"): never a range and never a figure of its own,
-# so a reader strips it first (shared with ``data_generators.bioavailability``).
-SPREAD = re.compile(r"(?:±|\+/-|\+-)\s*\d+(?:[.,]\d+)?\s*%?")
 
 # A paper abstract's terse shape, kept apart from ``_DURATION`` so the label and book
 # corpora's parsed durations never change under them: the bare "h" unit, the mean with
 # its spread after it ("0.94 +/- 0.47 h" is 0.94 h, never 0.47 h), and a list sharing one
 # unit ("2.1 and 2.6 h" is two durations, the second often a metabolite's).
-_NUM = r"\d+(?:\.\d+)?"
 _UNIT_ABSTRACT = r"(?P<unit>minute|min|hour|hr|h|day|week)s?\b"
-_DURATION_ABSTRACT = re.compile(
-    rf"(?P<lo>{_NUM})\s*(?:[-–]|to)?\s*(?P<hi>{_NUM})?\s*{_UNIT_ABSTRACT}", re.IGNORECASE)
+_BETWEEN_BEFORE = re.compile(r"\bbetween\s+$", re.IGNORECASE)
+_DURATION_ABSTRACT = _range_re(r"minute|min|hour|hr|h|day|week")
 _LIST_ABSTRACT = re.compile(
     rf"(?P<nums>{_NUM}(?:\s*(?:,\s*(?:and\s+)?|and\s+){_NUM})+)\s*{_UNIT_ABSTRACT}",
     re.IGNORECASE)
@@ -131,20 +152,19 @@ def durations_in_abstract(line: str) -> list[dict]:
     [{'hours': 0.94}]
     >>> durations_in_abstract("obtained in an average time of 2.1 and 2.6 h (tmax)")
     [{'hours': 2.1}, {'hours': 2.6}]
+    >>> durations_in_abstract("peaking between 1,5 and 3 h")
+    [{'hours': 1.5, 'hours_max': 3.0}]
     """
-    text = SPREAD.sub(lambda m: " " * len(m.group()), line)   # keeps offsets for ordering
+    text = _unspread(line)                                     # keeps offsets for ordering
     found: list[tuple[int, dict]] = []
     for m in _LIST_ABSTRACT.finditer(text):
-        unit = _UNIT_HOURS.get(m.group("unit").lower(), 1.0)
-        found += [(m.start() + n.start(), {"hours": round(float(n.group()) * unit, 3)})
+        if _BETWEEN_BEFORE.search(text, 0, m.start()):         # "between 1 and 2 h": a range
+            continue
+        unit = _UNIT_HOURS[m.group("unit").lower()]
+        found += [(m.start() + n.start(), {"hours": round(_number(n.group()) * unit, 3)})
                   for n in re.finditer(_NUM, m.group("nums"))]
         text = text[:m.start()] + " " * (m.end() - m.start()) + text[m.end():]
-    for m in _DURATION_ABSTRACT.finditer(text):
-        unit = _UNIT_HOURS.get(m.group("unit").lower(), 1.0)       # "h" is an hour
-        rec = {"hours": round(float(m.group("lo")) * unit, 3)}
-        if m.group("hi") and float(m.group("hi")) * unit >= rec["hours"]:
-            rec["hours_max"] = round(float(m.group("hi")) * unit, 3)
-        found.append((m.start(), rec))
+    found += [(m.start(), _record(m)) for m in _DURATION_ABSTRACT.finditer(text)]
     return [rec for _, rec in sorted(found, key=lambda f: f[0])]
 
 
@@ -152,15 +172,14 @@ def durations_in_abstract(line: str) -> list[dict]:
 # "entre 2 et 4 heures", "30 min à 1 heure 30", "30 minutes". Separate from
 # the English table above so the English corpora's parsed durations
 # never change under them.
-_NUM_FR = r"\d+(?:[.,]\d+)?"
 
 
 _UNIT_FR = r"(?:heures?|h|minutes?|min|jours?|semaines?)(?![^\W\d_])"
 
 
 # One amount: "1,5 h", "30 minutes", or hours-and-minutes "1 h 30" / "1h30" / "1 heure 30".
-_AMOUNT_FR = (rf"(?:(?P<{{g}}h>\d+)\s*h(?:eures?)?\s*(?P<{{g}}m>[0-5]\d)(?!\s*(?:%|\d|[.,]\d))"
-              rf"|(?P<{{g}}n>{_NUM_FR})\s*(?P<{{g}}u>{_UNIT_FR})?)")
+_AMOUNT_FR = (rf"(?:(?P<{{g}}h>{_INT})\s*h(?:eures?)?\s*(?P<{{g}}m>[0-5]\d)(?!\s*(?:%|\d|[.,]\d))"
+              rf"|(?P<{{g}}n>{_NUM})\s*(?P<{{g}}u>{_UNIT_FR})?)")
 
 
 _DURATION_FR = re.compile(
@@ -180,7 +199,7 @@ def _hours_fr(m, g: str, unit: str | None) -> float | None:
     unit = (m.group(f"{g}u") or unit or "").lower().rstrip("s")
     if not unit:
         return None
-    return float(m.group(f"{g}n").replace(",", ".")) * _UNIT_HOURS_FR[unit]
+    return _number(m.group(f"{g}n")) * _UNIT_HOURS_FR[unit]
 
 
 def durations_in_fr(line: str) -> list[dict]:
@@ -199,7 +218,7 @@ def durations_in_fr(line: str) -> list[dict]:
     [{'hours': 2.0}, {'hours': 3.0}]
     """
     out: list[dict] = []
-    for m in _DURATION_FR.finditer(line):
+    for m in _DURATION_FR.finditer(_unspread(line)):
         has_hi = bool(m.group("hih") or m.group("hin"))
         hi = _hours_fr(m, "hi", None) if has_hi else None
         hi_unit = m.group("hiu") if has_hi else None
@@ -216,6 +235,13 @@ def durations_in_fr(line: str) -> list[dict]:
         else:
             out.append({"hours": lo})
     return out
+
+
+def durations_for(corpus: str):
+    """The duration parser for a quote from ``corpus``, in its page's language and shape."""
+    if corpus in ("bdpm", "wikipedia_fr"):
+        return durations_in_fr
+    return durations_in_abstract if corpus == "europepmc" else durations_in
 
 
 def sentences(text: str):
