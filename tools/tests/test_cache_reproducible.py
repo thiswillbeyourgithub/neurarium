@@ -37,6 +37,7 @@ FAST = {
     "fetch_half_life": "half_life_worklist.json",
     "fetch_originator": "originator_worklist.json",
     "fetch_pharmacokinetics": "pk_worklist.json",
+    "fetch_seizure_threshold": "seizure_threshold_worklist.json",
 }
 SLOW = {
     "fetch_cyp_worklist": "cyp_worklist.json",

@@ -29,6 +29,7 @@ Built with the help of Claude Code.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -143,10 +144,14 @@ def build(labels: dict | None = None, drugs: list[dict] | None = None) -> dict[s
 
 
 def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--out", type=Path, default=WORKLIST, help="worklist output path")
+    args = ap.parse_args()
     wl = build()
-    worklist_io.write(WORKLIST, wl)
+    worklist_io.write(args.out, wl, name=WORKLIST)
     n = sum(len(v["candidates"]) for v in wl.values())
-    print(f"[ok] {n} candidate line(s) over {len(wl)} drug(s) -> {WORKLIST.relative_to(ROOT)}")
+    print(f"[ok] {n} candidate line(s) over {len(wl)} drug(s) -> {args.out}")
     return 0
 
 
