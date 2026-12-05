@@ -1,6 +1,52 @@
 {
   "versions": [
     {
+      "version": "3.197.0",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "Every panel now browses its sections the same way the drug panel does: each section opens and closes with the same slide, its heading stays pinned at the top while you scroll through it, and a one-line summary under each heading says what it holds",
+          "commits": [
+            "11c82d4f",
+            "b73b12d6",
+            "e4472e01",
+            "88cbd886",
+            "af664914",
+            "b537ca6e",
+            "a80c5c34"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Section headings no longer carry a count in brackets, and a section with nothing to show is the same greyed bar in every panel",
+          "commits": [
+            "b73b12d6",
+            "e4472e01",
+            "88cbd886",
+            "af664914"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "Groups inside a section (such as each subtype of a receptor family) are now foldable sections of their own, pinned under their parent heading while you scroll, remembered and carried in the page link",
+          "commits": [
+            "11c82d4f",
+            "e4472e01",
+            "49b12114"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "A link can now point at any section of any panel (adding `sec=` and the section's name), which opens, scrolls to and highlights it",
+          "commits": [
+            "11c82d4f",
+            "49b12114"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.196.0",
       "date": "2026-12-05",
       "entries": [
