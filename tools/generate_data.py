@@ -186,6 +186,7 @@ from data_generators import tdm  # noqa: E402 (AGNP TDM ranges, corpus #19)
 from data_generators import physchem  # noqa: E402 (PubChem #21 + B3DB #22)
 from data_generators import workup  # noqa: E402 (RCP 4.2-4.4 workup, BDPM #24)
 from data_generators import excretion  # noqa: E402 (route, unchanged share, kidney, urine pH)
+from data_generators import bioavailability  # noqa: E402 (per-route share reaching the blood)
 from data_generators import occupancy  # noqa: E402 (PET / SPECT occupancy, Europe PMC #17)
 from data_generators import dose_units  # noqa: E402 (BDPM dose units, corpus #27)
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS  # noqa: E402 (sleep, seizure threshold)
@@ -1327,6 +1328,9 @@ def _drug_record(drug: dict[str, Any], valid_targets: set[str],
     # Excretion (kind drug_excretion, BETA): one node per (aspect, value). See
     # data_generators/excretion.py.
     out.update(excretion.drug_excretion(drug["id"], _quote_sources))
+    # Bioavailability (kind drug_bioavailability, BETA): one node per route. See
+    # data_generators/bioavailability.py.
+    out.update(bioavailability.drug_bioavailability(drug["id"], _quote_sources))
     # PET / SPECT target occupancy (kind drug_occupancy, BETA): one node per (target,
     # measure, figures). See data_generators/occupancy.py.
     out.update(occupancy.drug_occupancy(drug["id"], _quote_sources, targets=valid_targets))

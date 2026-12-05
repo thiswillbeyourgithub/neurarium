@@ -68,6 +68,10 @@ def iter_drug_sources(drug):
     for xi, x in enumerate(drug.get("excretion", []) or []):
         yield from _listed(f"{did} excretion[{xi}] sources", x.get("sources"), True,
                            "excretion", x)
+    # A bioavailability quote can be the drugbox row ("Bioavailability | 76% (oral)").
+    for bi, x in enumerate(drug.get("bioavailability", []) or []):
+        yield from _listed(f"{did} bioavailability[{bi}] sources", x.get("sources"), True,
+                           "bioavailability", x)
     for oi, x in enumerate(drug.get("occupancy", []) or []):
         yield from _listed(f"{did} occupancy[{oi}] sources", x.get("sources"), False,
                            "occupancy", x)

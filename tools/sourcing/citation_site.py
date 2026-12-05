@@ -98,6 +98,11 @@ def excretion_key(row: dict) -> str:
     return f"{row.get('aspect')}:{row.get('value')}"
 
 
+def bioavailability_key(row: dict) -> str:
+    """A bioavailability row's key: its route (one node per route, ``oral``)."""
+    return str(row.get("route"))
+
+
 def effect_key(row: dict) -> str:
     """A drug-level effect row's key (``drug_effect_kinds``): its effect (``lowers``)."""
     return str(row.get("effect"))
@@ -194,7 +199,7 @@ def _workup_site(path: list) -> str | None:
 
 def _drug_effect_site(field: str):
     """A drug-keyed node-list cache (``seizure_threshold.json``, ``excretion.json``,
-    ``drug_occupancy.json``): ``drugs/<drug>/<node key>/sources``."""
+    ``bioavailability.json``, ``drug_occupancy.json``): ``drugs/<drug>/<node key>/sources``."""
     def resolve(path: list) -> str | None:
         if len(path) < 3 or path[0] != "drugs":
             return None
@@ -264,6 +269,7 @@ RESOLVERS = {
     "drug_enzymes_wikipedia.json": _drug_enzymes_site,
     "workup.json": _workup_site,
     "excretion.json": _drug_effect_site("excretion"),
+    "bioavailability.json": _drug_effect_site("bioavailability"),
     "drug_occupancy.json": _drug_effect_site("occupancy"),
     **{k.cache.name: _drug_effect_site(k.field) for k in DRUG_EFFECT_KINDS},
     "receptor_effects.json": _owner_keyed("effects"),
@@ -350,6 +356,8 @@ def node_index(*, drugs=(), metabolites=(), receptors=(), targets=None,
             put(site("drug", did, f"workup[{workup_key(w)}]"), w)
         for x in d.get("excretion") or []:
             put(site("drug", did, f"excretion[{excretion_key(x)}]"), x)
+        for x in d.get("bioavailability") or []:
+            put(site("drug", did, f"bioavailability[{bioavailability_key(x)}]"), x)
         for x in d.get("occupancy") or []:
             put(site("drug", did, f"occupancy[{occupancy_key(x)}]"), x)
         for x in d.get("dose_units") or []:
@@ -415,6 +423,8 @@ def member_label(obj, index: int) -> str:
             return workup_key(obj)
         if "aspect" in obj and "value" in obj:
             return excretion_key(obj)
+        if "route" in obj and "percent" in obj:
+            return bioavailability_key(obj)
         if "effect" in obj and "sources" in obj and len(obj) == 2:
             return effect_key(obj)
         for k in ("target", "name", "id", "enzyme", "region", "brand", "release", "market"):

@@ -139,6 +139,7 @@ KIND_LABELS = {
     "drug_bbb": "Drug blood-brain barrier label",
     "drug_workup": "Drug pre-prescription workup (BETA)",
     "drug_excretion": "Drug excretion: route, unchanged share, kidney, urine pH (BETA)",
+    "drug_bioavailability": "Drug bioavailability per administration route (BETA)",
     "drug_occupancy": "Drug PET target occupancy: ED50, EC50, occupancy at a dose (BETA)",
     "drug_dose_units": "Drug dose units sold in France: tablet, capsule, drop, scoring (BETA)",
     "drug_sleep":"Drug sleep effects: total sleep, onset, stages, sedation (BETA)",
