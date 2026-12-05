@@ -87,6 +87,9 @@
 "q_0166df20aca5": {
 "drug:cocaine/bioavailability[oral]": "opus"
 },
+"q_0192c024a783": {
+"drug:alpidem/originator_country": "opus"
+},
 "q_0198a5d59747": {
 "drug:opicapone/first_approval": "opus"
 },
@@ -988,7 +991,8 @@
 "drug:etifoxine/tmax": "opus"
 },
 "q_0fa3dda91bc2": {
-"drug:bromazepam/first_approval": "opus"
+"drug:bromazepam/first_approval": "opus",
+"drug:bromazepam/originator": "opus"
 },
 "q_0fadbfd5dd20": {
 "drug:lisdexamfetamine/excretion[route:renal]": "opus"
@@ -1893,6 +1897,9 @@
 "q_1d6da1f02bb1": {
 "drug:zolmitriptan/excretion[renal_process:tubular_secretion]": "opus"
 },
+"q_1d7b06547b81": {
+"drug:alpidem/originator/now": "opus"
+},
 "q_1dadd94d5735": {
 "drug:benperidol/categories": "sonnet"
 },
@@ -2547,6 +2554,9 @@
 },
 "q_26a350ac3919": {
 "drug:iproniazid/excretion[route:renal]": "opus"
+},
+"q_26aad6e9ce4e": {
+"drug:etifoxine/originator_country": "opus"
 },
 "q_26d7c0336fed": {
 "drug:maprotiline/brands[Ludiomil]": "sonnet"
@@ -9268,6 +9278,10 @@
 "q_9145ff357156": {
 "metabolite:dextrorphan/bindings[net:reuptake_inhibitor]": "opus"
 },
+"q_914990871503": {
+"drug:pitolisant/originator": "opus",
+"drug:pitolisant/originator_country": "opus"
+},
 "q_916d3741c216": {
 "drug:amisulpride/bindings[d3:antagonist]": "sonnet"
 },
@@ -10718,6 +10732,9 @@
 "q_a5a8259fae6e": {
 "receptor:mu/locations[temporal]": "sonnet"
 },
+"q_a5c36db6973b": {
+"drug:etifoxine/originator/now": "opus"
+},
 "q_a5c6464617e9": {
 "drug:zimelidine/originator/now": "opus"
 },
@@ -10738,6 +10755,9 @@
 "drug:dihydroergotamine/originator_country": "opus",
 "drug:lsd/originator_country": "opus",
 "drug:thioridazine/originator_country": "opus"
+},
+"q_a62df73759d2": {
+"drug:milnacipran/originator": "opus"
 },
 "q_a634064d2c07": {
 "drug:doxepin/sleep[total_sleep_increase]": "opus"
@@ -10952,6 +10972,9 @@
 },
 "q_a9216a393eff": {
 "drug:tizanidine/tmax": "opus"
+},
+"q_a94dbd47c88c": {
+"drug:milnacipran/originator_country": "opus"
 },
 "q_a94e2b1cc0e8": {
 "collective:corpus_striatum": "opus"
@@ -12376,6 +12399,9 @@
 "q_c00fee5fb850": {
 "receptor:d2/effects[antagonism:prolactin_elevation]": "opus"
 },
+"q_c010d30ad945": {
+"drug:etifoxine/originator/now": "opus"
+},
 "q_c011eb6aa95e": {
 "projection:frontal_R->pons": "opus",
 "projection:frontal_R->pons/transmitter": "opus"
@@ -13170,7 +13196,8 @@
 "target:mao_a/effects[inhibition:antidepressant]": "opus"
 },
 "q_cc191170fb7c": {
-"drug:indalpine/originator": "opus"
+"drug:indalpine/originator": "opus",
+"drug:indalpine/originator_country": "opus"
 },
 "q_cc32f8caa7bd": {
 "drug:lsd/originator": "opus"
@@ -14044,6 +14071,7 @@
 "drug:cyproheptadine/bindings[5ht2b:antagonist]": "sonnet"
 },
 "q_dab8a0dc1402": {
+"drug:bromazepam/originator_country": "opus",
 "drug:clomethiazole/originator_country": "opus",
 "drug:diazepam/originator_country": "opus",
 "drug:flunitrazepam/originator_country": "opus",
@@ -14307,7 +14335,8 @@
 "receptor:5ht3/release_modulation[heteroreceptor:-:gaba_interneuron:glutamate:decrease]": "opus"
 },
 "q_de861e5b31cc": {
-"drug:agomelatine/originator_country": "opus"
+"drug:agomelatine/originator_country": "opus",
+"drug:tianeptine/originator_country": "opus"
 },
 "q_ded81e10535d": {
 "drug:valproate/brands[Depakene]": "sonnet"
@@ -14934,6 +14963,9 @@
 },
 "q_e80048263dcc": {
 "drug:chlorphenamine/excretion[route:renal]": "opus"
+},
+"q_e835d7a6cb7c": {
+"drug:tianeptine/originator": "opus"
 },
 "q_e8533f788019": {
 "drug:perampanel/categories": "opus"
