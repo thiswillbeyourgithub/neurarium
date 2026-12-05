@@ -1,6 +1,44 @@
 {
   "versions": [
     {
+      "version": "3.199.0",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "added",
+          "text": "A French SmPC sentence that gives a bioavailability without naming the route (\"La biodisponibilité est de 50 %.\") now counts when the product's own label lists a single route; that route line is shown as a second citation under the figure, read straight off the label",
+          "commits": [
+            "f8b52ad5",
+            "68c520a0"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "New bioavailability figures from French SmPCs: bromazepam 65%, levomepromazine 50%, loprazolam 80%, dantrolene 83.6%, mianserin 20%, morphine 20-40%, riluzole 60%, venlafaxine 40-45% (by mouth) and dihydroergotamine 43% (nasal spray)",
+          "commits": [
+            "824eba7c",
+            "e8898c3b"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Stiripentol now shows its half-life (4.5 to 13 hours) and time to peak (1.5 hours), rimonabant its half-life (6 to 9 days) and dimenhydrinate its time to peak (2 hours), and pitolisant, stiripentol, iproniazid and milnacipran gain excretion details",
+          "commits": [
+            "4cc1c5bf",
+            "824eba7c",
+            "e8898c3b"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "The French SmPCs of tianeptine, etifoxine, estazolam, stiripentol and pitolisant are now read (a typographic hyphen and EMA-hosted labels had hidden them)",
+          "commits": [
+            "4cc1c5bf"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.198.1",
       "date": "2026-12-05",
       "entries": [
