@@ -12761,8 +12761,8 @@
         "unknown": 0
       },
       "drug_half_life": {
-        "total": 325,
-        "verified": 314,
+        "total": 327,
+        "verified": 316,
         "uncertain": 6,
         "sourced": 0,
         "llm": 0,
@@ -12771,8 +12771,8 @@
         "unknown": 0
       },
       "drug_tmax": {
-        "total": 200,
-        "verified": 200,
+        "total": 202,
+        "verified": 202,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13282,15 +13282,15 @@
       }
     },
     "nodes": {
-      "total": 13040,
-      "verified": 12172,
+      "total": 13044,
+      "verified": 12176,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 12621,
+      "backed": 12625,
       "pct_backed": 97
     },
     "ki_coverage": {

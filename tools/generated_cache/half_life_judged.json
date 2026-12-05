@@ -40,6 +40,11 @@
   "index": 3,
   "qid": "3ef7c457"
  },
+ "cannabinol": {
+  "hours": 32.0,
+  "index": 0,
+  "qid": "96de087b"
+ },
  "chloral_hydrate": {
   "hours": 8.0,
   "hours_max": 10.0,
@@ -61,6 +66,11 @@
   "hours": 4.8,
   "index": 0,
   "qid": "f4a21c6f"
+ },
+ "desflurane": {
+  "hours": 0.136,
+  "index": 0,
+  "qid": "a61feb4c"
  },
  "dimenhydrinate": {
   "hours": 5.0,
@@ -146,6 +156,12 @@
   "hours_max": 0.833,
   "index": 0,
   "qid": "04cd69e9"
+ },
+ "mescaline": {
+  "hours": 2.6,
+  "hours_max": 5.3,
+  "index": 0,
+  "qid": "7cbe5d0f"
  },
  "methadone": {
   "hours": 15.0,
@@ -248,6 +264,12 @@
   "hours_max": 22.0,
   "index": 1,
   "qid": "918f83e3"
+ },
+ "vigabatrin": {
+  "hours": 5.0,
+  "hours_max": 8.0,
+  "index": 0,
+  "qid": "70f850ac"
  },
  "zotepine": {
   "hours": 13.7,

@@ -3493,6 +3493,9 @@
 "q_357acbbdfaf5": {
 "drug:dihydrocodeine/first_approval": "opus"
 },
+"q_35983fdf241b": {
+"drug:desflurane/half_life": "opus"
+},
 "q_35c17e74a0f8": {
 "drug:quetiapine/metabolites[norquetiapine]/formed_by[cyp3a4]": "sonnet"
 },
@@ -9111,6 +9114,9 @@
 "q_8e6562ab0291": {
 "drug:fosphenytoin/workup[drug_level:during]": "opus"
 },
+"q_8e8603307d34": {
+"drug:hydromorphone/tmax": "opus"
+},
 "q_8e93eebf5c40": {
 "receptor:alpha1a/release_modulation[heteroreceptor:raphe:cell_body:serotonin:increase]": "opus",
 "receptor:alpha1b/release_modulation[heteroreceptor:raphe:cell_body:serotonin:increase]": "opus",
@@ -11330,6 +11336,9 @@
 "q_af61bb3772de": {
 "drug:iproniazid/seizure_threshold[lowers]": "opus",
 "drug:iproniazid/seizure_threshold[possibly_lowers]": "opus"
+},
+"q_af7208104f95": {
+"drug:mdma/tmax": "opus"
 },
 "q_af8573417903": {
 "drug:trimipramine/bindings[d2:antagonist]": "sonnet"
@@ -16353,6 +16362,9 @@
 "q_fd0c7fc51f22": {
 "drug:methylphenidate_d/bindings[dat:reuptake_inhibitor]": "sonnet",
 "drug:methylphenidate_d/bindings[net:reuptake_inhibitor]": "sonnet"
+},
+"q_fd2b03a64790": {
+"drug:cannabinol/half_life": "opus"
 },
 "q_fd33f14a1d8d": {
 "drug:pimozide/workup[electrolytes:during]": "opus"

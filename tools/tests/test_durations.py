@@ -157,5 +157,64 @@ class NoTruncationTest(unittest.TestCase):
                 self.assertEqual(unexplained(D.durations_for(corpus), line), [])
 
 
+# --- every stored duration is one its quote states --------------------------------------
+
+DATA = ROOT / "tools" / "data"
+
+# Stored values no parse of their quote yields, each for a reason that is not a misread.
+NOT_REPARSED = {
+    ("amphetamine_dl", "half_life"): "Stahl gives d- 10 h and l- 13 h, stored as the racemate's span",
+    ("brotizolam", "half_life"): "drugbox \"2.6–6.9 h\": the label parser reads no bare \"h\"",
+    ("naloxone", "half_life"): "drugbox \"1–1.5 h\": the label parser reads no bare \"h\"",
+    ("primidone", "half_life"): "drugbox \"5-18 h\": the label parser reads no bare \"h\"",
+    ("tramadol", "half_life"): "drugbox \"6.3 ± 1.4 h\": the label parser reads no bare \"h\"",
+}
+
+
+def _stored_durations():
+    """``(owner id, key, value, sources)`` for every ``{hours}`` stored beside ``<key>_sources``,
+    on a drug, one of its formulations, or a metabolite."""
+    def walk(owner, node):
+        if isinstance(node, dict):
+            for key, val in node.items():
+                if isinstance(val, dict) and "hours" in val and \
+                        isinstance(node.get(key + "_sources"), list):
+                    yield owner, key, val, node[key + "_sources"]
+                yield from walk(owner, val)
+        elif isinstance(node, list):
+            for v in node:
+                yield from walk(owner, v)
+    for name in ("drugs_data.jsonl", "metabolites_data.jsonl"):
+        for line in (DATA / name).read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                rec = json.loads(line)
+                yield from walk(rec["id"], rec)
+
+
+def _key(rec):
+    return round(rec["hours"], 3), (round(rec["hours_max"], 3) if rec.get("hours_max") else None)
+
+
+class StoredDurationTest(unittest.TestCase):
+    """Mescaline stored 3.6-5.3 h off "3.6 hours (range 2.6–5.3 hours)" and vigabatrin
+    5-13 h off "5–8 hours in young adults, 12–13 hours in the elderly": neither range is
+    written anywhere. A stored value must be one a parse of its quotes returns."""
+
+    def test_every_stored_duration_is_read_off_its_quote(self):
+        rows = list(_stored_durations())
+        self.assertGreater(len(rows), 400)
+        for owner, key, val, sources in rows:
+            if (owner, key) in NOT_REPARSED:
+                continue
+            read = {_key(r) for s in sources
+                    for r in D.durations_for(s["corpus"])(s.get("quote", ""))}
+            with self.subTest(owner=owner, key=key):
+                self.assertIn(_key(val), read)
+
+    def test_exceptions_are_live(self):
+        held = {(owner, key) for owner, key, _, _ in _stored_durations()}
+        self.assertEqual(set(NOT_REPARSED) - held, set())
+
+
 if __name__ == "__main__":
     unittest.main()
