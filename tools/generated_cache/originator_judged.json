@@ -15,7 +15,7 @@
   "alpidem": {
    "index": 2,
    "name": "Synthélabo Recherche",
-   "company": null,
+   "company": "synth_labo",
    "qid": "fa358617"
   },
   "amitriptyline": {
@@ -55,7 +55,7 @@
    "qid": "9a24718b"
   },
   "buprenorphine": {
-   "index": 1,
+   "index": 2,
    "name": "Reckitt and Colman",
    "company": "reckitt",
    "qid": "73faa88e"
@@ -91,7 +91,7 @@
    "qid": "ec4ae87c"
   },
   "clobazam": {
-   "index": 1,
+   "index": 2,
    "name": "Maestretti Research Laboratories",
    "company": null,
    "qid": "1df5d4db"
@@ -139,7 +139,7 @@
    "qid": "732795f8"
   },
   "diazepam": {
-   "index": 0,
+   "index": 2,
    "name": "Hoffmann-La Roche",
    "company": "roche",
    "qid": "f59210d9"
@@ -163,7 +163,7 @@
    "qid": "e750f163"
   },
   "flunitrazepam": {
-   "index": 0,
+   "index": 1,
    "name": "Roche",
    "company": "roche",
    "qid": "8f09b735"
@@ -181,7 +181,7 @@
    "qid": "fbae7bc7"
   },
   "flurazepam": {
-   "index": 0,
+   "index": 1,
    "name": "Roche Pharmaceuticals",
    "company": "roche",
    "qid": "420e43fb"
@@ -229,10 +229,11 @@
    "qid": "38b87dcf"
   },
   "indalpine": {
-   "index": 2,
+   "index": 3,
    "name": "Pharmuka",
    "company": null,
-   "qid": "13a0a009"
+   "qid": "13a0a009",
+   "country": "fr"
   },
   "ketanserin": {
    "index": 0,
@@ -279,7 +280,7 @@
   "meprobamate": {
    "index": 0,
    "name": "Carter Products",
-   "company": null,
+   "company": "carter_wallace",
    "qid": "adbaa730"
   },
   "methylphenidate_dl": {
@@ -289,13 +290,13 @@
    "qid": "6b21728c"
   },
   "midazolam": {
-   "index": 0,
+   "index": 1,
    "name": "Hoffmann-LaRoche",
    "company": "roche",
    "qid": "a76f3e09"
   },
   "mirtazapine": {
-   "index": 0,
+   "index": 1,
    "name": "Organon",
    "company": "organon_co",
    "qid": "f34066af"
@@ -343,7 +344,7 @@
    "qid": "efcd1e0f"
   },
   "ondansetron": {
-   "index": 0,
+   "index": 1,
    "name": "GlaxoSmithKline",
    "company": "gsk_plc",
    "qid": "f42720d2"
@@ -421,7 +422,7 @@
    "qid": "11c8c97f"
   },
   "rivastigmine": {
-   "index": 0,
+   "index": 1,
    "name": "Hebrew University of Jerusalem",
    "company": null,
    "qid": "f4d3cb3e"
@@ -487,10 +488,10 @@
    "qid": "9b71f1ff"
   },
   "tianeptine": {
-   "index": 0,
-   "name": "French Society of Medical Research",
-   "company": null,
-   "qid": "bd233b98"
+   "index": 4,
+   "name": "Servier",
+   "company": "laboratoires_servier",
+   "qid": "2b390fb8"
   },
   "trazodone": {
    "index": 0,
@@ -505,7 +506,7 @@
    "qid": "b552a5b8"
   },
   "vilazodone": {
-   "index": 0,
+   "index": 1,
    "name": "Merck KGaA",
    "company": "merck_group",
    "qid": "252db243"
@@ -547,19 +548,19 @@
    "qid": "40447550"
   },
   "bromocriptine": {
-   "index": 0,
+   "index": 1,
    "name": "Sandoz",
    "company": "sandoz",
    "qid": "7d7c4ceb"
   },
   "cabergoline": {
-   "index": 0,
+   "index": 1,
    "name": "Farmitalia-Carlo Erba",
    "company": "farmitalia",
    "qid": "85319cbd"
   },
   "rasagiline": {
-   "index": 2,
+   "index": 3,
    "name": "Aspro Nicholas",
    "company": null,
    "qid": "01968ccb"
@@ -601,7 +602,7 @@
    "qid": "d1bd38ca"
   },
   "pentazocine": {
-   "index": 0,
+   "index": 1,
    "name": "Sterling Drug Company",
    "company": "sterling_drug",
    "qid": "6faf7838"
@@ -687,7 +688,7 @@
   "etifoxine": {
    "index": 1,
    "name": "Hoechst",
-   "company": null,
+   "company": "hoechst_ag",
    "qid": "9d5b464c"
   },
   "eslicarbazepine_acetate": {
@@ -785,7 +786,7 @@
   "dantrolene": null,
   "zolmitriptan": null,
   "almotriptan": {
-   "index": 0,
+   "index": 1,
    "name": "Almirall-Prodesfarma",
    "company": null,
    "qid": "692e233e"
@@ -813,6 +814,25 @@
    "name": "Sandoz",
    "company": "sandoz",
    "qid": "3c9648c4"
+  },
+  "milnacipran": {
+   "index": 0,
+   "name": "Pierre Fabre",
+   "company": "laboratoires_pierre_fabre",
+   "qid": "50060121"
+  },
+  "pitolisant": {
+   "index": 0,
+   "name": "Jean-Charles Schwartz",
+   "company": null,
+   "qid": "1114aae3",
+   "country": "fr"
+  },
+  "bromazepam": {
+   "index": 0,
+   "name": "Roche",
+   "company": "roche",
+   "qid": "18d3ae09"
   }
  },
  "companies": {
@@ -1183,6 +1203,50 @@
     "qid": "943340de"
    },
    "now": null
+  },
+  "hoechst_ag": {
+   "country": {
+    "index": 1,
+    "qid": "0a032327",
+    "country": "de"
+   },
+   "now": {
+    "picks": [
+     {
+      "index": 2,
+      "qid": "7959bf1d"
+     },
+     {
+      "index": 3,
+      "qid": "4e56c9d6"
+     }
+    ],
+    "name": "Sanofi"
+   }
+  },
+  "carter_wallace": {
+   "country": null,
+   "now": null
+  },
+  "laboratoires_pierre_fabre": {
+   "country": {
+    "index": 1,
+    "qid": "c2b39456",
+    "country": "fr"
+   },
+   "now": null
+  },
+  "synth_labo": {
+   "country": {
+    "index": 1,
+    "qid": "b40811d5",
+    "country": "fr"
+   },
+   "now": {
+    "index": 2,
+    "qid": "bf2ffeaf",
+    "name": "Sanofi"
+   }
   }
  }
 }

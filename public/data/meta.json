@@ -11953,6 +11953,7 @@
         "mescaline": "https://fr.wikipedia.org/w/index.php?oldid=240020210",
         "mians_rine": "https://fr.wikipedia.org/w/index.php?oldid=237637210",
         "midazolam": "https://fr.wikipedia.org/w/index.php?oldid=240068510",
+        "milnacipran": "https://fr.wikipedia.org/w/index.php?oldid=237642591",
         "modafinil": "https://fr.wikipedia.org/w/index.php?oldid=239417745",
         "naltrexone": "https://fr.wikipedia.org/w/index.php?oldid=230595208",
         "nitraz_pam": "https://fr.wikipedia.org/w/index.php?oldid=233536467",
@@ -11968,6 +11969,7 @@
         "parox_tine": "https://fr.wikipedia.org/w/index.php?oldid=239596937",
         "ph_nobarbital": "https://fr.wikipedia.org/w/index.php?oldid=236251001",
         "pipotiazine": "https://fr.wikipedia.org/w/index.php?oldid=237641110",
+        "pitolisant": "https://fr.wikipedia.org/w/index.php?oldid=234571702",
         "praz_pam": "https://fr.wikipedia.org/w/index.php?oldid=239894602",
         "qu_tiapine": "https://fr.wikipedia.org/w/index.php?oldid=237640186",
         "r_mifentanil": "https://fr.wikipedia.org/w/index.php?oldid=238819542",
@@ -11987,6 +11989,7 @@
         "thiocolchicoside": "https://fr.wikipedia.org/w/index.php?oldid=232978880",
         "thiopental": "https://fr.wikipedia.org/w/index.php?oldid=240227877",
         "thioridazine": "https://fr.wikipedia.org/w/index.php?oldid=239769655",
+        "tianeptine": "https://fr.wikipedia.org/w/index.php?oldid=237637711",
         "tiapride": "https://fr.wikipedia.org/w/index.php?oldid=237639423",
         "tropat_pine": "https://fr.wikipedia.org/w/index.php?oldid=238173866",
         "tropis_tron": "https://fr.wikipedia.org/w/index.php?oldid=232823177",
@@ -12809,8 +12812,8 @@
         "unknown": 0
       },
       "drug_originator": {
-        "total": 134,
-        "verified": 134,
+        "total": 137,
+        "verified": 137,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12819,8 +12822,8 @@
         "unknown": 0
       },
       "drug_originator_country": {
-        "total": 90,
-        "verified": 90,
+        "total": 97,
+        "verified": 97,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13270,15 +13273,15 @@
       }
     },
     "nodes": {
-      "total": 13021,
-      "verified": 12153,
+      "total": 13031,
+      "verified": 12163,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 12602,
+      "backed": 12612,
       "pct_backed": 97
     },
     "ki_coverage": {
