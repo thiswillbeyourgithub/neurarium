@@ -171,12 +171,14 @@ def figure(node: dict) -> str:
     return f"{node['percent']:g}" + (f"-{hi:g}" if hi is not None else "") + "%"
 
 
-def claim_en(node: dict, name: str) -> str:
+def claim_en(node: dict, name: str, quote_of=lambda r: r.get("quote")) -> str:
     """The node's claim in one English sentence (the recheck judge reads it). A route
-    taken off the page header says so, so the judge reads the header as context."""
+    taken off the page header says so, so the judge reads the header as context.
+    ``quote_of`` reads a ``route_sources`` entry's text: the authoring entry holds it,
+    an emitted one is a ``{quote_id}`` ref the caller resolves through the quote table."""
     claim = (f"The {ROUTES[node['route']]['en']} bioavailability of drug {name} is "
              f"{figure(node)}.")
-    headers = sorted({r.get("quote") for r in node.get("route_sources") or []})
+    headers = sorted({quote_of(r) or "" for r in node.get("route_sources") or []})
     if headers:
         claim += (f" The sentence names no route: the route comes from the French label's "
                   f"header line {' / '.join(repr(h) for h in headers)}, the product's only "

@@ -384,7 +384,7 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
                     CS.site("drug", d["id"], f"excretion[{CS.excretion_key(x)}]"))
         kind["now"] = "drug_bioavailability"
         for x in d.get("bioavailability", []):
-            claim = BIO.claim_en(x, nm)
+            claim = BIO.claim_en(x, nm, lambda r: quotes.get(r.get("quote_id"), {}).get("quote"))
             for q in _qids(x.get("sources", [])):
                 add(q, claim, CS.site("drug", d["id"],
                                       f"bioavailability[{CS.bioavailability_key(x)}]"))

@@ -322,6 +322,25 @@ class HeaderRouteTest(unittest.TestCase):
         if not checked:
             self.skipTest("no route_sources with a page on disk")
 
+    def test_judge_sees_the_emitted_header_text(self):
+        # The emitted route_sources are {quote_id} refs, so the claim walk must resolve
+        # them through the quote table, or the judge reads "header line ''".
+        import claim_walk as CW
+        data = CW.load_emitted()
+        quotes = {q["id"]: q for q in CW._jsonl("quotes.jsonl")}
+        nodes = [(d["name"], x) for d in data["drugs"] for x in d.get("bioavailability", [])
+                 if x.get("route_sources")]
+        if not nodes:
+            self.skipTest("no emitted bioavailability node takes its route off a header")
+        claims, _ = CW.reconstruct_claims(quotes, data)
+        texts = [c for cs in claims.values() for c in cs]
+        for name, x in nodes:
+            headers = [quotes[r["quote_id"]]["quote"] for r in x["route_sources"]]
+            mine = [c for c in texts if "/bioavailability[" in c and "header line" in c
+                    and f" of drug {name} is " in c]
+            self.assertTrue(mine, name)
+            self.assertTrue(all(any(repr(h) in c for h in headers) for c in mine), mine)
+
 
 if __name__ == "__main__":
     unittest.main()
