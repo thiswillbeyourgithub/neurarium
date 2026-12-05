@@ -68,7 +68,7 @@ import fetch_ki  # noqa: E402  (reuse norm / parse_ki / NAME_PATTERNS, no duplic
 sys.path.insert(0, os.path.dirname(HERE))
 from lib.page_file import page_path  # noqa: E402 (refuses a path-like page)
 from lib.corpora.wikipedia import (  # noqa: E402  (the corpus #9 store, one reader)
-    PAGES_DIR, RAW_DIR, fetch_page, load_valid_ids, store_page, stored_meta, title_slug)
+    PAGES_DIR, PAGES_FR_DIR, RAW_DIR, RAW_FR_DIR, fetch_page, load_valid_ids, store_page, stored_meta, title_slug)
 
 API = "https://en.wikipedia.org/w/api.php"
 
@@ -679,6 +679,9 @@ def main() -> None:
     ap.add_argument("--apply", action="store_true",
                     help="write the extracted Ki into drugs_data.jsonl (PDSP fallback) "
                          "for every drug whose page is already stored")
+    ap.add_argument("--lang", choices=("en", "fr"), default="en",
+                    help="edition to fetch --title from: fr stores into pages_fr/ + raw_fr/ "
+                         "(corpus #10), e.g. a French company article with no English one")
     args = ap.parse_args()
 
     if args.refresh:
@@ -692,21 +695,23 @@ def main() -> None:
     if not title:
         raise SystemExit("give --title <PageName> or --drug <id> with a wikipedia URL")
     valid_ids = load_valid_ids()
+    pages_dir, raw_dir = (PAGES_FR_DIR, RAW_FR_DIR) if args.lang == "fr" else (PAGES_DIR, RAW_DIR)
 
     if args.no_fetch:
         slug = title_slug(title)
-        raw_path = page_path(RAW_DIR, slug, ".html")
+        raw_path = page_path(raw_dir, slug, ".html")
         if not os.path.exists(raw_path):
             raise SystemExit(f"no stored page at {raw_path}; run without --no-fetch first")
         with open(raw_path, encoding="utf-8") as f:
             html = f.read()
         page = {"title": title, "revid": "?", "url": "", "oldid_url": "",
                 "fetched_at": "(stored)", "html": html}
-        pages_path = page_path(PAGES_DIR, slug)
+        pages_path = page_path(pages_dir, slug)
     else:
-        page = fetch_page(title)
+        page = fetch_page(title, args.lang)
         soup0 = BeautifulSoup(page["html"], "html.parser")
-        raw_path, pages_path = store_page(page, render_page_text(soup0))
+        raw_path, pages_path = store_page(page, render_page_text(soup0),
+                                          pages_dir=pages_dir, raw_dir=raw_dir)
 
     soup = BeautifulSoup(page["html"], "html.parser")
     res = extract_bindings(soup, valid_ids)
