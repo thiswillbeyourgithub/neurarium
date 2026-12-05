@@ -1480,6 +1480,8 @@
   "UNKNOWN effects, the tissue flag, site-keyed contradictions, the binding-gap pass and the EMA label fallback are documented": "Les effets INCONNUS, l'avertissement tissu isolé, les contradictions par site, la passe des liaisons manquantes et le repli sur le RCP de l'EMA sont documentés",
   "Ubiquitous Cl- channel; target of benzodiazepines, alcohol, anaesthetics, neurosteroids; anxiety/epilepsy/insomnia.": "Canal Cl- ubiquitaire ; cible des benzodiazépines, de l'alcool, des anesthésiques, des neurostéroïdes ; anxiété/épilepsie/insomnie.",
   "Ultrarapid": "Ultrarapide",
+  "Under the hood: one shared reader and writer for figures (a decimal or thousands comma, ranges like \"60-80\") replaces the copies the data tools and the viewer panels each carried, with no change to anything shown": "En coulisses : un seul lecteur et un seul rédacteur de chiffres (virgule décimale ou séparateur de milliers, intervalles comme « 60-80 ») remplacent les copies que les outils de données et les panneaux du visualiseur portaient chacun, sans rien changer à l'affichage",
+  "Under the hood: the French drug database pages (summaries of product characteristics and dose units) now share one header builder, byte for byte the same pages as before": "En coulisses : les pages de la base de données publique des médicaments (résumés des caractéristiques du produit et unités de dose) partagent désormais un seul générateur d'en-tête, pages identiques octet pour octet",
   "United Kingdom": "Royaume-Uni",
   "United States": "États-Unis",
   "Urinary retention": "Rétention urinaire",

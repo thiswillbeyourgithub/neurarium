@@ -1,6 +1,27 @@
 {
   "versions": [
     {
+      "version": "3.199.5",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "Under the hood: one shared reader and writer for figures (a decimal or thousands comma, ranges like \"60-80\") replaces the copies the data tools and the viewer panels each carried, with no change to anything shown",
+          "commits": [
+            "b261ecb0",
+            "5304ac2b"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Under the hood: the French drug database pages (summaries of product characteristics and dose units) now share one header builder, byte for byte the same pages as before",
+          "commits": [
+            "69d572ec"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.199.4",
       "date": "2026-12-05",
       "entries": [
