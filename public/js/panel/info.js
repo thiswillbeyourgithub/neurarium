@@ -2,7 +2,7 @@
 // reference links, addon slots) and returns the show*() views, each in panel/views/.
 
 import { closeOpenTip } from "./tooltip.js";
-import { el, btn, flashRow, foldSections, keepSelectionOnSummaries, withSubtitle } from "./dom.js";
+import { el, btn, foldSections, keepSelectionOnSummaries, revealSection, withSubtitle } from "./dom.js";
 import { showEffect } from "./views/effect.js";
 import { showCircuit } from "./views/circuit.js";
 import { showArea } from "./views/area.js";
@@ -62,9 +62,12 @@ export function createInfoPanel(data, sourcingModal) {
   // starts collapsed, and a tab the reader comes BACK to gets the sections they had
   // open in it re-opened by panel/tabs.js, per tab.
   // ...then the feature-request footer (panel/feedback.js) closes every panel.
-  const finishBody = () => {
+  // `section` (a section key or selector, panel/dom.js revealSection) is opened and
+  // flashed once folded: the one deep-link path every view shares.
+  const finishBody = ({ section = null } = {}) => {
     foldSections(body);
     body.appendChild(feedbackFooter());
+    if (section) revealSection(body, section);
   };
   const nameOf = (id) => data.byId.get(id)?.name || id;
   // Hemisphere-stripped name ("Frontal lobe", not "Right frontal lobe"): used by

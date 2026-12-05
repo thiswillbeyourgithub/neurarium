@@ -22,30 +22,132 @@ export function el(tag, cls, text) {
 }
 
 /**
- * A `<button type="button">` (never a form submit) with an optional class and text.
- * @param {?string} [cls]
- * @param {?string} [text]
- * @returns {HTMLButtonElement}
+ * A heading's text as a key: lowered, every run of non-letters / non-digits one "-",
+ * a trailing "(n)" count dropped ("Pharmacokinetic interactions (12)" ->
+ * "pharmacokinetic-interactions", "5-HT2A" -> "5-ht2a"). Never contains the URL list
+ * separator "," nor the nesting separator "/".
+ * @param {string} text
+ * @returns {string}
  */
+export function slugKey(text) {
+  return String(text).replace(/\s*\(\d+\)\s*$/, "").trim().toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+}
+
+/**
+ * `base`, or `base-2`, `base-3`, ... when `taken` already holds it, so two sections
+ * of one panel never answer to one key (it would open both from one link). Adds the
+ * returned key to `taken`.
+ * @param {string} base
+ * @param {Set<string>} taken
+ * @returns {string}
+ */
+export function uniqueKey(base, taken) {
+  let key = base;
+  for (let n = 2; taken.has(key); n++) key = `${base}-${n}`;
+  taken.add(key);
+  return key;
+}
+
 /**
  * A stable key for one folded panel section (a `details.panel-sec`), the same on
  * every render of that panel and in either language, since it also rides the URL
- * (`open=`, see boot/url-bindings.js): its tour anchor, else its icon key, else its
- * heading text slugged with the counts stripped ("Pharmacokinetic interactions (12)"
- * -> "pharmacokinetic-interactions"). Never contains the URL list separator ",".
- * @param {HTMLDetailsElement} det
+ * (`open=` and `sec=`, see boot/url-bindings.js). foldSections stamps it once as
+ * `data-sec-key` (made unique within its host, see uniqueKey); before that it is the
+ * tour anchor, else the icon key, else the slugged heading (slugKey). A nested section
+ * (nestedSection) is prefixed by its parent's key: "by-subtype/5-ht2a".
+ * @param {HTMLElement} det
  * @returns {string}
  */
 export function panelSectionKey(det) {
-  if (det.dataset.tourSec) return det.dataset.tourSec;
-  if (det.dataset.icon) return det.dataset.icon;
-  const summary = det.querySelector(":scope > summary");
-  // The subtitle (see withSubtitle) is not part of the key: only the heading's own text.
-  const own = summary ? [...summary.childNodes]
-    .filter((n) => !n.classList?.contains("section-sub"))
+  if (det.dataset.secKey) return det.dataset.secKey;
+  return det.dataset.tourSec || det.dataset.icon || slugKey(ownHeadingText(det));
+}
+
+/** A section's own heading text: its summary / head, subtitle and icon left out. */
+function ownHeadingText(det) {
+  const head = det.querySelector(":scope > summary, :scope > .panel-sec-head");
+  return head ? [...head.childNodes]
+    .filter((n) => !n.classList?.contains("section-sub") && !n.classList?.contains("beta-tag"))
     .map((n) => n.textContent).join("") : "";
-  return own.replace(/[\d()]/g, "").trim().toLowerCase()
-    .replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+}
+
+/**
+ * Stamp `data-sec-key` on every section under `host` (folded, empty or nested), in
+ * document order, each unique among its siblings and prefixed by its parent's.
+ * @param {HTMLElement} host
+ */
+function stampSectionKeys(host) {
+  const taken = new Map(); // parent key ("" at the top) -> keys used under it
+  for (const sec of host.querySelectorAll("details.panel-sec, .panel-sec-empty")) {
+    if (sec.dataset.secKey) continue;
+    const parent = sec.parentElement?.closest("details.panel-sec");
+    const prefix = parent ? `${panelSectionKey(parent)}/` : "";
+    if (!taken.has(prefix)) taken.set(prefix, new Set());
+    sec.dataset.secKey = prefix + uniqueKey(panelSectionKey(sec), taken.get(prefix));
+  }
+}
+
+/**
+ * One panel section, the one way every view starts one: a block (classes `cls`)
+ * headed by an `<h3>` with its plain-language lead (withSubtitle; foldSections lifts
+ * it into the body), keyed by `key` (its `data-tour-sec`, also its URL key) and drawn
+ * with the `icon` section icon (section-icons.js) where the key does not name one.
+ * `empty` (the panel's node kind) instead returns the section's standard empty bar
+ * (emptySection), with `text` / `extra` as there. The heading never carries a count.
+ * @param {string} title  the localized heading
+ * @param {string} lead  the localized lead, required: every section says what it holds
+ * @param {{key?: ?string, icon?: ?string, cls?: string, empty?: ?string, text?: ?string,
+ *   extra?: ?Node, head?: ?HTMLElement}} [opts]  `head` replaces the plain heading (a
+ *   beta-tagged one)
+ * @returns {HTMLDivElement}
+ */
+export function panelSection(title, lead,
+  { key = null, icon = null, cls = "", empty = null, text = null, extra = null, head = null } = {}) {
+  const h = head || heading("h3", title, lead);
+  if (empty) return emptySection(h, empty, { tourSec: key, icon, cls, text, extra });
+  const sec = el("div", cls || null);
+  if (key) sec.dataset.tourSec = key;
+  if (icon) sec.dataset.icon = icon;
+  sec.appendChild(h);
+  return sec;
+}
+
+/**
+ * A section nested in another one's body (a receptor family's subtypes), folded and
+ * sticky like its parent (it pins just under the parent's header), remembered per tab
+ * and carried in the URL under "<parent>/<key>" like any section (panelSectionKey).
+ * @param {string|Node} title  the localized heading (or a ready node)
+ * @param {{key?: ?string, cls?: string}} [opts]
+ * @returns {{sec: HTMLDetailsElement, body: HTMLDivElement}}
+ */
+export function nestedSection(title, { key = null, cls = "" } = {}) {
+  const sec = el("details", `disclosure panel-sec panel-sec-nested ${cls}`.trim());
+  if (key) sec.dataset.tourSec = key;
+  const summary = el("summary");
+  summary.append(title);
+  const body = el("div", "panel-sec-body");
+  sec.append(summary, body);
+  return { sec, body };
+}
+
+/**
+ * Deep-link to a section of `host`: unfold it (and every section holding it), scroll
+ * it into view and flash it (flashRow). `key` is its panelSectionKey ("pk",
+ * "by-subtype/5-ht2a"), else a CSS selector (sectionSelector). False when no section
+ * answers.
+ * @param {HTMLElement} host
+ * @param {?string} key
+ * @returns {boolean}
+ */
+export function revealSection(host, key) {
+  if (!host || !key) return false;
+  const secs = [...host.querySelectorAll("details.panel-sec, .panel-sec-empty")];
+  let target = secs.find((s) => panelSectionKey(s) === key);
+  if (!target && /^[.#[]/.test(key)) target = host.querySelector(key);
+  if (!target) return false;
+  flashRow(target);
+  return true;
 }
 
 /**
@@ -177,6 +279,12 @@ export function sectionSelector({ tourSec = null, cls = "" } = {}) {
   return classes.length ? classes.map((c) => `.${c}`).join("") : null;
 }
 
+/**
+ * A `<button type="button">` (never a form submit) with an optional class and text.
+ * @param {?string} [cls]
+ * @param {?string} [text]
+ * @returns {HTMLButtonElement}
+ */
 export function btn(cls, text) {
   const b = el("button", cls, text);
   b.type = "button";
@@ -279,6 +387,7 @@ export function foldSections(host) {
     if (!isDetails) sec.replaceWith(det);
     det.replaceChildren(summary, inner);
   }
+  stampSectionKeys(host);
   addFoldAll(host);
 }
 

@@ -40,7 +40,7 @@ PANEL = ROOT / "public" / "js" / "panel"
 # appendSourcedHeading, pathways.js appendPathwayList, sections.js betaSection /
 # betaHeading) or a bare <h3>/<h4>/<h5>.
 HEAD_CALL = re.compile(r"\b(heading|subSection|appendSourcedHeading|appendPathwayList"
-                       r"|betaSection|betaHeading|el)\(")
+                       r"|betaSection|betaHeading|panelSection|nestedSection|el)\(")
 T_KEY = re.compile(r'\bt\("([A-Za-z0-9_.]+)"')
 STR = re.compile(r'"([A-Za-z0-9_.]+)"')
 SUB_KEY = re.compile(r'\bsubKey:\s*"([A-Za-z0-9_.]+)"')

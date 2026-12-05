@@ -1,7 +1,7 @@
 // The bottom-left panel's detail-tab strip (one tab per opened node, plus the Data
 // browser and Simulation tabs) and the helper that opens a collapsed controls section.
 
-import { panelSectionKey } from "./dom.js";
+import { panelSectionKey, revealSection } from "./dom.js";
 
 const { t } = window.__I18N__;
 
@@ -439,6 +439,15 @@ export function createPanelTabs() {
       const want = new Set(keys);
       for (const d of detailsPane.querySelectorAll("details.panel-sec"))
         d.open = want.has(panelSectionKey(d));
+      sectionsByKey.set(activeKey, openSectionKeys());
+    },
+    /**
+     * Deep-link to one section of the active detail: unfold, scroll to and flash it
+     * (panel/dom.js revealSection). No-op on the Settings tab or for an unknown key.
+     * @param {string} key
+     */
+    revealSection(key) {
+      if (activeKey === null || !revealSection(detailsPane, key)) return;
       sectionsByKey.set(activeKey, openSectionKeys());
     },
     /** The active detail tab's key (`<kind>:<id>`), or null when Settings is shown.

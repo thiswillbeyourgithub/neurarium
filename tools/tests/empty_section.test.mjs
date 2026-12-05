@@ -12,7 +12,7 @@ window.__I18N__ = {
   t: (key, vars = {}) => Object.entries(vars)
     .reduce((s, [k, v]) => s.replaceAll(`{${k}}`, v), EN[key] ?? key),
 };
-const { lowerFirst, noDataText, sectionSelector } = await import("../../public/js/panel/dom.js");
+const { lowerFirst, noDataText, sectionSelector, slugKey, uniqueKey } = await import("../../public/js/panel/dom.js");
 
 test("sectionSelector finds a section by its tour anchor, else all its classes", () => {
   assert.equal(sectionSelector({ tourSec: "workup", cls: "info-locations" }),
@@ -41,4 +41,19 @@ test("noDataText names the section and the panel's kind", () => {
 test("every kind the panels pass has its noun", () => {
   for (const kind of ["drug", "receptor", "target", "structure", "circuit", "group", "enzyme"])
     assert.ok(EN[`info.kindThis.${kind}`], kind);
+});
+
+test("slugKey: a heading's stable section key, a trailing count dropped, digits kept", () => {
+  assert.equal(slugKey("Interacting drugs (12)"), "interacting-drugs");
+  assert.equal(slugKey("5-HT2A"), "5-ht2a");
+  assert.equal(slugKey("Âge et sexe"), "âge-et-sexe");
+  assert.equal(slugKey("  Pathways in  "), "pathways-in");
+});
+
+test("uniqueKey suffixes a repeat so two same-named sections never share a key", () => {
+  const taken = new Set();
+  assert.equal(uniqueKey("pathways", taken), "pathways");
+  assert.equal(uniqueKey("pathways", taken), "pathways-2");
+  assert.equal(uniqueKey("pathways", taken), "pathways-3");
+  assert.equal(uniqueKey("structures", taken), "structures");
 });

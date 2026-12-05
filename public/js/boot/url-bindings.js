@@ -134,6 +134,14 @@ export function wireUrlBindings({
     },
     write: (v) => tabs.setOpenSections(v === "*" ? tabs.allSections() : v.split(LIST_SEP)),
   });
+  // `sec=<section>`: an arrival deep link to one section of the active detail (its
+  // panel/dom.js panelSectionKey), which is unfolded, scrolled to and flashed. A
+  // one-shot action, not a state: it reads back as nothing, so the link drops it once
+  // applied and `open=` carries the fold state from then on.
+  urlState.register("sec", {
+    read: () => null,
+    write: (v) => tabs.revealSection(v),
+  });
   // `sim=<id>[:<ratio>],...`: the Simulation tab's picked drugs, in list order, each
   // with its relative dose (omitted at the default 1, which is the common case). The
   // rest of the tab (the threshold, the solver's wish list) is a reading aid rather

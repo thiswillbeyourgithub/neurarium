@@ -664,10 +664,8 @@ export function showDrug(P, drug, opts = {}) {
   appendWorkup(drug);
   appendExcretion(drug);
   for (const k of data.meta.drugEffectKinds || []) appendDrugEffects(drug, k);
-  // Every headed section starts collapsed (a drug panel is long): the heading
-  // opens it, its content indented under it.
-  finishBody();
-  // Arrived from another stereo form's empty section (panel/other-forms.js): open
-  // and flash the section that answers it.
-  if (opts.highlightSection) flashRow(body.querySelector(opts.highlightSection));
+  // Every headed section starts collapsed (a drug panel is long). Arrived from another
+  // stereo form's empty section (panel/other-forms.js): open and flash the section
+  // that answers it.
+  finishBody({ section: opts.highlightSection });
 }

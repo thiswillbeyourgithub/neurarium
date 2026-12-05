@@ -147,6 +147,27 @@
   border-left: 3px solid var(--sec-bg-hover);
   padding-top: var(--sp-m);
   padding-bottom: var(--sp-m);
+  /* every panel's sections open with the accordion's slide (css/controls.css) */
+  animation: section-slide-in 200ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .panel-sec[open] > .panel-sec-body { animation: none; }
+}
+/* A section nested in another's body (panel/dom.js nestedSection): a lighter bar
+   that pins just under its parent's stuck header (the parent's one-line height:
+   13px text at line-height 1.3 plus 0.45em padding twice), under it in z. */
+.panel-sec-nested {
+  margin: var(--sp-s) 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.panel-sec-nested > summary {
+  top: calc(13px * 1.3 + 0.9 * 13px);
+  z-index: 1;
+  font-size: 12px;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--accent-bright);
 }
 /* An empty section (panel/dom.js emptySection): its heading stays unfolded, the
    caret's room kept blank so it lines up with the folded ones, then one muted line. */
