@@ -1,6 +1,41 @@
 {
   "versions": [
     {
+      "version": "3.196.0",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "added",
+          "text": "The 3D controls (Separate, See-through, animation speed, scene toggles, colour mode) now float over the brain: tap the sliders icon in the corner of the brain view to open them. They stay at hand on every panel and work live during an animation, and on a phone they open as a sheet over the panel so the brain stays visible while you move them",
+          "commits": [
+            "8dcbdf75"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The panel header keeps only the cube: tapping it offers a choice between the fullscreen panel (hiding the brain) and collapsing the panel, and the tutorial walks through both menus",
+          "commits": [
+            "8dcbdf75",
+            "bc3d4879"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "Opening a link or a search result (such as the dorsal striatum) could leave the Separate slider at 100% while the brain stayed assembled; slider and brain now always move together",
+          "commits": [
+            "8f490a60"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "A tutorial step could ring a section or menu that never opened, because the tutorial's guard against stray taps also swallowed its own clicks",
+          "commits": [
+            "bc3d4879"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.195.4",
       "date": "2026-12-04",
       "entries": [
