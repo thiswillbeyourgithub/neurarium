@@ -7837,6 +7837,18 @@
     }
    ]
   },
+  "carpipramine": {
+   "name": "Carpipramine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "carpipramine",
+     "line": "En mai 2014 , l' Agence nationale de sécurité du médicament et des produits de santé (ANSM) retire son autorisation de mise sur le marché en France à la carpipramine, notamment face à une balance bénéfice-risque défavorable à la molécule (données d'efficacité insuffisantes et toxicité cardio-vasculaire dose-dépendante).",
+     "context": "Sa structure chimique est à la fois proche des antidépresseurs tricycliques comme l'imipramine et d'une classe de neuroleptique : les butyrophénones comme l' halopéridol .",
+     "qid": "d2dd4b7e"
+    }
+   ]
+  },
   "iproniazid": {
    "name": "Iproniazid",
    "candidates": [
@@ -7907,6 +7919,13 @@
      "line": "Etifoxine has been marketed in 53 countries as of 2022.",
      "context": "It has also been marketed under the brand name Strezam .",
      "qid": "ce041752"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "tifoxine",
+     "line": "Elle est commercialisée par les laboratoires Biocodex sous le nom de Stresam , depuis 1979 .",
+     "context": "Effecteur allostérique des récepteurs à l' acide γ-aminobutyrique (GABA) de type A, cette molécule jouerait sur d'autres mécanismes comme les neurostéroïdes , possiblement par l'intermédiaire de la protéine translocatrice à l'instar du diazépam ce qui pourrait justifier son indication dans les accidents traumatiques.",
+     "qid": "b42e879c"
     }
    ]
   },
@@ -7959,6 +7978,13 @@
      "line": "In August 2018, stiripentol was approved by the US Food and Drug Administration (FDA) as an adjunctive therapy for Dravet Syndrome.",
      "context": "As of 2017, it was also approved for this use in Japan.",
      "qid": "c9bd0f6b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "stiripentol",
+     "line": "Le stiripentol a été approuvé pour un usage médical en Europe en 2007 et aux États-Unis en 2018 , .",
+     "context": "Il s'agit d'un anticonvulsivant dont la structure chimique est celle d'un alcool allylique aromatique .",
+     "qid": "9459cc06"
     }
    ]
   },

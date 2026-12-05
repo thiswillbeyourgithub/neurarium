@@ -429,6 +429,30 @@
      "page": "nefopam",
      "line": "Nefopam , sold under the brand name Acupan among others, is a centrally acting, non- opioid analgesic medication, with stimulant and sympathomimetic properties that is primarily used to treat moderate to severe pain .",
      "qid": "ec042707"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "n_fopam",
+     "line": "Unités du SI et CNTP , sauf indication contraire.",
+     "qid": "658ec01e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "n_fopam",
+     "line": "urinaire 79,3% et fécale 13,4%",
+     "qid": "fde1c24d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "n_fopam",
+     "line": "Le néfopam est un antalgique non opioïde , utilisé pour le traitement des douleurs d'intensité modérée à sévère, essentiellement en milieu hospitalier .",
+     "qid": "9e1da61c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "n_fopam",
+     "line": "Il est commercialisé sous le nom d' Acupan en injectable et commercialisé par le laboratoire Panpharma et Biogaran en comprimé.",
+     "qid": "dde55da0"
     }
    ]
   },
