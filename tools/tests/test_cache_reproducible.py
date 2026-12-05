@@ -19,6 +19,7 @@ Built with the help of Claude Code.
 from __future__ import annotations
 
 import importlib.util
+import json
 import os
 import subprocess
 import sys
@@ -48,6 +49,44 @@ SLOW = {
     # --no-fetch: without it the fetcher would download a page it has not stored.
     "fetch_metabolite_bindings": ("metabolite_bindings_worklist.json", ["--no-fetch"]),
 }
+
+# Every fetcher whose --only run merges into its committed worklist (``worklist_io.merge_scoped*``)
+# -> (cache, where its keyed entries live: None = the top level, a field name, or
+# ``("list", field)`` for a list of records keyed on ``field``, extra args). Its scoped
+# run of one dropped middle key must write the committed bytes again: a scoped merge once
+# appended that key last instead of at its full-run place. ``fetch_binding_gaps`` has no
+# ``--out`` (its merge is covered in ``test_worklist_order``).
+SCOPED = {
+    "fetch_tmax": ("tmax_worklist.json", None, []),
+    "fetch_half_life": ("half_life_worklist.json", None, []),
+    "fetch_excretion": ("excretion_worklist.json", None, []),
+    "fetch_bioavailability": ("bioavailability_worklist.json", None, []),
+    "fetch_occupancy": ("drug_occupancy_worklist.json", None, []),
+    "fetch_cyp_worklist": ("cyp_worklist.json", "drugs", []),
+    "fetch_category_worklist": ("category_worklist.json", "drugs", []),
+    "fetch_prodrug_worklist": ("prodrug_worklist.json", "drugs", []),
+    "fetch_formulation_worklist": ("formulation_worklist.json", "drugs", []),
+    "fetch_drug_history": ("drug_history_worklist.json", "drugs", []),
+    "fetch_originator": ("originator_worklist.json", "drugs", []),
+    "fetch_receptor_effects": ("receptor_effects_worklist.json", "owners", []),
+    "fetch_demographics": ("demographics_worklist.json", "owners", []),
+    "fetch_release_modulation": ("release_modulation_worklist.json", "owners", []),
+    "fetch_projection_worklist": ("projection_worklist.json", "projections", []),
+    "fetch_metabolite_bindings": ("metabolite_bindings_worklist.json", ("list", "key"),
+                                  ["--no-fetch"]),
+}
+
+
+def without_middle(doc, where) -> tuple[object, str]:
+    """``doc`` with its middle keyed entry removed, and that entry's key."""
+    if isinstance(where, tuple):
+        field = where[1]
+        mid = doc[len(doc) // 2][field]
+        return [e for e in doc if e[field] != mid], mid
+    entries = doc if where is None else doc[where]
+    mid = list(entries)[len(entries) // 2]
+    kept = {k: v for k, v in entries.items() if k != mid}
+    return (kept if where is None else {**doc, where: kept}), mid
 
 
 def rebuilt(script: str, out_dir: Path, extra: list[str] = ()) -> bytes:
@@ -79,6 +118,19 @@ class CacheReproducibleTest(unittest.TestCase):
     @unittest.skipUnless(importlib.util.find_spec("bs4"), "the table fetcher needs bs4")
     def test_slow_fetchers_reproduce_their_cache(self):
         self.check(SLOW)
+
+    def test_scoped_runs_reproduce_their_cache(self):
+        """Class-wide guard for the scoped merge order: drop the middle entry from a copy
+        of the committed worklist, rebuild it with ``--only <that key>``, expect the
+        committed bytes. A scoped run is cheap, so this runs without the slow flag."""
+        with tempfile.TemporaryDirectory(dir=ROOT, prefix=".repro_") as tmp:
+            for script, (cache, where, extra) in SCOPED.items():
+                with self.subTest(script=script):
+                    committed = (CACHE / cache).read_bytes()
+                    doc, mid = without_middle(json.loads(committed), where)
+                    (Path(tmp) / f"{script}.json").write_text(json.dumps(doc), "utf-8")
+                    self.assertEqual(rebuilt(script, Path(tmp), [*extra, "--only", mid]),
+                                     committed, f"{script} --only {mid} reorders {cache}")
 
 
 if __name__ == "__main__":
