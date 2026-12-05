@@ -1,575 +1,5 @@
 {
  "projections": {
-  "parietal_R->caudate_R": {
-   "from": "parietal_R",
-   "to": "caudate_R",
-   "transmitter": "Glutamate",
-   "sign": "excitatory",
-   "need": [
-    "route"
-   ],
-   "flag": [
-    "set_claim"
-   ],
-   "label": "Corticostriatal (parietal)",
-   "candidates": [
-    {
-     "corpus": "nolte",
-     "page": 482,
-     "line": "Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "03bce0c6"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "fb5b6da0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 637,
-     "line": "Contains projections to and from sensorimotor and parietal cortex, including corticospinal bers and the somatosensory radiation. Gray matter bridge between the putamen and caudate nucleus; part of the reason the striatum got its name.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f33352a0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus. SNr, substantia nigra (reticular part);",
-     "attrs": [
-      "route"
-     ],
-     "qid": "e683ae19"
-    },
-    {
-     "corpus": "kandel",
-     "page": 927,
-     "line": "A motor signal from the frontal eye field excites the caudate nucleus, which then inhibits the substantia nigra, allowing a saccade to occur. \u00079. \u0007The posterior parietal cortex projects an atten tional signal to the superior colliculus that does not distinguish between attention and movement.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ae63a82f"
-    },
-    {
-     "corpus": "nolte",
-     "page": 482,
-     "line": "Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig. 19.8). e partitioning of connections among striata subdivisions is not absoute.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "3c08c771"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "However, the demarcations are not as absolute as this gure implies. For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "50e57cf5"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "baa316e3"
-    },
-    {
-     "corpus": "nolte",
-     "page": 482,
-     "line": "Other basa nucei oops use their own distinctive portions of the striatum, subthaamic nuceus, gobus paidus, substantia nigra, thaamus, and cerebra cortex. Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "3b538818"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d97ee615"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "Recent studies have addressed the myelo- and chemoarchitectonics of the primate insula. With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "48104bba"
-    },
-    {
-     "corpus": "kandel",
-     "page": 927,
-     "line": "These neurons are inhibited by a GABAergic projection from the substantia nigra and excited by projections from the frontal eye field and the posterior parietal cortex. A motor signal from the frontal eye field excites the caudate nucleus, which then inhibits the substantia nigra, allowing a saccade to occur. \u00079. \u0007The posterior parietal cortex projects an atten tional signal to the superior colliculus that does not distinguish between attention and movement.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "e870d80d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "sweeps along in a great arc above the insula between the frontal lobe and posterior portions of the hemisphere, where it fans out among the parietal, occipital, and temporal lobes. e superior occipitofrontal fasciculus, as its name implies, runs between the frontal lobe and superior parts of the parietal and occipital lobes. It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "cacfe4d0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 557,
-     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig. Similarly, patients with persistent Wernicke’s aphasia typically have extensive lesions that include not just the superior temporal gyrus but also parts of the middle temporal gyrus and inferior parietal lobule.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4443abf6"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "All the bisections were off to the right. As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "81f46686"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "19.9). e cortica input is by far the most massive of the three. ese bers originate in most areas of the cortex and pass through the interna and externa capsues to end in the striatum. e putamen underies the insua, at the base of the centra sucus, and receives most of the projections from the motor and somatosensory cortex; not surprisingy, body parts are mapped out systematicay in the putamen (Fig. 19.10). e caudate nuceus, as it curves around with the ventricuar",
-     "attrs": [
-      "route"
-     ],
-     "qid": "48b835c3"
-    },
-    {
-     "corpus": "kandel",
-     "page": 920,
-     "line": "This discharge is suppressed at the time of voluntary eye movements to the contralateral visual field (Figure 35–11B) by inhibitory input from neurons in the caudate nucleus, which fire before saccades to the contralateral visual field. The superior colliculus is controlled by two regions of the cerebral cortex that have overlapping but distinct functions: the lateral intraparietal area of the posterior parietal cortex (part of Brodmann’s area 7) and the frontal eye field (part of Brodmann’s area 8).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "16d5dec2"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus. Experimental studies coupled with observations in humans provide the basis for a number of suggestions regarding the functional aspects of the insular lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b58b8c75"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "It becomes smaller as the temporal lobe curves into the parietal lobe, and it ends near the splenium of the corpus callosum. e fornix continues this curved course, arching anteriorly under the corpus callosum, then turning inferiorly and posteriorly toward the hypothalamus, where many of its bers end in the mammillary bodies. The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f0af2592"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page. However, he marked the gures on the right side of the page correctly. (D) A 70-year-old man with damage mostly conned to the parietal and temporal lobes marked gures on both sides of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f946d212"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "The Cerebral Cortex, Substantia Nigra, and Thalamus Project to the Striatum e caudate nuceus, putamen, and ventra striatum receive inputs from the cerebra cortex, the substantia nigra (SNc) and nearby ventra tegmenta area, and the intraaminar nucei of the thaamus (see Fig. 19.9). e cortica input is by far the most massive of the three. ese bers originate in most areas of the cortex and pass through the interna and externa capsues to end in the striatum. e putamen underies the insua, at the base of the centra sucus, and receives most of the projections from the motor and somatosensory cortex; not surprisingy, body parts are mapped out systematicay in the putamen (Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "be533137"
-    }
-   ]
-  },
-  "temporal_R->caudate_R": {
-   "from": "temporal_R",
-   "to": "caudate_R",
-   "transmitter": "Glutamate",
-   "sign": "excitatory",
-   "need": [
-    "route"
-   ],
-   "flag": [
-    "set_claim"
-   ],
-   "label": "Corticostriatal (temporal)",
-   "candidates": [
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "454a22ec"
-    },
-    {
-     "corpus": "nolte",
-     "page": 480,
-     "line": "In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "fbbe1018"
-    },
-    {
-     "corpus": "nolte",
-     "page": 480,
-     "line": "In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig. external segment (GPe) internal segment (GPi)",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d0a84245"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 10360127,
-     "line": "Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ef06a7ac"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b8e44218"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "1fa7ac90"
-    },
-    {
-     "corpus": "nolte",
-     "page": 557,
-     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5e92b97c"
-    },
-    {
-     "corpus": "nolte",
-     "page": 665,
-     "line": "notch provides an aperture through which parts of the medial temporal lobe can herniate in response to expanding masses. Temina vein A deep cerebral vein traveling with the stria terminalis in the groove between the thalamus and the adjacent caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "2c3f51f5"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula. This study indicates that D2 losses with age are not limited to striatum and involve also thalamic as well as temporal cortical regions.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "cc87ce02"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 595,
-     "line": "The _superior_ _occipitofrontal_ _(or_ _subcallosal)_ _fasciculus_ is situated dorsolateral to the caudate nucleus, immediately underneath the most medial part of the radiation of the corpus callosum. Its fibres connect the occipital and temporal regions with the frontal lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "08bf5d3d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b570da3f"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "500adb53"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 433,
-     "line": "It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "9d78b396"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 10360127,
-     "line": "Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol. Haloperidol was analyzed by means of high-performance liquid chromatography with ultraviolet detection.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "6d01d4e0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 557,
-     "line": "In addition, not all patients with aphasia have damage in the expected location. For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "787b3a77"
-    },
-    {
-     "corpus": "nolte",
-     "page": 85,
-     "line": "The section is also posterior to the uncus, and the amygdala has been replaced by the hippocampus. (A) The caudate nucleus and lateral ventricle can now be seen in two places; because of their C shapes, they were transected twice in this and the next section. (B) Magnetic resonance image. S, superior temporal gyrus. (B, From Nolte J, Angevine JB Jr:",
-     "attrs": [
-      "route"
-     ],
-     "qid": "9213044f"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 10360127,
-     "line": "The aim of this study was to directly examine haloperidol concentrations in human brain tissue in relation to drug-free time. Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5b6acd18"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "baa316e3"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions. The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "66b1480c"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "DA D2 receptor availability was evaluated in 42 healthy male subjects (mean age 41 +/- 16, range 21 - 86 year old) with positron emission tomography (PET) and [11C]raclopride. Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "02b7602d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus. Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5d114c84"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig. 3.18C). e lenticular nucleus, which is subdivided into the putamen and the globus pallidus, lies lateral and partially anterior to the thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ca94b7b9"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d97ee615"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "Recent studies have addressed the myelo- and chemoarchitectonics of the primate insula. With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "48104bba"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "sweeps along in a great arc above the insula between the frontal lobe and posterior portions of the hemisphere, where it fans out among the parietal, occipital, and temporal lobes. e superior occipitofrontal fasciculus, as its name implies, runs between the frontal lobe and superior parts of the parietal and occipital lobes. It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "cacfe4d0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 557,
-     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig. Similarly, patients with persistent Wernicke’s aphasia typically have extensive lesions that include not just the superior temporal gyrus but also parts of the middle temporal gyrus and inferior parietal lobule.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4443abf6"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "All the bisections were off to the right. As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "81f46686"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum. Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "59503694"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 433,
-     "line": "In the adult human brain, the _caudate_ _nu-_ _cleus_ is an elongated, curved cell mass, which is in direct contact with the lateral ventricle throughout its extent (Figs. It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "c09f0b08"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 460,
-     "line": "Apart from a strong input from limbic cortical regions and the amygdala, the nucleus accumbens and adjacent sectors of the caudate nucleus and the putamen receive afferents from the midline nuclear complex of the thalamus and from the ventral midbrain. The cortical afferents, which originate from the limbic, infralimbic, medial orbital, agranular insular, perirhinal and entorhinal cortices and from the hippocampal subiculum [106, 111], project bilaterally with an ipsilateral predominance to the ventral striatum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "3b243765"
-    },
-    {
-     "corpus": "nolte",
-     "page": 480,
-     "line": "2.11). e caudate nuceus is found in the wa of the atera ventrice and grows with it in a C-shaped course during deveopment. e resut is that the caudate nuceus (Latin for “nuceus with a tai”) winds up with an enarged head that buges into the anterior horn, a body in the atera wa of the body of the ventrice, and a sender tail that borders on the inferior horn (Fig. In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "c65c6f13"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus. Experimental studies coupled with observations in humans provide the basis for a number of suggestions regarding the functional aspects of the insular lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b58b8c75"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 433,
-     "line": "It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex. The _accumbens_ _nucleus_ is a medial expansion of the head of the caudate nucleus, which extends around the ventral aspect of the lateral ventricle into the medial or septal wall of the hemisphere (Figs.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "76262007"
-    },
-    {
-     "corpus": "nolte",
-     "page": 593,
-     "line": "23.20): (1) from the hypothalamus and septal nuclei through the stria terminalis, a long, curved bundle that travels in the wall of the lateral ventricle beside the caudate nucleus and the thalamostriate (or terminal) vein; (2) from the thalamus and hypothalamus, and from the orbital and anterior cingulate cortex, through the ventral amygdalofugal pathway; (3) from the olfactory bulb and olfactory cortex through the lateral olfactory tract; and (4) directly from temporal lobe structures such as neocortical areas and the hippocampus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "9e3908da"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "60d05597"
-    },
-    {
-     "corpus": "nolte",
-     "page": 593,
-     "line": "ese inputs arrive via four routes (Fig. 23.20): (1) from the hypothalamus and septal nuclei through the stria terminalis, a long, curved bundle that travels in the wall of the lateral ventricle beside the caudate nucleus and the thalamostriate (or terminal) vein; (2) from the thalamus and hypothalamus, and from the orbital and anterior cingulate cortex, through the ventral amygdalofugal pathway; (3) from the olfactory bulb and olfactory cortex through the lateral olfactory tract; and (4) directly from temporal lobe structures such as neocortical areas and the hippocampus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "0cae080c"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way. Its bers fan out at both ends of the fasciculus, and those at its anterior end lie adjacent to the uncinate fasciculus (from the Latin uncus, meaning “hook”), an association bundle that hooks around the margin of the lateral sulcus to interconnect the orbital cortex and anterior temporal cortex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "7853503d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "It becomes smaller as the temporal lobe curves into the parietal lobe, and it ends near the splenium of the corpus callosum. e fornix continues this curved course, arching anteriorly under the corpus callosum, then turning inferiorly and posteriorly toward the hypothalamus, where many of its bers end in the mammillary bodies. The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f0af2592"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page. However, he marked the gures on the right side of the page correctly. (D) A 70-year-old man with damage mostly conned to the parietal and temporal lobes marked gures on both sides of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f946d212"
-    }
-   ]
-  },
   "frontal_R->pons": {
    "from": "frontal_R",
    "to": "pons",
@@ -8573,6 +8003,576 @@
       "transmitter"
      ],
      "qid": "c21ea80e"
+    }
+   ]
+  },
+  "parietal_R->caudate_R": {
+   "from": "parietal_R",
+   "to": "caudate_R",
+   "transmitter": "Glutamate",
+   "sign": "excitatory",
+   "need": [
+    "route"
+   ],
+   "flag": [
+    "set_claim"
+   ],
+   "label": "Corticostriatal (parietal)",
+   "candidates": [
+    {
+     "corpus": "nolte",
+     "page": 482,
+     "line": "Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "03bce0c6"
+    },
+    {
+     "corpus": "nolte",
+     "page": 483,
+     "line": "For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "fb5b6da0"
+    },
+    {
+     "corpus": "nolte",
+     "page": 637,
+     "line": "Contains projections to and from sensorimotor and parietal cortex, including corticospinal bers and the somatosensory radiation. Gray matter bridge between the putamen and caudate nucleus; part of the reason the striatum got its name.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "f33352a0"
+    },
+    {
+     "corpus": "nolte",
+     "page": 483,
+     "line": "For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus. SNr, substantia nigra (reticular part);",
+     "attrs": [
+      "route"
+     ],
+     "qid": "e683ae19"
+    },
+    {
+     "corpus": "kandel",
+     "page": 927,
+     "line": "A motor signal from the frontal eye field excites the caudate nucleus, which then inhibits the substantia nigra, allowing a saccade to occur. \u00079. \u0007The posterior parietal cortex projects an atten tional signal to the superior colliculus that does not distinguish between attention and movement.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "ae63a82f"
+    },
+    {
+     "corpus": "nolte",
+     "page": 482,
+     "line": "Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig. 19.8). e partitioning of connections among striata subdivisions is not absoute.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "3c08c771"
+    },
+    {
+     "corpus": "nolte",
+     "page": 483,
+     "line": "However, the demarcations are not as absolute as this gure implies. For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "50e57cf5"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 2860583,
+     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "baa316e3"
+    },
+    {
+     "corpus": "nolte",
+     "page": 482,
+     "line": "Other basa nucei oops use their own distinctive portions of the striatum, subthaamic nuceus, gobus paidus, substantia nigra, thaamus, and cerebra cortex. Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "3b538818"
+    },
+    {
+     "corpus": "nolte",
+     "page": 563,
+     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "d97ee615"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 2860583,
+     "line": "Recent studies have addressed the myelo- and chemoarchitectonics of the primate insula. With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "48104bba"
+    },
+    {
+     "corpus": "kandel",
+     "page": 927,
+     "line": "These neurons are inhibited by a GABAergic projection from the substantia nigra and excited by projections from the frontal eye field and the posterior parietal cortex. A motor signal from the frontal eye field excites the caudate nucleus, which then inhibits the substantia nigra, allowing a saccade to occur. \u00079. \u0007The posterior parietal cortex projects an atten tional signal to the superior colliculus that does not distinguish between attention and movement.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "e870d80d"
+    },
+    {
+     "corpus": "nolte",
+     "page": 547,
+     "line": "sweeps along in a great arc above the insula between the frontal lobe and posterior portions of the hemisphere, where it fans out among the parietal, occipital, and temporal lobes. e superior occipitofrontal fasciculus, as its name implies, runs between the frontal lobe and superior parts of the parietal and occipital lobes. It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "cacfe4d0"
+    },
+    {
+     "corpus": "nolte",
+     "page": 557,
+     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig. Similarly, patients with persistent Wernicke’s aphasia typically have extensive lesions that include not just the superior temporal gyrus but also parts of the middle temporal gyrus and inferior parietal lobule.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "4443abf6"
+    },
+    {
+     "corpus": "nolte",
+     "page": 563,
+     "line": "All the bisections were off to the right. As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "81f46686"
+    },
+    {
+     "corpus": "nolte",
+     "page": 483,
+     "line": "19.9). e cortica input is by far the most massive of the three. ese bers originate in most areas of the cortex and pass through the interna and externa capsues to end in the striatum. e putamen underies the insua, at the base of the centra sucus, and receives most of the projections from the motor and somatosensory cortex; not surprisingy, body parts are mapped out systematicay in the putamen (Fig. 19.10). e caudate nuceus, as it curves around with the ventricuar",
+     "attrs": [
+      "route"
+     ],
+     "qid": "48b835c3"
+    },
+    {
+     "corpus": "kandel",
+     "page": 920,
+     "line": "This discharge is suppressed at the time of voluntary eye movements to the contralateral visual field (Figure 35–11B) by inhibitory input from neurons in the caudate nucleus, which fire before saccades to the contralateral visual field. The superior colliculus is controlled by two regions of the cerebral cortex that have overlapping but distinct functions: the lateral intraparietal area of the posterior parietal cortex (part of Brodmann’s area 7) and the frontal eye field (part of Brodmann’s area 8).",
+     "attrs": [
+      "route"
+     ],
+     "qid": "16d5dec2"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 2860583,
+     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus. Experimental studies coupled with observations in humans provide the basis for a number of suggestions regarding the functional aspects of the insular lobe.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "b58b8c75"
+    },
+    {
+     "corpus": "nolte",
+     "page": 81,
+     "line": "It becomes smaller as the temporal lobe curves into the parietal lobe, and it ends near the splenium of the corpus callosum. e fornix continues this curved course, arching anteriorly under the corpus callosum, then turning inferiorly and posteriorly toward the hypothalamus, where many of its bers end in the mammillary bodies. The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together",
+     "attrs": [
+      "route"
+     ],
+     "qid": "f0af2592"
+    },
+    {
+     "corpus": "nolte",
+     "page": 563,
+     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page. However, he marked the gures on the right side of the page correctly. (D) A 70-year-old man with damage mostly conned to the parietal and temporal lobes marked gures on both sides of the page.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "f946d212"
+    },
+    {
+     "corpus": "nolte",
+     "page": 483,
+     "line": "The Cerebral Cortex, Substantia Nigra, and Thalamus Project to the Striatum e caudate nuceus, putamen, and ventra striatum receive inputs from the cerebra cortex, the substantia nigra (SNc) and nearby ventra tegmenta area, and the intraaminar nucei of the thaamus (see Fig. 19.9). e cortica input is by far the most massive of the three. ese bers originate in most areas of the cortex and pass through the interna and externa capsues to end in the striatum. e putamen underies the insua, at the base of the centra sucus, and receives most of the projections from the motor and somatosensory cortex; not surprisingy, body parts are mapped out systematicay in the putamen (Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "be533137"
+    }
+   ]
+  },
+  "temporal_R->caudate_R": {
+   "from": "temporal_R",
+   "to": "caudate_R",
+   "transmitter": "Glutamate",
+   "sign": "excitatory",
+   "need": [
+    "route"
+   ],
+   "flag": [
+    "set_claim"
+   ],
+   "label": "Corticostriatal (temporal)",
+   "candidates": [
+    {
+     "corpus": "europepmc",
+     "page": 8684263,
+     "line": "The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "454a22ec"
+    },
+    {
+     "corpus": "nolte",
+     "page": 480,
+     "line": "In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "fbbe1018"
+    },
+    {
+     "corpus": "nolte",
+     "page": 480,
+     "line": "In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig. external segment (GPe) internal segment (GPi)",
+     "attrs": [
+      "route"
+     ],
+     "qid": "d0a84245"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 10360127,
+     "line": "Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "ef06a7ac"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 8684263,
+     "line": "Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "b8e44218"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 8684263,
+     "line": "Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "1fa7ac90"
+    },
+    {
+     "corpus": "nolte",
+     "page": 557,
+     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "5e92b97c"
+    },
+    {
+     "corpus": "nolte",
+     "page": 665,
+     "line": "notch provides an aperture through which parts of the medial temporal lobe can herniate in response to expanding masses. Temina vein A deep cerebral vein traveling with the stria terminalis in the groove between the thalamus and the adjacent caudate nucleus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "2c3f51f5"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 8684263,
+     "line": "The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula. This study indicates that D2 losses with age are not limited to striatum and involve also thalamic as well as temporal cortical regions.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "cc87ce02"
+    },
+    {
+     "corpus": "nieuwenhuys",
+     "page": 595,
+     "line": "The _superior_ _occipitofrontal_ _(or_ _subcallosal)_ _fasciculus_ is situated dorsolateral to the caudate nucleus, immediately underneath the most medial part of the radiation of the corpus callosum. Its fibres connect the occipital and temporal regions with the frontal lobe.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "08bf5d3d"
+    },
+    {
+     "corpus": "nolte",
+     "page": 81,
+     "line": "with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "b570da3f"
+    },
+    {
+     "corpus": "nolte",
+     "page": 547,
+     "line": "Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "500adb53"
+    },
+    {
+     "corpus": "nieuwenhuys",
+     "page": 433,
+     "line": "It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "9d78b396"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 10360127,
+     "line": "Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol. Haloperidol was analyzed by means of high-performance liquid chromatography with ultraviolet detection.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "6d01d4e0"
+    },
+    {
+     "corpus": "nolte",
+     "page": 557,
+     "line": "In addition, not all patients with aphasia have damage in the expected location. For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "787b3a77"
+    },
+    {
+     "corpus": "nolte",
+     "page": 85,
+     "line": "The section is also posterior to the uncus, and the amygdala has been replaced by the hippocampus. (A) The caudate nucleus and lateral ventricle can now be seen in two places; because of their C shapes, they were transected twice in this and the next section. (B) Magnetic resonance image. S, superior temporal gyrus. (B, From Nolte J, Angevine JB Jr:",
+     "attrs": [
+      "route"
+     ],
+     "qid": "9213044f"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 10360127,
+     "line": "The aim of this study was to directly examine haloperidol concentrations in human brain tissue in relation to drug-free time. Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "5b6acd18"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 2860583,
+     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "baa316e3"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 8684263,
+     "line": "Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions. The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "66b1480c"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 8684263,
+     "line": "DA D2 receptor availability was evaluated in 42 healthy male subjects (mean age 41 +/- 16, range 21 - 86 year old) with positron emission tomography (PET) and [11C]raclopride. Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "02b7602d"
+    },
+    {
+     "corpus": "nolte",
+     "page": 547,
+     "line": "It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus. Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "5d114c84"
+    },
+    {
+     "corpus": "nolte",
+     "page": 81,
+     "line": "with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig. 3.18C). e lenticular nucleus, which is subdivided into the putamen and the globus pallidus, lies lateral and partially anterior to the thalamus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "ca94b7b9"
+    },
+    {
+     "corpus": "nolte",
+     "page": 563,
+     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "d97ee615"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 2860583,
+     "line": "Recent studies have addressed the myelo- and chemoarchitectonics of the primate insula. With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "48104bba"
+    },
+    {
+     "corpus": "nolte",
+     "page": 547,
+     "line": "sweeps along in a great arc above the insula between the frontal lobe and posterior portions of the hemisphere, where it fans out among the parietal, occipital, and temporal lobes. e superior occipitofrontal fasciculus, as its name implies, runs between the frontal lobe and superior parts of the parietal and occipital lobes. It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "cacfe4d0"
+    },
+    {
+     "corpus": "nolte",
+     "page": 557,
+     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig. Similarly, patients with persistent Wernicke’s aphasia typically have extensive lesions that include not just the superior temporal gyrus but also parts of the middle temporal gyrus and inferior parietal lobule.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "4443abf6"
+    },
+    {
+     "corpus": "nolte",
+     "page": 563,
+     "line": "All the bisections were off to the right. As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "81f46686"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 8684263,
+     "line": "Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum. Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "59503694"
+    },
+    {
+     "corpus": "nieuwenhuys",
+     "page": 433,
+     "line": "In the adult human brain, the _caudate_ _nu-_ _cleus_ is an elongated, curved cell mass, which is in direct contact with the lateral ventricle throughout its extent (Figs. It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "c09f0b08"
+    },
+    {
+     "corpus": "nieuwenhuys",
+     "page": 460,
+     "line": "Apart from a strong input from limbic cortical regions and the amygdala, the nucleus accumbens and adjacent sectors of the caudate nucleus and the putamen receive afferents from the midline nuclear complex of the thalamus and from the ventral midbrain. The cortical afferents, which originate from the limbic, infralimbic, medial orbital, agranular insular, perirhinal and entorhinal cortices and from the hippocampal subiculum [106, 111], project bilaterally with an ipsilateral predominance to the ventral striatum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "3b243765"
+    },
+    {
+     "corpus": "nolte",
+     "page": 480,
+     "line": "2.11). e caudate nuceus is found in the wa of the atera ventrice and grows with it in a C-shaped course during deveopment. e resut is that the caudate nuceus (Latin for “nuceus with a tai”) winds up with an enarged head that buges into the anterior horn, a body in the atera wa of the body of the ventrice, and a sender tail that borders on the inferior horn (Fig. In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "c65c6f13"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 2860583,
+     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus. Experimental studies coupled with observations in humans provide the basis for a number of suggestions regarding the functional aspects of the insular lobe.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "b58b8c75"
+    },
+    {
+     "corpus": "nieuwenhuys",
+     "page": 433,
+     "line": "It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex. The _accumbens_ _nucleus_ is a medial expansion of the head of the caudate nucleus, which extends around the ventral aspect of the lateral ventricle into the medial or septal wall of the hemisphere (Figs.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "76262007"
+    },
+    {
+     "corpus": "nolte",
+     "page": 593,
+     "line": "23.20): (1) from the hypothalamus and septal nuclei through the stria terminalis, a long, curved bundle that travels in the wall of the lateral ventricle beside the caudate nucleus and the thalamostriate (or terminal) vein; (2) from the thalamus and hypothalamus, and from the orbital and anterior cingulate cortex, through the ventral amygdalofugal pathway; (3) from the olfactory bulb and olfactory cortex through the lateral olfactory tract; and (4) directly from temporal lobe structures such as neocortical areas and the hippocampus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "9e3908da"
+    },
+    {
+     "corpus": "nolte",
+     "page": 81,
+     "line": "The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "60d05597"
+    },
+    {
+     "corpus": "nolte",
+     "page": 593,
+     "line": "ese inputs arrive via four routes (Fig. 23.20): (1) from the hypothalamus and septal nuclei through the stria terminalis, a long, curved bundle that travels in the wall of the lateral ventricle beside the caudate nucleus and the thalamostriate (or terminal) vein; (2) from the thalamus and hypothalamus, and from the orbital and anterior cingulate cortex, through the ventral amygdalofugal pathway; (3) from the olfactory bulb and olfactory cortex through the lateral olfactory tract; and (4) directly from temporal lobe structures such as neocortical areas and the hippocampus.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "0cae080c"
+    },
+    {
+     "corpus": "nolte",
+     "page": 547,
+     "line": "Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way. Its bers fan out at both ends of the fasciculus, and those at its anterior end lie adjacent to the uncinate fasciculus (from the Latin uncus, meaning “hook”), an association bundle that hooks around the margin of the lateral sulcus to interconnect the orbital cortex and anterior temporal cortex.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "7853503d"
+    },
+    {
+     "corpus": "nolte",
+     "page": 81,
+     "line": "It becomes smaller as the temporal lobe curves into the parietal lobe, and it ends near the splenium of the corpus callosum. e fornix continues this curved course, arching anteriorly under the corpus callosum, then turning inferiorly and posteriorly toward the hypothalamus, where many of its bers end in the mammillary bodies. The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together",
+     "attrs": [
+      "route"
+     ],
+     "qid": "f0af2592"
+    },
+    {
+     "corpus": "nolte",
+     "page": 563,
+     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page. However, he marked the gures on the right side of the page correctly. (D) A 70-year-old man with damage mostly conned to the parietal and temporal lobes marked gures on both sides of the page.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "f946d212"
     }
    ]
   }
