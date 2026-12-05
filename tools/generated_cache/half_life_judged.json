@@ -546,5 +546,10 @@
   "hours_max": 216.0,
   "index": 0,
   "qid": "f4b74336"
+ },
+ "indalpine": {
+  "index": 1,
+  "hours": 10.4,
+  "qid": "1926333a"
  }
 }

@@ -12,6 +12,32 @@
      }
     ],
     "qid": "010d6b78"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "2255680",
+    "line": "Median maximal venous blood drug concentration was 0.357 mumols.1(-1), 1-2 hr after oral ingestion, half-life 6.8 hr and AUC0-infinity h 2.758 mumols.1(-1) hr.",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 2.0
+     },
+     {
+      "hours": 6.8
+     }
+    ],
+    "qid": "0c73655c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "2871150",
+    "line": "The overall mean (+/- s.e.m.) terminal phase half-life was 4.78 +/- 0.59 h.",
+    "durations": [
+     {
+      "hours": 4.78
+     }
+    ],
+    "qid": "fb87b442"
    }
   ]
  },
@@ -1588,6 +1614,17 @@
      }
     ],
     "qid": "41fe028a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "43806",
+    "line": "After both treatments the terminal half-life of total radioactivity and lormetazepam glucuronide in plasma corresponded to the half-life of elimination in urine of about 13 hours.",
+    "durations": [
+     {
+      "hours": 13.0
+     }
+    ],
+    "qid": "cdd20d1b"
    }
   ]
  },
@@ -6046,6 +6083,34 @@
      }
     ],
     "qid": "0f8b784b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "12787260",
+    "line": "The half-life of nefopam was similar whether administered orally (5.1+/-1.3 hr) or intravenously (5.1+/-0.6 hr).",
+    "durations": [
+     {
+      "hours": 5.1
+     },
+     {
+      "hours": 5.1
+     }
+    ],
+    "qid": "a70bc6f5"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "12787260",
+    "line": "The half-life of desmethyl-nefopam was two to three times longer than that of the parent molecule (orally: 10.6+/-3.0 versus 5.1+/-1.3 hr, P 24 hr of anxiety and energy parameters were not different after oral and intravenous administration: 90+/-142 versus 35+/-84 (P=0.27) and 66+/-74 versus 46+/-54 mm x hr (P=0.36), respectively.",
+    "durations": [
+     {
+      "hours": 5.1
+     },
+     {
+      "hours": 24.0
+     }
+    ],
+    "qid": "1f8d62c0"
    }
   ]
  },
@@ -6432,6 +6497,31 @@
      }
     ],
     "qid": "c027f495"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "MPZ is quickly absorbed with a median C max of 17.2 ng/mL at one hour and its half-life is 2.18 h.",
+    "durations": [
+     {
+      "hours": 2.18
+     }
+    ],
+    "qid": "d55af02b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "Moreover, after 8 h, the mean MPZ concentration was not detectable according to the MPZ half-life -time, that is, 2.18 h in this study.",
+    "durations": [
+     {
+      "hours": 8.0
+     },
+     {
+      "hours": 2.18
+     }
+    ],
+    "qid": "53fb61e8"
    }
   ]
  },
@@ -7818,6 +7908,36 @@
      }
     ],
     "qid": "4342277a"
+   }
+  ]
+ },
+ "indalpine": {
+  "name": "Indalpine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "The mean absorption t1/2 of I was 0.8 h, the mean Vda 878 l and the mean clearance 58 l h-1.",
+    "durations": [
+     {
+      "hours": 0.8
+     }
+    ],
+    "qid": "76b7f9ad"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "The mean t1/2 for I and PK was 10.4 and 11.9 h, respectively.",
+    "durations": [
+     {
+      "hours": 10.4
+     },
+     {
+      "hours": 11.9
+     }
+    ],
+    "qid": "1926333a"
    }
   ]
  }

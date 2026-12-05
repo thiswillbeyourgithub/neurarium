@@ -1062,5 +1062,25 @@
   "hours": 2.0,
   "index": 0,
   "qid": "9313c978"
+ },
+ "alimemazine": {
+  "index": 0,
+  "hours": 4.5,
+  "qid": "5349ca8a"
+ },
+ "nefopam": {
+  "index": 1,
+  "hours": 1.63,
+  "qid": "bbab61f4"
+ },
+ "tianeptine": {
+  "index": 0,
+  "hours": 0.94,
+  "qid": "446e7306"
+ },
+ "indalpine": {
+  "index": 0,
+  "hours": 2.1,
+  "qid": "39ff308e"
  }
 }

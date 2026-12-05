@@ -5383,6 +5383,20 @@
      }
     ],
     "qid": "8f000e27"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "22123270",
+    "line": "The mean time to reach maximum plasma concentration (T(max)) values of reference and test formulations was 1.63 ± 0.13 h (± SEM) and 1.83 ± 0.07 h (± SEM), respectively.",
+    "durations": [
+     {
+      "hours": 1.63
+     },
+     {
+      "hours": 1.83
+     }
+    ],
+    "qid": "bbab61f4"
    }
   ]
  },
@@ -5561,6 +5575,107 @@
      }
     ],
     "qid": "e0b0d404"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "MPZ is quickly absorbed with a median C max of 17.2 ng/mL at one hour and its half-life is 2.18 h.",
+    "durations": [
+     {
+      "hours": 2.18
+     }
+    ],
+    "qid": "d55af02b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "The plasmatic concentrations of AMPZ were higher than MPZ with a median C max of 76.3 ng/mL, a T max to 150 min and its concentration was approximately maintained at 50 ng/mL from 1 to 4 h.",
+    "durations": [
+     {
+      "hours": 2.5
+     },
+     {
+      "hours": 1.0,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "17ca3001"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "MPZ given by oral route is quickly absorbed with a Tmax of 1 h and Cmax 17.2 ng/mL (6.4–92.2).",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "daa9291d"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "Median MPZ Tmax | 52 min | 1 h",
+    "durations": [
+     {
+      "hours": 0.867
+     },
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "3e30486f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "Median AMPZ Cmax | 2 h | 2 h 30 min",
+    "durations": [
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "5b704b51"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "The AMPZ plasmatic concentrations are higher than MPZ with a median Cmax of 73.6 ng/mL [range 36.9–145.7] and a Tmax to 150 min.",
+    "durations": [
+     {
+      "hours": 2.5
+     }
+    ],
+    "qid": "d97e50a5"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "After a preprandial oral dose of 20 mg, these authors observed a Tmax of 120 min, a median Cmax of 107.5 ng/mL for AMPZ and a Cmax ratio of 1.72.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "92cd1fa6"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "showed that after a MPZ administration of 40 mg in six healthy volunteers, the median AMPZ Cmax of 296 ng/mL was obtained after a Tmax of 120 min.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "b8cc3eeb"
    }
   ]
  },
@@ -5673,6 +5788,17 @@
      }
     ],
     "qid": "2ebc9e5f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "8983937",
+    "line": "Irrespective of the formulation used, the drug was rapidly absorbed from the gastrointestinal tract, peak levels of about 17 ng/ml being detected within 1 h in most subjects.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "115cb482"
    }
   ]
  },
@@ -6181,6 +6307,71 @@
      }
     ],
     "qid": "70179ef4"
+   }
+  ]
+ },
+ "alimemazine": {
+  "name": "Alimemazine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "2871150",
+    "line": "The mean (+/- s.e.m.) times for peak blood concentrations were 3.5 +/- 0.22 h for the syrup and 4.5 +/- 0.43 h for the tablets.",
+    "durations": [
+     {
+      "hours": 3.5
+     },
+     {
+      "hours": 4.5
+     }
+    ],
+    "qid": "5349ca8a"
+   }
+  ]
+ },
+ "indalpine": {
+  "name": "Indalpine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "3427208",
+    "line": "Peak plasma concentrations for I and PK were obtained in an average time of 2.1 and 2.6 h (tmax), respectively.",
+    "durations": [
+     {
+      "hours": 2.1
+     },
+     {
+      "hours": 2.6
+     }
+    ],
+    "qid": "39ff308e"
+   }
+  ]
+ },
+ "tianeptine": {
+  "name": "Tianeptine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "2341111",
+    "line": "When given orally, tianeptine was absorbed rapidly (tmax = 0.94 +/- 0.47 h).",
+    "durations": [
+     {
+      "hours": 0.94
+     }
+    ],
+    "qid": "446e7306"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3180120",
+    "line": "Maximum plasma concentration is obtained by the first hour following administration (0.94 +/- 0.47 h).",
+    "durations": [
+     {
+      "hours": 0.94
+     }
+    ],
+    "qid": "aa866a7a"
    }
   ]
  }
