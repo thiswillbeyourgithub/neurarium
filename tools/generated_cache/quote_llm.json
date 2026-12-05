@@ -13360,6 +13360,9 @@
 "drug:pitolisant/enzymes[cyp3a4:substrate]": "opus",
 "drug:pitolisant/enzymes[cyp3a4:substrate]/strength": "opus"
 },
+"q_d682670e7c74": {
+"drug:tropatepine/bioavailability[oral]": "opus"
+},
 "q_d690887587a5": {
 "metabolite:norfenfluramine/bindings[5ht2a:agonist]": "opus",
 "metabolite:norfenfluramine/bindings[5ht2b:agonist]": "opus",

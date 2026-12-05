@@ -1,0 +1,18 @@
+{
+ "drugs": {
+  "tropatepine": [
+   {
+    "percent": 76.1,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "bun1997",
+      "provenance": "verified",
+      "quote": "A bioavailability of approximately 76.1 ± 24% is good for oral administration."
+     }
+    ]
+   }
+  ]
+ }
+}

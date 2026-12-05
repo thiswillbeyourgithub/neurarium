@@ -194,12 +194,15 @@ class NodeIndexTest(unittest.TestCase):
     def test_it_reaches_every_node_kind_it_claims(self):
         heads = {s.split("/", 1)[0].split(":", 1)[0] + "/" + s.split("/", 1)[1].split("[", 1)[0]
                  for s in self.nodes if "/" in s}
-        for want in ("drug/bindings", "drug/enzymes", "drug/metabolites", "drug/workup", "drug/excretion", "drug/sleep", "drug/seizure_threshold",
+        for want in ("drug/bindings", "drug/enzymes", "drug/metabolites", "drug/workup",
+                     "drug/excretion", "drug/bioavailability", "drug/sleep", "drug/seizure_threshold",
                      "drug/withdrawals", "drug/holders", "drug/brands",
                      "metabolite/bindings", "receptor/classification", "receptor/effects",
                      "receptor/release_modulation", "receptor/demographics"):
             self.assertIn(want, heads)
         self.assertIn("drug:amisulpride/bindings[d2:partial_agonist]", self.nodes)
+        # A bioavailability node is keyed by its route, never by list position.
+        self.assertIn("drug:tropatepine/bioavailability[oral]", self.nodes)
         self.assertIsNot(self.nodes["drug:amisulpride/bindings[d2:partial_agonist]"],
                          self.nodes["drug:amisulpride/bindings[d2:antagonist]"])
 

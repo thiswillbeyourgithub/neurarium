@@ -9502,6 +9502,7 @@
 {"id": "q_d67217b33942", "corpus": "wikipedia_pharm", "page": "pipamperone", "quote": "Pipamperone was discovered at Janssen Pharmaceutica in 1961, and entered clinical trials in the United States in 1963.", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_d6775ad8656c", "corpus": "stahl", "page": 682, "quote": "Extensively metabolized by CYP2D6 and to a lesser extent by CYP3A4", "llm": "opus", "heading": ["Pitolisant", "Dosing and use", "Pharmacokinetics"]}
 {"id": "q_d67ad4e35274", "corpus": "bdpm_compo", "page": "63771924", "quote": "Composition: gélule | HYDROMORPHONE | 7,12 mg | une gélule | FT", "fetched": "2026-10-10"}
+{"id": "q_d682670e7c74", "corpus": "papers", "page": "bun1997", "quote": "A bioavailability of approximately 76.1 ± 24% is good for oral administration.", "llm": "opus"}
 {"id": "q_d690887587a5", "corpus": "wikipedia_pharm", "page": "norfenfluramine", "quote": "a potent serotonin 5-HT 2A , 5-HT 2B , and 5-HT 2C receptor agonist", "llm": "opus", "fetched": "2026-10-12"}
 {"id": "q_d6a2d32ce9df", "corpus": "bdpm_compo", "page": "69537173", "quote": "Composition: comprimé | PIPAMPÉRONE BASE | 40 mg | un comprimé | FT", "fetched": "2026-07-27"}
 {"id": "q_d6a55436aa6d", "corpus": "wikipedia_fr", "page": "clom_thiazole", "quote": "Heminevrin", "llm": "sonnet", "fetched": "2026-10-11"}

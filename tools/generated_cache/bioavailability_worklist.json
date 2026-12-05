@@ -1,0 +1,57 @@
+{
+ "tropatepine": {
+  "name": "Tropatepine",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "Clearance following intravenous administration (19 ± 4 L/h) and after multiple-dose oral administration (27 to 28 L/h) were stable given a bioavailability of 76.1 ± 24%.",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 1,
+    "qid": "54d37b7c"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "The bioavailability of tropatepine was studied after oral and intravenous administration of 20mg of tropatepine in the same 8 volunteers (fig.",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 4,
+    "qid": "e783acae"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "The linearity study was performed up to 120 hours, but many concentrations were under the limit of assay; the multidose study covered 96 hours because the number of samples was important; only 72 hours were studied for bioavailability (pilot study) because after oral administration concentrations were",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 6,
+    "qid": "a2cfa60a"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "A bioavailability of approximately 76.1 ± 24% is good for oral administration.",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 6,
+    "qid": "6df0cdf7"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "The bioavailability of oral tablets is about 80%, and the pharmacokinetic profile is linear.",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 8,
+    "qid": "3494459c"
+   }
+  ]
+ }
+}
