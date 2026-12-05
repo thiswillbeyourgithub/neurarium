@@ -469,6 +469,14 @@
       "Carisoprodol"
     ]
   },
+  "carpipramine": {
+    "fr_slug": "carpipramine",
+    "fr_title": "Carpipramine",
+    "name": "Carpipramine",
+    "sentences": [
+      "Carpipramine"
+    ]
+  },
   "cenobamate": {
     "fr_slug": "c_nobamate",
     "fr_title": "Cénobamate",
@@ -962,6 +970,15 @@
       "On le trouve principalement sous le nom de Zarontin."
     ]
   },
+  "etifoxine": {
+    "fr_slug": "tifoxine",
+    "fr_title": "Étifoxine",
+    "name": "Etifoxine",
+    "sentences": [
+      "Identification",
+      "Elle est commercialisée par les laboratoires Biocodex sous le nom de Stresam , depuis 1979 ."
+    ]
+  },
   "etomidate": {
     "fr_slug": "tomidate",
     "fr_title": "Étomidate",
@@ -1209,6 +1226,14 @@
     "sentences": [
       "Schéma de l'imipramine",
       "L' imipramine (commercialisé sous le nom Tofranil) est un produit chimique agissant en inhibant la recapture neuronale de monoamines."
+    ]
+  },
+  "iproniazid": {
+    "fr_slug": "iproniazide",
+    "fr_title": "Iproniazide",
+    "name": "Iproniazid",
+    "sentences": [
+      "L' iproniazide est un inhibiteur de monoamine oxydase de structure hydrazidique ."
     ]
   },
   "isocarboxazid": {
@@ -1712,6 +1737,17 @@
       "Cet article est une ébauche concernant la pharmacie ."
     ]
   },
+  "nefopam": {
+    "fr_slug": "n_fopam",
+    "fr_title": "Néfopam",
+    "name": "Nefopam",
+    "sentences": [
+      "Identification",
+      "Il est commercialisé sous le nom d' Acupan en injectable et commercialisé par le laboratoire Panpharma et Biogaran en comprimé.",
+      "Il n'est pas commercialisé aux États-Unis , ni en Allemagne.",
+      "En 2024, le laboratoire Panpharma commercialise la spécialité Nefopam 30mg en comprimé pour pallier le mésusage de la forme injectable ."
+    ]
+  },
   "niaprazine": {
     "fr_slug": "niaprazine",
     "fr_title": "Niaprazine",
@@ -1820,6 +1856,15 @@
       "L'oxcarbazépine est commercialisée sous le nom Trileptal par Novartis et disponible dans certains pays sous forme générique."
     ]
   },
+  "oxetorone": {
+    "fr_slug": "ox_torone",
+    "fr_title": "Oxétorone",
+    "name": "Oxetorone",
+    "sentences": [
+      "Identification",
+      "L' oxétorone est un médicament utilisé en prophylaxie , contre la migraine , commercialisé sous le nom de Nocertone."
+    ]
+  },
   "oxycodone": {
     "fr_slug": "oxycodone",
     "fr_title": "Oxycodone",
@@ -1890,6 +1935,14 @@
     "sentences": [
       "Cette section ou cet article est une traduction incomplète ( juillet 2026 ).",
       "Le pérampanel , vendu sous le nom de marque Fycompa , est un médicament utilisé pour traiter les crises partielles et les crises généralisées tonico-cloniques ."
+    ]
+  },
+  "periciazine": {
+    "fr_slug": "p_riciazine",
+    "fr_title": "Périciazine",
+    "name": "Periciazine",
+    "sentences": [
+      "Identification"
     ]
   },
   "perphenazine": {
@@ -2388,6 +2441,15 @@
       "Le médicament a été découvert par une filiale du groupe SK , qui a accordé des droits de commercialisation en dehors de onze pays d'Asie à Aerial Pharma en 2011 ."
     ]
   },
+  "stiripentol": {
+    "fr_slug": "stiripentol",
+    "fr_title": "Stiripentol",
+    "name": "Stiripentol",
+    "sentences": [
+      "Informations générales",
+      "Le stiripentol est un médicament antiépileptique vendu sous le nom de marque Diacomit ."
+    ]
+  },
   "sufentanil": {
     "fr_slug": "sufentanil",
     "fr_title": "Sufentanil",
@@ -2667,6 +2729,16 @@
       "Sous le nom de Dépakine , Micropakine et génériques, il est commercialisé contre l'épilepsie depuis 1967 (par le laboratoire Labaz, puis racheté en 1973 par Sanofi ) ; sous le nom de Dépakote et Dépamide, il est commercialisé contre les troubles bipolaires (en 2 e intention) depuis 1999 .",
       "Elle augmenterait potentiellement la survie des patients atteints de sclérose latérale amyotrophique (SLA, aussi connue sous le nom de maladie de Charcot ) par ce mécanisme, selon une étude de phase I .",
       "Les auteurs estiment que « le nombre total d’enfants exposés in utero à l’acide valproïque atteints d’au moins une malformation congénitale majeure en France sur l’ensemble de la période depuis la commercialisation de l’acide valproïque (1967 à 2016) se situerait dans une fourchette entre 2 150 et 4 100 » ."
+    ]
+  },
+  "valpromide": {
+    "fr_slug": "valpromide",
+    "fr_title": "Valpromide",
+    "name": "Valpromide",
+    "sentences": [
+      "Identification",
+      "Il s'agit d'une \"prodrug\" de l'acide valproïque, commercialisé sous le nom de DEPAKOTE®.",
+      "Il est commercialisé sous le nom Depamide par Sanofi Aventis ."
     ]
   },
   "varenicline": {
