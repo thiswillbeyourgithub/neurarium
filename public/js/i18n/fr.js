@@ -641,6 +641,7 @@ window.__I18N_MESSAGES__.fr = {
   "targets.interactingDrugs": "Ligands (substances)",
   "targets.interactingDrugsSub": "Substances qui s'y lient",
   "targets.bySubtype": "Par sous-type de récepteur",
+  "targets.bySubtypeSub": "Les médicaments qui agissent sur chaque sous-type de ce groupe de récepteurs.",
   "target.polarity": "Effet du blocage sur le tonus",
   "target.polarityVesicular": "Transporteur vésiculaire (le bloquer épuise les stocks, abaisse le tonus)",
   "target.polarityAutoreceptor": "Autorécepteur inhibiteur présynaptique (le bloquer élève le tonus)",
@@ -954,10 +955,13 @@ window.__I18N_MESSAGES__.fr = {
   "drug.pkHeadLoweredBy": "Sa concentration pourrait être diminuée par",
   "enzyme.heading": "Enzyme du métabolisme",
   "enzyme.drugs": "Substrats, inhibiteurs et inducteurs",
+  "enzyme.drugsSub": "Les médicaments que cette enzyme élimine, et ceux qui la ralentissent ou l'accélèrent.",
   "enzyme.forms": "Métabolites actifs qu'elle forme",
+  "enzyme.formsSub": "Les métabolites actifs que cette enzyme produit à partir d'un médicament.",
   "enzyme.formsOf": "à partir de {drug}",
   "enzyme.noDrugs": "Aucune substance enregistrée sur cette enzyme.",
   "enzyme.variability": "Vitesse d'élimination selon les personnes",
+  "enzyme.variabilitySub": "La fréquence des métaboliseurs lents et rapides dans chaque population.",
   "enzyme.variabilityCaveat":
     "Fréquence de chaque vitesse d'élimination, par grand groupe de population. "
     + "Ce sont des fréquences observées dans des cohortes d'étude, pas une "

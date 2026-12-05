@@ -2,7 +2,7 @@
 // there, and its reference material.
 
 import { stripSide } from "../../util.js";
-import { emptySection, heading } from "../dom.js";
+import { panelSection } from "../dom.js";
 
 const { t } = window.__I18N__;
 
@@ -51,10 +51,10 @@ export function showStructure(P, structure) {
   const conns = data.projections.filter(
     (p) => p.from === structure.id || p.to === structure.id);
   if (conns.length === 0) {
-    body.appendChild(emptySection(heading("h3", t("info.connections"), t("info.connectionsSub")),
-      "structure", { icon: "connections" }));
+    body.appendChild(panelSection(t("info.connections"), t("info.connectionsSub"),
+      { icon: "connections", empty: "structure" }));
   } else {
-    const { ul, count } = pathwayList(conns, (proj) => {
+    const ul = pathwayList(conns, (proj) => {
       const outgoing = proj.from === structure.id;
       const otherId = outgoing ? proj.to : proj.from;
       return {
@@ -62,10 +62,8 @@ export function showStructure(P, structure) {
         label: baseNameOf(otherId),
       };
     });
-    const wrap = el("div", "info-connections");
-    wrap.dataset.icon = "connections";
-    wrap.appendChild(heading("h3", `${t("info.connections")} (${count})`,
-      t("info.connectionsSub")));
+    const wrap = panelSection(t("info.connections"), t("info.connectionsSub"),
+      { icon: "connections", cls: "info-connections" });
     wrap.appendChild(ul);
     body.appendChild(wrap);
   }

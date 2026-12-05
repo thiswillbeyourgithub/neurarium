@@ -102,20 +102,18 @@ export function makePathways(P) {
   // so keying on `dir|label|pathway` keeps the first and drops its L/R duplicate.
   // Shared by the structure panel and the circuit/group member lists so a midline
   // source (the raphe) that projects to both hemispheres lists each target once.
-  // Returns the list element + the surviving row count (for the "(N)" heading).
+  // Returns the list element.
   const pathwayList = (projs, rowOf) => {
     const seen = new Set();
     const ul = el("ul");
-    let count = 0;
     for (const proj of projs) {
       const { dir, label } = rowOf(proj);
       const key = `${dir}|${label}|${proj.label || proj.kind}`;
       if (seen.has(key)) continue;
       seen.add(key);
       ul.appendChild(pathwayRow(proj, dir, label));
-      count++;
     }
-    return { ul, count };
+    return ul;
   };
 
   // A titled "member pathways" list (the circuit + projection-group panels): one
@@ -128,7 +126,7 @@ export function makePathways(P) {
       body.appendChild(panelSection(titleText, lead, { ...opts, empty: kind }));
       return;
     }
-    const { ul } = pathwayList(projs, (proj) => {
+    const ul = pathwayList(projs, (proj) => {
       const glyph = proj.bidirectional ? "↔" : "→";
       return {
         dir: proj.bidirectional ? "both" : "out",

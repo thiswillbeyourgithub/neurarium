@@ -2,7 +2,7 @@
 // grouped by legend group), and the targets expressed in a structure.
 
 import { groupTargetsBySystem } from "../legend/targets.js";
-import { emptySection, heading } from "./dom.js";
+import { panelSection } from "./dom.js";
 
 const { t } = window.__I18N__;
 
@@ -116,19 +116,15 @@ export function makeExpression(P) {
 
   const appendExpressedTargets = (base) => {
     const entries = (data.targetsByStructure || new Map()).get(base) || [];
-    if (!entries.length) {
-      body.appendChild(emptySection(heading("h3", t("structure.expressed"),
-        t("structure.expressedSub")), "structure", { tourSec: "expressed" }));
-      return;
-    }
+    const wrap = panelSection(t("structure.expressed"), t("structure.expressedSub"), {
+      key: "expressed", cls: "info-bindings info-interactors",
+      empty: entries.length ? null : "structure",
+    });
+    if (!entries.length) { body.appendChild(wrap); return; }
     // One row per target: a target cannot be expressed twice in one region, but the
     // index is built per (target, region) so guard anyway rather than double-list.
     const byId = new Map(entries.map((e) => [e.target.id, e]));
     const families = data.meta.receptorFamilyLabels || {};
-    const wrap = el("div", "info-bindings info-interactors");
-    wrap.dataset.tourSec = "expressed"; // guided-tour section anchor
-    wrap.appendChild(heading("h3", `${t("structure.expressed")} (${byId.size})`,
-      t("structure.expressedSub")));
     wrap.appendChild(el("p", "info-caption", t("structure.expressedCaption")));
     const groups = groupTargetsBySystem([...byId.values()].map((e) => e.target),
       () => 1);
@@ -192,17 +188,14 @@ export function makeExpression(P) {
    * @param {?string} [tourSec] guided-tour section anchor (`data-tour-sec`)
    */
   const appendFoundIn = (owner, bases, tourSec = null) => {
-    const head = heading("h3", t("receptor.foundIn"), t("receptor.foundInSub"));
     // No region and not ubiquitous: a stub with no CNS role, said in its own words.
-    if (!owner.ubiquitous && !owner.locationNames.length) {
-      body.appendChild(emptySection(head, owner.kind === "receptor" ? "receptor" : "target",
-        { tourSec, icon: "regions", cls: "info-locations", text: t("receptor.noRole") }));
-      return;
-    }
-    const where = el("div", "info-locations");
-    where.dataset.icon = "regions";
-    if (tourSec) where.dataset.tourSec = tourSec;
-    where.appendChild(head);
+    const none = !owner.ubiquitous && !owner.locationNames.length;
+    const noRole = t("receptor.noRole"); // body text, kept out of the heading call
+    const where = panelSection(t("receptor.foundIn"), t("receptor.foundInSub"), {
+      key: tourSec, icon: "regions", cls: "info-locations",
+      empty: none ? (owner.kind === "receptor" ? "receptor" : "target") : null, text: noRole,
+    });
+    if (none) { body.appendChild(where); return; }
     if (owner.ubiquitous) {
       const p = el("p", "info-desc info-desc-pilled", t("receptor.ubiquitous"));
       const u = owner.ubiquitousInfo;

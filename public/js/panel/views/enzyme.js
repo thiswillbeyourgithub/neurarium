@@ -2,7 +2,7 @@
 // and the population variability of its metabolizer phenotypes.
 
 import { attachTip } from "../tooltip.js";
-import { emptySection } from "../dom.js";
+import { panelSection } from "../dom.js";
 
 const { t } = window.__I18N__;
 
@@ -40,10 +40,12 @@ export function showEnzyme(P, enzyme) {
   // end: each row carries the very grade pill the parent drug's panel shows, and
   // clicks through to that parent, where the metabolite is listed.
   const made = enzyme.metabolites || [];
+  const formsBox = panelSection(t("enzyme.forms"), t("enzyme.formsSub"), {
+    icon: "forms", cls: "info-bindings info-metabolites", empty: made.length ? null : "enzyme",
+  });
+  body.appendChild(formsBox);
   if (made.length) {
-    const box = el("div", "info-bindings info-metabolites");
-    box.dataset.icon = "forms";
-    box.appendChild(el("h3", null, `${t("enzyme.forms")} (${made.length})`));
+    const box = formsBox;
     const ul = el("ul");
     for (const { drug, metabolite, formedBy } of made) {
       const li = el("li");
@@ -60,10 +62,6 @@ export function showEnzyme(P, enzyme) {
       ul.appendChild(li);
     }
     box.appendChild(ul);
-    body.appendChild(box);
-  } else {
-    body.appendChild(emptySection(el("h3", null, t("enzyme.forms")), "enzyme",
-      { icon: "forms" }));
   }
 
   // How fast people clear a drug through this isoform, and how common each speed
@@ -72,22 +70,28 @@ export function showEnzyme(P, enzyme) {
   // something different to a poor metabolizer than to a normal one. One graded
   // node for the whole profile, so one pill on the heading.
   const variability = enzyme.variability;
+  const varBox = panelSection(t("enzyme.variability"), t("enzyme.variabilitySub"),
+    { icon: "variability", cls: "info-bindings info-variability" });
+  // One graded node for the whole profile, so one pill on the heading.
+  if (variability) varBox.querySelector("h3").appendChild(nodePill(variability));
+  // Shown even with no profile, never as a greyed bar: 13 of the 18 isoforms we model have
+  // no published profile, the two the drug roster leans on hardest among them
+  // (CYP3A4 clears 109 of the drugs here, CYP1A2 46), and a reader who sees a
+  // bar chart on CYP2D6 and nothing on CYP3A4 would read the blank as "not
+  // variable". It carries no pill because it is a statement about this dataset
+  // and its corpus's scope, not a sourced claim about the enzyme.
+  varBox.appendChild(el("p", "var-caveat",
+    t(variability ? "enzyme.variabilityCaveat" : "enzyme.variabilityNone")));
+  // Where these numbers come from, and where to go past them: we publish one
+  // profile per isoform we model, PharmFreq publishes the whole atlas. A lookup
+  // link like the ClinPGx one on a drug's Metabolism section, so no pill: the
+  // pill on the heading above already names the source of the claim itself.
+  const freqRow = el("div", "info-wiki");
+  freqRow.appendChild(el("span", null, t("info.frequencies")));
+  appendLookupLink(freqRow, "info.pharmfreq", PHARMFREQ_URL, "info.pharmfreqTitle");
+  varBox.appendChild(freqRow);
   if (variability) {
-    const box = el("div", "info-bindings info-variability");
-    box.dataset.icon = "variability";
-    const head = el("h3", null, t("enzyme.variability"));
-    head.appendChild(nodePill(variability));
-    box.appendChild(head);
-    box.appendChild(el("p", "var-caveat", t("enzyme.variabilityCaveat")));
-    // Where these numbers come from, and where to go past them: we publish one
-    // profile per isoform we model, PharmFreq publishes the whole atlas. A lookup
-    // link like the ClinPGx one on a drug's Metabolism section, so no pill: the
-    // pill on the heading above already names the source of the claim itself.
-    const freqRow = el("div", "info-wiki");
-    freqRow.appendChild(el("span", null, t("info.frequencies")));
-    appendLookupLink(freqRow, "info.pharmfreq", PHARMFREQ_URL,
-      "info.pharmfreqTitle");
-    box.appendChild(freqRow);
+    const box = varBox;
     // The key doubles as the caption: PM/IM/NM/UM are jargon, and the colour a
     // reader is about to see in every bar is defined here once rather than in a
     // tooltip they would have to hunt for.
@@ -120,32 +124,16 @@ export function showEnzyme(P, enzyme) {
       ul.appendChild(li);
     }
     box.appendChild(ul);
-    body.appendChild(box);
-  } else {
-    // An empty section rather than no section: 13 of the 18 isoforms we model have
-    // no published profile, the two the drug roster leans on hardest among them
-    // (CYP3A4 clears 109 of the drugs here, CYP1A2 46), and a reader who sees a
-    // bar chart on CYP2D6 and nothing on CYP3A4 would read the blank as "not
-    // variable". It carries no pill because it is a statement about this dataset
-    // and its corpus's scope, not a sourced claim about the enzyme.
-    const box = el("div", "info-bindings info-variability");
-    box.dataset.icon = "variability";
-    box.appendChild(el("h3", null, t("enzyme.variability")));
-    box.appendChild(el("p", "var-caveat", t("enzyme.variabilityNone")));
-    const freqRow = el("div", "info-wiki");
-    freqRow.appendChild(el("span", null, t("info.frequencies")));
-    appendLookupLink(freqRow, "info.pharmfreq", PHARMFREQ_URL,
-      "info.pharmfreqTitle");
-    box.appendChild(freqRow);
-    body.appendChild(box);
   }
+  body.appendChild(varBox);
 
   const rows = enzyme.rows || [];
-  const wrap = el("div", "info-bindings info-interactors");
-  wrap.dataset.icon = "drugs";
-  wrap.appendChild(el("h3", null, `${t("enzyme.drugs")} (${rows.length})`));
+  const noDrugs = t("enzyme.noDrugs"); // body text, kept out of the heading call
+  const wrap = panelSection(t("enzyme.drugs"), t("enzyme.drugsSub"), {
+    icon: "drugs", cls: "info-bindings info-interactors",
+    empty: rows.length ? null : "enzyme", text: noDrugs,
+  });
   if (!rows.length) {
-    wrap.appendChild(el("p", "info-desc", t("enzyme.noDrugs")));
     body.appendChild(wrap);
     finishBody();
     return;

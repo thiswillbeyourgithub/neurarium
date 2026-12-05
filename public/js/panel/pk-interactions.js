@@ -32,10 +32,9 @@ export function pkInteractionsSection(P, drug) {
       "panel-subsec-title"), "drug", withOtherForms(drug, (d) => edgesOf(d).length,
       { tourSec: "pk", cls: "info-interactors" }));
   }
-  // The last subsection of the drug's Metabolism section (an <h4>, see subSection),
-  // the count in its title so the reader sees how many rows follow. info-interactors
-  // reuses that section's .drug-cat sub-heading style.
-  const pkWrap = subSection(`${t("drug.pkInteractions")} (${edges.length})`,
+  // The last subsection of the drug's Metabolism section (an <h4>, see subSection).
+  // info-interactors reuses that section's .drug-cat sub-heading style.
+  const pkWrap = subSection(t("drug.pkInteractions"),
     "info-interactors", t("drug.pkInteractionsSub"));
   pkWrap.dataset.tourSec = "pk"; // guided-tour section anchor
   pkWrap.appendChild(el("p", "legend-caption", t("drug.pkInteractionsHint")));

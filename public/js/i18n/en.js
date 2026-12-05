@@ -643,6 +643,7 @@ window.__I18N_MESSAGES__.en = {
   "targets.interactingDrugs": "Ligands (drugs)",
   "targets.interactingDrugsSub": "Drugs that bind it",
   "targets.bySubtype": "By receptor subtype",
+  "targets.bySubtypeSub": "The drugs that act on each subtype of this receptor group.",
   "target.polarity": "Effect of blockade on tone",
   "target.polarityVesicular": "Vesicular transporter (blocking depletes stores, lowers tone)",
   "target.polarityAutoreceptor": "Presynaptic inhibitory autoreceptor (blocking raises tone)",
@@ -956,10 +957,13 @@ window.__I18N_MESSAGES__.en = {
   "drug.pkHeadLoweredBy": "Its level could be lowered by",
   "enzyme.heading": "Metabolic enzyme",
   "enzyme.drugs": "Substrates, inhibitors & inducers",
+  "enzyme.drugsSub": "The drugs this enzyme clears, and those that slow it down or speed it up.",
   "enzyme.forms": "Active metabolites it forms",
+  "enzyme.formsSub": "The active metabolites this enzyme makes from a drug.",
   "enzyme.formsOf": "from {drug}",
   "enzyme.noDrugs": "No drug recorded at this enzyme yet.",
   "enzyme.variability": "How fast people clear it",
+  "enzyme.variabilitySub": "How common slow and fast metabolizers are in each population.",
   "enzyme.variabilityCaveat":
     "How common each clearance speed is, per broad population group. These are "
     + "frequencies across study cohorts, not a prediction about any one person: "

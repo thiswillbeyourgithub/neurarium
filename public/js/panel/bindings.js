@@ -1,7 +1,7 @@
 // Drug-binding rows: the Ki chip with its corpus reference, the effect glyph, the
 // binding row itself, and the lists of drugs acting on a target (grouped by category).
 
-import { emptySection, heading } from "./dom.js";
+import { nestedSection, panelSection } from "./dom.js";
 import { bindingKi, EFFECT_GLYPHS } from "./format.js";
 
 const { t } = window.__I18N__;
@@ -259,15 +259,10 @@ export function makeBindings(P) {
   // `kind`: "receptor" | "target", the empty section's wording.
   const appendInteractingDrugs = (targetId, kind) => {
     const { list, borrowed } = interactorsOf(targetId);
-    if (!list.length && !borrowed.length) {
-      body.appendChild(emptySection(heading("h3", t("targets.interactingDrugs"),
-        t("targets.interactingDrugsSub")), kind, { tourSec: "drugs" }));
-      return;
-    }
-    const wrap = el("div", "info-bindings info-interactors");
-    wrap.dataset.tourSec = "drugs"; // guided-tour section anchor
-    wrap.appendChild(heading("h3", `${t("targets.interactingDrugs")} (${list.length})`,
-      t("targets.interactingDrugsSub")));
+    const none = !list.length && !borrowed.length;
+    const wrap = panelSection(t("targets.interactingDrugs"), t("targets.interactingDrugsSub"),
+      { key: "drugs", cls: "info-bindings info-interactors", empty: none ? kind : null });
+    if (none) { body.appendChild(wrap); return; }
     appendDrugsByCategory([...list, ...borrowed], wrap);
     body.appendChild(wrap);
   };
@@ -283,23 +278,19 @@ export function makeBindings(P) {
     const withDrugs = subtypes
       .map(interactorsOf)
       .filter((s) => s.list.length || s.borrowed.length);
-    if (!withDrugs.length) {
-      body.appendChild(emptySection(el("h3", null, t("targets.bySubtype")), "target",
-        { icon: "drugs" }));
-      return;
-    }
-    const wrap = el("div", "info-bindings info-interactors info-subtype-interactors");
-    wrap.dataset.icon = "drugs";
-    wrap.appendChild(el("h3", null, t("targets.bySubtype")));
+    const wrap = panelSection(t("targets.bySubtype"), t("targets.bySubtypeSub"), {
+      key: "bySubtype", icon: "drugs", cls: "info-bindings info-interactors info-subtype-interactors",
+      empty: withDrugs.length ? null : "target",
+    });
+    if (!withDrugs.length) { body.appendChild(wrap); return; }
     for (const { list, borrowed } of withDrugs) {
       const rows = [...list, ...borrowed];
       // The subtype's display name comes off the resolved binding (localized), so it
       // needs no separate receptor lookup and stays in sync with the drug panel.
       const name = (rows[0].binding && rows[0].binding.targetName) || "";
-      const details = el("details", "disclosure subtype-group");
-      details.appendChild(el("summary", null, `${name} (${list.length})`));
-      appendDrugsByCategory(rows, details);
-      wrap.appendChild(details);
+      const { sec, body: inner } = nestedSection(name, { key: rows[0].binding?.target || null });
+      appendDrugsByCategory(rows, inner);
+      wrap.appendChild(sec);
     }
     body.appendChild(wrap);
   };
