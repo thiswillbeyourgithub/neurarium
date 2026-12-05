@@ -20,6 +20,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools" / "fetch"))
 sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
 import apply_bioavailability as A  # noqa: E402
+import fetch_bioavailability as F  # noqa: E402
 from judged_fixture import fill  # noqa: E402
 from data_generators import bioavailability as B  # noqa: E402
 from data_generators.provenance import _quote_sources  # noqa: E402
@@ -84,6 +85,36 @@ class FigureGateTest(unittest.TestCase):
         meta = B.meta_labels()
         self.assertEqual(list(meta), list(B.ROUTES))
         self.assertEqual(meta["oral"], {"en": "oral", "fr": "orale"})
+
+
+class DrugboxRowTest(unittest.TestCase):
+    """A drugbox row naming its route is offered whole, a route-less one never."""
+
+    ARTICLE = ("Codeine\nBioavailability | c. 60% (by mouth)\n"
+               "Bioavailability | 76%\nProtein binding | 7-25%\n")
+
+    def test_route_naming_row_offered_whole(self):
+        rows = F.drugbox_rows(self.ARTICLE, "codeine")
+        self.assertEqual([r["line"] for r in rows], ["Bioavailability | c. 60% (by mouth)"])
+        self.assertEqual(rows[0]["named"], ["oral"])
+        # The shared sentence split would have cut it at "c.", losing "Bioavailability".
+        self.assertEqual(B.named("60% (by mouth)"), [])
+
+    def test_route_less_row_refused(self):
+        self.assertEqual(F.drugbox_rows("Bioavailability | 76%\n", "x"), [])
+        self.assertEqual(F.drugbox_rows("Bioavailability | IV/IM\n", "x"), [])  # no figure
+
+    def test_row_replaces_its_fragments_in_place(self):
+        row = {"corpus": "wikipedia_pharm", "page": "clobazam",
+               "line": "Bioavailability | Rapidly absorbed; 87%–95% (oral)", "named": ["oral"]}
+        cands = [{"corpus": "wikipedia_pharm", "page": "clobazam", "line": "other 90% oral"},
+                 {"corpus": "wikipedia_pharm", "page": "clobazam", "line": "87%–95% (oral)"},
+                 {"corpus": "dailymed", "page": "x", "line": "87%–95% (oral)"}]
+        out = F.with_rows(cands, [row])
+        self.assertEqual([c["line"] for c in out],
+                         ["other 90% oral", row["line"], "87%–95% (oral)"])
+        # No fragment offered: the row goes first (the article first).
+        self.assertEqual(F.with_rows(cands[2:], [row])[0], row)
 
 
 class FakePages:
