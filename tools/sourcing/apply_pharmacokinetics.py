@@ -43,9 +43,11 @@ from lib import worklist_io  # noqa: E402 (the one judged / worklist reader)
 from data_generators import formulations as F  # noqa: E402 (placed: a T½ already on a formulation)
 
 # The corpora a judged quote may cite (``corpus`` defaults to ``stahl``): Stahl's
-# monograph prose, then the drug's (or the metabolite's) own English Wikipedia article.
+# monograph prose, the drug's (or the metabolite's) own English Wikipedia article, then a
+# held paper (#25, ``page`` = the paper key) where neither states it (nortropatepine).
 PAGES = {"stahl": ROOT / "data_sources" / "books" / "stahl" / "pages",
-         "wikipedia_pharm": ROOT / "data_sources" / "wikipedia" / "pages"}
+         "wikipedia_pharm": ROOT / "data_sources" / "wikipedia" / "pages",
+         "papers": ROOT / "data_sources" / "papers" / "pages"}
 JUDGED_PATH = ROOT / "tools" / "generated_cache" / "pk_judged.json"
 
 sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
