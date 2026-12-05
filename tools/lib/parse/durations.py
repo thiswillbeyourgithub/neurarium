@@ -29,11 +29,12 @@ def _range_re(units: str) -> re.Pattern:
     """One English duration: a number, optionally a range, then one of ``units``.
 
     A range is "X-Y" (the en dash Stahl uses, "24–48"), "X to Y", or "between X and Y";
-    a bare "X and Y" is a list, never a range.
+    a bare "X and Y" is a list, never a range. A compound adjective hyphenates the unit
+    ("23–45-hour half-life"), so a hyphen may stand where the space would.
     """
     return re.compile(
         rf"(?P<between>\bbetween\s+)?(?P<lo>{_NUM})\s*"
-        rf"(?:[-–]|to|(?(between)and|(?!)))?\s*(?P<hi>{_NUM})?\s*(?P<unit>{units})s?\b",
+        rf"(?:[-–]|to|(?(between)and|(?!)))?\s*(?P<hi>{_NUM})?(?:\s*|-)(?P<unit>{units})s?\b",
         re.IGNORECASE)
 
 

@@ -40,6 +40,15 @@ class RangeTest(unittest.TestCase):
         self.assertEqual(D.durations_in_fr("entre 1,5 et 3 heures"),
                          [{"hours": 1.5, "hours_max": 3.0}])
 
+    def test_hyphenated_compound_keeps_its_low_end(self):
+        # Stahl's "23–45-hour half-life" read as a lone 45 h (the range ending in "-hour").
+        for parser in (D.durations_in, D.durations_in_abstract):
+            self.assertEqual(parser("Parent drug has 23–45-hour half-life"),
+                             [{"hours": 23.0, "hours_max": 45.0}])
+            self.assertEqual(parser("Parent drug 2–3-day half-life"),
+                             [{"hours": 48.0, "hours_max": 72.0}])
+            self.assertEqual(parser("a 5-hour half-life"), [{"hours": 5.0}])
+
     def test_bare_and_stays_a_list(self):
         # The label parser keeps its one-figure-per-unit reading, the abstract one a list.
         self.assertEqual(D.durations_in("2 and 3 hours"), [{"hours": 3.0}])
