@@ -824,6 +824,114 @@
    }
   ]
  },
+ "cenobamate": {
+  "candidates": [
+   {
+    "index": 0,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.1",
+    "quote": "Ontozry est indiqué chez l’adulte atteint d’une épilepsie non contrôlée par au moins deux traitements antérieurs, pour le traitement en association des crises partielles avec ou sans généralisation secondaire.",
+    "qid": "5ff69b26"
+   },
+   {
+    "index": 1,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.2",
+    "quote": "Tableau 1: Posologie recommandée chez les adultes atteints de crises d’épilepsie partielles",
+    "qid": "b98d2f75"
+   },
+   {
+    "index": 2,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.2",
+    "quote": "Il est recommandé d’arrêter progressivement le traitement, afin de réduire le risque de crises d’épilepsie par effet rebond (c.-à-d. sur au moins 2 semaines), sauf si un arrêt brutal est requis pour des raisons de sécurité.",
+    "qid": "d0562ce0"
+   },
+   {
+    "index": 3,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.2",
+    "quote": "Les études cliniques sur le cénobamate n’ont pas inclus suffisamment de patients âgés de 65 ans et plus pour déterminer si leur réponse au traitement est différente de celle des patients plus jeunes. Les sujets âgés traités par antiépileptiques semblent présenter une plus grande incidence de réactions indésirables tels que fatigue, troubles de la marche, chutes, ataxie, troubles de l’équilibre, étourdissements et somnolence. En général, il convient d’être prudent dans l’adaptation posologique pour un patient âgé et commencer par la limite basse de l’intervalle posologique, afin de tenir compte de la diminution des fonctions rénale et hépatique, plus fréquente dans cette population ainsi que des comorbidités et interactions potentielles chez ces patients polymédiqués (voir rubrique 4.4).",
+    "qid": "07d483b7"
+   },
+   {
+    "index": 4,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.4",
+    "quote": "Des idées et comportements suicidaires ont été rapportés chez des patients traités par des médicaments antiépileptiques incluant le cénobamate. Une méta-analyse des études randomisées contre placebo portant sur des médicaments antiépileptiques a également montré une légère augmentation du risque d’idées et de comportements suicidaires. Le mécanisme de ce risque est inconnu. Une surveillance du patient est donc nécessaire afin de détecter des signes d’idées et comportements suicidaires et un traitement approprié doit être envisagé. Il convient de conseiller aux patients (et à leurs aidants) de consulter un médecin en cas d’apparition de signes d’idées ou de comportements suicidaires.",
+    "qid": "421ae9ae"
+   },
+   {
+    "index": 5,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.4",
+    "quote": "Une réaction médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS [Drug Reaction with Eosinophilia and Systemic Symptoms]), qui peut engager le pronostic vital ou être mortelle, a été rapportée avec le cénobamate lorsque le traitement a été instauré à des doses plus élevées puis soumis à une augmentation rapide (hebdomadaire ou plus rapprochée) (voir rubrique 4.8). Aucun cas de syndrome DRESS n’a été rapporté dans une étude de sécurité en ouvert menée auprès de 1 340 patients épileptiques lorsque le cénobamate était instauré à 12,5 mg/jour avec augmentation de la dose toutes les deux semaines. Au moment de la prescription, les patients doivent être informés des signes et symptômes du syndrome DRESS et la survenue de réactions cutanées doit être étroitement surveillée. Les symptômes du syndrome DRESS comprennent généralement, mais non exclusivement, de la fièvre, une éruption cutanée associée à l’atteinte d’autres systèmes d’organes, une lymphadénopathie, des anomalies des tests de la fonction hépatique et une éosinophilie. Il est important de noter que des manifestations précoces d’hypersensibilité, telles que la fièvre ou une lymphadénopathie peuvent être présentes même si l’éruption cutanée n’est pas visible. Si des signes et symptômes évocateurs de ces réactions apparaissent, le cénobamate doit être immédiatement arrêté et un autre traitement doit être envisagé (le cas échéant).",
+    "qid": "729c9714"
+   },
+   {
+    "index": 6,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.4",
+    "quote": "Des élévations des enzymes hépatiques ainsi que de rares cas d’atteinte hépatique sévère avec insuffisance hépatique ont été rapportés chez des patients traités par le cénobamate. De nombreux cas sont survenus dans le contexte clinique d’une polythérapie avec d’autres médicaments antiépileptiques (voir rubrique 4.8). Les transaminases sériques (ALAT et ASAT), la gamma-glutamyl-transférase (GGT), les phosphatases alcalines et la bilirubine totale doivent être évaluées avant l’initiation du cénobamate et surveillées pendant le traitement. En cas de suspicion ou de découverte d’une atteinte hépatique, une réduction de la dose ou l’arrêt du cénobamate doit être envisagé.",
+    "qid": "8a815d6e"
+   },
+   {
+    "index": 7,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.4",
+    "quote": "Un raccourcissement dose-dépendant de l’intervalle QTcF a été observé avec le cénobamate. Aucun raccourcissement de l’intervalle QTcF en dessous de 340 ms n’a été observé (voir rubrique 5.1). Les études cliniques n’ont pas montré que l’association du cénobamate avec d’autres antiépileptiques intensifiait le raccourcissement de l’intervalle QT. Les cliniciens doivent faire preuve de prudence lors de la prescription de cénobamate en association avec d’autres médicaments connus pour raccourcir l’intervalle QT.",
+    "qid": "405a80b5"
+   },
+   {
+    "index": 8,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "5.1",
+    "quote": "Classe pharmacothérapeutique: antiépileptiques, autres antiépileptiques, Code ATC: N03AX25.",
+    "qid": "432bb1b6"
+   },
+   {
+    "index": 9,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "5.1",
+    "quote": "Le cénobamate est une petite molécule avec un double mécanisme d’action. C’est un modulateur allostérique positif de sous-types du canal ionique de l’acide γ-aminobutyrique (GABAA), qui ne se lie pas au site de liaison des benzodiazépines. Le cénobamate réduit les décharges neuronales répétitives en améliorant l’inactivation des canaux sodiques et en inhibant la persistance du courant sodique. Le mécanisme d’action précis par lequel le cénobamate exerce ses effets thérapeutiques chez les patients présentant des crises d’épilepsie focales est inconnu.",
+    "qid": "90c9993a"
+   },
+   {
+    "index": 10,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "5.1",
+    "quote": "L’efficacité du cénobamate comme traitement adjuvant dans les crises d’épilepsie partielles a été étudiée dans une étude multicentrique, randomisée, en double aveugle et contrôlée par placebo, chez des patients adultes dont l’épilepsie partielle n’était pas correctement contrôlée par les traitements antiépileptiques antérieurs. Les patients ont été traités par un à trois médicaments antiépileptiques concomitants, maintenus à posologie stable au cours de l’étude en double aveugle. La dose quotidienne de cénobamate était de 100 à 400 mg/jour. L’étude comportait une période initiale de 8 semaines, pendant laquelle les patients devaient présenter au moins 3 ou 4 crises épileptiques partielles sur 28 jours et aucune période sans crise dépassant 3 à 4 semaines, suivie d’une période de traitement de 18 semaines dont 12 semaines à dose fixe. Les médicaments antiépileptiques les plus fréquemment pris en début d’étude étaient le lévétiracétam, la lamotrigine, la carbamazépine et le lacosamide. Tous les sujets ayant intégré l’étude ont continué à présenter des crises, bien qu’une majorité avait déjà reçu 2 médicaments antiépileptiques ou plus. Plus de 80 % des patients prenaient deux médicaments antiépileptiques concomitants ou plus au moment de l’inclusion dans l’étude. Les résultats d’efficacité sont résumés dans le tableau 3.",
+    "qid": "80e6c282"
+   },
+   {
+    "index": 11,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "5.1",
+    "quote": "L’étude a comparé des doses de cénobamate de 100 mg/jour, 200 mg/jour et 400 mg/jour à un placebo, en plus du traitement de fond. Les sujets recevaient un traitement de fond à dose stable composé d’un à trois médicaments antiépileptiques. Les patients ont débuté le traitement à une dose quotidienne de 50 mg, laquelle a été ensuite augmentée de 50 mg/jour chaque semaine jusqu’à atteindre 200 mg/jour, puis de 100 mg/jour chaque semaine chez les sujets randomisés à 400 mg/jour.",
+    "qid": "3cf468e2"
+   },
+   {
+    "index": 12,
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "5.1",
+    "quote": "L’Agence européenne des médicaments a différé l’obligation de soumettre les résultats d’études réalisées avec Ontozry dans un ou plusieurs sous-groupes de la population pédiatrique atteinte d’épilepsie (voir rubrique 4.2 pour les informations concernant l’usage pédiatrique).",
+    "qid": "7c08dc3d"
+   }
+  ]
+ },
  "chlorpromazine": {
   "candidates": [
    {
@@ -1595,6 +1703,122 @@
    }
   ]
  },
+ "felbamate": {
+  "candidates": [
+   {
+    "index": 0,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.1",
+    "quote": "Le felbamate n'est pas indiqué comme traitement antiépileptique de première intention. Le felbamate peut être prescrit dans l'indication suivante après une évaluation soigneuse du rapport risque/bénéfice prenant en compte le risque de toxicité hématologique, en particulier d'aplasie médullaire, et d'hépatotoxicité sévère. Le risque potentiel lié à l'utilisation du felbamate doit être mis en balance avec les risques associés à l'absence de traitement médical approprié.",
+    "qid": "b77840dd"
+   },
+   {
+    "index": 1,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.1",
+    "quote": "Syndrome de Lennox-Gastaut : en complément du traitement antérieur, traitement du syndrome de Lennox-Gastaut chez les patients à partir de 4 ans, non contrôlé par les autres médicaments antiépileptiques appropriés disponibles.",
+    "qid": "7d2dbf29"
+   },
+   {
+    "index": 2,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.1",
+    "quote": "Une évaluation rigoureuse de l'efficacité du felbamate doit être effectuée après 2 à 3 mois de traitement. Seuls les patients pour lesquels une amélioration clinique majeure de leur syndrome épileptique (i.e. réduction marquée de la fréquence des crises ou de leur sévérité) aura été constatée dans ce laps de temps devront continuer le traitement par le felbamate (voir rubrique 4.4).",
+    "qid": "4159df4f"
+   },
+   {
+    "index": 3,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.2",
+    "quote": "Le felbamate doit uniquement être utilisé sous la surveillance d’un neurologue ou d’un pédiatre possédant une expérience dans le traitement de l’épilepsie.",
+    "qid": "ffd62a03"
+   },
+   {
+    "index": 4,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.2",
+    "quote": "En association avec d'autres antiépileptiques : le felbamate administré en association avec la carbamazépine, la phénytoïne, le phénobarbital ou l'acide valproïque peut augmenter l'incidence de leurs effets indésirables respectifs (voir rubrique 4.5). La posologie initiale recommandée pour le felbamate est de 600 mg à 1 200 mg/jour, administrée en 2 ou 3 prises. Chez les patients déjà traités par carbamazépine, phénytoïne, phénobarbital, et/ou acide valproïque, la posologie de ces produits doit être réduite de 20 % à 30 % lors de l'introduction du felbamate.",
+    "qid": "b9bc3bdb"
+   },
+   {
+    "index": 5,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.2",
+    "quote": "La posologie quotidienne du felbamate peut alors être augmentée par paliers de 600 à 1 200 mg à intervalles d'environ une semaine, jusqu'à un maximum de 3 600 mg/jour administrés en 3 à 4 prises. Une adaptation des doses de carbamazépine, de phénytoïne, de phénobarbital, et d'acide valproïque peut être nécessaire en fonction de l'augmentation de la posologie du felbamate. Cependant, les interactions médicamenteuses sont dose-dépendantes et sont sujettes à variabilité inter-individuelle. Par conséquent, tout ajustement de posologie des antiépileptiques associés doit être basé non seulement sur les taux plasmatiques à l'état d’équilibre, mais aussi sur l'observation clinique.",
+    "qid": "49b187db"
+   },
+   {
+    "index": 6,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.2",
+    "quote": "En association avec d'autres antiépileptiques : le felbamate administré en association avec la carbamazépine, la phénytoïne, le phénobarbital ou l'acide valproïque peut augmenter l'incidence de leurs effets indésirables respectifs (voir rubrique 4.5). La posologie initiale recommandée pour le felbamate est de 7,5 mg/kg/jour à 15 mg/kg/jour, administrés en 2 ou 3 prises. Chez les patients déjà traités par carbamazépine, phénytoïne, phénobarbital et/ou acide valproïque, la posologie de ces produits doit être réduite de 20 % à 30 % lors de l'introduction du felbamate. La posologie quotidienne du felbamate peut alors être augmentée par paliers de 7,5 mg/kg à 15 mg/kg à intervalle d'une semaine au moins, jusqu'à un maximum de 45 mg/kg/jour (sans dépasser 3 600 mg/jour) administrés en 3 à 4 prises. Une adaptation des doses de carbamazépine, de phénytoïne, de phénobarbital et/ou d'acide valproïque peut être nécessaire en fonction de l'augmentation de la posologie du felbamate. Cependant, les interactions médicamenteuses sont dose-dépendantes et sont sujettes à variabilité inter-individuelle. Par conséquent, tout ajustement de posologie des antiépileptiques associés doit être basé non seulement sur les taux plasmatiques à l'état d’équilibre, mais aussi sur l'observation clinique.",
+    "qid": "b47160a0"
+   },
+   {
+    "index": 7,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.4",
+    "quote": "Les antiépileptiques, notamment le felbamate, ne doivent pas, en général, être interrompus brutalement, en raison d'une possible augmentation de la fréquence des crises convulsives. Cependant, si la gravité du ou des effet(s) indésirable(s) justifie un arrêt immédiat, une surveillance médicale attentive est obligatoire.",
+    "qid": "1a9400ff"
+   },
+   {
+    "index": 8,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.4",
+    "quote": "Comme rapporté avec les autres antiépileptiques, certains patients peuvent présenter une augmentation de la fréquence des crises ou l’apparition de nouveaux types de crises (voir rubrique 4.8). Ces phénomènes peuvent résulter d’un surdosage, d’une diminution des concentrations plasmatiques du traitement antiépileptique administré parallèlement, ou d’un effet paradoxal.",
+    "qid": "a1c60abf"
+   },
+   {
+    "index": 9,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "4.4",
+    "quote": "Des idées et comportements suicidaires ont été rapportés chez des patients traités par des antiépileptiques dans plusieurs indications. Une méta-analyse d’essais randomisés, contrôlés versus placebo portant sur des antiépileptiques a également montré une légère augmentation du risque d’idées et de comportements suicidaires. Les causes de ce risque ne sont pas connues et les données disponibles n’excluent pas la possibilité d’une augmentation de ce risque pour le felbamate.",
+    "qid": "87f3f5ea"
+   },
+   {
+    "index": 10,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "5.1",
+    "quote": "Classe pharmacothérapeutique : Système nerveux, antiépileptique, code ATC : N03AX10.",
+    "qid": "8f026fef"
+   },
+   {
+    "index": 11,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "5.1",
+    "quote": "Le felbamate est un nouvel antiépileptique, tant du point de vue chimique que pharmacologique. Il s'agit d'un dicarbamate dont la structure diffère de celle des autres carbamates connus. Son mécanisme d'action précis n'est pas élucidé.",
+    "qid": "93abd246"
+   },
+   {
+    "index": 12,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "5.1",
+    "quote": "Lors des études précliniques pharmacologiques, le profil anti-convulsivant du felbamate a été démontré grâce à de nombreux modèles animaux. Chez la souris, le felbamate est efficace tant sur les crises induites par électrochoc maximal que par injection sous-cutanée de pentylène-tétrazole. Il est également efficace sur les crises déclenchées par la picrotoxine et la bicuculline. L'efficacité du felbamate sur les modèles de crises déclenchées chimiquement ou par électrochoc maximal suggère que le produit exerce son activité antiépileptique en élevant le seuil épileptogène et en prévenant la généralisation des crises.",
+    "qid": "cf09245b"
+   },
+   {
+    "index": 13,
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "5.1",
+    "quote": "Le felbamate a été administré à des doses uniques allant jusqu'à 1 200 mg ou des doses multiples de 200 mg à 600 mg, deux fois par jour pendant 28 jours, chez des volontaires sains. Des sujets épileptiques (avec crises partielles) ont été traités jusqu'à 28 jours et 6 semaines par des doses de 800 mg et 1 200 mg 2 fois par jour, respectivement. Ces essais n'ont montré aucun effet indésirable significatif au niveau des principaux systèmes de l'organisme : SNC, appareil cardio-vasculaire, système hématopoïétique, rénal, hépatique ou respiratoire.",
+    "qid": "a2772b40"
+   }
+  ]
+ },
  "fenfluramine": {
   "candidates": [
    {
@@ -1921,6 +2145,370 @@
    }
   ]
  },
+ "fosphenytoin": {
+  "candidates": [
+   {
+    "index": 0,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.1",
+    "quote": "pour le contrôle de l'état de mal épileptique de type tonico-clonique (grand mal) (voir rubrique 4.2).",
+    "qid": "b9895a2a"
+   },
+   {
+    "index": 1,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.1",
+    "quote": "pour la prévention et le traitement des crises convulsives survenant après une intervention neurochirurgicale et/ou un traumatisme crânien.",
+    "qid": "6f27dd4a"
+   },
+   {
+    "index": 2,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "PRODILANTIN ne doit pas être administré par voie IM dans les situations d'urgence telles que l'état de mal épileptique.",
+    "qid": "1b10c2a6"
+   },
+   {
+    "index": 3,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Mal épileptique",
+    "qid": "4abb1c9f"
+   },
+   {
+    "index": 4,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "A.1.Etat de mal épileptique",
+    "qid": "ea6d361b"
+   },
+   {
+    "index": 5,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "L’administration intramusculaire (IM) de fosphénytoïne n’est pas recommandée pour traiter l'état de mal épileptique.",
+    "qid": "810a5323"
+   },
+   {
+    "index": 6,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Pour maîtriser rapidement les crises en cas d'état de mal épileptique, administrer du diazépam ou du lorazépam par voie IV avant d'administrer de la fosphénytoïne.",
+    "qid": "3c7e68ee"
+   },
+   {
+    "index": 7,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Si l’administration de fosphénytoïne ne permet pas d’arrêter les crises, il faut envisager d'utiliser d'autres antiépileptiques.",
+    "qid": "0a4e1d62"
+   },
+   {
+    "index": 8,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 1: Dose de charge à administrer dans l’état de mal épileptique chez l’adulte",
+    "qid": "510f2ec8"
+   },
+   {
+    "index": 9,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 1 DOSE DE CHARGE : état de mal épileptique (Adultes)",
+    "qid": "ce8da1bb"
+   },
+   {
+    "index": 10,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 2 : Dose d’entretien à administrer dans l’état de mal épileptique chez l’adulte",
+    "qid": "7779b4cb"
+   },
+   {
+    "index": 11,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 2 DOSE D’ENTRETIEN : état de mal épileptique (Adultes)",
+    "qid": "44f7328b"
+   },
+   {
+    "index": 12,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "A.2. Traitement ou prévention des crises d'épilepsie",
+    "qid": "6d06ffa0"
+   },
+   {
+    "index": 13,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 3: Dose de charge à administrer dans le traitement ou la prévention des crises d’épilepsie chez l’adulte",
+    "qid": "3dbd54f7"
+   },
+   {
+    "index": 14,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 3 DOSE DE CHARGE : traitement ou prévention des crises d’épilepsie (Adultes)",
+    "qid": "ec148d07"
+   },
+   {
+    "index": 15,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 4 : Dose d’entretien à administrer dans le traitement ou la prévention des crises d’épilepsie chez l’adulte",
+    "qid": "3629b297"
+   },
+   {
+    "index": 16,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 4 DOSE D’ENTRETIEN : traitement ou prévention des crises d’épilepsie (Adultes)",
+    "qid": "90286cbc"
+   },
+   {
+    "index": 17,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "B.1. Etat de mal épileptique",
+    "qid": "ff8c3e82"
+   },
+   {
+    "index": 18,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Pour maîtriser rapidement les crises en cas d'état de mal épileptique, il faut administrer du diazépam ou du lorazépam par voie IV avant administration de fosphénytoïne.",
+    "qid": "fa26a18c"
+   },
+   {
+    "index": 19,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Si l’administration de fosphénytoïne ne permet pas de contrôler les crises, il faut envisager d'utiliser d'autres antiépileptiques.",
+    "qid": "076bd66e"
+   },
+   {
+    "index": 20,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 6: Dose de charge à administrer dans l’état de mal épileptique chez l’enfant âgé de 5 ans et plus",
+    "qid": "a8939991"
+   },
+   {
+    "index": 21,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 6 DOSE DE CHARGE : état de mal épileptique (enfants âgés de 5 ans et plus)",
+    "qid": "db292aa0"
+   },
+   {
+    "index": 22,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 7: Dose d’entretien à administrer dans l’état de mal épileptique chez l’enfant âgé de 5 ans et plus",
+    "qid": "7d302093"
+   },
+   {
+    "index": 23,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 7 DOSE D’ENTRETIEN : état de mal épileptique (enfants âgés de 5 ans et plus)",
+    "qid": "5e818ffd"
+   },
+   {
+    "index": 24,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "B.2. Traitement ou prévention des crises d’épilepsie",
+    "qid": "cb236bb4"
+   },
+   {
+    "index": 25,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 8 : Dose de charge à administrer dans le traitement ou la prévention des crises d’épilepsie chez l’enfant âgé de 5 ans et plus",
+    "qid": "505d5782"
+   },
+   {
+    "index": 26,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 8 DOSE DE CHARGE : traitement ou prévention des crises d’épilepsie (enfants âgés de 5 ans et plus)",
+    "qid": "750da2b3"
+   },
+   {
+    "index": 27,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 9: Dose d’entretien à administrer dans le traitement ou la prévention des crises d’épilepsie chez l’enfant âgé de 5 ans et plus",
+    "qid": "bdc3ff65"
+   },
+   {
+    "index": 28,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Tableau 9 DOSE D’ENTRETIEN : traitement ou prévention des crises d’épilepsie (enfants âgés de 5 ans et plus)",
+    "qid": "292e494a"
+   },
+   {
+    "index": 29,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Sauf en cas d'état de mal épileptique, il peut être nécessaire de diminuer la dose de charge et/ou le débit de la perfusion et d'utiliser des doses d'entretien de fosphénytoïne plus faibles ou moins fréquentes en cas de maladie rénale et/ou hépatique et en cas d'hypoalbuminémie. Il faut envisager une réduction de 10 à 25 % de la dose ou du débit, et une surveillance médicale attentive est nécessaire.",
+    "qid": "0f3e8713"
+   },
+   {
+    "index": 30,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.2",
+    "quote": "Un effet antiépileptique optimal sans signes cliniques de toxicité est généralement obtenu pour des concentrations plasmatiques totales de phénytoïne comprises entre 10 et 20 mg/l (40 et 80 micromoles/l) ou pour des concentrations plasmatiques de phénytoïne libre comprises entre 1 et 2 mg/l (4 et 8 micromoles/l).",
+    "qid": "1a85e8b3"
+   },
+   {
+    "index": 31,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "La phénytoïne est inefficace sur les épilepsies de type absences. S'il existe en même temps des crises tonico-cloniques et des absences, il est recommandé d'utiliser une association de médicaments.",
+    "qid": "4920990d"
+   },
+   {
+    "index": 32,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "Epilepsies de type absences",
+    "qid": "0d438eab"
+   },
+   {
+    "index": 33,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "La phénytoïne est inefficace sur les épilepsies de type absences. S’il existe en même temps des crises tonico-cloniques et des absences, il est recommandé d'utiliser une association de médicaments.",
+    "qid": "eaf3c27e"
+   },
+   {
+    "index": 34,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "Crises ou état de mal épileptique déclenchés par le sevrage",
+    "qid": "fc6c7d49"
+   },
+   {
+    "index": 35,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "Un arrêt brutal des antiépileptiques peut augmenter la fréquence des crises et provoquer un état de mal épileptique.",
+    "qid": "a9006943"
+   },
+   {
+    "index": 36,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "Des idées et un comportement suicidaires ont été rapportés chez des patients traités avec des antiépileptiques dans plusieurs indications. Une méta-analyse d’essais randomisés, contrôlés contre placebo de médicaments antiépileptiques a également montré un risque légèrement accru d’idées et de comportements suicidaires. Le mécanisme de ce risque n’est pas connu et les données disponibles n’excluent pas la possibilité d’un risque plus élevé pour la fosphénytoïne.",
+    "qid": "7e0d26bb"
+   },
+   {
+    "index": 37,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "Le syndrome d’hypersensibilité (SHS) ou réaction médicamenteuse avec éosinophilie et symptômes systémiques (DRESS) a été signalé chez les patients prenant des antiépileptiques, y compris la phénytoïne et la fosphénytoïne. Certaines de ces réactions ont provoqué la mort ou engagé le pronostic vital.",
+    "qid": "602b0097"
+   },
+   {
+    "index": 38,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "Généralement mais pas toujours, le SHS/DRESS inclut une fièvre, une éruption cutanée et/ou une lymphadénopathie en association avec d’autres atteintes d’organes, comme une hépatite, une néphrite, des anomalies hématologiques, une myocardite, une myosite ou une pneumopathie. Les premiers symptômes peuvent ressembler à une infection virale aiguë. D’autres manifestations courantes incluent une arthralgie, une jaunisse, une hépatomégalie, une leucocytose et une éosinophilie. L’intervalle entre la première exposition au médicament et les symptômes est généralement de 2 à 4 semaines de traitement, mais ils ont également été rapportés chez des patients traités par des anticonvulsivants pendant 3 mois ou plus. Si ces signes et symptômes apparaissent, le patient doit être examiné immédiatement. La fosphénytoïne doit être arrêtée s’il est impossible d’établir une autre étiologie des signes et symptômes.",
+    "qid": "8ec3869f"
+   },
+   {
+    "index": 39,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "L’incidence de SHS/DRESS est plus élevée chez les patients noirs, les patients qui ont présenté ce syndrome dans le passé (avec la phénytoïne, la fosphénytoïne ou d’autres antiépileptiques), les patients ayant des antécédents familiaux et les patients immunodéprimés. Le syndrome est plus sévère chez les individus déjà sensibilisés.",
+    "qid": "ec58d404"
+   },
+   {
+    "index": 40,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "quote": "On a signalé des adénopathies (locales ou généralisées), notamment hyperplasie ganglionnaire bénigne, pseudolymphome, lymphome et maladie de Hodgkin, sous traitement par la phénytoïne mais le lien de causalité n'est pas établi. Avant d'arrêter un traitement par la fosphénytoïne, il faut donc exclure d'autres types de pathologie ganglionnaire. Les adénopathies peuvent survenir avec ou sans symptômes et signes évoquant un SHS/DRESS décrit ci-dessus. Dans tous les cas, en présence d'adénopathies, un suivi prolongé doit être mis en œuvre et il faut s'efforcer de maîtriser les crises d'épilepsie par d'autres antiépileptiques.",
+    "qid": "5083ac6e"
+   },
+   {
+    "index": 41,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "5.1",
+    "quote": "Classe pharmacothérapeutique : anti-épileptique, Code ATC : N03AB05.",
+    "qid": "584e5b8a"
+   },
+   {
+    "index": 42,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "5.1",
+    "quote": "La fosphénytoïne est une pro-drogue de la phénytoïne et ses effets antiépileptiques sont imputables à la phénytoïne.",
+    "qid": "fc4617a5"
+   },
+   {
+    "index": 43,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "5.1",
+    "quote": "Les effets antiépileptiques de la phénytoïne sont probablement dus aux mécanismes cellulaires suivants : modulation des canaux sodiques voltage-dépendants des neurones, inhibition du flux de calcium à travers les membranes des neurones, modulation des canaux calciques voltage-dépendants des neurones et stimulation de l'activité sodium-potassium ATPase des neurones et cellules gliales.",
+    "qid": "5506051d"
+   },
+   {
+    "index": 44,
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "5.1",
+    "quote": "La modulation des canaux sodiques est probablement le principal mécanisme de l'activité antiépileptique car il est partagé par plusieurs antiépileptiques autres que la phénytoïne.",
+    "qid": "e63041e7"
+   }
+  ]
+ },
  "gabapentin": {
   "candidates": [
    {
@@ -2046,6 +2634,82 @@
     "section": "4.4",
     "quote": "Des crises convulsives ont été rapportées avec la galantamine (voir rubrique 4.8). L’activité épileptiforme peut également être une manifestation de la maladie d’Alzheimer. Une augmentation de l’activité cholinergique peut aggraver les symptômes liés aux troubles extrapyramidaux (voir rubrique 4.8).",
     "qid": "9807a47b"
+   }
+  ]
+ },
+ "ganaxolone": {
+  "candidates": [
+   {
+    "index": 0,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.1",
+    "quote": "ZTALMY est indiqué dans le traitement adjuvant des crises d’épilepsie associées au trouble du déficit en kinases dépendantes des cyclines 5 (CDKL5) (CDD) chez les patients âgés de 2 à 17 ans. Ce traitement peut être poursuivi chez les patients âgés de 18 ans et plus.",
+    "qid": "55c85dc0"
+   },
+   {
+    "index": 1,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.2",
+    "quote": "Le traitement doit être instauré et supervisé par des médecins expérimentés dans le traitement de l’épilepsie.",
+    "qid": "189d7554"
+   },
+   {
+    "index": 2,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.2",
+    "quote": "Si le traitement par ZTALMY doit être arrêté, la dose doit être réduite progressivement. Chez les patients pesant 28 kg ou moins, la diminution de la dose quotidienne totale doit être de 15 mg/kg tous les quatre jours. Pour les patients pesant plus de 28 kg, la diminution de la dose quotidienne totale doit être de 450 mg tous les quatre jours. ZTALMY peut être arrêté immédiatement et sans diminution graduelle de la dose en cas d’urgence; toutefois, une diminution graduelle de la dose est recommandée afin de minimiser le risque d’augmentation de la fréquence des crises et de l’état de mal épileptique.",
+    "qid": "fdf97449"
+   },
+   {
+    "index": 3,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.4",
+    "quote": "D’autres dépresseurs du système nerveux central (SNC), y compris des médicaments anticonvulsivants, des opioïdes, des antidépresseurs et de l’alcool utilisés de manière concomitante pourraient potentialiser l’effet de somnolence et de sédation.",
+    "qid": "d5b50d97"
+   },
+   {
+    "index": 4,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.4",
+    "quote": "Des comportements et idées suicidaires ont été rapportés chez les patients traités par des médicaments antiépileptiques (MAE) dans plusieurs indications. Une méta-analyse d’essais randomisés contrôlés contre placebo portant sur les MAE a montré une légère augmentation du risque de comportement et d’idées suicidaires. Le mécanisme de ce risque n’est pas connu. Les données disponibles n’excluent pas la possibilité d’un risque accru avec la ganaxolone.",
+    "qid": "d4e8c2d5"
+   },
+   {
+    "index": 5,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "5.1",
+    "quote": "Classe pharmacothérapeutique: antiépileptiques, autres antiépileptiques, Code ATC: N03AX27.",
+    "qid": "41668318"
+   },
+   {
+    "index": 6,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "5.1",
+    "quote": "Le mécanisme précis par lequel la ganaxolone exerce ses effets thérapeutiques dans le traitement des crises associées au CDD n’est pas connu, mais ses effets anticonvulsivants seraient dus à cette modulation de la fonction du récepteur GABAA qui assure une modulation constante, ou tonique, de la neurotransmission inhibitrice induite par le GABA.",
+    "qid": "1bfb8d47"
+   },
+   {
+    "index": 7,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "5.1",
+    "quote": "Les patients inclus dans l’étude 1042-CDD-3001 présentaient une confirmation moléculaire du variant CDKL5, pathogène ou probablement pathogène, leurs crises n’étant pas contrôlées de manière adéquate par au moins deux médicaments antiépileptiques concomitants antérieurs, et ils présentaient au moins 16 crises motrices par période de 28 jours au cours des deux mois précédant le dépistage.",
+    "qid": "3f536174"
+   },
+   {
+    "index": 8,
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "5.1",
+    "quote": "Au total, 101 patients ont été inclus dans l’étude (51 sous placebo et 50 recevant le médicament). Les patients étaient majoritairement des femmes (79,2 %, ce qui correspond aux caractéristiques démographiques du CDD) et des patients âgés de 2 à 19 ans [moyenne [écart type (ET)]: 7,26 [4,55]), la majorité étant pédiatrique (enfants âgés de 2 à 11 ans [82,2 %], adolescents [16,8 %]), et 96 % des patients recevaient des médicaments antiépileptiques concomitants. Le nombre moyen (ET) de médicaments antiépileptiques concomitants utilisés par les sujets était de 2,2 (1,14) dans le groupe placebo et de 2,6 (1,40) dans le groupe ganaxolone. Les médicaments antiépileptiques concomitants les plus fréquemment utilisés (≥ 10 patients) étaient le valproate, le lévétiracétam, le clobazam et la vigabatrine.",
+    "qid": "00297650"
    }
   ]
  },
@@ -4009,6 +4673,82 @@
    }
   ]
  },
+ "rufinamide": {
+  "candidates": [
+   {
+    "index": 0,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "4.1",
+    "quote": "Inovelon est indiqué en traitement adjuvant des crises d'épilepsie associées au syndrome de Lennox-Gastaut (SLG) chez les patients âgés de 1 an ou plus.",
+    "qid": "d517ae1d"
+   },
+   {
+    "index": 1,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "4.2",
+    "quote": "Le traitement par le rufinamide doit être instauré par un médecin spécialise en pédiatrie ou en neurologie et expérimenté dans la prise en charge de l’épilepsie.",
+    "qid": "80edee34"
+   },
+   {
+    "index": 2,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "4.4",
+    "quote": "Lors des études de développement clinique, il a été observé des cas d’état de mal épileptique lors du traitement par le rufinamide, alors qu’aucun cas n’a été observé avec le placebo. Ces événements ont conduit à l’arrêt du rufinamide dans 20 % des cas. Le rapport bénéfice/risque doit être réévalué si de nouveaux types de crises d’épilepsie apparaissent et (ou) si la fréquence de l’état de mal épileptique augmente par rapport à l’état initial du patient.",
+    "qid": "a277ada6"
+   },
+   {
+    "index": 3,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "4.4",
+    "quote": "Le rufinamide doit être arrêté progressivement afin de réduire le risque possible de crises d’épilepsie à l’arrêt. Dans les études cliniques, le traitement était arrêté en réduisant la dose d’environ 25 % tous les deux jours. Les données sur l’arrêt des traitements antiépileptiques associés, une fois l’épilepsie contrôlée par l’ajout du rufinamide, sont insuffisantes.",
+    "qid": "738d383e"
+   },
+   {
+    "index": 4,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "4.4",
+    "quote": "Des cas de syndrome grave d’hypersensibilité aux médicaments antiépileptiques incluant des syndromes DRESS (éruption cutanée avec éosinophilie et symptômes systémiques) et de Stevens-Johnson (SJS) sont survenus en association avec le traitement par rufinamide. Les signes et symptômes étaient variés ; cependant les patients présentaient généralement, mais pas exclusivement, de la fièvre et une éruption cutanée associés à une atteinte d’autres organes / systèmes. Parmi les autres manifestations on peut citer une lymphadénopathie, des anomalies des épreuves fonctionnelles hépatiques et une hématurie. Les manifestions du trouble étant variables, d’autres signes et symptômes d’organes / systèmes non observés jusqu’ici peuvent apparaître. Le syndrome d’hypersensibilité aux médicaments antiépileptiques (MAE) s’est produit peu de temps après l’instauration du traitement par le rufinamide et dans la population pédiatrique. En cas de suspicion de cette réaction, il convient d’arrêter le rufinamide et d'instaurer un autre traitement. Tous les patients développant une éruption cutanée sous rufinamide doivent être étroitement surveillés.",
+    "qid": "5d8987b8"
+   },
+   {
+    "index": 5,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "4.4",
+    "quote": "Des idées et un comportement suicidaires ont été rapportés chez des patients traités par des antiépileptiques dans plusieurs indications. Une méta-analyse d’études randomisées et contrôlées contre placebo de médicaments antiépileptiques a également montré une légère augmentation du risque d’idées et de comportements suicidaires. Le mécanisme de ce risque n’est pas connu et les données disponibles ne permettent pas d’exclure la possibilité d’un risque accru avec Inovelon.",
+    "qid": "fbe70530"
+   },
+   {
+    "index": 6,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "5.1",
+    "quote": "Classe pharmacothérapeutique : Antiépileptiques, dérivés du carboxamide, code ATC : N03AF03.",
+    "qid": "bb83cfb9"
+   },
+   {
+    "index": 7,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "5.1",
+    "quote": "Le rufinamide module l’activité des canaux sodiques, prolongeant leur état inactif. Le rufinamide est actif chez divers modèles animaux d’épilepsie.",
+    "qid": "36811994"
+   },
+   {
+    "index": 8,
+    "corpus": "bdpm_rcp",
+    "page": "62205873",
+    "section": "5.1",
+    "quote": "Dans le cadre d’une étude en double aveugle, contrôlée contre placebo, Inovelon (rufinamide comprimés) a été administré à des doses allant jusqu’à 45 mg/kg/jour pendant 84 jours, chez 139 patients présentant des crises d’épilepsie associées au syndrome de Lennox-Gastaut (comprenant à la fois des absences atypiques et des chutes subites) mal contrôlées. Des patients de deux sexes (âgés de 4 à 30 ans) étaient éligibles s’ils présentaient les critères suivants : antécédents de différents types de crises, qui devaient inclure des absences atypiques et des chutes subites (c’est-à-dire crises toniques/atoniques ou astatiques) ; traitement concomitant par 1 à 3 médicaments antiépileptiques à dose fixe ; au moins 90 crises dans le mois précédant la période de 28 jours précédant l’entrée dans l’étude ; EGG réalisé au cours des 6 mois précédant l’entrée dans l’étude montrant un profil de complexes pointes-ondes lentes (2,5 Hz) ; poids d’au moins 18 kg ; et TDM ou IRM confirmant l’absence de lésion progressive. Toutes les crises étaient classées selon les critères de classification révisés des crises convulsives de l’International League Against Epilepsy. Comme il est difficile pour les aidants de différencier précisément les crises toniques et atoniques, le panel d’experts internationaux de neuropédiatres a convenu de regrouper ces types de crises et de les appeler crises toniques/atoniques ou « chutes subites ». De ce fait, les chutes subites étaient l’un des critères d’évaluation principaux. Une amélioration significative a été observée pour les trois critères principaux : la variation en pourcentage de la fréquence totale des crises d’épilepsie par période de 28 jours pendant la phase d’entretien par rapport à la fréquence initiale (-35,8 % sous Inovelon versus -1,6 % sous placebo, p = 0,0006), le nombre de crises toniques/atoniques (-42,9 % sous Inovelon versus 2,2 % sous placebo, p = 0,0002) et le score d’intensité des crises à partir de l’évaluation globale effectuée par le parent/tuteur à la fin de la phase en double aveugle (amélioration importante ou très importante chez 32,2 % des patients sous Inovelon versus 14,5 % dans le bras placebo, p = 0,0041).",
+    "qid": "def52677"
+   }
+  ]
+ },
  "scopolamine": {
   "candidates": [
    {
@@ -4181,6 +4921,26 @@
     "section": "4.4",
     "quote": "Le sumatriptan doit être utilisé avec précaution chez les patients ayant des antécédents de convulsions ou présentant d’autres facteurs de risque susceptibles d’abaisser le seuil épileptogène, car des cas de convulsions ont été rapportés en association avec le sumatriptan (voir rubrique 4.8).",
     "qid": "50f2bb4b"
+   }
+  ]
+ },
+ "thiocolchicoside": {
+  "candidates": [
+   {
+    "index": 0,
+    "corpus": "bdpm_rcp",
+    "page": "65617572",
+    "section": "4.4",
+    "quote": "Chez les patients épileptiques ou à risque de convulsions, il est recommandé d’évaluer le rapport bénéfice-risque du thiocolchicoside et de renforcer la surveillance clinique. La survenue de crises convulsives impose l’arrêt du traitement.",
+    "qid": "1d50c3a6"
+   },
+   {
+    "index": 1,
+    "corpus": "bdpm_rcp",
+    "page": "65617572",
+    "section": "5.1",
+    "quote": "Enfin, le thiocolchicoside agit également comme un antagoniste des récepteurs de type GABAA (principalement situés au niveau du cortex cérébral), cette action pharmacologique étant connue pour avoir des propriétés convulsivantes ou proconvulsivantes.",
+    "qid": "7ce7260d"
    }
   ]
  },
@@ -5202,766 +5962,6 @@
     "section": "4.4",
     "quote": "L’utilisation de ce médicament est dangereuse chez les sujets alcooliques et doit être prise en compte chez les femmes enceintes ou allaitant, les enfants et les groupes à haut risque tels que les insuffisants hépatiques ou les épileptiques.",
     "qid": "37313f9d"
-   }
-  ]
- },
- "cenobamate": {
-  "candidates": [
-   {
-    "index": 0,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.1",
-    "quote": "Ontozry est indiqué chez l’adulte atteint d’une épilepsie non contrôlée par au moins deux traitements antérieurs, pour le traitement en association des crises partielles avec ou sans généralisation secondaire.",
-    "qid": "5ff69b26"
-   },
-   {
-    "index": 1,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.2",
-    "quote": "Tableau 1: Posologie recommandée chez les adultes atteints de crises d’épilepsie partielles",
-    "qid": "b98d2f75"
-   },
-   {
-    "index": 2,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.2",
-    "quote": "Il est recommandé d’arrêter progressivement le traitement, afin de réduire le risque de crises d’épilepsie par effet rebond (c.-à-d. sur au moins 2 semaines), sauf si un arrêt brutal est requis pour des raisons de sécurité.",
-    "qid": "d0562ce0"
-   },
-   {
-    "index": 3,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.2",
-    "quote": "Les études cliniques sur le cénobamate n’ont pas inclus suffisamment de patients âgés de 65 ans et plus pour déterminer si leur réponse au traitement est différente de celle des patients plus jeunes. Les sujets âgés traités par antiépileptiques semblent présenter une plus grande incidence de réactions indésirables tels que fatigue, troubles de la marche, chutes, ataxie, troubles de l’équilibre, étourdissements et somnolence. En général, il convient d’être prudent dans l’adaptation posologique pour un patient âgé et commencer par la limite basse de l’intervalle posologique, afin de tenir compte de la diminution des fonctions rénale et hépatique, plus fréquente dans cette population ainsi que des comorbidités et interactions potentielles chez ces patients polymédiqués (voir rubrique 4.4).",
-    "qid": "07d483b7"
-   },
-   {
-    "index": 4,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.4",
-    "quote": "Des idées et comportements suicidaires ont été rapportés chez des patients traités par des médicaments antiépileptiques incluant le cénobamate. Une méta-analyse des études randomisées contre placebo portant sur des médicaments antiépileptiques a également montré une légère augmentation du risque d’idées et de comportements suicidaires. Le mécanisme de ce risque est inconnu. Une surveillance du patient est donc nécessaire afin de détecter des signes d’idées et comportements suicidaires et un traitement approprié doit être envisagé. Il convient de conseiller aux patients (et à leurs aidants) de consulter un médecin en cas d’apparition de signes d’idées ou de comportements suicidaires.",
-    "qid": "421ae9ae"
-   },
-   {
-    "index": 5,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.4",
-    "quote": "Une réaction médicamenteuse avec éosinophilie et symptômes systémiques (syndrome DRESS [Drug Reaction with Eosinophilia and Systemic Symptoms]), qui peut engager le pronostic vital ou être mortelle, a été rapportée avec le cénobamate lorsque le traitement a été instauré à des doses plus élevées puis soumis à une augmentation rapide (hebdomadaire ou plus rapprochée) (voir rubrique 4.8). Aucun cas de syndrome DRESS n’a été rapporté dans une étude de sécurité en ouvert menée auprès de 1 340 patients épileptiques lorsque le cénobamate était instauré à 12,5 mg/jour avec augmentation de la dose toutes les deux semaines. Au moment de la prescription, les patients doivent être informés des signes et symptômes du syndrome DRESS et la survenue de réactions cutanées doit être étroitement surveillée. Les symptômes du syndrome DRESS comprennent généralement, mais non exclusivement, de la fièvre, une éruption cutanée associée à l’atteinte d’autres systèmes d’organes, une lymphadénopathie, des anomalies des tests de la fonction hépatique et une éosinophilie. Il est important de noter que des manifestations précoces d’hypersensibilité, telles que la fièvre ou une lymphadénopathie peuvent être présentes même si l’éruption cutanée n’est pas visible. Si des signes et symptômes évocateurs de ces réactions apparaissent, le cénobamate doit être immédiatement arrêté et un autre traitement doit être envisagé (le cas échéant).",
-    "qid": "729c9714"
-   },
-   {
-    "index": 6,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.4",
-    "quote": "Des élévations des enzymes hépatiques ainsi que de rares cas d’atteinte hépatique sévère avec insuffisance hépatique ont été rapportés chez des patients traités par le cénobamate. De nombreux cas sont survenus dans le contexte clinique d’une polythérapie avec d’autres médicaments antiépileptiques (voir rubrique 4.8). Les transaminases sériques (ALAT et ASAT), la gamma-glutamyl-transférase (GGT), les phosphatases alcalines et la bilirubine totale doivent être évaluées avant l’initiation du cénobamate et surveillées pendant le traitement. En cas de suspicion ou de découverte d’une atteinte hépatique, une réduction de la dose ou l’arrêt du cénobamate doit être envisagé.",
-    "qid": "8a815d6e"
-   },
-   {
-    "index": 7,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.4",
-    "quote": "Un raccourcissement dose-dépendant de l’intervalle QTcF a été observé avec le cénobamate. Aucun raccourcissement de l’intervalle QTcF en dessous de 340 ms n’a été observé (voir rubrique 5.1). Les études cliniques n’ont pas montré que l’association du cénobamate avec d’autres antiépileptiques intensifiait le raccourcissement de l’intervalle QT. Les cliniciens doivent faire preuve de prudence lors de la prescription de cénobamate en association avec d’autres médicaments connus pour raccourcir l’intervalle QT.",
-    "qid": "405a80b5"
-   },
-   {
-    "index": 8,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "5.1",
-    "quote": "Classe pharmacothérapeutique: antiépileptiques, autres antiépileptiques, Code ATC: N03AX25.",
-    "qid": "432bb1b6"
-   },
-   {
-    "index": 9,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "5.1",
-    "quote": "Le cénobamate est une petite molécule avec un double mécanisme d’action. C’est un modulateur allostérique positif de sous-types du canal ionique de l’acide γ-aminobutyrique (GABAA), qui ne se lie pas au site de liaison des benzodiazépines. Le cénobamate réduit les décharges neuronales répétitives en améliorant l’inactivation des canaux sodiques et en inhibant la persistance du courant sodique. Le mécanisme d’action précis par lequel le cénobamate exerce ses effets thérapeutiques chez les patients présentant des crises d’épilepsie focales est inconnu.",
-    "qid": "90c9993a"
-   },
-   {
-    "index": 10,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "5.1",
-    "quote": "L’efficacité du cénobamate comme traitement adjuvant dans les crises d’épilepsie partielles a été étudiée dans une étude multicentrique, randomisée, en double aveugle et contrôlée par placebo, chez des patients adultes dont l’épilepsie partielle n’était pas correctement contrôlée par les traitements antiépileptiques antérieurs. Les patients ont été traités par un à trois médicaments antiépileptiques concomitants, maintenus à posologie stable au cours de l’étude en double aveugle. La dose quotidienne de cénobamate était de 100 à 400 mg/jour. L’étude comportait une période initiale de 8 semaines, pendant laquelle les patients devaient présenter au moins 3 ou 4 crises épileptiques partielles sur 28 jours et aucune période sans crise dépassant 3 à 4 semaines, suivie d’une période de traitement de 18 semaines dont 12 semaines à dose fixe. Les médicaments antiépileptiques les plus fréquemment pris en début d’étude étaient le lévétiracétam, la lamotrigine, la carbamazépine et le lacosamide. Tous les sujets ayant intégré l’étude ont continué à présenter des crises, bien qu’une majorité avait déjà reçu 2 médicaments antiépileptiques ou plus. Plus de 80 % des patients prenaient deux médicaments antiépileptiques concomitants ou plus au moment de l’inclusion dans l’étude. Les résultats d’efficacité sont résumés dans le tableau 3.",
-    "qid": "80e6c282"
-   },
-   {
-    "index": 11,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "5.1",
-    "quote": "L’étude a comparé des doses de cénobamate de 100 mg/jour, 200 mg/jour et 400 mg/jour à un placebo, en plus du traitement de fond. Les sujets recevaient un traitement de fond à dose stable composé d’un à trois médicaments antiépileptiques. Les patients ont débuté le traitement à une dose quotidienne de 50 mg, laquelle a été ensuite augmentée de 50 mg/jour chaque semaine jusqu’à atteindre 200 mg/jour, puis de 100 mg/jour chaque semaine chez les sujets randomisés à 400 mg/jour.",
-    "qid": "3cf468e2"
-   },
-   {
-    "index": 12,
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "5.1",
-    "quote": "L’Agence européenne des médicaments a différé l’obligation de soumettre les résultats d’études réalisées avec Ontozry dans un ou plusieurs sous-groupes de la population pédiatrique atteinte d’épilepsie (voir rubrique 4.2 pour les informations concernant l’usage pédiatrique).",
-    "qid": "7c08dc3d"
-   }
-  ]
- },
- "felbamate": {
-  "candidates": [
-   {
-    "index": 0,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.1",
-    "quote": "Le felbamate n'est pas indiqué comme traitement antiépileptique de première intention. Le felbamate peut être prescrit dans l'indication suivante après une évaluation soigneuse du rapport risque/bénéfice prenant en compte le risque de toxicité hématologique, en particulier d'aplasie médullaire, et d'hépatotoxicité sévère. Le risque potentiel lié à l'utilisation du felbamate doit être mis en balance avec les risques associés à l'absence de traitement médical approprié.",
-    "qid": "b77840dd"
-   },
-   {
-    "index": 1,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.1",
-    "quote": "Syndrome de Lennox-Gastaut : en complément du traitement antérieur, traitement du syndrome de Lennox-Gastaut chez les patients à partir de 4 ans, non contrôlé par les autres médicaments antiépileptiques appropriés disponibles.",
-    "qid": "7d2dbf29"
-   },
-   {
-    "index": 2,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.1",
-    "quote": "Une évaluation rigoureuse de l'efficacité du felbamate doit être effectuée après 2 à 3 mois de traitement. Seuls les patients pour lesquels une amélioration clinique majeure de leur syndrome épileptique (i.e. réduction marquée de la fréquence des crises ou de leur sévérité) aura été constatée dans ce laps de temps devront continuer le traitement par le felbamate (voir rubrique 4.4).",
-    "qid": "4159df4f"
-   },
-   {
-    "index": 3,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.2",
-    "quote": "Le felbamate doit uniquement être utilisé sous la surveillance d’un neurologue ou d’un pédiatre possédant une expérience dans le traitement de l’épilepsie.",
-    "qid": "ffd62a03"
-   },
-   {
-    "index": 4,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.2",
-    "quote": "En association avec d'autres antiépileptiques : le felbamate administré en association avec la carbamazépine, la phénytoïne, le phénobarbital ou l'acide valproïque peut augmenter l'incidence de leurs effets indésirables respectifs (voir rubrique 4.5). La posologie initiale recommandée pour le felbamate est de 600 mg à 1 200 mg/jour, administrée en 2 ou 3 prises. Chez les patients déjà traités par carbamazépine, phénytoïne, phénobarbital, et/ou acide valproïque, la posologie de ces produits doit être réduite de 20 % à 30 % lors de l'introduction du felbamate.",
-    "qid": "b9bc3bdb"
-   },
-   {
-    "index": 5,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.2",
-    "quote": "La posologie quotidienne du felbamate peut alors être augmentée par paliers de 600 à 1 200 mg à intervalles d'environ une semaine, jusqu'à un maximum de 3 600 mg/jour administrés en 3 à 4 prises. Une adaptation des doses de carbamazépine, de phénytoïne, de phénobarbital, et d'acide valproïque peut être nécessaire en fonction de l'augmentation de la posologie du felbamate. Cependant, les interactions médicamenteuses sont dose-dépendantes et sont sujettes à variabilité inter-individuelle. Par conséquent, tout ajustement de posologie des antiépileptiques associés doit être basé non seulement sur les taux plasmatiques à l'état d’équilibre, mais aussi sur l'observation clinique.",
-    "qid": "49b187db"
-   },
-   {
-    "index": 6,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.2",
-    "quote": "En association avec d'autres antiépileptiques : le felbamate administré en association avec la carbamazépine, la phénytoïne, le phénobarbital ou l'acide valproïque peut augmenter l'incidence de leurs effets indésirables respectifs (voir rubrique 4.5). La posologie initiale recommandée pour le felbamate est de 7,5 mg/kg/jour à 15 mg/kg/jour, administrés en 2 ou 3 prises. Chez les patients déjà traités par carbamazépine, phénytoïne, phénobarbital et/ou acide valproïque, la posologie de ces produits doit être réduite de 20 % à 30 % lors de l'introduction du felbamate. La posologie quotidienne du felbamate peut alors être augmentée par paliers de 7,5 mg/kg à 15 mg/kg à intervalle d'une semaine au moins, jusqu'à un maximum de 45 mg/kg/jour (sans dépasser 3 600 mg/jour) administrés en 3 à 4 prises. Une adaptation des doses de carbamazépine, de phénytoïne, de phénobarbital et/ou d'acide valproïque peut être nécessaire en fonction de l'augmentation de la posologie du felbamate. Cependant, les interactions médicamenteuses sont dose-dépendantes et sont sujettes à variabilité inter-individuelle. Par conséquent, tout ajustement de posologie des antiépileptiques associés doit être basé non seulement sur les taux plasmatiques à l'état d’équilibre, mais aussi sur l'observation clinique.",
-    "qid": "b47160a0"
-   },
-   {
-    "index": 7,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.4",
-    "quote": "Les antiépileptiques, notamment le felbamate, ne doivent pas, en général, être interrompus brutalement, en raison d'une possible augmentation de la fréquence des crises convulsives. Cependant, si la gravité du ou des effet(s) indésirable(s) justifie un arrêt immédiat, une surveillance médicale attentive est obligatoire.",
-    "qid": "1a9400ff"
-   },
-   {
-    "index": 8,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.4",
-    "quote": "Comme rapporté avec les autres antiépileptiques, certains patients peuvent présenter une augmentation de la fréquence des crises ou l’apparition de nouveaux types de crises (voir rubrique 4.8). Ces phénomènes peuvent résulter d’un surdosage, d’une diminution des concentrations plasmatiques du traitement antiépileptique administré parallèlement, ou d’un effet paradoxal.",
-    "qid": "a1c60abf"
-   },
-   {
-    "index": 9,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "4.4",
-    "quote": "Des idées et comportements suicidaires ont été rapportés chez des patients traités par des antiépileptiques dans plusieurs indications. Une méta-analyse d’essais randomisés, contrôlés versus placebo portant sur des antiépileptiques a également montré une légère augmentation du risque d’idées et de comportements suicidaires. Les causes de ce risque ne sont pas connues et les données disponibles n’excluent pas la possibilité d’une augmentation de ce risque pour le felbamate.",
-    "qid": "87f3f5ea"
-   },
-   {
-    "index": 10,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "5.1",
-    "quote": "Classe pharmacothérapeutique : Système nerveux, antiépileptique, code ATC : N03AX10.",
-    "qid": "8f026fef"
-   },
-   {
-    "index": 11,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "5.1",
-    "quote": "Le felbamate est un nouvel antiépileptique, tant du point de vue chimique que pharmacologique. Il s'agit d'un dicarbamate dont la structure diffère de celle des autres carbamates connus. Son mécanisme d'action précis n'est pas élucidé.",
-    "qid": "93abd246"
-   },
-   {
-    "index": 12,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "5.1",
-    "quote": "Lors des études précliniques pharmacologiques, le profil anti-convulsivant du felbamate a été démontré grâce à de nombreux modèles animaux. Chez la souris, le felbamate est efficace tant sur les crises induites par électrochoc maximal que par injection sous-cutanée de pentylène-tétrazole. Il est également efficace sur les crises déclenchées par la picrotoxine et la bicuculline. L'efficacité du felbamate sur les modèles de crises déclenchées chimiquement ou par électrochoc maximal suggère que le produit exerce son activité antiépileptique en élevant le seuil épileptogène et en prévenant la généralisation des crises.",
-    "qid": "cf09245b"
-   },
-   {
-    "index": 13,
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "5.1",
-    "quote": "Le felbamate a été administré à des doses uniques allant jusqu'à 1 200 mg ou des doses multiples de 200 mg à 600 mg, deux fois par jour pendant 28 jours, chez des volontaires sains. Des sujets épileptiques (avec crises partielles) ont été traités jusqu'à 28 jours et 6 semaines par des doses de 800 mg et 1 200 mg 2 fois par jour, respectivement. Ces essais n'ont montré aucun effet indésirable significatif au niveau des principaux systèmes de l'organisme : SNC, appareil cardio-vasculaire, système hématopoïétique, rénal, hépatique ou respiratoire.",
-    "qid": "a2772b40"
-   }
-  ]
- },
- "rufinamide": {
-  "candidates": [
-   {
-    "index": 0,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "4.1",
-    "quote": "Inovelon est indiqué en traitement adjuvant des crises d'épilepsie associées au syndrome de Lennox-Gastaut (SLG) chez les patients âgés de 1 an ou plus.",
-    "qid": "d517ae1d"
-   },
-   {
-    "index": 1,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "4.2",
-    "quote": "Le traitement par le rufinamide doit être instauré par un médecin spécialise en pédiatrie ou en neurologie et expérimenté dans la prise en charge de l’épilepsie.",
-    "qid": "80edee34"
-   },
-   {
-    "index": 2,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "4.4",
-    "quote": "Lors des études de développement clinique, il a été observé des cas d’état de mal épileptique lors du traitement par le rufinamide, alors qu’aucun cas n’a été observé avec le placebo. Ces événements ont conduit à l’arrêt du rufinamide dans 20 % des cas. Le rapport bénéfice/risque doit être réévalué si de nouveaux types de crises d’épilepsie apparaissent et (ou) si la fréquence de l’état de mal épileptique augmente par rapport à l’état initial du patient.",
-    "qid": "a277ada6"
-   },
-   {
-    "index": 3,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "4.4",
-    "quote": "Le rufinamide doit être arrêté progressivement afin de réduire le risque possible de crises d’épilepsie à l’arrêt. Dans les études cliniques, le traitement était arrêté en réduisant la dose d’environ 25 % tous les deux jours. Les données sur l’arrêt des traitements antiépileptiques associés, une fois l’épilepsie contrôlée par l’ajout du rufinamide, sont insuffisantes.",
-    "qid": "738d383e"
-   },
-   {
-    "index": 4,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "4.4",
-    "quote": "Des cas de syndrome grave d’hypersensibilité aux médicaments antiépileptiques incluant des syndromes DRESS (éruption cutanée avec éosinophilie et symptômes systémiques) et de Stevens-Johnson (SJS) sont survenus en association avec le traitement par rufinamide. Les signes et symptômes étaient variés ; cependant les patients présentaient généralement, mais pas exclusivement, de la fièvre et une éruption cutanée associés à une atteinte d’autres organes / systèmes. Parmi les autres manifestations on peut citer une lymphadénopathie, des anomalies des épreuves fonctionnelles hépatiques et une hématurie. Les manifestions du trouble étant variables, d’autres signes et symptômes d’organes / systèmes non observés jusqu’ici peuvent apparaître. Le syndrome d’hypersensibilité aux médicaments antiépileptiques (MAE) s’est produit peu de temps après l’instauration du traitement par le rufinamide et dans la population pédiatrique. En cas de suspicion de cette réaction, il convient d’arrêter le rufinamide et d'instaurer un autre traitement. Tous les patients développant une éruption cutanée sous rufinamide doivent être étroitement surveillés.",
-    "qid": "5d8987b8"
-   },
-   {
-    "index": 5,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "4.4",
-    "quote": "Des idées et un comportement suicidaires ont été rapportés chez des patients traités par des antiépileptiques dans plusieurs indications. Une méta-analyse d’études randomisées et contrôlées contre placebo de médicaments antiépileptiques a également montré une légère augmentation du risque d’idées et de comportements suicidaires. Le mécanisme de ce risque n’est pas connu et les données disponibles ne permettent pas d’exclure la possibilité d’un risque accru avec Inovelon.",
-    "qid": "fbe70530"
-   },
-   {
-    "index": 6,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "5.1",
-    "quote": "Classe pharmacothérapeutique : Antiépileptiques, dérivés du carboxamide, code ATC : N03AF03.",
-    "qid": "bb83cfb9"
-   },
-   {
-    "index": 7,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "5.1",
-    "quote": "Le rufinamide module l’activité des canaux sodiques, prolongeant leur état inactif. Le rufinamide est actif chez divers modèles animaux d’épilepsie.",
-    "qid": "36811994"
-   },
-   {
-    "index": 8,
-    "corpus": "bdpm_rcp",
-    "page": "62205873",
-    "section": "5.1",
-    "quote": "Dans le cadre d’une étude en double aveugle, contrôlée contre placebo, Inovelon (rufinamide comprimés) a été administré à des doses allant jusqu’à 45 mg/kg/jour pendant 84 jours, chez 139 patients présentant des crises d’épilepsie associées au syndrome de Lennox-Gastaut (comprenant à la fois des absences atypiques et des chutes subites) mal contrôlées. Des patients de deux sexes (âgés de 4 à 30 ans) étaient éligibles s’ils présentaient les critères suivants : antécédents de différents types de crises, qui devaient inclure des absences atypiques et des chutes subites (c’est-à-dire crises toniques/atoniques ou astatiques) ; traitement concomitant par 1 à 3 médicaments antiépileptiques à dose fixe ; au moins 90 crises dans le mois précédant la période de 28 jours précédant l’entrée dans l’étude ; EGG réalisé au cours des 6 mois précédant l’entrée dans l’étude montrant un profil de complexes pointes-ondes lentes (2,5 Hz) ; poids d’au moins 18 kg ; et TDM ou IRM confirmant l’absence de lésion progressive. Toutes les crises étaient classées selon les critères de classification révisés des crises convulsives de l’International League Against Epilepsy. Comme il est difficile pour les aidants de différencier précisément les crises toniques et atoniques, le panel d’experts internationaux de neuropédiatres a convenu de regrouper ces types de crises et de les appeler crises toniques/atoniques ou « chutes subites ». De ce fait, les chutes subites étaient l’un des critères d’évaluation principaux. Une amélioration significative a été observée pour les trois critères principaux : la variation en pourcentage de la fréquence totale des crises d’épilepsie par période de 28 jours pendant la phase d’entretien par rapport à la fréquence initiale (-35,8 % sous Inovelon versus -1,6 % sous placebo, p = 0,0006), le nombre de crises toniques/atoniques (-42,9 % sous Inovelon versus 2,2 % sous placebo, p = 0,0002) et le score d’intensité des crises à partir de l’évaluation globale effectuée par le parent/tuteur à la fin de la phase en double aveugle (amélioration importante ou très importante chez 32,2 % des patients sous Inovelon versus 14,5 % dans le bras placebo, p = 0,0041).",
-    "qid": "def52677"
-   }
-  ]
- },
- "thiocolchicoside": {
-  "candidates": [
-   {
-    "index": 0,
-    "corpus": "bdpm_rcp",
-    "page": "65617572",
-    "section": "4.4",
-    "quote": "Chez les patients épileptiques ou à risque de convulsions, il est recommandé d’évaluer le rapport bénéfice-risque du thiocolchicoside et de renforcer la surveillance clinique. La survenue de crises convulsives impose l’arrêt du traitement.",
-    "qid": "1d50c3a6"
-   },
-   {
-    "index": 1,
-    "corpus": "bdpm_rcp",
-    "page": "65617572",
-    "section": "5.1",
-    "quote": "Enfin, le thiocolchicoside agit également comme un antagoniste des récepteurs de type GABAA (principalement situés au niveau du cortex cérébral), cette action pharmacologique étant connue pour avoir des propriétés convulsivantes ou proconvulsivantes.",
-    "qid": "7ce7260d"
-   }
-  ]
- },
- "fosphenytoin": {
-  "candidates": [
-   {
-    "index": 0,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.1",
-    "quote": "pour le contrôle de l'état de mal épileptique de type tonico-clonique (grand mal) (voir rubrique 4.2).",
-    "qid": "b9895a2a"
-   },
-   {
-    "index": 1,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.1",
-    "quote": "pour la prévention et le traitement des crises convulsives survenant après une intervention neurochirurgicale et/ou un traumatisme crânien.",
-    "qid": "6f27dd4a"
-   },
-   {
-    "index": 2,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "PRODILANTIN ne doit pas être administré par voie IM dans les situations d'urgence telles que l'état de mal épileptique.",
-    "qid": "1b10c2a6"
-   },
-   {
-    "index": 3,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Mal épileptique",
-    "qid": "4abb1c9f"
-   },
-   {
-    "index": 4,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "A.1.Etat de mal épileptique",
-    "qid": "ea6d361b"
-   },
-   {
-    "index": 5,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "L’administration intramusculaire (IM) de fosphénytoïne n’est pas recommandée pour traiter l'état de mal épileptique.",
-    "qid": "810a5323"
-   },
-   {
-    "index": 6,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Pour maîtriser rapidement les crises en cas d'état de mal épileptique, administrer du diazépam ou du lorazépam par voie IV avant d'administrer de la fosphénytoïne.",
-    "qid": "3c7e68ee"
-   },
-   {
-    "index": 7,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Si l’administration de fosphénytoïne ne permet pas d’arrêter les crises, il faut envisager d'utiliser d'autres antiépileptiques.",
-    "qid": "0a4e1d62"
-   },
-   {
-    "index": 8,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 1: Dose de charge à administrer dans l’état de mal épileptique chez l’adulte",
-    "qid": "510f2ec8"
-   },
-   {
-    "index": 9,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 1 DOSE DE CHARGE : état de mal épileptique (Adultes)",
-    "qid": "ce8da1bb"
-   },
-   {
-    "index": 10,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 2 : Dose d’entretien à administrer dans l’état de mal épileptique chez l’adulte",
-    "qid": "7779b4cb"
-   },
-   {
-    "index": 11,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 2 DOSE D’ENTRETIEN : état de mal épileptique (Adultes)",
-    "qid": "44f7328b"
-   },
-   {
-    "index": 12,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "A.2. Traitement ou prévention des crises d'épilepsie",
-    "qid": "6d06ffa0"
-   },
-   {
-    "index": 13,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 3: Dose de charge à administrer dans le traitement ou la prévention des crises d’épilepsie chez l’adulte",
-    "qid": "3dbd54f7"
-   },
-   {
-    "index": 14,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 3 DOSE DE CHARGE : traitement ou prévention des crises d’épilepsie (Adultes)",
-    "qid": "ec148d07"
-   },
-   {
-    "index": 15,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 4 : Dose d’entretien à administrer dans le traitement ou la prévention des crises d’épilepsie chez l’adulte",
-    "qid": "3629b297"
-   },
-   {
-    "index": 16,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 4 DOSE D’ENTRETIEN : traitement ou prévention des crises d’épilepsie (Adultes)",
-    "qid": "90286cbc"
-   },
-   {
-    "index": 17,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "B.1. Etat de mal épileptique",
-    "qid": "ff8c3e82"
-   },
-   {
-    "index": 18,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Pour maîtriser rapidement les crises en cas d'état de mal épileptique, il faut administrer du diazépam ou du lorazépam par voie IV avant administration de fosphénytoïne.",
-    "qid": "fa26a18c"
-   },
-   {
-    "index": 19,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Si l’administration de fosphénytoïne ne permet pas de contrôler les crises, il faut envisager d'utiliser d'autres antiépileptiques.",
-    "qid": "076bd66e"
-   },
-   {
-    "index": 20,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 6: Dose de charge à administrer dans l’état de mal épileptique chez l’enfant âgé de 5 ans et plus",
-    "qid": "a8939991"
-   },
-   {
-    "index": 21,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 6 DOSE DE CHARGE : état de mal épileptique (enfants âgés de 5 ans et plus)",
-    "qid": "db292aa0"
-   },
-   {
-    "index": 22,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 7: Dose d’entretien à administrer dans l’état de mal épileptique chez l’enfant âgé de 5 ans et plus",
-    "qid": "7d302093"
-   },
-   {
-    "index": 23,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 7 DOSE D’ENTRETIEN : état de mal épileptique (enfants âgés de 5 ans et plus)",
-    "qid": "5e818ffd"
-   },
-   {
-    "index": 24,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "B.2. Traitement ou prévention des crises d’épilepsie",
-    "qid": "cb236bb4"
-   },
-   {
-    "index": 25,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 8 : Dose de charge à administrer dans le traitement ou la prévention des crises d’épilepsie chez l’enfant âgé de 5 ans et plus",
-    "qid": "505d5782"
-   },
-   {
-    "index": 26,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 8 DOSE DE CHARGE : traitement ou prévention des crises d’épilepsie (enfants âgés de 5 ans et plus)",
-    "qid": "750da2b3"
-   },
-   {
-    "index": 27,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 9: Dose d’entretien à administrer dans le traitement ou la prévention des crises d’épilepsie chez l’enfant âgé de 5 ans et plus",
-    "qid": "bdc3ff65"
-   },
-   {
-    "index": 28,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Tableau 9 DOSE D’ENTRETIEN : traitement ou prévention des crises d’épilepsie (enfants âgés de 5 ans et plus)",
-    "qid": "292e494a"
-   },
-   {
-    "index": 29,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Sauf en cas d'état de mal épileptique, il peut être nécessaire de diminuer la dose de charge et/ou le débit de la perfusion et d'utiliser des doses d'entretien de fosphénytoïne plus faibles ou moins fréquentes en cas de maladie rénale et/ou hépatique et en cas d'hypoalbuminémie. Il faut envisager une réduction de 10 à 25 % de la dose ou du débit, et une surveillance médicale attentive est nécessaire.",
-    "qid": "0f3e8713"
-   },
-   {
-    "index": 30,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.2",
-    "quote": "Un effet antiépileptique optimal sans signes cliniques de toxicité est généralement obtenu pour des concentrations plasmatiques totales de phénytoïne comprises entre 10 et 20 mg/l (40 et 80 micromoles/l) ou pour des concentrations plasmatiques de phénytoïne libre comprises entre 1 et 2 mg/l (4 et 8 micromoles/l).",
-    "qid": "1a85e8b3"
-   },
-   {
-    "index": 31,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "La phénytoïne est inefficace sur les épilepsies de type absences. S'il existe en même temps des crises tonico-cloniques et des absences, il est recommandé d'utiliser une association de médicaments.",
-    "qid": "4920990d"
-   },
-   {
-    "index": 32,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "Epilepsies de type absences",
-    "qid": "0d438eab"
-   },
-   {
-    "index": 33,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "La phénytoïne est inefficace sur les épilepsies de type absences. S’il existe en même temps des crises tonico-cloniques et des absences, il est recommandé d'utiliser une association de médicaments.",
-    "qid": "eaf3c27e"
-   },
-   {
-    "index": 34,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "Crises ou état de mal épileptique déclenchés par le sevrage",
-    "qid": "fc6c7d49"
-   },
-   {
-    "index": 35,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "Un arrêt brutal des antiépileptiques peut augmenter la fréquence des crises et provoquer un état de mal épileptique.",
-    "qid": "a9006943"
-   },
-   {
-    "index": 36,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "Des idées et un comportement suicidaires ont été rapportés chez des patients traités avec des antiépileptiques dans plusieurs indications. Une méta-analyse d’essais randomisés, contrôlés contre placebo de médicaments antiépileptiques a également montré un risque légèrement accru d’idées et de comportements suicidaires. Le mécanisme de ce risque n’est pas connu et les données disponibles n’excluent pas la possibilité d’un risque plus élevé pour la fosphénytoïne.",
-    "qid": "7e0d26bb"
-   },
-   {
-    "index": 37,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "Le syndrome d’hypersensibilité (SHS) ou réaction médicamenteuse avec éosinophilie et symptômes systémiques (DRESS) a été signalé chez les patients prenant des antiépileptiques, y compris la phénytoïne et la fosphénytoïne. Certaines de ces réactions ont provoqué la mort ou engagé le pronostic vital.",
-    "qid": "602b0097"
-   },
-   {
-    "index": 38,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "Généralement mais pas toujours, le SHS/DRESS inclut une fièvre, une éruption cutanée et/ou une lymphadénopathie en association avec d’autres atteintes d’organes, comme une hépatite, une néphrite, des anomalies hématologiques, une myocardite, une myosite ou une pneumopathie. Les premiers symptômes peuvent ressembler à une infection virale aiguë. D’autres manifestations courantes incluent une arthralgie, une jaunisse, une hépatomégalie, une leucocytose et une éosinophilie. L’intervalle entre la première exposition au médicament et les symptômes est généralement de 2 à 4 semaines de traitement, mais ils ont également été rapportés chez des patients traités par des anticonvulsivants pendant 3 mois ou plus. Si ces signes et symptômes apparaissent, le patient doit être examiné immédiatement. La fosphénytoïne doit être arrêtée s’il est impossible d’établir une autre étiologie des signes et symptômes.",
-    "qid": "8ec3869f"
-   },
-   {
-    "index": 39,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "L’incidence de SHS/DRESS est plus élevée chez les patients noirs, les patients qui ont présenté ce syndrome dans le passé (avec la phénytoïne, la fosphénytoïne ou d’autres antiépileptiques), les patients ayant des antécédents familiaux et les patients immunodéprimés. Le syndrome est plus sévère chez les individus déjà sensibilisés.",
-    "qid": "ec58d404"
-   },
-   {
-    "index": 40,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "quote": "On a signalé des adénopathies (locales ou généralisées), notamment hyperplasie ganglionnaire bénigne, pseudolymphome, lymphome et maladie de Hodgkin, sous traitement par la phénytoïne mais le lien de causalité n'est pas établi. Avant d'arrêter un traitement par la fosphénytoïne, il faut donc exclure d'autres types de pathologie ganglionnaire. Les adénopathies peuvent survenir avec ou sans symptômes et signes évoquant un SHS/DRESS décrit ci-dessus. Dans tous les cas, en présence d'adénopathies, un suivi prolongé doit être mis en œuvre et il faut s'efforcer de maîtriser les crises d'épilepsie par d'autres antiépileptiques.",
-    "qid": "5083ac6e"
-   },
-   {
-    "index": 41,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "5.1",
-    "quote": "Classe pharmacothérapeutique : anti-épileptique, Code ATC : N03AB05.",
-    "qid": "584e5b8a"
-   },
-   {
-    "index": 42,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "5.1",
-    "quote": "La fosphénytoïne est une pro-drogue de la phénytoïne et ses effets antiépileptiques sont imputables à la phénytoïne.",
-    "qid": "fc4617a5"
-   },
-   {
-    "index": 43,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "5.1",
-    "quote": "Les effets antiépileptiques de la phénytoïne sont probablement dus aux mécanismes cellulaires suivants : modulation des canaux sodiques voltage-dépendants des neurones, inhibition du flux de calcium à travers les membranes des neurones, modulation des canaux calciques voltage-dépendants des neurones et stimulation de l'activité sodium-potassium ATPase des neurones et cellules gliales.",
-    "qid": "5506051d"
-   },
-   {
-    "index": 44,
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "5.1",
-    "quote": "La modulation des canaux sodiques est probablement le principal mécanisme de l'activité antiépileptique car il est partagé par plusieurs antiépileptiques autres que la phénytoïne.",
-    "qid": "e63041e7"
-   }
-  ]
- },
- "ganaxolone": {
-  "candidates": [
-   {
-    "index": 0,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.1",
-    "quote": "ZTALMY est indiqué dans le traitement adjuvant des crises d’épilepsie associées au trouble du déficit en kinases dépendantes des cyclines 5 (CDKL5) (CDD) chez les patients âgés de 2 à 17 ans. Ce traitement peut être poursuivi chez les patients âgés de 18 ans et plus.",
-    "qid": "55c85dc0"
-   },
-   {
-    "index": 1,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.2",
-    "quote": "Le traitement doit être instauré et supervisé par des médecins expérimentés dans le traitement de l’épilepsie.",
-    "qid": "189d7554"
-   },
-   {
-    "index": 2,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.2",
-    "quote": "Si le traitement par ZTALMY doit être arrêté, la dose doit être réduite progressivement. Chez les patients pesant 28 kg ou moins, la diminution de la dose quotidienne totale doit être de 15 mg/kg tous les quatre jours. Pour les patients pesant plus de 28 kg, la diminution de la dose quotidienne totale doit être de 450 mg tous les quatre jours. ZTALMY peut être arrêté immédiatement et sans diminution graduelle de la dose en cas d’urgence; toutefois, une diminution graduelle de la dose est recommandée afin de minimiser le risque d’augmentation de la fréquence des crises et de l’état de mal épileptique.",
-    "qid": "fdf97449"
-   },
-   {
-    "index": 3,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.4",
-    "quote": "D’autres dépresseurs du système nerveux central (SNC), y compris des médicaments anticonvulsivants, des opioïdes, des antidépresseurs et de l’alcool utilisés de manière concomitante pourraient potentialiser l’effet de somnolence et de sédation.",
-    "qid": "d5b50d97"
-   },
-   {
-    "index": 4,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.4",
-    "quote": "Des comportements et idées suicidaires ont été rapportés chez les patients traités par des médicaments antiépileptiques (MAE) dans plusieurs indications. Une méta-analyse d’essais randomisés contrôlés contre placebo portant sur les MAE a montré une légère augmentation du risque de comportement et d’idées suicidaires. Le mécanisme de ce risque n’est pas connu. Les données disponibles n’excluent pas la possibilité d’un risque accru avec la ganaxolone.",
-    "qid": "d4e8c2d5"
-   },
-   {
-    "index": 5,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "5.1",
-    "quote": "Classe pharmacothérapeutique: antiépileptiques, autres antiépileptiques, Code ATC: N03AX27.",
-    "qid": "41668318"
-   },
-   {
-    "index": 6,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "5.1",
-    "quote": "Le mécanisme précis par lequel la ganaxolone exerce ses effets thérapeutiques dans le traitement des crises associées au CDD n’est pas connu, mais ses effets anticonvulsivants seraient dus à cette modulation de la fonction du récepteur GABAA qui assure une modulation constante, ou tonique, de la neurotransmission inhibitrice induite par le GABA.",
-    "qid": "1bfb8d47"
-   },
-   {
-    "index": 7,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "5.1",
-    "quote": "Les patients inclus dans l’étude 1042-CDD-3001 présentaient une confirmation moléculaire du variant CDKL5, pathogène ou probablement pathogène, leurs crises n’étant pas contrôlées de manière adéquate par au moins deux médicaments antiépileptiques concomitants antérieurs, et ils présentaient au moins 16 crises motrices par période de 28 jours au cours des deux mois précédant le dépistage.",
-    "qid": "3f536174"
-   },
-   {
-    "index": 8,
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "5.1",
-    "quote": "Au total, 101 patients ont été inclus dans l’étude (51 sous placebo et 50 recevant le médicament). Les patients étaient majoritairement des femmes (79,2 %, ce qui correspond aux caractéristiques démographiques du CDD) et des patients âgés de 2 à 19 ans [moyenne [écart type (ET)]: 7,26 [4,55]), la majorité étant pédiatrique (enfants âgés de 2 à 11 ans [82,2 %], adolescents [16,8 %]), et 96 % des patients recevaient des médicaments antiépileptiques concomitants. Le nombre moyen (ET) de médicaments antiépileptiques concomitants utilisés par les sujets était de 2,2 (1,14) dans le groupe placebo et de 2,6 (1,40) dans le groupe ganaxolone. Les médicaments antiépileptiques concomitants les plus fréquemment utilisés (≥ 10 patients) étaient le valproate, le lévétiracétam, le clobazam et la vigabatrine.",
-    "qid": "00297650"
    }
   ]
  }
