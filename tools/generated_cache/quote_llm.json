@@ -62,6 +62,9 @@
 "q_00cd5291962e": {
 "drug:clomipramine/first_approval": "opus"
 },
+"q_00de58e74bf5": {
+"drug:stiripentol/half_life": "opus"
+},
 "q_00ee55e9b092": {
 "drug:reboxetine/bindings[sert:reuptake_inhibitor]": "sonnet"
 },
@@ -978,6 +981,9 @@
 "q_0f8d6ffdf514": {
 "drug:methylphenidate_d/first_approval": "opus"
 },
+"q_0f9019c6d1bd": {
+"drug:pitolisant/excretion[route:renal]": "opus"
+},
 "q_0f9f105c615b": {
 "drug:etifoxine/tmax": "opus"
 },
@@ -1207,6 +1213,9 @@
 "drug:phenytoin/excretion[renal_process:filtration]": "opus",
 "drug:phenytoin/excretion[renal_process:tubular_secretion]": "opus",
 "drug:phenytoin/excretion[route:renal]": "opus"
+},
+"q_1318b2708778": {
+"drug:mianserin/bioavailability[oral]": "opus"
 },
 "q_1318fe8493db": {
 "drug:midazolam/formulations[injection]/release": "opus"
@@ -2127,6 +2136,9 @@
 "q_20dbd9d60c79": {
 "drug:rimonabant/bindings[mu:antagonist]": "opus"
 },
+"q_20debba6acc4": {
+"drug:stiripentol/excretion[route:fecal]": "opus"
+},
 "q_20e5d47a4966": {
 "drug:haloperidol/bindings[d2:antagonist]": "sonnet"
 },
@@ -2403,6 +2415,9 @@
 "q_2473167fecce": {
 "drug:brexpiprazole/bindings[d3:partial_agonist]": "sonnet"
 },
+"q_24811842c18a": {
+"drug:rimonabant/half_life": "opus"
+},
 "q_2484f1d50a0a": {
 "drug:rivastigmine/formulations[ir]/tmax": "opus",
 "drug:rivastigmine/tmax": "sonnet"
@@ -2529,6 +2544,9 @@
 },
 "q_2681d65a87e9": {
 "drug:alpidem/excretion[unchanged:urine]": "opus"
+},
+"q_26a350ac3919": {
+"drug:iproniazid/excretion[route:renal]": "opus"
 },
 "q_26d7c0336fed": {
 "drug:maprotiline/brands[Ludiomil]": "sonnet"
@@ -2839,6 +2857,9 @@
 "q_2a9fc516fe66": {
 "drug:chlordiazepoxide/bindings[gaba_a:pam]": "sonnet"
 },
+"q_2aa9b5ee5db2": {
+"drug:loprazolam/bioavailability[oral]": "opus"
+},
 "q_2ab8d5af223e": {
 "drug:donepezil/originator_country": "opus",
 "drug:perampanel/originator_country": "opus"
@@ -3084,6 +3105,7 @@
 },
 "q_2fe158c82e68": {
 "drug:dimenhydrinate/half_life": "opus",
+"drug:dimenhydrinate/tmax": "opus",
 "drug:diphenhydramine/half_life/uncertainty[contradicted]": "opus"
 },
 "q_2fed2a669d7a": {
@@ -5231,6 +5253,9 @@
 "receptor:m2/effects[antagonism:antispasmodic]": "opus",
 "receptor:m3/effects[antagonism:antispasmodic]": "opus"
 },
+"q_513a34f7a30e": {
+"drug:milnacipran/excretion[renal_process:tubular_secretion]": "opus"
+},
 "q_51456d1c3bde": {
 "drug:isoflurane/half_life": "sonnet"
 },
@@ -5285,6 +5310,9 @@
 },
 "q_51f2559abbf7": {
 "drug:chlorpromazine/nbn": "sonnet"
+},
+"q_524a72275ec0": {
+"drug:levomepromazine/bioavailability[oral]": "opus"
 },
 "q_524c0da2af25": {
 "target:cav/classification": "sonnet",
@@ -7897,6 +7925,9 @@
 "drug:trimipramine/seizure_threshold[lowers]": "opus",
 "drug:trimipramine/seizure_threshold[possibly_lowers]": "opus"
 },
+"q_7d04246becf1": {
+"drug:venlafaxine/bioavailability[oral]": "opus"
+},
 "q_7d242c3e7c5f": {
 "drug:sodium_oxybate/nbn": "sonnet"
 },
@@ -8027,6 +8058,9 @@
 "q_7f37376fe007": {
 "drug:desflurane/bindings[gaba_a:pam]": "opus",
 "drug:desflurane/bindings[glycine:agonist]": "opus"
+},
+"q_7f3b305765cb": {
+"drug:bromazepam/bioavailability[oral]": "opus"
 },
 "q_7f4ed916ae5e": {
 "drug:sertraline/enzymes[cyp2c19:substrate]": "opus",
@@ -11067,6 +11101,9 @@
 "drug:pimozide/enzymes[cyp1a2:substrate]": "opus",
 "drug:pimozide/enzymes[cyp1a2:substrate]/strength": "opus"
 },
+"q_ac203e1ef033": {
+"drug:dihydroergotamine/bioavailability[intranasal]": "opus"
+},
 "q_ac2647f469b9": {
 "drug:felbamate/originator": "opus"
 },
@@ -12692,6 +12729,9 @@
 "q_c4a1af661273": {
 "drug:methylphenidate_dl/brands[Methylin ER]": "sonnet"
 },
+"q_c4b77f75dc6b": {
+"drug:stiripentol/tmax": "opus"
+},
 "q_c4bce815f340": {
 "drug:flibanserin/half_life": "sonnet"
 },
@@ -13034,6 +13074,9 @@
 },
 "q_cac95b47599d": {
 "drug:moclobemide/nbn": "sonnet"
+},
+"q_cac974005886": {
+"drug:riluzole/bioavailability[oral]": "opus"
 },
 "q_cacfc9e5ec23": {
 "receptor:5ht2a/effects[antagonism:antipsychotic]": "opus"
@@ -15483,6 +15526,9 @@
 "q_f1bf3bf50f90": {
 "drug:ondansetron/categories": "opus"
 },
+"q_f1efa5bee155": {
+"drug:morphine/bioavailability[oral]": "opus"
+},
 "q_f1f224bc8050": {
 "drug:droperidol/workup[ecg:before]": "opus",
 "drug:droperidol/workup[electrolytes:before]": "opus",
@@ -15914,6 +15960,12 @@
 "q_f7ffed3aa620": {
 "drug:bupropion/first_approval": "opus"
 },
+"q_f800702653ca": {
+"drug:pitolisant/excretion[route:fecal]": "opus"
+},
+"q_f80ea87e286d": {
+"drug:dantrolene/bioavailability[oral]": "opus"
+},
 "q_f812090ea851": {
 "drug:dihydrocodeine/metabolites[dihydromorphine]": "opus"
 },
@@ -16262,6 +16314,9 @@
 },
 "q_fd8e79a00529": {
 "receptor:5ht2a/effects[antagonism:sleep_promotion]": "opus"
+},
+"q_fd99ed539242": {
+"drug:stiripentol/excretion[route:renal]": "opus"
 },
 "q_fd9ce32a97ec": {
 "drug:mirogabalin/originator": "opus"
