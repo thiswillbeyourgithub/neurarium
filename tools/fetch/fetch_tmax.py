@@ -30,6 +30,9 @@ and 190 state it nowhere, which is what the labels are here for):
   characteristics (RCP) section 5.2, in French, stored by ``tools/fetch/fetch_bdpm.py``
   (one product per drug, like the labels above). It reaches the European-only drugs no
   US label exists for; its lines are parsed by ``durations_in_fr``.
+* **#17 ``europepmc``** (``page`` = a PMID), human PK study abstracts (+ open-access full
+  text) routed per drug by ``fetch_europepmc.PK_PAPERS``, offered last; parsed by
+  ``durations_in_abstract``.
 
 The drugbox is deliberately NOT read. It has no Tmax row at all, and its ``Onset of
 action`` row is a different fact: on 60 of its 76 rows it is the clinical onset
@@ -67,12 +70,14 @@ sys.path.insert(0, str(HERE))
 
 from lib import drugs_io                                                 # noqa: E402
 from lib import stahl_index                                              # noqa: E402 (the one INDEX.md reader)
-from lib.page_file import page_file, page_path, read_page_file  # noqa: E402 (refuses a path-like page)
+from lib.page_file import page_file, page_path, read_page, read_page_file  # noqa: E402 (refuses a path-like page)
 from lib import worklist_io  # noqa: E402
 from lib.corpora import wikipedia as wikistore                            # noqa: E402 (page_for)
-from lib.parse.durations import PEAK_RE, durations_in, durations_in_fr, sentences  # noqa: E402
+from lib.parse.durations import (PEAK_RE, durations_in, durations_in_abstract,  # noqa: E402
+                                 durations_in_fr, sentences)
 import fetch_pharmacokinetics as pk                              # noqa: E402 (spans, units)
 import fetch_papers  # noqa: E402 (PAPERS)
+import fetch_europepmc as epmc  # noqa: E402 (PK_PAPERS, PAGES_DIR)
 from lib.corpora import papers  # noqa: E402 (sentences)
 
 OUT_PATH = ROOT / "tools" / "generated_cache" / "tmax_worklist.json"
@@ -214,6 +219,25 @@ def papers_candidates(drug: dict, name: re.Pattern | None, pattern=PEAK_RE,
     return out
 
 
+def europepmc_candidates(drug: dict, pattern=PEAK_RE, values=None,
+                         pages: Path | None = None) -> list[dict]:
+    """Candidates from the drug's routed Europe PMC studies (corpus #17, ``page`` = PMID),
+    in ``fetch_europepmc.PK_PAPERS`` order: the abstract, plus the open-access full text
+    when the page holds one. The routing is the name filter (a PK study of tianeptine
+    writes "tmax = 0.94 +/- 0.47 h" without repeating the name), so a figure about a
+    metabolite or another drug in the same paper is offered too and left to the pick.
+    The page's header block (title + ``key: value`` lines, up to the first blank line) is
+    dropped, so a title is never offered as a quote. Parsed by ``durations_in_abstract``
+    (the bare "h", a mean before its spread, "2.1 and 2.6 h" as two figures)."""
+    out: list[dict] = []
+    for pmid in epmc.PK_PAPERS.get(drug["id"], ()):
+        text = read_page(pages or epmc.PAGES_DIR, pmid)
+        if text:
+            out += candidates_in(text.partition("\n\n")[2], "europepmc", pmid, pattern,
+                                 durations_in_abstract, values)
+    return out
+
+
 def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None,
           titled: bool = False) -> dict[str, dict]:
     """The worklist: ``drug id -> {name, candidates[]}``, drugs with none omitted.
@@ -241,7 +265,9 @@ def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None,
                  + bdpm_candidates(drug, pattern, values)
                  # Held papers last, so a newly held paper never shifts a judged index.
                  + papers_candidates(drug, names.get(drug["id"]), pattern, values,
-                                     titled))
+                                     titled)
+                 # Routed Europe PMC studies after them, for the same reason.
+                 + europepmc_candidates(drug, pattern, values))
         if cands:
             worklist[drug["id"]] = {"name": drug.get("name") or drug["id"],
                                     "candidates": cands}

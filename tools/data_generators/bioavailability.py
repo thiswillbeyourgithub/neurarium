@@ -42,14 +42,13 @@ from typing import Any, Callable
 from . import caches
 from .caches import attests, labels
 from .occupancy import numbers_in
+from lib.parse.durations import SPREAD as _SPREAD  # stripped before reading figures
 
 CACHE = caches.CACHE_DIR / "bioavailability.json"
 
 # A line about bioavailability, English or French.
 ABOUT = re.compile(r"bioavailab|biodisponib", re.IGNORECASE)
 
-# A ± spread ("± 24%", "+/- 24", "±24,5 %"): stripped before reading figures.
-_SPREAD = re.compile(r"(?:±|\+/-|\+-)\s*\d+(?:[.,]\d+)?\s*%?")
 
 # Route -> {en, fr, attests}. Order is display order. Patterns are case-insensitive
 # and bilingual (EN corpora + the French RCP 5.2).

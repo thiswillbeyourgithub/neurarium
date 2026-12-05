@@ -214,6 +214,20 @@ PAPERS: dict[str, str] = {
     # Large-scale brain networks (data_generators/networks.py).
     "31707621": "large-scale networks: dorsal attention, somatomotor, visual and the other "
                 "canonical networks with their anatomy (Uddin, Yeo, Spreng 2019 taxonomy review)",
+    # Human pharmacokinetic studies for the duration / excretion / bioavailability passes
+    # (PK_PAPERS, read by fetch_tmax.europepmc_candidates).
+    "2255680": "alimemazine time to peak 1-2 h after oral dosing (children)",
+    "2871150": "alimemazine time to peak, syrup vs tablets",
+    "4036167": "carpipramine excreted via urine and faeces (rat, rabbit, dog, man)",
+    "22123270": "nefopam oral Tmax (bioequivalence study)",
+    "12787260": "nefopam absolute oral bioavailability",
+    "8983937": "thiocolchicoside oral peak level within 1 h",
+    "3180120": "tianeptine Tmax, absolute bioavailability, half-life",
+    "2341111": "tianeptine oral tmax and half-life (healthy volunteers)",
+    "3427208": "indalpine tmax, half-life, unchanged urinary fraction",
+    "26171218": "metopimazine oral half-life (children)",
+    "8799530": "metopimazine oral and rectal bioavailability",
+    "43806": "lormetazepam peak plasma level about 2 h after oral dosing (14C study)",
 }
 
 # Owner id -> PubMed ids --ki-prose reads beside the papers its Wikipedia article cites:
@@ -225,6 +239,23 @@ KI_PAPERS: dict[str, tuple[str, ...]] = {
     "chlordiazepoxide": ("1848631", "6148044"),
     "lormetazepam": ("1687574",),
 }
+
+# Drug id -> PubMed ids of its human pharmacokinetic studies, the Europe PMC input of the
+# duration / excretion / bioavailability scans (fetch_tmax.europepmc_candidates). A routed
+# paper is about that drug, so its sentences need not repeat the name. Every id must also
+# be in PAPERS, with the claim it backs.
+PK_PAPERS: dict[str, tuple[str, ...]] = {
+    "alimemazine": ("2255680", "2871150"),
+    "carpipramine": ("4036167",),
+    "nefopam": ("22123270", "12787260"),
+    "thiocolchicoside": ("8983937",),
+    "tianeptine": ("2341111", "3180120"),
+    "indalpine": ("3427208",),
+    "metopimazine": ("26171218", "8799530"),
+    "lormetazepam": ("43806",),
+}
+assert all(p in PAPERS for ps in (*KI_PAPERS.values(), *PK_PAPERS.values()) for p in ps), \
+    "KI_PAPERS / PK_PAPERS name a PMID missing from PAPERS"
 
 SEARCH_LEDGER = ROOT / "tools" / "generated_cache" / "europepmc_binding_search.json"
 SPECIES_LEDGER = ROOT / "tools" / "generated_cache" / "europepmc_species.json"

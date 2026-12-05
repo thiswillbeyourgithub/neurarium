@@ -1,6 +1,7 @@
 """Duration parsing shared by the pharmacokinetics passes (T½, Tmax, formulations):
 ``durations_in`` / ``durations_in_fr`` turn one English / French line into
-``{hours, hours_max?}`` records, ``PEAK_RE`` spots a line naming a peak, and
+``{hours, hours_max?}`` records (``durations_in_abstract`` for a paper's terse shape),
+``SPREAD`` is a ``± sd`` spread, ``PEAK_RE`` spots a line naming a peak, and
 ``sentences`` cuts a stored page into its checkable units. Stdlib only.
 
 Built with the help of Claude Code.
@@ -99,6 +100,47 @@ def durations_in(line: str) -> list[dict]:
                 rec["hours_max"] = round(hi_h, 3)
         out.append(rec)
     return out
+
+
+# A ± spread ("± 24%", "+/- 0.47", "±24,5 %"): never a range and never a figure of its own,
+# so a reader strips it first (shared with ``data_generators.bioavailability``).
+SPREAD = re.compile(r"(?:±|\+/-|\+-)\s*\d+(?:[.,]\d+)?\s*%?")
+
+# A paper abstract's terse shape, kept apart from ``_DURATION`` so the label and book
+# corpora's parsed durations never change under them: the bare "h" unit, the mean with
+# its spread after it ("0.94 +/- 0.47 h" is 0.94 h, never 0.47 h), and a list sharing one
+# unit ("2.1 and 2.6 h" is two durations, the second often a metabolite's).
+_NUM = r"\d+(?:\.\d+)?"
+_UNIT_ABSTRACT = r"(?P<unit>minute|min|hour|hr|h|day|week)s?\b"
+_DURATION_ABSTRACT = re.compile(
+    rf"(?P<lo>{_NUM})\s*(?:[-–]|to)?\s*(?P<hi>{_NUM})?\s*{_UNIT_ABSTRACT}", re.IGNORECASE)
+_LIST_ABSTRACT = re.compile(
+    rf"(?P<nums>{_NUM}(?:\s*(?:,\s*(?:and\s+)?|and\s+){_NUM})+)\s*{_UNIT_ABSTRACT}",
+    re.IGNORECASE)
+
+
+def durations_in_abstract(line: str) -> list[dict]:
+    """:func:`durations_in` for a paper abstract (corpus #17), left to right.
+
+    >>> durations_in_abstract("absorbed rapidly (tmax = 0.94 +/- 0.47 h)")
+    [{'hours': 0.94}]
+    >>> durations_in_abstract("obtained in an average time of 2.1 and 2.6 h (tmax)")
+    [{'hours': 2.1}, {'hours': 2.6}]
+    """
+    text = SPREAD.sub(lambda m: " " * len(m.group()), line)   # keeps offsets for ordering
+    found: list[tuple[int, dict]] = []
+    for m in _LIST_ABSTRACT.finditer(text):
+        unit = _UNIT_HOURS.get(m.group("unit").lower(), 1.0)
+        found += [(m.start() + n.start(), {"hours": round(float(n.group()) * unit, 3)})
+                  for n in re.finditer(_NUM, m.group("nums"))]
+        text = text[:m.start()] + " " * (m.end() - m.start()) + text[m.end():]
+    for m in _DURATION_ABSTRACT.finditer(text):
+        unit = _UNIT_HOURS.get(m.group("unit").lower(), 1.0)       # "h" is an hour
+        rec = {"hours": round(float(m.group("lo")) * unit, 3)}
+        if m.group("hi") and float(m.group("hi")) * unit >= rec["hours"]:
+            rec["hours_max"] = round(float(m.group("hi")) * unit, 3)
+        found.append((m.start(), rec))
+    return [rec for _, rec in sorted(found, key=lambda f: f[0])]
 
 
 # The French duration shape of an RCP: "1 heure", "1,5 h", "1 h 30", "1 à 3 heures",
