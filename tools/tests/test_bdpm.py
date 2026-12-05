@@ -333,5 +333,47 @@ class FetchSelectionTest(unittest.TestCase):
         self.assertNotIn("copied_from", plain)
 
 
+class PageHeaderTest(unittest.TestCase):
+    """``bdpm.page_header``, shared by the #16 / #24 / #27 page writers: each caller's
+    header pinned byte for byte to what its own former copy wrote (the quote gate reads
+    these pages, so a drifted header line is a drifted corpus)."""
+    URL = "source: https://base-donnees-publique.medicaments.gouv.fr/medicament/61501691/extrait"
+
+    def test_bdpm_52_page(self):
+        head = B.page_header("DIACOMIT 250 mg, gélule", "61501691", fetched="2026-11-02",
+                             ids=["cis: 61501691", "form: gélule", "route: orale", "holder: LAB"],
+                             date_source="file mtime", copied_from="raw/x.html")
+        self.assertEqual("\n".join(head), "# DIACOMIT 250 mg, gélule\ncis: 61501691\nform: gélule\n"
+                         "route: orale\nholder: LAB\n" + self.URL + "\nfetched: 2026-11-02\n"
+                         "date_source: file mtime\ncopied_from: raw/x.html")
+
+    def test_rcp4_page(self):
+        sys.path.insert(0, str(ROOT / "tools" / "fetch"))
+        import fetch_bdpm_rcp as R
+        text = R.page_text({"denomination": "DIACOMIT 250 mg, gélule"}, "61501691", {
+            "fetched": "2026-11-02", "date_source": "file mtime", "sections": {"4.2": ["Une gélule."]},
+            "copied_from": "neurarium data_sources/bdpm/raw/61501691.html"})
+        self.assertEqual(text, "# DIACOMIT 250 mg, gélule\ncis: 61501691\n" + self.URL +
+                         "\nfetched: 2026-11-02\ndate_source: file mtime\n"
+                         "copied_from: neurarium data_sources/bdpm/raw/61501691.html\n"
+                         "licence: Licence Ouverte / Open Licence (Etalab)\n\n"
+                         "## 4.2. Posologie et mode d'administration\nUne gélule.\n")
+        epar = R.page_text({}, "EMEA-H-C-1", {
+            "fetched": "2026-11-02", "date_source": "download date", "licence": "EMA", "sections": {},
+            "copied_from": "neurarium data_sources/ema/raw/EMEA-H-C-1.html",
+            "ids": ["product: EMEA/H/C/1"], "source": "https://www.ema.europa.eu/y.pdf"})
+        self.assertEqual(epar, "# EMEA-H-C-1\nproduct: EMEA/H/C/1\nsource: https://www.ema.europa.eu/y.pdf"
+                         "\nfetched: 2026-11-02\ndate_source: download date\n"
+                         "copied_from: neurarium data_sources/ema/raw/EMEA-H-C-1.html\nlicence: EMA\n")
+
+    def test_dose_units_page(self):
+        # fetch_dose_units stats the composition table at import, so its header is pinned here
+        head = B.page_header("DIACOMIT 250 mg, gélule", "61501691", fetched="2026-10-10",
+                             copied_from="BDPM tables only", licence=B.LICENCE)
+        self.assertEqual("\n".join(head), "# DIACOMIT 250 mg, gélule\ncis: 61501691\n" + self.URL +
+                         "\nfetched: 2026-10-10\ncopied_from: BDPM tables only\n"
+                         "licence: Licence Ouverte / Open Licence (Etalab)")
+
+
 if __name__ == "__main__":
     unittest.main()

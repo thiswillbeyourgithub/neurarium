@@ -32,17 +32,20 @@ LEDGER_PATH = os.path.join(ROOT, "tools", "generated_cache", "page_links.json")
 # page's `source:` is the live article; the `permalink:` pins the revision the quote was
 # checked on. A paper links by DOI when it has one (`doi: None` matches nothing), else the
 # corpus's PMID `page_url` template still applies.
+_PERMALINK = (re.compile(r"\bpermalink:\s*(https?://\S+)"), "{}")
+_SOURCE = (re.compile(r"^source:\s*(https?://\S+)"), "{}")
+# A centrally authorised product's RCP is EMA's SmPC PDF, not the ANSM page the corpus
+# template builds (fetch_bdpm_rcp.ema_copies); national ones keep the template. A #16
+# 5.2 page read off the same EMA copy (fetch_bdpm.local_copies) likewise.
+_EMA_SOURCE = (re.compile(r"^source:\s*(https://www\.ema\.europa\.eu/\S+)"), "{}")
 HEADER_LINKS: dict[str, tuple[re.Pattern, str]] = {
-    "wikipedia_pharm": (re.compile(r"\bpermalink:\s*(https?://\S+)"), "{}"),
-    "wikipedia_fr": (re.compile(r"\bpermalink:\s*(https?://\S+)"), "{}"),
-    "drugsfda": (re.compile(r"^source:\s*(https?://\S+)"), "{}"),
+    "wikipedia_pharm": _PERMALINK,
+    "wikipedia_fr": _PERMALINK,
+    "drugsfda": _SOURCE,
     "europepmc": (re.compile(r"^doi:\s*(10\.\S+)"), "https://doi.org/{}"),
-    "papers": (re.compile(r"^source:\s*(https?://\S+)"), "{}"),  # doi.org unless PAPERS `url`
-    # A centrally authorised product's RCP is EMA's SmPC PDF, not the ANSM page the
-    # corpus template builds (fetch_bdpm_rcp.ema_copies); national ones keep the template.
-    # A #16 5.2 page read off the same EMA copy (fetch_bdpm.local_copies) likewise.
-    "bdpm_rcp": (re.compile(r"^source:\s*(https://www\.ema\.europa\.eu/\S+)"), "{}"),
-    "bdpm": (re.compile(r"^source:\s*(https://www\.ema\.europa\.eu/\S+)"), "{}"),
+    "papers": _SOURCE,  # doi.org unless PAPERS `url`
+    "bdpm_rcp": _EMA_SOURCE,
+    "bdpm": _EMA_SOURCE,
 }
 
 

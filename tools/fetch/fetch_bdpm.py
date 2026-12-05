@@ -118,15 +118,13 @@ def page_text(product: dict, lines: list[str], copy: dict | None = None) -> str:
     own download and names where it was copied from (and EMA's SmPC as the source of a
     centrally authorised product, whose ANSM page holds no 5.2 text)."""
     copy = copy or {}
-    head = [f"# {product['denomination']}", f"cis: {product['cis']}",
-            f"form: {product['form']}", f"route: {product['route']}",
-            f"holder: {product['holder']}",
-            f"source: {copy.get('source') or bdpm.RCP_URL.format(cis=product['cis'])}",
-            f"fetched: {copy.get('fetched') or time.strftime('%Y-%m-%d')}"]
-    if copy:
-        head += [f"date_source: {copy['date_source']}", f"copied_from: {copy['copied_from']}"]
-        if copy.get("licence"):
-            head.append(f"licence: {copy['licence']}")
+    cis = product["cis"]
+    head = bdpm.page_header(
+        product["denomination"], cis, fetched=copy.get("fetched") or time.strftime("%Y-%m-%d"),
+        ids=[f"cis: {cis}", f"form: {product['form']}", f"route: {product['route']}",
+             f"holder: {product['holder']}"],
+        source=copy.get("source"), date_source=copy.get("date_source"),
+        copied_from=copy.get("copied_from"), licence=copy.get("licence"))
     return "\n".join(head + [""] + lines) + "\n"
 
 

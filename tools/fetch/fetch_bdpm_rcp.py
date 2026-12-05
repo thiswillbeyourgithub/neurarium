@@ -255,11 +255,10 @@ def candidates(entry: dict, products: list[dict], keys: set[str]) -> list[str]:
 def page_text(product: dict, cis: str, copy: dict) -> str:
     """The stored quote-gate page: provenance header, then each section. A copy that
     is not a CIS product (an EPAR found by name) brings its own ``ids`` header lines."""
-    head = [f"# {product.get('denomination') or cis}", *(copy.get("ids") or [f"cis: {cis}"]),
-            f"source: {copy.get('source') or bdpm.RCP_URL.format(cis=cis)}",
-            f"fetched: {copy['fetched']}", f"date_source: {copy['date_source']}",
-            f"copied_from: {copy['copied_from']}",
-            f"licence: {copy.get('licence') or 'Licence Ouverte / Open Licence (Etalab)'}", ""]
+    head = bdpm.page_header(
+        product.get("denomination") or cis, cis, fetched=copy["fetched"], ids=copy.get("ids"),
+        source=copy.get("source"), date_source=copy["date_source"],
+        copied_from=copy["copied_from"], licence=copy.get("licence") or bdpm.LICENCE) + [""]
     titles = SECTION_TITLES_EN if copy.get("language") == "en" else SECTION_TITLES
     body = []
     for number, _ in SECTIONS:

@@ -31,6 +31,29 @@ TABLE_URL = SITE + "/download/file/{name}"
 RCP_URL = SITE + "/medicament/{cis}/extrait"
 
 
+# The licence every BDPM table and ANSM RCP is published under (an EMA SmPC brings its own).
+LICENCE = "Licence Ouverte / Open Licence (Etalab)"
+
+
+def page_header(title: str, cis: str, *, fetched: str, ids: list[str] | None = None,
+                source: str | None = None, date_source: str | None = None,
+                copied_from: str | None = None, licence: str | None = None) -> list[str]:
+    """The provenance header every stored BDPM page opens with (#16 ``pages/``, #24
+    ``pages_rcp4/``, #27 ``pages_compo/``): ``# title``, the id lines (``cis: <cis>``
+    unless ``ids`` replaces them), ``source:`` (the product's ANSM page unless given),
+    ``fetched:``, then each of ``date_source:`` / ``copied_from:`` / ``licence:`` that
+    has a value. The caller appends the blank line and its own body.
+
+    >>> page_header("TERALITHE", "62124478", fetched="2026-10-01", licence=LICENCE)[1:]
+    ['cis: 62124478', 'source: https://base-donnees-publique.medicaments.gouv.fr/medicament/62124478/extrait', 'fetched: 2026-10-01', 'licence: Licence Ouverte / Open Licence (Etalab)']
+    """
+    head = [f"# {title}", *(ids or [f"cis: {cis}"]),
+            f"source: {source or RCP_URL.format(cis=cis)}", f"fetched: {fetched}"]
+    return head + [f"{key}: {value}" for key, value in (
+        ("date_source", date_source), ("copied_from", copied_from), ("licence", licence))
+        if value]
+
+
 BASE_DIR = ROOT / "data_sources" / "bdpm"
 
 

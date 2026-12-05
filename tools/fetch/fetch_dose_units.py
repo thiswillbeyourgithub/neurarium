@@ -77,12 +77,10 @@ def rcp_lines(cis: str, manifest: dict) -> tuple[list[str], dict | None]:
 
 
 def page_text(product: dict, lines: list[dict], rcp: list[str], copy: dict | None) -> str:
-    head = [f"# {product['denomination']}", f"cis: {product['cis']}",
-            f"source: {bdpm.RCP_URL.format(cis=product['cis'])}",
-            f"fetched: {copy['fetched'] if copy else TABLES_DATE}",
-            f"copied_from: {copy['copied_from'] if copy else 'BDPM tables only'}",
-            "licence: Licence Ouverte / Open Licence (Etalab)", "",
-            form_quote(product), *(U.compo_quote(ln) for ln in lines)]
+    head = bdpm.page_header(
+        product["denomination"], product["cis"], fetched=copy["fetched"] if copy else TABLES_DATE,
+        copied_from=copy["copied_from"] if copy else "BDPM tables only", licence=bdpm.LICENCE)
+    head += ["", form_quote(product), *(U.compo_quote(ln) for ln in lines)]
     return "\n".join(head + ([ "", "## RCP", *rcp] if rcp else []) + [""])
 
 
