@@ -1,6 +1,21 @@
 {
   "versions": [
     {
+      "version": "3.197.1",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Tropatepine (Lepticur) now has a half-life (about 40 hours), a time to peak (6 to 7 hours) and its urinary excretion of unchanged drug (2%), quoted from the 1997 healthy-volunteer pharmacokinetics study by Bun et al.",
+          "commits": [
+            "ab72eac1",
+            "431e1239",
+            "8302e2fc"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.197.0",
       "date": "2026-12-05",
       "entries": [
