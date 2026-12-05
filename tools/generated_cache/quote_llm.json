@@ -3181,6 +3181,9 @@
 "drug:benztropine/bindings[m4:antagonist]": "sonnet",
 "drug:benztropine/bindings[m5:antagonist]": "sonnet"
 },
+"q_3141ac17f16b": {
+"drug:cyamemazine/tmax": "opus"
+},
 "q_314856f821d0": {
 "drug:cabergoline/excretion[route:fecal]": "opus",
 "drug:cabergoline/excretion[route:renal]": "opus"
@@ -7845,6 +7848,9 @@
 "q_7a8c91cf2ec4": {
 "drug:amitriptyline/brands[Elavil]": "sonnet"
 },
+"q_7aab78393812": {
+"drug:meprobamate/excretion[unchanged:urine]": "opus"
+},
 "q_7ab4ac55b357": {
 "drug:tiagabine/originator/now": "opus"
 },
@@ -12105,6 +12111,9 @@
 "drug:zaleplon/first_approval": "opus",
 "drug:zaleplon/originator": "opus"
 },
+"q_bafa1525b197": {
+"drug:pipamperone/half_life": "opus"
+},
 "q_bb0b93fffa8d": {
 "drug:sevoflurane/half_life": "sonnet"
 },
@@ -15543,6 +15552,9 @@
 },
 "q_f11776f01e6b": {
 "drug:cabergoline/workup[prolactin:during]": "opus"
+},
+"q_f117be71fd44": {
+"drug:rimonabant/tmax": "opus"
 },
 "q_f11956bd1a33": {
 "receptor:nmda/release_modulation[heteroreceptor:-:gaba_interneuron:gaba:increase]": "opus",

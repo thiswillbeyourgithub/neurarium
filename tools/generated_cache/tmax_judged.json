@@ -1094,5 +1094,16 @@
   "index": 0,
   "hours": 2.1,
   "qid": "39ff308e"
+ },
+ "rimonabant": {
+  "index": 0,
+  "hours": 3.33,
+  "hours_max": 3.67,
+  "qid": "eb28d962"
+ },
+ "cyamemazine": {
+  "index": 0,
+  "hours": 2.25,
+  "qid": "138f00ad"
  }
 }

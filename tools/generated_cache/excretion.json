@@ -5220,6 +5220,19 @@
      }
     ],
     "value": "renal"
+   },
+   {
+    "amount": "12 to 20%",
+    "aspect": "unchanged",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "agranoff1957",
+      "provenance": "verified",
+      "quote": "About 12 to 20% of the administered meprobamate was excreted unchanged in the urine."
+     }
+    ],
+    "value": "urine"
    }
   ],
   "mescaline": [

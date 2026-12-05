@@ -846,6 +846,26 @@
    }
   ]
  },
+ "cyamemazine": {
+  "name": "Cyamemazine",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "bourin2004",
+    "line": "In 12 healthy volunteers receiving a single 25 mg dose (tablet) of CMZ, the median T max, C max and elimination half-life were 2.25 h, 3.10 ng�mL and 10.99 h, respectively.",
+    "durations": [
+     {
+      "hours": 2.25
+     },
+     {
+      "hours": 10.99
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "138f00ad"
+   }
+  ]
+ },
  "cyproheptadine": {
   "name": "Cyproheptadine",
   "candidates": [
@@ -3034,6 +3054,18 @@
      }
     ],
     "qid": "1f29c9dc"
+   },
+   {
+    "corpus": "papers",
+    "page": "potgieter2002",
+    "line": "Peak plasma levels are attained within 1.5 h [5].",
+    "durations": [
+     {
+      "hours": 1.5
+     }
+    ],
+    "pdf_page": 2,
+    "qid": "69242424"
    }
   ]
  },
@@ -4733,6 +4765,36 @@
      }
     ],
     "qid": "ffbf50ab"
+   }
+  ]
+ },
+ "rimonabant": {
+  "name": "Rimonabant",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "nandi2011",
+    "line": "Time to reach maximum plasma concentration (tmax) was observed at 3.33 to 3.67 h after drug adminis",
+    "durations": [
+     {
+      "hours": 3.33,
+      "hours_max": 3.67
+     }
+    ],
+    "pdf_page": 4,
+    "qid": "eb28d962"
+   },
+   {
+    "corpus": "papers",
+    "page": "nandi2011",
+    "line": "tion produced Cmax of 211.28 – 8.11 ng/ml at the time 3.67 – 0.88 h (tmax).",
+    "durations": [
+     {
+      "hours": 3.67
+     }
+    ],
+    "pdf_page": 5,
+    "qid": "cba25242"
    }
   ]
  },

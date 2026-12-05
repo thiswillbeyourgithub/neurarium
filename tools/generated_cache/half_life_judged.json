@@ -573,5 +573,10 @@
   "index": 1,
   "hours": 10.4,
   "qid": "1926333a"
+ },
+ "pipamperone": {
+  "hours": 22.0,
+  "index": 1,
+  "qid": "498c8f87"
  }
 }

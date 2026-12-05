@@ -38,6 +38,16 @@
      "oral"
     ],
     "qid": "f9375b33"
+   },
+   {
+    "corpus": "papers",
+    "page": "mckay1982",
+    "line": "It is felt that this method of analysis will he of use in the study of pharmacokinetic and bioavailability parameters of this phenothiazine in healthy volunteers either at the steady-state level or even after low (5 mg) single oral doses.",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 6,
+    "qid": "2a7dfe36"
    }
   ]
  },
@@ -387,6 +397,22 @@
    }
   ]
  },
+ "clotiazepam": {
+  "name": "Clotiazepam",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "benvenuti1989",
+    "line": "Scavone JM, Greenblatt DJ, Friedman H, Shader RI (1986) Enhanced bioavailability of triazolam following sublingual versus oral administration.",
+    "named": [
+     "oral",
+     "sublingual"
+    ],
+    "pdf_page": 3,
+    "qid": "93c26b8d"
+   }
+  ]
+ },
  "clozapine": {
   "name": "Clozapine",
   "candidates": [
@@ -422,6 +448,22 @@
      "intranasal"
     ],
     "qid": "f0c56ddc"
+   }
+  ]
+ },
+ "cyamemazine": {
+  "name": "Cyamemazine",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "bourin2004",
+    "line": "The relative bioavailability of a single oral 100 mg dose of CMZ compared with a single intramuscular 100 mg dose was estimated to be 50%.",
+    "named": [
+     "oral",
+     "intramuscular"
+    ],
+    "pdf_page": 6,
+    "qid": "dbef0415"
    }
   ]
  },
@@ -1433,6 +1475,36 @@
    }
   ]
  },
+ "pipamperone": {
+  "name": "Pipamperone",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "potgieter2002",
+    "line": "The aim of this study was to evaluate and compare the bioavailability of two pipamperone test products (40 mg tablets and 120 mg tablets) against a commercially available reference product (40 mg tablets).",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 2,
+    "qid": "2f9f372a"
+   }
+  ]
+ },
+ "prazepam": {
+  "name": "Prazepam",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "The mean bioavailability of prazepam in tablet form relative to the drug in solution was 86 _+ 20% (assuming the same proportion of the prazepam dose was dealkylated, whether the drug was given as a tablet or in solution).",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 5,
+    "qid": "2a5a4fe7"
+   }
+  ]
+ },
  "pregabalin": {
   "name": "Pregabalin",
   "candidates": [
@@ -2119,6 +2191,21 @@
      "oral"
     ],
     "qid": "afcf7db3"
+   }
+  ]
+ },
+ "rimonabant": {
+  "name": "Rimonabant",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "nandi2011",
+    "line": "The main purpose of the present study was to evaluate the relative bioavailability of two different 20 mg of rimonabant tablet preparations.",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 1,
+    "qid": "4a6c3014"
    }
   ]
  },

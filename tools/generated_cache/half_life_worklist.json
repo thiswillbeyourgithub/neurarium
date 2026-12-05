@@ -2688,6 +2688,40 @@
      }
     ],
     "qid": "498c8f87"
+   },
+   {
+    "corpus": "papers",
+    "page": "potgieter2002",
+    "line": "The terminal elimination half-life of pipamperone is in the order of 10 to 16 h in fast metabolisers and 23 to 34 h in slow metabolisers (neuraxpharm Arzneimittel, Langenfeld (Germany), personal communications based on the draft of the monograph (Aufbereitungsmonographie) of the German “Bundesinstitut für Arzneimittel und Medizinprodukte, Kommission B3”, Berlin, 1994).",
+    "durations": [
+     {
+      "hours": 10.0,
+      "hours_max": 16.0
+     },
+     {
+      "hours": 23.0,
+      "hours_max": 34.0
+     }
+    ],
+    "pdf_page": 2,
+    "qid": "3b08379e"
+   },
+   {
+    "corpus": "papers",
+    "page": "potgieter2002",
+    "line": "Geometric mean terminal half-lives calculated from the data of the present study vary between 19 and 20 h, with a range (minimum to maximum observed half-life) of 12 to 30 h.",
+    "durations": [
+     {
+      "hours": 19.0,
+      "hours_max": 20.0
+     },
+     {
+      "hours": 12.0,
+      "hours_max": 30.0
+     }
+    ],
+    "pdf_page": 5,
+    "qid": "884e6252"
    }
   ]
  },
@@ -3874,6 +3908,27 @@
      }
     ],
     "qid": "f4b74336"
+   },
+   {
+    "corpus": "papers",
+    "page": "nandi2011",
+    "line": "Administration of the reference preparation produced Ke of 0.0038 – 0.0003 h –1 with t1/2 of 185.25 – 14.85 h whereas the test preparation produced Ke of 0.0038 – 0.0004 h –1 with t1/2 of 183.32 – 21.08 h.",
+    "durations": [
+     {
+      "hours": 0.004
+     },
+     {
+      "hours": 185.25
+     },
+     {
+      "hours": 0.004
+     },
+     {
+      "hours": 183.32
+     }
+    ],
+    "pdf_page": 5,
+    "qid": "7776ec32"
    }
   ]
  },

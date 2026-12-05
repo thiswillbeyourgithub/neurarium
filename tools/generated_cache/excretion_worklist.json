@@ -3494,6 +3494,26 @@
      "route:renal"
     ],
     "qid": "cb3aa808"
+   },
+   {
+    "corpus": "papers",
+    "page": "bourin2004",
+    "line": "During the 1970s, preliminary pharmacological studies investigated the dopamine receptor antagonist activity of CMZ (26).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "45b66bca"
+   },
+   {
+    "corpus": "papers",
+    "page": "bourin2004",
+    "line": "CMZ and its two main metabolites (monodesmethyl CMZ and sulfoxide CMZ) are eliminated by urinary excretion over 72 h.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "d0765801"
    }
   ]
  },
@@ -8155,6 +8175,314 @@
      "route:renal"
     ],
     "qid": "aab9a100"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "This report includes a specific method for determination of meprobamate in urine and the results of metabolic studies in vivo and in vitro.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "cedc6831"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Meprobamate is isolated from biological material by extraction into ether at an alkaline A preliminary report was presented at Am.",
+    "named": [
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 1,
+    "qid": "958ee382"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "To 3 ml of urine in a 15 ml glass-stoppered centrifuge tube are added 0.2 ml 1 N sodium hydroxide and 5 ml of ether.+ Shake 5 minutes and centrifuge the tube.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "64ba5b44"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Identification of meprobamate in urine.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "f5b820bf"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "A test for meprobamate in the ether extract of urine of subjects who took the drug was positive.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "d462b7cb"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "To establish the identity of the urinary product as meprobamate, an aliquot of the dried ether extract was subjected to the technic of comparative distribution ratios between a number of organic solvents and an equal volume of 0.1 N sodium hydroxide.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "fadbf0ed"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "It can be seen (Table 11) that the apparent meprobamate isolated from urine and measured spectrophotometrically after sulfuric acid treatment had the same distribution ratios as the authentic compound, and was therefore presumably the same.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 2,
+    "qid": "50b4bb04"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Urine samples were collected from 0 to 24 hours and 24 to 48 \" 30 90 150 210 270 MEPROBAMATE CONCENTRATION ( p 9) FIG.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "ae3b208c"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Distribution Ratios of Apparent and Authentic Memobamate. ~~~ Apparent meprobamate Solvent meprobamate from urine Authentic isolated Ether .94 .88 Ethylene dichloride .82 .79 Benzene .56 .58 n-Rep tane .31 .34 hours and examined for free meprobamate (Table 111).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "798c3a8d"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "About 12 to 20% of the administered meprobamate was excreted unchanged in the urine.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 3,
+    "qid": "6e4f360c"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "The cumulative urinary excretion in one of the subjects is shown in Fig.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "4fa4888f"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Berger (1) reported an increase in urinary glucuronides following ingestion of meprobamate.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "07cedf40"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "In order to obtain more direct evidence of glucuronide formation, urine from a subject given meprobamate was extracted with ether to remove free meprobamate and then incubated at 3 7 \"C with p-g1ucuronidase.O Under these conditions, an ether-soluble substance was released that gave the characteristic meprobamate reaction with sulfuric acid.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 3,
+    "qid": "f0084443"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "The urine incubated without glucuronidase or with boiled P-glucuronidase did not liberate any meprobamate-like material.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "2d03d48a"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Urinary Excretion of Meprobamate in 4 Adult Human Subjects.* Meprobamate excreted, mg Total meprobamate 0-24 hr 24-48 hr excreted, 70 of dose 159 33 12.0 148 43 11.9 234 96 20.6 145 49 12.1 Each subject received 1600 mg of meprobamate orally. is more unstable than the urinary product obtained and is not hydrolyzed by P-glucuronidase (2).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "06888f6c"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "After treatment with p-glucuronidase, the meprobamate-like material was removed from the urine by ether extraction.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "f660b6af"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Heating the residual urine with hydrochloric acid or sodium hydroxide resulted in the liberation of additional ether-soluble material that gave the characteristic meprobamate spectrum with sulfuric acid.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 3,
+    "qid": "a467e0d1"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "The total amount of meprobamate-like material recovered, including substances released by the action of the p-glucuronidase and acid hydrolysis, account for about onehalf of the administered dose, assuming that these products, if not identical with meprobamate, possess extinction coefficients in the color reaction of the same order of magnitude as meprobamate.",
+    "named": [
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 3,
+    "qid": "03c6cdce"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Cumulative urinary excretion of meprobaLiver .906 mate following oral administration of 1600 mg. $ Ketodase, Warner-Chilcott Laboratories, N.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "cc70dc0f"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "(1) A specific method for the determination of meprobamate in urine is URATE CLEARANCE described.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "1c29eee2"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "( 2 ) Metabolic studies indicate that about 12 to 20 percent of the unchanged drug is slowly excreted in the urine in 48 hours and that additional products are formed, including several conjugates at least one of which is a glucuronide.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 4,
+    "qid": "f01b89ab"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Effect of Pyrazinaniide and Pyrazinoic Acid on Urate Clearance and Other Discrete Renal Functions.*t (23450) T'SAI F A N ye, LAWREKCE BERGEK, DANIEL J .",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 4,
+    "qid": "b60d22e5"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "GUTMAN Cullen et ad.( 1) and Gleason et aZ.( 2 ) recently reported the occurrence of marked hyperuricemia. associated with decreased urinary urate excretion. after administration of the antituberculous agent pyrazinamide (pyrazinoic acid amide) .",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 4,
+    "qid": "505b0d45"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "The present report summarizes the results of clearance studies intended to determine more precisely the effect of the drug on the renal mechanisms regulating urate excretion.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "bcaaad7c"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Lyght, Merck Sharp & Dohme Research Laboratories, for generous supply of pyrazinamide and pyrazinoic acid. afforded opportunity to determine whether the drug could exert its effects in the face of already established hyperuricemia and, in some instances, excessive urinary urate excretion.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 4,
+    "qid": "029e9fc7"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "To ascertain whether the renal effects occurred soon enough after oral administration of the drug to permit application of conventional renal clearance technics, preliminary experiments were performed in 5 subjects who received single oral doses of 3 g or 1 g.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "56f7c6fc"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Determinations of the urate excreted in urine specimens spontaneously voided at hourly or 2-hourly intervals indicated a sufficiently prompt response, even with 1.0 g dosage.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "5a3132f7"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Standard renal clearance technics ( 3 ) were then employed in 10 subjects.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "9fbdd5c0"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "After appropriate control periods, in which clearances of inulin, p-aminohippurate and urate were measured, the drug in 1 g or 3 g dosage was given by mouth; pyrazinamide in 4 experiments, pyrazinoic acid in 6 including 2 with 50 and 100 mg dosage.",
+    "named": [
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 4,
+    "qid": "e4cfa4da"
+   },
+   {
+    "corpus": "papers",
+    "page": "agranoff1957",
+    "line": "Post-medication urine collections, in 15-20 minute periods, by guest on July 25, 2015 ebm.sagepub.com Downloaded from",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "a953d4e0"
    }
   ]
  },
@@ -10393,6 +10721,16 @@
      "route:fecal"
     ],
     "qid": "6da45221"
+   },
+   {
+    "corpus": "papers",
+    "page": "potgieter2002",
+    "line": "This included a physical examination, hematological and clinical chemistry evaluation, a 12-lead ECG, vital signs, urinalysis, and a urine screen for drugs of abuse, nicotine and cotinine.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "89190709"
    }
   ]
  },
@@ -10535,6 +10873,96 @@
      "route:renal"
     ],
     "qid": "30b573e5"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "To this was added 1 ml of borate buffer (pH = 9).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "6cbf1f0f"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "The clearance, i. e., the wflume of plasma cleared of drug by elimination during a given time interval, may be calculated from the relation C1 = k × V d.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "74edfcef"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "This would suggest that prazepam is unlikely to be nonenzymaticatly hydrolysed under the pH conditions that apply in the stomach.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 5,
+    "qid": "09981855"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "1 biotransformation mechanism of prazepam was 3hydroxylation, since 3-hydroxyprazepam glucuronide appeared in urine before oxazepam glucuronide (Fig.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "1beca8d4"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "The order of appearance of the metabolites in urine found by di Carlo et al.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "1337e632"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "However, more recent work (Eustace et al., 1975; Mahon et al., 1976; Sellman et al., 1977) on the biliary elimination of diazepam casts doubt on this proposition.",
+    "named": [
+     "route:fecal"
+    ],
+    "pdf_page": 6,
+    "qid": "1261f782"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "11, 890-896 (1970) Eustace, P.W., Hailey, D.M., Baird, E.S.: Biliary excretion of",
+    "named": [
+     "route:fecal"
+    ],
+    "pdf_page": 7,
+    "qid": "c490887a"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "Biliary elimination of diazepam in man.",
+    "named": [
+     "route:fecal"
+    ],
+    "pdf_page": 7,
+    "qid": "5dcdca76"
+   },
+   {
+    "corpus": "papers",
+    "page": "smith1979",
+    "line": "149, 423-435 (1965) Sellman, R., Hurme, M., Kanto, J.: Biliary excretion of diazepam",
+    "named": [
+     "route:fecal"
+    ],
+    "pdf_page": 7,
+    "qid": "35f61fdc"
    }
   ]
  },
@@ -17656,6 +18084,133 @@
      "route:renal"
     ],
     "qid": "377710f9"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "About twenty metabolites were isolated from urine and faeces, and each of them was structurally identified.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "pdf_page": 2,
+    "qid": "0bc2df02"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "Animals Male Sprague-Dawley rats (300 g) and male New Zealand White rabbits (1.5 kg) were purchased from Charles River (Saint Aubin les Elbeuf, France. ) Carpipramine (50 mg/kg), as an aqueous solution, was administered orally on an empty stomach, Urine and faeces were collected and pooled 24 and 48 h after dosing.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "pdf_page": 2,
+    "qid": "ec21f45a"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "The liver was perfused as 37°C with 150 ml of Brauer medium: glucose, 180 mg; NaCl, 542 mg; NaHC03, 38 mg; KCl, 25 mg; CaCl,, 7.2 mg; Na,HP04 (0.1 M), 6 ml; KH,PO, (0.1 M), 1 ml; HzO, 60 ml; pH 7.4; albumin (25 g 1-l) [9].",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "4f30f1c4"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "The pH values before and after the passage through the liver in the outflowing medium were measured continuously.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "68f8db35"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "497 Extraction from biological media Sample of urine (100 ml) and faeces (100 g) were extracted according to Bieder et al.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "pdf_page": 3,
+    "qid": "4a6b4ecc"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "The bile (5 ml) was adjusted to pH 5.0 with acetic acid.",
+    "named": [
+     "route:fecal",
+     "urine_ph:dependent",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 3,
+    "qid": "c275126a"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "The hydrolysed bile was adjusted to pH 12.0 with 1.0 M NaOH, and extracted with 20 ml of chloroform-2-propanol (95 : 5, v/v).",
+    "named": [
+     "route:fecal",
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 3,
+    "qid": "1f8da75e"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "The extract was treated with 10 ml of water, adjusted to pH 12.0 with 1.0 M NaOH and extracted with chloroform-2-propanol (95 : 5, v/v).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 3,
+    "qid": "353d0844"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "An example of a chromatogram obtained after extraction of a urine sample is presented in Fig.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "92afa407"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "The metabolism of carpipramine is an important aspect of its biological behaviour because previous bioavailability studies in animals [lo] and in humans [ 111 showed that the amount of unchanged carpipramine excreted is low and that the metabolites represent the major form of the drug.",
+    "named": [
+     "unchanged:urine"
+    ],
+    "pdf_page": 4,
+    "qid": "1a9241bd"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "HPLC of urine extracts with gradient elution. obtained with the 5 mg dosage per liver.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "3a61630b"
+   },
+   {
+    "corpus": "papers",
+    "page": "schmitt1989",
+    "line": "Every metabolite detected in urine and faeces of rats and rabbits treated with carpipramine in vivo was observed in the bile collected during 2 h of perfusion.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "pdf_page": 5,
+    "qid": "c8946a5e"
    }
   ]
  },
@@ -17893,6 +18448,115 @@
      "route:fecal"
     ],
     "qid": "4813c24c"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "After oral administration of [14C]piribedil, labelled in the benzyl methylene group, to male Wistar rats (40 mg kg-l; 30 pCi per animal), 45 % of radioactivity was recovered in the urine and 30 % in the faeces in 72 h.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "pdf_page": 1,
+    "qid": "9260a513"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "Direct solvent extraction against a pH gradient before and after enzymic (SUC Helix pomatia),_ acidic hydrolysis and reduction with titanium chloride, removed only 50% of the total radioactivity in both urine and faeces.",
+    "named": [
+     "route:renal",
+     "route:fecal",
+     "urine_ph:dependent",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 1,
+    "qid": "9e2f5952"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "Measurement of solvent extracts, before and after enzymic hydrolysis of urine, indicated that 19 % of the dose, equivalent to 84% of the total extractable radioactivity, was present in a conjugated form.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "9aba9eb2"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "In faeces, only 40 % of the total extractable radioactivity was conjugated, although examination of bile from fistulated animals showed total conjugation.",
+    "named": [
+     "route:fecal"
+    ],
+    "pdf_page": 1,
+    "qid": "25b66cf2"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "Two-way thin-layer chromatography (t.1.c.) (butanol-methanol-water 90 : 10 : 100 and pentan-1-01-ammonia 85 : 15) of solvent extracts of hydrolysed urine at pH 12, 8 and 1 and subsequent autoradiography showed that only negligible amounts of unchanged material were present.",
+    "named": [
+     "route:renal",
+     "unchanged:urine",
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 1,
+    "qid": "a8d13645"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "By a g.1.c. technique to measure unchanged piribedil and its identified metabolites in urine, it has been demonstrated that after an oral dose of 40 mg kg-l, the rat excretes less than 0.5 % of the dose as piribedil or its N-oxide and 5.6 and 7.4 % as the conjugates of metabolite 1 and metabolite 2 respectively.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 2,
+    "qid": "2aad0ebb"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "Similar examination of bile and faeces before and after hydrolysis showed the presence of metabolites 1 and 2, free and conjugated, with smaller amounts of unidentified acidic metabolites 4 and 5.",
+    "named": [
+     "route:fecal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 2,
+    "qid": "53f0ac93"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "On examination of urine and plasma collected at hourly intervals for the first 8 h and then at periods over 72 h from four healthy volunteers receiving 40 mg piribedil orally in aqueous solution, no unchanged drug could be detected.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 2,
+    "qid": "c3a29ee5"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "Conjugates of metabolites 1 and 2 were con## clusively identified in urine by g.1.c. and t.1.c. and shown to account for 9.2 f 0.7% and 19.1 -+ 1.8% respectively of the administered dose.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "ef602491"
+   },
+   {
+    "corpus": "papers",
+    "page": "jenner1973",
+    "line": "Further, an apparent absence of piribedil in human plasma and urine could suggest a similar mode of action.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "5e9a741d"
    }
   ]
  },
