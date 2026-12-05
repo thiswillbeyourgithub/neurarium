@@ -106,7 +106,7 @@ moment it registers.
 | `#names=1` / `#arrows=1` / `#inside=1` | Show all names / Show projections / See inside |
 | `#rotate=0` / `#anim=0\|1` / `#speed=<multiplier>` | Auto-rotate, Animations, the animation-speed multiplier (1 = the reference pace). Applied from a link but never written: a still view always writes `cam=` (which stops the spin), and the animation pair are persisted personal preferences a shared link should not impose |
 | `#colors=sign` | colour arrows by excitatory/inhibitory instead of by transmitter |
-| `#collapsed=1` / `#settings=0` | the panel body collapsed / the Controls sub-section closed |
+| `#collapsed=1` / `#settings=1` | the panel body collapsed / the floating 3D controls open |
 | `#section=drugs\|receptors\|enzymes\|structures\|projections` | the open browse section (empty = all closed) |
 | `#q=<query>` | the in-panel search: open with that query (`#q=` opens it empty) |
 | `#sim=<id>[:<ratio>],...` | the Simulation tab's picked drugs, in list order (the ratio is omitted at its default of 1) |

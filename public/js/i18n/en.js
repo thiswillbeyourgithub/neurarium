@@ -14,8 +14,11 @@ window.__I18N_MESSAGES__.en = {
   "panel.autorotate": "Auto-rotate",
   "panel.seeInside": "See inside",
   "panel.animations": "Animations",
-  "panel.no3d": "Hide the 3D model (the panel fills the screen)",
-  "panel.show3d": "Show the 3D model again",
+  "panel.no3d": "Fullscreen panel (hide the brain)",
+  "panel.show3d": "Show the brain again",
+  "panel.viewMenu": "Panel view",
+  "panel.collapse": "Collapse the panel",
+  "panel.expand": "Expand the panel",
   "panel.speed": "Animation speed",
   "panel.arrowColors": "Arrow colours",
   "panel.colorNt": "Neurotransmitter",
@@ -298,6 +301,9 @@ window.__I18N_MESSAGES__.en = {
   "tour.rotate.title": "Move around",
   "tour.rotate.body":
     "<b>Drag</b> to spin the brain, scroll to zoom. Give it a spin to continue.",
+  "tour.sceneControls.title": "The 3D controls",
+  "tour.sceneControls.body":
+    "The sliders and switches for the brain view float over it, behind this corner button, so they stay at hand whatever the panel shows, even while an animation plays. Click it to open them.",
   "tour.separate.title": "Pull it apart",
   "tour.separate.body":
     "The <b>Separate</b> slider pulls the brain apart to reveal the deep nuclei. Grab it to continue.",
@@ -320,10 +326,10 @@ window.__I18N_MESSAGES__.en = {
     "Every fact in the dataset, in one list: stack filters (AND / OR / XOR), sort it by grade or value, keep only one grade, then press Search. Each row opens the thing it describes. It is a wide table, so it borrows the whole window and the 3D view steps aside.",
   "tour.show3d.title": "Show or hide the brain",
   "tour.show3d.body":
-    "This button hides the 3D view so the panel can fill the screen, for reading. The brain is hidden right now: click it to bring it back.",
+    "The cube at the top of the panel opens this menu. <b>Fullscreen panel</b> hides the 3D view so the panel can fill the screen, for reading. The brain is hidden right now: click <b>Show the brain again</b> to bring it back.",
   "tour.collapsePanel.title": "Fold the panel away",
   "tour.collapsePanel.body":
-    "The other way round: click the <b>neurarium</b> header to fold the panel down to a single line and leave the brain alone on screen. Try it, then <b>Next</b>.",
+    "The same menu works the other way round: <b>Collapse the panel</b> folds it down to a single line and leaves the brain alone on screen (a click on the <b>neurarium</b> header does the same). Try it, then <b>Next</b>.",
   "tour.browse.title": "Browse the data",
   "tour.browse.body":
     "The sourced data sits in five lists, in panel order: <b>Drugs</b> ({drugs}+), <b>Receptors &amp; targets</b> ({receptors}+), <b>Enzymes</b>, <b>Brain structures</b> ({structures}+) and <b>Projections &amp; Circuits</b> ({projections}+). Below them sit the beta lists (<b>Effects</b>, <b>Functional areas</b>, <b>Networks</b>) and, last, <b>Tools</b>. We'll open a few next.",

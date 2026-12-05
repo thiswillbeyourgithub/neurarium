@@ -33,7 +33,7 @@
 .drugs-empty { margin: 6px 2px; font-size: 12px; }
 /* The arrow colour-mode switch sits among the Controls toggles, spaced off
    the toggle grid above it. */
-#controls-settings-body #color-mode { margin-top: 12px; }
+#scene-controls #color-mode { margin-top: 12px; }
 /* Static Legend "key" captions: a muted one-liner under a heading saying
    what the swatches below it mean (built by buildLegendKey). */
 .legend-caption {

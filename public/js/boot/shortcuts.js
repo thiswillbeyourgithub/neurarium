@@ -140,6 +140,19 @@ export function wireShortcuts(help, tabs, selection, lightbox, aboutModal, legen
         event.preventDefault();
         return;
       }
+      // The panel's view menu, then the floating 3D controls, are popups too.
+      const menu = document.getElementById("panel-view-menu");
+      if (menu && !menu.hidden) {
+        click("toggle-3d");
+        event.preventDefault();
+        return;
+      }
+      const sceneCtl = document.getElementById("scene-controls");
+      if (sceneCtl && !sceneCtl.hidden) {
+        click("scene-controls-close");
+        event.preventDefault();
+        return;
+      }
       for (const modal of [lightbox, help, changelog, aboutModal, legendModal, sourcingModal]) {
         if (modal?.isOpen) {
           modal.close();

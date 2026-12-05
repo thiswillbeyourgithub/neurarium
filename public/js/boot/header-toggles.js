@@ -1,6 +1,7 @@
-// The panel header's two view toggles: day/night (#toggle-theme) and the
-// panel-only "reading" mode (#toggle-3d). Both labels name the state a click
-// would GIVE you, so they are re-announced on every flip.
+// The panel header's two view buttons: day/night (#toggle-theme) and the cube
+// (#toggle-3d), whose menu offers the panel-only "reading" mode (fullscreen panel)
+// and collapsing the panel. Every label names the state a click would GIVE you, so
+// it is re-announced on every flip.
 
 import { loadFlag, saveFlag } from "../prefs.js";
 
@@ -8,7 +9,9 @@ const { t } = window.__I18N__;
 const NO3D_KEY = "neurarium.no3d";
 
 /**
- * @returns {{no3dOn: () => boolean, setNo3d: (on: boolean, opts?: {persist?: boolean}) => void}}
+ * @returns {{no3dOn: () => boolean, setNo3d: (on: boolean, opts?: {persist?: boolean}) => void,
+ *   setViewMenu: (open: boolean) => void}} setViewMenu opens / closes the cube menu (the tour
+ *   sets it, where a click on the cube flips it)
  */
 export function wireHeaderToggles({ theme, expandPanel, invalidate, intro, urlState }) {
   wireThemeButton(theme);
@@ -18,16 +21,53 @@ export function wireHeaderToggles({ theme, expandPanel, invalidate, intro, urlSt
   // without a brain behind them. Persisted, since it is a lasting preference about
   // how the site is used, not a per-visit action.
   const toggle3d = document.getElementById("toggle-3d");
+  const menu = document.getElementById("panel-view-menu");
+  const itemNo3d = document.getElementById("menu-no3d");
+  const itemCollapse = document.getElementById("menu-collapse");
+  const controlsToggle = document.getElementById("controls-toggle");
   const no3dOn = () => document.body.classList.contains("no-3d");
-  // `aria-pressed` alone left the tooltip, the accessible name AND the search row
-  // (which reads a control's title, see commandRows) offering to hide a 3D model
-  // that was already hidden.
-  const label3d = () => {
-    const label = t(no3dOn() ? "panel.show3d" : "panel.no3d");
-    toggle3d?.setAttribute("title", label);
-    toggle3d?.setAttribute("aria-label", label);
+  const collapsed = () => controlsToggle?.getAttribute("aria-expanded") !== "true";
+  // The item's span keeps its data-i18n key in step, so nothing re-translating the
+  // page could put back the wording of the other state; the search row reads the
+  // same visible words (see commandRows).
+  const labelItem = (item, key) => {
+    const span = item?.querySelector("span");
+    if (!span) return;
+    span.dataset.i18n = key;
+    span.textContent = t(key);
   };
-  label3d();
+  const labelMenu = () => {
+    labelItem(itemNo3d, no3dOn() ? "panel.show3d" : "panel.no3d");
+    labelItem(itemCollapse, collapsed() ? "panel.expand" : "panel.collapse");
+  };
+  labelMenu();
+  // Fixed under the cube, or above it when the cube sits in the lower half (a
+  // collapsed portrait panel is a bar at the bottom of the screen).
+  const placeMenu = () => {
+    const r = toggle3d.getBoundingClientRect();
+    const up = r.top > window.innerHeight / 2;
+    menu.style.right = `${Math.max(4, window.innerWidth - r.right)}px`;
+    menu.style.top = up ? "" : `${r.bottom + 4}px`;
+    menu.style.bottom = up ? `${window.innerHeight - r.top + 4}px` : "";
+  };
+  const setMenu = (open) => {
+    if (!menu || !toggle3d) return;
+    if (open) { labelMenu(); placeMenu(); }
+    menu.hidden = !open;
+    toggle3d.setAttribute("aria-expanded", String(open));
+  };
+  toggle3d?.addEventListener("click", () => setMenu(menu?.hidden));
+  // Any press outside the menu (and its cube, whose own click toggles) closes it, except
+  // on the tour's overlay: a tour step opens the menu to ring an item, and a stray tap
+  // the tour swallows must not take that item away.
+  document.addEventListener("pointerdown", (e) => {
+    if (menu && !menu.hidden && !menu.contains(e.target) && !toggle3d.contains(e.target) &&
+      !e.target.closest?.("#tour-root")) setMenu(false);
+  }, true);
+  itemNo3d?.addEventListener("click", () => { setMenu(false); setNo3d(!no3dOn()); });
+  // Through the header's own toggle, so the pan-aside, the link and leaving the
+  // reading mode all follow exactly as a tap on the header does.
+  itemCollapse?.addEventListener("click", () => { setMenu(false); controlsToggle?.click(); });
   // `persist` is what separates the two ways in: the header button states a lasting
   // preference, while a view that merely wants the room (the Data browser) borrows
   // the mode for this visit and must not rewrite what the visitor chose.
@@ -37,20 +77,19 @@ export function wireHeaderToggles({ theme, expandPanel, invalidate, intro, urlSt
     // entering the reading mode maximizes the panel rather than hiding everything.
     if (on) expandPanel();
     document.body.classList.toggle("no-3d", on);
-    toggle3d?.setAttribute("aria-pressed", String(on));
-    label3d();
+    labelMenu();
     if (persist) saveFlag(NO3D_KEY, on);
     if (!on) invalidate(); // the scene is back and holds a stale frame; repaint it
     else intro.cancel(); // nothing renders while hidden, so don't resume mid-pose
     urlState.sync(); // whether the brain is shown is part of the shareable link
   };
-  toggle3d?.addEventListener("click", () => setNo3d(!no3dOn()));
   // The mirror of setNo3d's expandPanel: folding the panel back down leaves the
   // reading mode, since a collapsed panel with no brain behind it is a bare black
   // viewport. This listener is added after wireControls' own (it runs second), so
   // the body's `hidden` already reflects the click; a collapse is read off the DOM.
-  document.getElementById("controls-toggle")?.addEventListener("click", () => {
+  controlsToggle?.addEventListener("click", () => {
     if (document.getElementById("controls-body")?.hidden && no3dOn()) setNo3d(false);
+    labelMenu();
   });
   // The persisted preference first, so the link registered below (which may have been
   // parked since the hash was applied) is the one that wins: `#panel=0` must be able to
@@ -63,7 +102,7 @@ export function wireHeaderToggles({ theme, expandPanel, invalidate, intro, urlSt
     write: (v) => setNo3d(v !== "0"),
   });
 
-  return { no3dOn, setNo3d };
+  return { no3dOn, setNo3d, setViewMenu: setMenu };
 }
 
 /**

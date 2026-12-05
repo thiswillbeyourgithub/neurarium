@@ -148,7 +148,7 @@
 /* No text selection or tooltip flicker under the pointer mid-drag. */
 .panel-resizing, .panel-resizing * { cursor: col-resize !important; user-select: none; }
 body.no-3d .panel-resize { display: none !important; }
-/* Panel-only ("reading") mode, toggled by #toggle-3d: the 3D canvas and the
+/* Panel-only ("reading") mode, toggled from the cube menu (#toggle-3d): the 3D canvas and the
    floating-label overlay go away entirely and the panel takes the viewport, so
    the long sourced texts read like a document rather than a sidebar. Placed
    after the orientation blocks so it wins in both. Gated on the EXPANDED body
@@ -172,11 +172,11 @@ body.no-3d #controls:has(#controls-body:not([hidden])) {
   from { opacity: 0; transform: translateY(-10px); }
   to   { opacity: 1; transform: translateY(0); }
 }
-#controls-settings-body, .browse-section > [id$="-body"], #nodes-body, #simulation-body, #about-body {
+#scene-controls, .browse-section > [id$="-body"], #nodes-body, #simulation-body, #about-body {
   animation: section-slide-in 200ms ease-out;
 }
 @media (prefers-reduced-motion: reduce) {
-  #controls-settings-body, .browse-section > [id$="-body"], #nodes-body, #simulation-body, #about-body { animation: none; }
+  #scene-controls, .browse-section > [id$="-body"], #nodes-body, #simulation-body, #about-body { animation: none; }
 }
 /* Hide the native scrollbar on the scrollable panels (they still scroll
    via wheel / touch / drag); the chunky bar looks out of place over the
@@ -283,7 +283,6 @@ body.no-3d #controls:has(#controls-body:not([hidden])) {
 #controls-header .panel-hdr-btn:hover, .dmp-title-row .panel-hdr-btn:hover { color: var(--text); background: rgba(var(--ink), 0.12); }
 #controls-header .panel-hdr-btn[aria-pressed="true"] { color: var(--accent-bright); }
 #controls-header .panel-theme-btn { margin-left: auto; }
-#controls-header .panel-hdr-btn + .chevron { margin-left: 6px; }
 /* One <svg> per theme, the inactive one hidden: the button shows what a click
    would GIVE you (a moon while light is on), which is the reading a sun/moon
    pair is understood by. The drugs map page (drugs-map.html) carries the same
@@ -294,8 +293,6 @@ body.no-3d #controls:has(#controls-body:not([hidden])) {
 :root[data-theme="light"] .dmp-title-row .panel-theme-btn .theme-sun { display: none; }
 :root[data-theme="light"] #controls-header .panel-theme-btn .theme-moon,
 :root[data-theme="light"] .dmp-title-row .panel-theme-btn .theme-moon { display: block; }
-#controls-header .chevron { margin-left: auto; align-self: center; }
-#controls-header:has(> .collapse-hit[aria-expanded="true"]) .chevron { transform: rotate(90deg); }
 .row { margin: 12px 0; }
 .row label { display: block; margin-bottom: 6px; color: var(--muted); }
 .row.inline label {
@@ -362,12 +359,8 @@ input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent);
    landscape sidebar: they drop to a second row instead. */
 .toolbar-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; row-gap: 6px; margin: 2px 0 4px; }
 
-/* The sliders + global scene toggles now live in their own collapsible
-   Controls section (#controls-settings), so the panel top (language switch,
-   reset/search row) no longer needs to hide when a content section opens:
-   it stays put and the Controls section is just collapsed when not wanted.
-   (Earlier these were tagged .collapsible-control and hidden via a
-   #controls.section-open rule; that mechanism is gone.) */
+/* The sliders + global scene toggles live in the floating 3D controls
+   (#scene-controls, css/scene-controls.css), not in this panel. */
 
 /* Settings / Details tabs at the top of the panel body. The bar ships
    hidden and is revealed (js/main.js, createPanelTabs) only while a detail
@@ -539,7 +532,6 @@ input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent);
   margin-top: 8px;
   border-top: 1px solid rgba(var(--ink), 0.08);
 }
-#controls-settings .collapse-header,
 .browse-section .collapse-header { padding: 10px 0 4px; }
 /* The open section's header sticks to the top of the scrolling panel, so the section
    you are in, and the click that folds it, stay in view down a long list. The panel

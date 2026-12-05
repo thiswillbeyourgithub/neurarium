@@ -208,7 +208,7 @@ async function main() {
     selectStructure, setNo3d: (...a) => setNo3d(...a), sourcingModal, urlState,
   });
 
-  const { autoSpread, autoSpreadIfDeep, arrowRetrim, expandPanel, spread } = wireControls(
+  const { autoSpread, autoSpreadIfDeep, arrowRetrim, expandPanel, setSceneControls, spread } = wireControls(
     { camera, controls, meshes, arrows, labels, focus, selection, projVis, seeThrough, urlState });
   // Hold arrows a constant apparent width as the camera zooms (advanced by its
   // tick() in the render loop, like arrowRetrim).
@@ -251,6 +251,7 @@ async function main() {
     aboutModal, arrowRetrim, arrows, autoSpread, camera, changelog, controls, data, focus,
     focusDrug, focusProjectionGroup, focusTarget, legendModal, loading, meshById, meshes,
     NODES_TAB_KEY, selection, selectStructure, setNo3d: (...a) => setNo3d(...a),
+    setSceneControls, setViewMenu: (...a) => setViewMenu(...a),
     showNodeBrowser, sourcingModal, spread, tabs, toolbar,
   });
 
@@ -277,7 +278,7 @@ async function main() {
     animating: () => drugAnim.active || receptorMarkers.active || circuitAnim.active });
 
   // Panel header toggles: day/night + the panel-only "reading" mode.
-  const { no3dOn, setNo3d } = wireHeaderToggles({ theme, expandPanel, invalidate, intro, urlState });
+  const { no3dOn, setNo3d, setViewMenu } = wireHeaderToggles({ theme, expandPanel, invalidate, intro, urlState });
   wirePanelSwipe({ no3dOn, setNo3d });
 
   loop.start({

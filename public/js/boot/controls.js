@@ -34,13 +34,14 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   const toggleProjections = document.getElementById("toggle-projections");
   const controlsToggle = document.getElementById("controls-toggle");
   const controlsBody = document.getElementById("controls-body");
-  const controlsSettingsToggle = document.getElementById("controls-settings-toggle");
-  const controlsSettingsBody = document.getElementById("controls-settings-body");
+  // The floating 3D controls (#scene-controls), opened by their corner button.
+  const sceneCtlToggle = document.getElementById("scene-controls-toggle");
+  const sceneCtl = document.getElementById("scene-controls");
 
-  // One collapse-header behaviour shared by the panel, the Controls section and
+  // One collapse-header behaviour shared by the panel, the floating 3D controls and
   // the accordion sections: toggle aria-expanded + the body's hidden flag. The
-  // panel + Controls ship expanded, the accordion sections collapsed (their markup
-  // sets the initial aria-expanded / hidden).
+  // panel ships expanded, the 3D controls and the accordion sections collapsed
+  // (their markup sets the initial aria-expanded / hidden).
   // `onToggle(open)` runs after a click so callers can react (accordion below).
   const setSection = (toggle, body, open) => {
     toggle.setAttribute("aria-expanded", String(open));
@@ -111,18 +112,26 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   wirePanelResize(controlsPanel);
   autohideScrollbars([document.getElementById("controls-main"), document.getElementById("details-pane")]);
 
-  // Controls (the sliders + global scene toggles) is a collapsible section like
-  // the others but deliberately NOT part of the accordion below: it toggles
-  // independently, so opening it leaves an open content section open (and vice
-  // versa) and you can tweak a slider without losing your place. The
-  // ResizeObserver above re-runs the pan-aside when its height changes.
-  if (controlsSettingsToggle && controlsSettingsBody) {
-    wireCollapse(controlsSettingsToggle, controlsSettingsBody);
+  // The 3D controls (the sliders + global scene toggles) float over the brain view,
+  // outside the panel: they stay at hand on every panel tab and while an animation
+  // plays, and opening them never disturbs the panel's own sections.
+  // `setSceneControls` sets the state (the close button, the tour), where a click on
+  // the toggle flips it.
+  const setSceneControls = (open) => {
+    if (!sceneCtlToggle || !sceneCtl || sceneCtl.hidden !== open) return;
+    setSection(sceneCtlToggle, sceneCtl, open);
+    urlState.sync();
+  };
+  if (sceneCtlToggle && sceneCtl) {
+    wireCollapse(sceneCtlToggle, sceneCtl);
+    document.getElementById("scene-controls-close")?.addEventListener("click", () => {
+      setSceneControls(false);
+      sceneCtlToggle.focus();
+    });
   }
 
   // The browse sections (read off the markup by js/boot/sections.js) are an accordion:
-  // one open at a time (Controls, above, is exempt). Opening one also folds the Controls
-  // settings away and scrolls the panel so the section's header lands at the top, its
+  // one open at a time. Opening one scrolls the panel so the section's header lands at the top, its
   // list filling the rest; the open header is sticky (css/controls.css), so the way back
   // out stays in view while the list scrolls under it.
   const sections = browseSections();
@@ -144,9 +153,6 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
     wireCollapse(s.toggle, s.body, (open) => {
       if (!open) return;
       for (const other of sections) if (other !== s) setSection(other.toggle, other.body, false);
-      if (controlsSettingsToggle && controlsSettingsBody) {
-        setSection(controlsSettingsToggle, controlsSettingsBody, false);
-      }
       scrollToSection(s.el);
     });
   }
@@ -378,8 +384,8 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   registerControl("anim", toggleAnimations,
     writeOnlyView(checkboxView(toggleAnimations, animSettings.defaultEnabled)));
 
-  // Panel layout: whether the panel body is collapsed, whether the Controls sub-section
-  // is open, and which browse section the accordion has open. Written through the same
+  // Panel layout: whether the panel body is collapsed, whether the floating 3D controls
+  // are open, and which browse section the accordion has open. Written through the same
   // setSection the headers use, then the pan-aside recomputed as their click does.
   urlState.register("collapsed", {
     read: () => (controlsToggle.getAttribute("aria-expanded") === "true" ? null : "1"),
@@ -388,10 +394,11 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
       updatePanelPan();
     },
   });
-  if (controlsSettingsToggle && controlsSettingsBody) {
+  // `settings=1` opens the 3D controls (closed is the default, so it writes nothing).
+  if (sceneCtlToggle && sceneCtl) {
     urlState.register("settings", {
-      read: () => (controlsSettingsToggle.getAttribute("aria-expanded") === "true" ? null : "0"),
-      write: (v) => setSection(controlsSettingsToggle, controlsSettingsBody, v !== "0"),
+      read: () => (sceneCtlToggle.getAttribute("aria-expanded") === "true" ? "1" : null),
+      write: (v) => setSection(sceneCtlToggle, sceneCtl, v === "1"),
     });
   }
   urlState.register("section", {
@@ -401,7 +408,7 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
       for (const s of sections) setSection(s.toggle, s.body, s.id === v);
     },
   });
-  for (const s of [{ toggle: controlsToggle }, { toggle: controlsSettingsToggle }, ...sections]) {
+  for (const s of [{ toggle: controlsToggle }, { toggle: sceneCtlToggle }, ...sections]) {
     s.toggle?.addEventListener("click", () => urlState.sync());
   }
 
@@ -453,5 +460,5 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   // Hand the auto-spread back to the caller: the focus helpers (selectStructure,
   // focusDrug, ...) live in the main scope and call autoSpreadIfDeep, and the
   // render loop advances autoSpread.tick() + arrowRetrim.tick().
-  return { autoSpread, autoSpreadIfDeep, arrowRetrim, expandPanel, spread };
+  return { autoSpread, autoSpreadIfDeep, arrowRetrim, expandPanel, setSceneControls, spread };
 }

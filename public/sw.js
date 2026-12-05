@@ -54,6 +54,7 @@ const SHELL = [
   "css/tokens.css",
   "css/base.css",
   "css/controls.css",
+  "css/scene-controls.css",
   "css/modals.css",
   "css/tour.css",
   "css/segmented.css",

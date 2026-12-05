@@ -1,0 +1,110 @@
+/* The floating 3D controls (#scene-controls, opened by the corner button
+   #scene-controls-toggle) and the cube's view menu (#panel-view-menu). Both sit at
+   body level, outside the panel: the panel's backdrop-filter would make it the
+   containing block of anything fixed inside it and clip it. They reuse .panel for
+   the glass look and stack one above it (z 6), so in portrait the controls sheet
+   covers the panel while the brain stays in view above. */
+
+/* The corner button: a round glass icon, top-right of the brain view, clear of any
+   stacked banners. It carries .collapse-header only so a search pick of an option
+   inside the popover can open it (js/search/index.js); undo that class's row look. */
+#scene-controls-toggle {
+  position: fixed;
+  top: calc(12px + var(--banners-height, 0px));
+  right: 12px;
+  z-index: 6;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  color: var(--text);
+  background: var(--panel-bg);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(var(--ink), 0.12);
+  border-radius: 10px;
+  cursor: pointer;
+}
+#scene-controls-toggle:hover { background: rgba(var(--ink), 0.12); }
+#scene-controls-toggle[aria-expanded="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+#scene-controls-toggle svg { width: 20px; height: 20px; display: block; }
+
+/* The popover: right under the button, scrolling inside itself if the viewport is
+   short. animation: the shared section-slide-in (css/controls.css). */
+#scene-controls {
+  top: calc(60px + var(--banners-height, 0px));
+  right: 12px;
+  z-index: 6;
+  width: 340px;
+  max-width: calc(100vw - 24px);
+  max-height: calc(100vh - 72px - var(--banners-height, 0px));
+  overflow-y: auto;
+  padding: 10px 14px 12px;
+}
+.scene-controls-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.scene-controls-head .info-close {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.scene-controls-head .info-close:hover { color: var(--accent-bright); background: rgba(var(--ink), 0.12); }
+
+/* Portrait: the panel owns the bottom half and the brain is pushed into the top
+   half, so the controls open as a bottom sheet OVER the panel, short enough that
+   the brain above stays visible while a slider moves. */
+@media (orientation: portrait) {
+  #scene-controls {
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    width: auto;
+    max-width: none;
+    max-height: 45vh;
+  }
+}
+
+/* Reading mode has no brain to control. */
+body.no-3d #scene-controls-toggle,
+body.no-3d #scene-controls { display: none; }
+
+/* The cube's menu: placed by js/boot/header-toggles.js (placeMenu) under or above
+   the cube, so only its look lives here. Above the panel and the popover. */
+.panel-view-menu {
+  z-index: 20;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+}
+.panel-view-menu button {
+  display: block;
+  width: 100%;
+  padding: 9px 12px;
+  text-align: left;
+  font: inherit;
+  color: var(--text);
+  background: none;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.panel-view-menu button:hover,
+.panel-view-menu button:focus-visible { background: rgba(var(--ink), 0.12); }

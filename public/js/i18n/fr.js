@@ -14,8 +14,11 @@ window.__I18N_MESSAGES__.fr = {
   "panel.autorotate": "Rotation auto",
   "panel.seeInside": "Voir l'intérieur",
   "panel.animations": "Animations",
-  "panel.no3d": "Masquer le modèle 3D (le panneau occupe tout l'écran)",
-  "panel.show3d": "Réafficher le modèle 3D",
+  "panel.no3d": "Panneau plein écran (masquer le cerveau)",
+  "panel.show3d": "Réafficher le cerveau",
+  "panel.viewMenu": "Affichage du panneau",
+  "panel.collapse": "Replier le panneau",
+  "panel.expand": "Déplier le panneau",
   "panel.speed": "Vitesse d'animation",
   "panel.arrowColors": "Couleur des flèches",
   "panel.colorNt": "Neurotransmetteur",
@@ -296,6 +299,9 @@ window.__I18N_MESSAGES__.fr = {
   "tour.rotate.title": "Se déplacer",
   "tour.rotate.body":
     "<b>Faites glisser</b> pour tourner le cerveau, défilez pour zoomer. Faites-le tourner pour continuer.",
+  "tour.sceneControls.title": "Les contrôles 3D",
+  "tour.sceneControls.body":
+    "Les curseurs et interrupteurs de la vue du cerveau flottent par-dessus, derrière ce bouton dans le coin : ils restent à portée de main quoi que montre le panneau, même pendant une animation. Cliquez dessus pour les ouvrir.",
   "tour.separate.title": "Écarter les régions",
   "tour.separate.body":
     "Le curseur <b>Séparer</b> ouvre le cerveau et révèle les noyaux profonds. Saisissez-le pour continuer.",
@@ -318,10 +324,10 @@ window.__I18N_MESSAGES__.fr = {
     "Tous les faits du jeu de données en une liste : empilez des filtres (ET / OU / OU excl.), triez par note ou par valeur, ne gardez qu'une note, puis appuyez sur Rechercher. Chaque ligne ouvre la chose qu'elle décrit. C'est un tableau large : il emprunte toute la fenêtre et la vue 3D s'efface.",
   "tour.show3d.title": "Afficher ou masquer le cerveau",
   "tour.show3d.body":
-    "Ce bouton masque la vue 3D pour que le panneau occupe tout l'écran, pour lire. Le cerveau est masqué en ce moment : cliquez pour le faire revenir.",
+    "Le cube en haut du panneau ouvre ce menu. <b>Panneau plein écran</b> masque la vue 3D pour que le panneau occupe tout l'écran, pour lire. Le cerveau est masqué en ce moment : cliquez sur <b>Réafficher le cerveau</b> pour le faire revenir.",
   "tour.collapsePanel.title": "Replier le panneau",
   "tour.collapsePanel.body":
-    "Et l'inverse : cliquez sur l'en-tête <b>neurarium</b> pour replier le panneau en une seule ligne et laisser le cerveau seul à l'écran. Essayez, puis <b>Suivant</b>.",
+    "Le même menu fait l'inverse : <b>Replier le panneau</b> le réduit à une seule ligne et laisse le cerveau seul à l'écran (un clic sur l'en-tête <b>neurarium</b> fait de même). Essayez, puis <b>Suivant</b>.",
   "tour.browse.title": "Parcourir les données",
   "tour.browse.body":
     "Les données sourcées tiennent en cinq listes, dans l'ordre du panneau : <b>Substances</b> ({drugs}+), <b>Récepteurs et cibles</b> ({receptors}+), <b>Enzymes</b>, <b>Structures cérébrales</b> ({structures}+) et <b>Projections et circuits</b> ({projections}+). En dessous viennent les listes bêta (<b>Effets</b>, <b>Aires fonctionnelles</b>, <b>Réseaux</b>) puis, en dernier, <b>Outils</b>. On en ouvre quelques-unes ensuite.",

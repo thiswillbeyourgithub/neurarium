@@ -18,14 +18,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from test_search_controls import HTML_TEXT, _Tree  # noqa: E402  the one index.html tree
 
 
+ICON_TOGGLES = {"scene-controls-toggle"}
+
+
 class CollapseHeaderTest(unittest.TestCase):
     def test_header_is_label_then_chevron(self):
         tree = _Tree()
         tree.feed(HTML_TEXT)
         # A <button>: the panel's own #controls-header shares the class but is a
         # toolbar row of several buttons, not a section toggle.
+        # #scene-controls-toggle is an icon button opening the floating 3D controls: it
+        # carries the class only so a search pick can reveal an option inside them (see
+        # test_search_controls), and has no label row to lay out.
         headers = [n for n in tree.walk() if n.tag == "button"
-                   and "collapse-header" in (n.attrs.get("class") or "").split()]
+                   and "collapse-header" in (n.attrs.get("class") or "").split()
+                   and n.attrs.get("id") not in ICON_TOGGLES]
         self.assertTrue(headers, "no .collapse-header found, the selector drifted")
         for h in headers:
             kids = h.kids

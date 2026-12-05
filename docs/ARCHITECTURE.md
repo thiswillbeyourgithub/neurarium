@@ -464,11 +464,11 @@ Viewer (`public/`):
   objects to the `js/boot/` modules in order (meshes, arrows, selection, focus, picking, legends,
   views, controls, launch, URL bindings, render loop).
 - `js/scene/`: `setup.js` (renderer, camera, lights, OrbitControls, theme repaint), `camera.js`
-  (named views + focus tween), `explode.js`, `fit.js` (pure spread + framing maths shared by the two), `see-inside.js`, `pick-filter.js`, `intro.js`, `quality.js`
+  (named views + focus tween), `explode.js`, `spread.js` (the single writer of the Separate amount: slider, focus spreads, tour and link all go through it), `fit.js` (pure spread + framing maths shared by the two), `see-inside.js`, `pick-filter.js`, `intro.js`, `quality.js`
   (adaptive quality), `selection.js` (halo + isolate state).
 - `js/boot/`: one `wire*()` per UI concern, called once from `main.js`: `controls.js` (Settings
-  pane), `sections.js` (the accordion's sections, read off `index.html`'s markup: `browseSections()` / `openSection()`), `toolbar.js` (reset + search popup over `search/index.js`), `shortcuts.js`, `picking.js` (canvas click / tap /
-  hover), `header-toggles.js` (theme + panel-only mode), `panel-swipe.js` (header swipe: collapsed / half / full), `speed-slider.js`, `tour-steps.js` (the
+  pane + the floating 3D controls popover), `sections.js` (the accordion's sections, read off `index.html`'s markup: `browseSections()` / `openSection()`), `toolbar.js` (reset + search popup over `search/index.js`), `shortcuts.js`, `picking.js` (canvas click / tap /
+  hover), `header-toggles.js` (theme + the cube menu: panel-only mode, collapse), `panel-swipe.js` (header swipe: collapsed / half / full), `speed-slider.js`, `tour-steps.js` (the
   guided tour's steps), `url-bindings.js` (data-bound deep-link keys), `legends.js` (anatomy legend +
   colour key + arrow colour mode), plus the boot stages: `meshing.js` (baked / SDF-pool / synchronous
   structure meshes), `focus.js` (`wireFocus`: every `focus*` / `select*` helper, `createSceneFocus` +

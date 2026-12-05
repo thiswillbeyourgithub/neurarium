@@ -509,8 +509,10 @@ export function applyViewParams(bundle) {
   // ?ui=0 hides the control panel (which now nests the toolbar, legend and the
   // detail/info pane) for clean, uncluttered shots (e.g. reviewing a shape).
   if (q.get("ui") === "0") {
-    const el = document.getElementById("controls");
-    if (el) el.style.display = "none";
+    for (const id of ["controls", "scene-controls-toggle", "scene-controls"]) {
+      const el = document.getElementById(id);
+      if (el) el.style.display = "none";
+    }
   }
 
   if (q.has("only")) {

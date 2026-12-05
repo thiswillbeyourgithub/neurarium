@@ -10,14 +10,12 @@ detail in `#detail-tabs` (see Detail tabs + Info panel). The settings pane holds
 the `#lang-switch` (EN/FR) + a keyboard-shortcuts / reset / search / legend / sources / about
 `.toolbar-row`, then:
 
-- **Controls** (`#controls-settings`): the **Separate** + **Transparency** sliders, the
-  **animation-speed** slider (`#anim-speed-row`, hidden unless an animation is on screen), the
-  **Auto-rotate** / **Show all names** / **Show projections** / **See inside** checkboxes, and the
-  **arrow colour-mode** switch (`#color-mode`). Ships open; toggles independently of the accordion.
 - The **single-open-accordion** sections (opening one closes the others), in on-screen order **Drugs** (`#drugs`, with `#drugs-filter` and `#drugs-sort`), **Receptors & targets** (`#receptors`), **Metabolising enzymes** (`#enzymes`), **Brain structures** (`#structures`, headed by the `panel.structures` string), **Projections** (`#projections`, "Projections & Circuits"), the **Data browser** row (`#nodes`), then the BETA group **Effects** (`#effects`), **Functional areas** (`#areas`), **Networks** (`#networks`) and, always last, **Tools** (`#tools`, BETA tag: `a#taper-link` to `/taper` and `a#drugs-map` to `/drugs-map` in a new tab, `button#simulation-toggle` opening the Simulation tab). The markup order in `index.html` is the only list: `js/boot/sections.js` `browseSections()` reads it off the DOM (every consumer, `controls.js` and `shortcuts.js`, goes through it).
-- Opening a section collapses the Controls pane and smooth-scrolls the section header to the top of the panel; while its list scrolls, the open header stays `position: sticky` at the top (`css/controls.css`), so the current section and its collapse click stay in view.
+- Opening a section smooth-scrolls the section header to the top of the panel; while its list scrolls, the open header stays `position: sticky` at the top (`css/controls.css`), so the current section and its collapse click stay in view.
 - Three **toolbar-icon popups** (all `.modal-overlay`, via `wireModal`): **Legend**
   (`#legend-modal`), **Sources & provenance** (`#sourcing-modal`), **About** (`#about-modal`).
+
+**Floating 3D controls** (`#scene-controls`, `css/scene-controls.css`): not part of the panel but a body-level popover opened by the sliders icon `#scene-controls-toggle` in the brain view's top-right corner (the panel's `backdrop-filter` would trap a fixed descendant, hence body level). It holds the **Separate** + **Transparency** sliders, the **animation-speed** slider (`#anim-speed-row`, hidden unless an animation is on screen), the **Auto-rotate** / **Show all names** / **Show projections** / **See inside** / **Animations** checkboxes and the **arrow colour-mode** switch (`#color-mode`). Ships closed; open is the URL key `settings=1`; Escape or its close button shuts it. In portrait it is a bottom sheet capped at 45vh over the panel, so the brain stays visible while a slider moves. Every control acts live, mid-animation included (the Separate amount goes through the single writer `js/scene/spread.js`). The toggle carries `collapse-header` only so a search pick can reveal an option inside it.
 
 The accordion is a list of `{toggle, body}` in `wireControls`; `wireCollapse(onToggle)` +
 `setSection()` drive it.
@@ -54,25 +52,15 @@ is pinned and exactly one inner region scrolls (`#controls-main`, or `#details-p
   geometrically to 0.25x..4x with the midpoint = 1x (the reference pace). Its row (`#anim-speed-row`)
   is revealed only while an animation is actually on screen (a focused drug / receptor / circuit),
   recomputed each rendered frame in the render loop from the controllers' `active` getters.
-- **Day / night** (`#toggle-theme`, a sun/moon button in the panel header, next to panel-only mode; persisted
+- **Day / night** (`#toggle-theme`, a sun/moon button in the panel header, next to the cube menu; persisted
   `neurarium.theme`): a pure viewing preference, so unlike every other control it owns no app state
   at all, writes no URL key, and the button's only job is to flip the theme and re-announce itself.
   Its label names the theme a click would GIVE you, not the one showing. Dark unless the visitor
   asks for light, `js/theme.js` for why (`prefers-color-scheme` is deliberately not consulted).
-- **Panel-only mode** (`#toggle-3d`, an icon button pinned in the panel header, not in Settings so
-  it stays reachable once the panel fills the screen; persisted `neurarium.no3d`, and mirrored into
-  the URL as the `panel` view key, see `docs/RUNNING.md`): `body.no-3d` hides
-  `#scene` + `#labels-layer` and lets the expanded panel fill the viewport; the render loop
-  early-returns, so animations freeze in place and resume when 3D returns. Like the theme button it
-  **re-announces itself** on every flip (`label3d`: `panel.no3d` / `panel.show3d`), since its label
-  also names the state a click would give you; the markup's `data-i18n-attr` is only the pre-boot
-  name. That is what its tooltip, its accessible name and its search row all read. Turning it on expands a
-  collapsed panel first (`expandPanel`, the shared wrapper over `openControlsBody`), since with no
-  brain behind it a folded panel would leave a blank viewport; **folding the panel back down leaves
-  the mode** for the same reason (the collapse listener in the `setNo3d` block, added after
-  `wireControls`' own so the body's `hidden` already reflects the click). A view that merely wants the room
-  (the Data browser) passes `{persist: false}` so it borrows the mode without rewriting the
-  visitor's stored preference.
+- **Cube menu** (`#toggle-3d`, the cube icon pinned in the panel header, so it stays reachable once the panel fills the screen): opens `#panel-view-menu` (body level, placed under the cube, or above it when the cube sits in the lower half) with two items, both re-labelled on every flip to name the state a click would GIVE you (`labelMenu`):
+  - **Fullscreen panel** (`#menu-no3d`, `panel.no3d` / `panel.show3d`), the panel-only mode: persisted `neurarium.no3d` and mirrored into the URL as the `panel` view key (see `docs/RUNNING.md`); `body.no-3d` hides `#scene` + `#labels-layer` and lets the expanded panel fill the viewport; the render loop early-returns, so animations freeze in place and resume when 3D returns. Turning it on expands a collapsed panel first (`expandPanel`), since a folded panel with no brain behind it is a blank viewport; **folding the panel back down leaves the mode** for the same reason (the collapse listener in the `setNo3d` block, added after `wireControls`' own so the body's `hidden` already reflects the click). A view that merely wants the room (the Data browser) passes `{persist: false}` so it borrows the mode without rewriting the stored preference.
+  - **Collapse the panel** (`#menu-collapse`, `panel.collapse` / `panel.expand`): clicks `#controls-toggle`, so it behaves exactly like a tap on the header.
+  An outside press or Escape closes the menu (a press on the tour overlay does not, so a tour step can ring an item).
 - **Header swipe** (`js/boot/panel-swipe.js`, `swipeStep`): a vertical swipe on `#controls-header` steps the panel one size, collapsed <-> half <-> full (the reading mode above, borrowed with `{persist: false}`); up grows, down shrinks, a tap still toggles. Every step goes through the toggle click or `setNo3d`, and the click ending a swipe is swallowed. The header has `touch-action: none` so the browser does not take the swipe.
 - **Arrow colour-mode** (`#color-mode`, default Neurotransmitter): Neurotransmitter =
   `projection.color` per molecule; Potential = `projection.signColor` by coarse sign (from meta

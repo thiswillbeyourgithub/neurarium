@@ -13,22 +13,25 @@ import { showDevNotice } from "../dev-notice.js";
  *   selection, autoSpread, arrowRetrim), the focus functions the tour drives, the
  *   popups (aboutModal, changelog, legendModal, sourcingModal), tabs, toolbar, the
  *   loading screen, the Data browser (NODES_TAB_KEY, showNodeBrowser, setNo3d,
- *   the last possibly late-bound), and the shared Separate `spread` (scene/spread.js)
+ *   the last possibly late-bound), the shared Separate `spread` (scene/spread.js), and the
+ *   setters the tour opens the floating 3D controls / cube menu with (setSceneControls,
+ *   setViewMenu, the latter late-bound)
  * @returns {{intro: object, markRestored: () => void}} the assemble intro, and the
  *   hook main() calls once the URL hash has restored a view, which then stands
  */
 export function launchScene({
   aboutModal, arrowRetrim, arrows, autoSpread, camera, changelog, controls, data, focus,
   focusDrug, focusProjectionGroup, focusTarget, legendModal, loading, meshById, meshes,
-  NODES_TAB_KEY, selection, selectStructure, setNo3d, showNodeBrowser, sourcingModal, spread,
-  tabs, toolbar,
+  NODES_TAB_KEY, selection, selectStructure, setNo3d, setSceneControls, setViewMenu,
+  showNodeBrowser, sourcingModal, spread, tabs, toolbar,
 }) {
   const {
     tour, tourEl,
   } = createViewerTour({
-    arrows, autoSpread, controls, data, focus, focusDrug,
-    focusProjectionGroup, focusTarget, legendModal, meshById, meshes, NODES_TAB_KEY,
-    selection, selectStructure, setNo3d, showNodeBrowser, sourcingModal, tabs, toolbar,
+    autoSpread, controls, data, focus, focusDrug,
+    focusProjectionGroup, focusTarget, legendModal, meshById, NODES_TAB_KEY,
+    selection, selectStructure, setNo3d, setSceneControls, setViewMenu, showNodeBrowser,
+    sourcingModal, spread, tabs, toolbar,
   });
   // Auto-start only on a genuinely fresh view: not a screenshot / deep-link mode,
   // and nothing already focused (a hash deep link, or a click during the intro).
