@@ -55,6 +55,12 @@ export const mirrorId = (id) =>
 // "desmethyldiazepamnordazepam").
 export const normName = (s) => (s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
+// A stored figure the shortest way (5 -> "5", 37.5 -> "37.5"), as the panels show it.
+export const num = (v) => String(Number(v));
+
+// `lo`, or `lo-hi` when a top is given: "76.1", "60-80".
+export const numRange = (lo, hi) => num(lo) + (hi != null ? `-${num(hi)}` : "");
+
 /**
  * Rate-limit `fn` to one call per `ms`, always on the latest arguments: a burst of
  * calls runs `fn` once (at most `ms` after the previous run) with the last ones.

@@ -6,14 +6,14 @@
 // tools/tests/bioavailability.test.mjs can pin the wording.
 // Built with the help of Claude Code.
 
-const num = (v) => String(Number(v));
+import { numRange } from "./util.js";
 
 /**
  * The node's figure: "76.1%", "60-80%".
  * @param {{percent: number, percentMax?: ?number}} n
  */
 export function formatPercent(n) {
-  return num(n.percent) + (n.percentMax != null ? `-${num(n.percentMax)}` : "") + "%";
+  return numRange(n.percent, n.percentMax) + "%";
 }
 
 /**

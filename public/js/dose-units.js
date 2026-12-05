@@ -6,7 +6,7 @@
 // helpers only (no DOM), so tools/tests/dose_units.test.mjs can pin the wording.
 // Built with the help of Claude Code.
 
-const num = (v) => String(Number(v));
+import { num } from "./util.js";
 
 /**
  * One node's row label: "25 mg, immediate release, splits into 2 equal doses".

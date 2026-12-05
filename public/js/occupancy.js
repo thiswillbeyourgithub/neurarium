@@ -6,14 +6,14 @@
 // helpers only (no DOM), so tools/tests/occupancy.test.mjs can pin the wording.
 // Built with the help of Claude Code.
 
-const num = (v) => String(Number(v));
+import { num, numRange } from "./util.js";
 
 /**
  * The node's figure with its unit: "76-85%", "14.4 mg", "3.6 ng/mL".
  * @param {{value: number, valueMax?: ?number, unit: string}} n
  */
 export function formatFigure(n) {
-  const fig = num(n.value) + (n.valueMax != null ? `-${num(n.valueMax)}` : "");
+  const fig = numRange(n.value, n.valueMax);
   return n.unit === "%" ? `${fig}%` : `${fig} ${n.unit}`;
 }
 
