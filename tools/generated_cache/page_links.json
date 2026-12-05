@@ -1,4 +1,8 @@
 {
+ "bdpm": {
+  "60227166": "https://www.ema.europa.eu/fr/documents/product-information/ozawade-epar-product-information_fr.pdf",
+  "61501691": "https://www.ema.europa.eu/fr/documents/product-information/diacomit-epar-product-information_fr.pdf"
+ },
  "bdpm_rcp": {
   "60227166": "https://www.ema.europa.eu/fr/documents/product-information/ozawade-epar-product-information_fr.pdf",
   "60316362": "https://www.ema.europa.eu/fr/documents/product-information/brintellix-epar-product-information_fr.pdf",

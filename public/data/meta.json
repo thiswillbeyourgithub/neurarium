@@ -12071,7 +12071,11 @@
       "pages_dir": "data_sources/bdpm/pages",
       "editable": true,
       "page_kind": "cis",
-      "page_url": "https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid={page}"
+      "page_url": "https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid={page}",
+      "page_urls": {
+        "60227166": "https://www.ema.europa.eu/fr/documents/product-information/ozawade-epar-product-information_fr.pdf",
+        "61501691": "https://www.ema.europa.eu/fr/documents/product-information/diacomit-epar-product-information_fr.pdf"
+      }
     },
     "bdpm_rcp": {
       "ref": "Base de données publique des médicaments (ANSM) or EMA EPAR, RCP sections 4.2-4.4",
@@ -12745,8 +12749,8 @@
         "unknown": 0
       },
       "drug_half_life": {
-        "total": 322,
-        "verified": 311,
+        "total": 324,
+        "verified": 313,
         "uncertain": 6,
         "sourced": 0,
         "llm": 0,
@@ -12755,8 +12759,8 @@
         "unknown": 0
       },
       "drug_tmax": {
-        "total": 194,
-        "verified": 194,
+        "total": 196,
+        "verified": 196,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12905,8 +12909,8 @@
         "unknown": 0
       },
       "drug_excretion": {
-        "total": 598,
-        "verified": 598,
+        "total": 604,
+        "verified": 604,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12915,8 +12919,8 @@
         "unknown": 0
       },
       "drug_bioavailability": {
-        "total": 175,
-        "verified": 175,
+        "total": 184,
+        "verified": 184,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13266,15 +13270,15 @@
       }
     },
     "nodes": {
-      "total": 13002,
-      "verified": 12134,
+      "total": 13021,
+      "verified": 12153,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 12583,
+      "backed": 12602,
       "pct_backed": 97
     },
     "ki_coverage": {

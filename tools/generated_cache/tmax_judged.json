@@ -1052,5 +1052,15 @@
   "hours": 6.0,
   "hours_max": 7.0,
   "qid": "30f19fb1"
+ },
+ "stiripentol": {
+  "hours": 1.5,
+  "index": 0,
+  "qid": "0884d704"
+ },
+ "dimenhydrinate": {
+  "hours": 2.0,
+  "index": 0,
+  "qid": "9313c978"
  }
 }

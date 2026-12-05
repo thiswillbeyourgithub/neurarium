@@ -3282,6 +3282,12 @@
    "index": 4,
    "qid": "d9f40543",
    "value": "urine"
+  },
+  {
+   "aspect": "renal_process",
+   "index": 15,
+   "qid": "4f41b9cf",
+   "value": "tubular_secretion"
   }
  ],
  "mirtazapine": [
@@ -5775,7 +5781,14 @@
    "value": "renal"
   }
  ],
- "iproniazid": [],
+ "iproniazid": [
+  {
+   "aspect": "route",
+   "index": 5,
+   "qid": "c069f3bf",
+   "value": "renal"
+  }
+ ],
  "etifoxine": [
   {
    "index": 0,
@@ -6426,6 +6439,37 @@
    "index": 12,
    "qid": "c4ae9b99",
    "value": "urine"
+  }
+ ],
+ "pitolisant": [
+  {
+   "amount": "environ 90 %",
+   "aspect": "route",
+   "index": 1,
+   "qid": "1bf76e6a",
+   "value": "renal"
+  },
+  {
+   "amount": "2,3 %",
+   "aspect": "route",
+   "index": 2,
+   "qid": "35381186",
+   "value": "fecal"
+  }
+ ],
+ "stiripentol": [
+  {
+   "aspect": "route",
+   "index": 2,
+   "qid": "f0852a87",
+   "value": "renal"
+  },
+  {
+   "amount": "13 à 24%",
+   "aspect": "route",
+   "index": 3,
+   "qid": "7d966633",
+   "value": "fecal"
   }
  ]
 }

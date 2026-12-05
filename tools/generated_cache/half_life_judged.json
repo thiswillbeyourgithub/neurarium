@@ -534,5 +534,17 @@
   "index": 3,
   "hours": 40.0,
   "qid": "adb084fb"
+ },
+ "stiripentol": {
+  "hours": 4.5,
+  "hours_max": 13.0,
+  "index": 0,
+  "qid": "319c722b"
+ },
+ "rimonabant": {
+  "hours": 144.0,
+  "hours_max": 216.0,
+  "index": 0,
+  "qid": "f4b74336"
  }
 }

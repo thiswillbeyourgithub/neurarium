@@ -99,6 +99,14 @@
   }
  ],
  "brexanolone": [],
+ "bromazepam": [
+  {
+   "index": 0,
+   "percent": 65,
+   "qid": "f128e90e",
+   "route": "oral"
+  }
+ ],
  "bromocriptine": [],
  "buprenorphine": [
   {
@@ -260,6 +268,14 @@
    "route": "oral"
   }
  ],
+ "dantrolene": [
+  {
+   "index": 0,
+   "percent": 83.6,
+   "qid": "49a5f944",
+   "route": "oral"
+  }
+ ],
  "dexmedetomidine": [
   {
    "index": 1,
@@ -308,7 +324,14 @@
    "route": "oral"
   }
  ],
- "dihydroergotamine": [],
+ "dihydroergotamine": [
+  {
+   "index": 2,
+   "percent": 43,
+   "qid": "eb067907",
+   "route": "intranasal"
+  }
+ ],
  "diphenhydramine": [
   {
    "index": 0,
@@ -418,6 +441,7 @@
    "route": "intranasal"
   }
  ],
+ "eslicarbazepine_acetate": [],
  "fentanyl": [
   {
    "index": 2,
@@ -632,6 +656,14 @@
    "route": "oral"
   }
  ],
+ "levomepromazine": [
+  {
+   "index": 0,
+   "percent": 50,
+   "qid": "490dde15",
+   "route": "oral"
+  }
+ ],
  "levomilnacipran": [
   {
    "index": 0,
@@ -653,6 +685,14 @@
    "index": 0,
    "percent": 90,
    "qid": "f73c788a",
+   "route": "oral"
+  }
+ ],
+ "loprazolam": [
+  {
+   "index": 0,
+   "percent": 80,
+   "qid": "d3cdbfdf",
    "route": "oral"
   }
  ],
@@ -788,7 +828,14 @@
    "route": "oral"
   }
  ],
- "mianserin": [],
+ "mianserin": [
+  {
+   "index": 1,
+   "percent": 20,
+   "qid": "8925df0b",
+   "route": "oral"
+  }
+ ],
  "midazolam": [
   {
    "index": 2,
@@ -813,7 +860,15 @@
    "route": "oral"
   }
  ],
- "morphine": [],
+ "morphine": [
+  {
+   "index": 1,
+   "percent": 20,
+   "percent_max": 40,
+   "qid": "affc4ef7",
+   "route": "oral"
+  }
+ ],
  "nabilone": [
   {
    "index": 0,
@@ -1091,6 +1146,14 @@
   }
  ],
  "remifentanil": [],
+ "riluzole": [
+  {
+   "index": 0,
+   "percent": 60,
+   "qid": "b098a8c8",
+   "route": "oral"
+  }
+ ],
  "risperidone": [
   {
    "index": 1,
@@ -1156,6 +1219,7 @@
    "route": "oral"
   }
  ],
+ "stiripentol": [],
  "sufentanil": [
   {
    "index": 0,
@@ -1292,6 +1356,15 @@
    "index": 3,
    "percent": 76.1,
    "qid": "6df0cdf7",
+   "route": "oral"
+  }
+ ],
+ "venlafaxine": [
+  {
+   "index": 0,
+   "percent": 40,
+   "percent_max": 45,
+   "qid": "ee663c0d",
    "route": "oral"
   }
  ],

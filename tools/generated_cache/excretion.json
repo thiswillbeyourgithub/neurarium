@@ -4192,6 +4192,20 @@
     "value": "fecal"
    }
   ],
+  "iproniazid": [
+   {
+    "aspect": "route",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "61561635",
+      "provenance": "verified",
+      "quote": "L'iproniazide est rapidement absorbé et excrété dans les urines, principalement sous forme de métabolites inactifs (acétylés)."
+     }
+    ],
+    "value": "renal"
+   }
+  ],
   "isocarboxazid": [
    {
     "aspect": "route",
@@ -5579,6 +5593,18 @@
      }
     ],
     "value": "urine"
+   },
+   {
+    "aspect": "renal_process",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "60068034",
+      "provenance": "verified",
+      "quote": "L'élimination s'effectue essentiellement par voie urinaire (90% de la dose administrée), avec une sécrétion tubulaire du produit inchangé."
+     }
+    ],
+    "value": "tubular_secretion"
    }
   ],
   "mirtazapine": [
@@ -7138,6 +7164,34 @@
     "value": "fecal"
    }
   ],
+  "pitolisant": [
+   {
+    "amount": "environ 90 %",
+    "aspect": "route",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "60227166",
+      "provenance": "verified",
+      "quote": "L’élimination est principalement urinaire (environ 90 %) sous la forme de métabolites pharmacologiquement inactifs non conjugués et de métabolites conjugués à la glycine et glucuronide."
+     }
+    ],
+    "value": "renal"
+   },
+   {
+    "amount": "2,3 %",
+    "aspect": "route",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "60227166",
+      "provenance": "verified",
+      "quote": "Une faible fraction (2,3 %) est retrouvée dans les fèces,"
+     }
+    ],
+    "value": "fecal"
+   }
+  ],
   "pizotifen": [
    {
     "amount": "55%",
@@ -8440,6 +8494,33 @@
      }
     ],
     "value": "renal"
+   }
+  ],
+  "stiripentol": [
+   {
+    "aspect": "route",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "61501691",
+      "provenance": "verified",
+      "quote": "Le stiripentol est essentiellement éliminé par voie rénale."
+     }
+    ],
+    "value": "renal"
+   },
+   {
+    "amount": "13 à 24%",
+    "aspect": "route",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "61501691",
+      "provenance": "verified",
+      "quote": "Les métabolites urinaires du stiripentol représentent la majorité (73%) d'une dose orale unique, dont 13 à 24% sont retrouvé dans les fèces sous forme inchangée."
+     }
+    ],
+    "value": "fecal"
    }
   ],
   "sulpiride": [

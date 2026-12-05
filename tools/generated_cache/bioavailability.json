@@ -169,6 +169,29 @@
     ]
    }
   ],
+  "bromazepam": [
+   {
+    "percent": 65,
+    "route": "oral",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "66796142",
+      "provenance": "verified",
+      "quote": "route: orale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "66796142",
+      "provenance": "verified",
+      "quote": "La biodisponibilité est de l'ordre de 65%."
+     }
+    ]
+   }
+  ],
   "buprenorphine": [
    {
     "percent": 30,
@@ -447,6 +470,29 @@
     ]
    }
   ],
+  "dantrolene": [
+   {
+    "percent": 83.6,
+    "route": "oral",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "60385682",
+      "provenance": "verified",
+      "quote": "route: orale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "60385682",
+      "provenance": "verified",
+      "quote": "La biodisponibilité absolue était de 83,6 % en moyenne."
+     }
+    ]
+   }
+  ],
   "dexmedetomidine": [
    {
     "percent": 16,
@@ -533,6 +579,29 @@
       "page": "dihydrocodeine",
       "provenance": "verified",
       "quote": "The mean bioavailability of orally administered drug is 21%."
+     }
+    ]
+   }
+  ],
+  "dihydroergotamine": [
+   {
+    "percent": 43,
+    "route": "intranasal",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "62455371",
+      "provenance": "verified",
+      "quote": "route: nasale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "62455371",
+      "provenance": "verified",
+      "quote": "Sa biodisponibilité absolue est d’environ 43 ± 24 %."
      }
     ]
    }
@@ -1102,6 +1171,29 @@
     ]
    }
   ],
+  "levomepromazine": [
+   {
+    "percent": 50,
+    "route": "oral",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "67348996",
+      "provenance": "verified",
+      "quote": "route: orale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "67348996",
+      "provenance": "verified",
+      "quote": "La biodisponibilité est de 50 %."
+     }
+    ]
+   }
+  ],
   "levomilnacipran": [
    {
     "percent": 92,
@@ -1140,6 +1232,29 @@
       "page": "lofexidine",
       "provenance": "verified",
       "quote": "Lofexidine's oral bioavailability is about 90%, with extensive oral absorption."
+     }
+    ]
+   }
+  ],
+  "loprazolam": [
+   {
+    "percent": 80,
+    "route": "oral",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "69071035",
+      "provenance": "verified",
+      "quote": "route: orale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "69071035",
+      "provenance": "verified",
+      "quote": "La biodisponibilité est élevée, de l'ordre de 80 %."
      }
     ]
    }
@@ -1377,6 +1492,29 @@
     ]
    }
   ],
+  "mianserin": [
+   {
+    "percent": 20,
+    "route": "oral",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "60854845",
+      "provenance": "verified",
+      "quote": "route: orale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "60854845",
+      "provenance": "verified",
+      "quote": "La biodisponibilité est d’environ 20 %."
+     }
+    ]
+   }
+  ],
   "midazolam": [
    {
     "percent": 39.4,
@@ -1415,6 +1553,30 @@
       "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
       "provenance": "verified",
       "quote": "Mirtazapine has an absolute bioavailability of about 50% following oral administration."
+     }
+    ]
+   }
+  ],
+  "morphine": [
+   {
+    "percent": 20,
+    "percent_max": 40,
+    "route": "oral",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "60328261",
+      "provenance": "verified",
+      "quote": "route: orale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "60328261",
+      "provenance": "verified",
+      "quote": "Le faible niveau de biodisponibilité absolue (20 % - 40 %) est dû à un effet de premier passage important."
      }
     ]
    }
@@ -1906,6 +2068,29 @@
     ]
    }
   ],
+  "riluzole": [
+   {
+    "percent": 60,
+    "route": "oral",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "68413596",
+      "provenance": "verified",
+      "quote": "route: orale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "68413596",
+      "provenance": "verified",
+      "quote": "La biodisponibilité absolue du riluzole est de 60 % ± 18 %."
+     }
+    ]
+   }
+  ],
   "risperidone": [
    {
     "percent": 70,
@@ -2258,6 +2443,30 @@
       "page": "bun1997",
       "provenance": "verified",
       "quote": "A bioavailability of approximately 76.1 ± 24% is good for oral administration."
+     }
+    ]
+   }
+  ],
+  "venlafaxine": [
+   {
+    "percent": 40,
+    "percent_max": 45,
+    "route": "oral",
+    "route_sources": [
+     {
+      "corpus": "bdpm",
+      "extraction": "code",
+      "page": "68880233",
+      "provenance": "verified",
+      "quote": "route: orale"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "68880233",
+      "provenance": "verified",
+      "quote": "La biodisponibilité absolue est de 40 % à 45 % en raison d’un métabolisme présystémique."
      }
     ]
    }
