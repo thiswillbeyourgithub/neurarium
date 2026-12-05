@@ -260,7 +260,8 @@ def scoped(existing: list[dict], records: list[dict], only: set[str] | None) -> 
     if only is None:
         return records
     kept = [r for r in existing if r["drug"] not in only]
-    return sorted(merge_scoped_list(kept, records, "drug"), key=lambda r: r["drug"])
+    return merge_scoped_list(kept, records, "drug",
+                             order=sorted(r["drug"] for r in kept + records))  # build's id order
 
 
 def main() -> int:

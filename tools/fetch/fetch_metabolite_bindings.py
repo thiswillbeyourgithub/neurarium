@@ -277,6 +277,7 @@ def main() -> int:
     ptitles = parent_titles(drugs)
     metabs = drugs_io.non_modeled_metabolites(drugs, drugs_io.load_metabolites(),
                                               key=lambda n: wikistore.title_slug(n).lower())
+    roster = [m["key"] for m in metabs]  # the full run's order, for a scoped merge
     if args.only:
         want = {k.strip().lower() for k in args.only.split(",") if k.strip()}
         metabs = [m for m in metabs if m["key"] in want]
@@ -368,7 +369,7 @@ def main() -> int:
     # orphan every other metabolite's already-applied picks.
     if args.only and os.path.exists(args.out):
         with open(args.out, encoding="utf-8") as f:
-            worklist = merge_scoped_list(json.load(f), worklist, "key")
+            worklist = merge_scoped_list(json.load(f), worklist, "key", order=roster)
     cache_io.write(args.out, worklist, name=WORKLIST)
     n_found = sum(1 for e in worklist if e["found"])
     n_ki = sum(len(e["ki_bindings"]) for e in worklist)

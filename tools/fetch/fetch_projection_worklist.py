@@ -252,7 +252,8 @@ def main() -> int:
     only = {k.strip() for k in args.only.split(",") if k.strip()} if args.only else None
     wl = build(only, args.max_candidates)
     if only and args.out.exists():
-        wl = merge_scoped(json.loads(args.out.read_text("utf-8")), wl, "projections")
+        wl = merge_scoped(json.loads(args.out.read_text("utf-8")), wl, "projections",
+                          order=projections())
     worklist_io.write(args.out, wl, name=OUT_PATH)
     n = sum(len(v["candidates"]) for v in wl["projections"].values())
     empty = [k for k, v in wl["projections"].items() if not v["candidates"]]

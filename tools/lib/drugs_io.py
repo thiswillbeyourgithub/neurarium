@@ -24,6 +24,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from lib.io_atomic import atomic_write_text
+from lib.key_order import in_order
 from lib.text_fold import ascii_key
 
 DRUGS_PATH = Path(__file__).resolve().parents[1] / "data" / "drugs_data.jsonl"
@@ -60,6 +61,12 @@ def load_drugs(path=None) -> list[dict]:
     return records
 
 
+def roster_ids(path=None) -> list[str]:
+    """Every drug id in roster (file) order: the order a full per-drug fetcher run walks,
+    so a scoped worklist merge places a drug where that run would (``worklist_io``)."""
+    return [d["id"] for d in load_drugs(path)]
+
+
 def _in_prior_order(rec, order: list[str] | None):
     """``rec`` with the keys the record held on disk (``order``) back in place, new ones last.
 
@@ -68,8 +75,7 @@ def _in_prior_order(rec, order: list[str] | None):
     """
     if not order or not isinstance(rec, dict):
         return rec
-    rank = {k: i for i, k in enumerate(order)}
-    return dict(sorted(rec.items(), key=lambda kv: rank.get(kv[0], len(rank))))
+    return in_order(rec, order)
 
 
 def save_drugs(records, path=None) -> None:

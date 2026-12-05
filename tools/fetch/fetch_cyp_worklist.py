@@ -214,7 +214,7 @@ def main() -> int:
                        "enzymes": sorted(KNOWN_ENZYMES)},
         "drugs": worklist_io.merge_scoped_ids(
             worklist_io.read(args.out, required=False, default={}).get("drugs", {}),
-            worklist, only),
+            worklist, only, order=drugs_io.roster_ids()),
     }
     worklist_io.write(args.out, payload, name=OUT)
     print(f"{stats['drug: queued']} drugs, {stats['candidates']} candidate sentences")

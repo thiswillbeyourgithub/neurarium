@@ -18,51 +18,57 @@ from pathlib import Path
 from typing import Any
 
 from lib import cache_io
+from lib.key_order import in_order
 from pipeline.judged import stamp
 
 
-def merge_scoped(existing: dict, scoped: dict, key: str) -> dict:
+def merge_scoped(existing: dict, scoped: dict, key: str, order) -> dict:
     """Merge a scoped build into ``existing``: entries under ``key`` are merged (scoped
     wins per entry), every other top-level field is taken from the fresh ``scoped`` build.
 
-    >>> merge_scoped({"v": 1, "d": {"x": 1, "y": 2}}, {"v": 2, "d": {"y": 3}}, "d")
-    {'v': 2, 'd': {'x': 1, 'y': 3}}
+    ``order`` is the key sequence the fetcher's FULL build walks (the drug roster, the
+    owner table, ...): the merged entries are put in it, so a scoped run writes exactly
+    the bytes a full run would (a new key lands at its roster place, not last).
+
+    >>> merge_scoped({"v": 1, "d": {"x": 1, "z": 2}}, {"v": 2, "d": {"y": 3}}, "d", "xyz")
+    {'v': 2, 'd': {'x': 1, 'y': 3, 'z': 2}}
     """
     out = {**existing, **{k: v for k, v in scoped.items() if k != key}}
-    out[key] = {**existing.get(key, {}), **scoped.get(key, {})}
+    out[key] = in_order({**existing.get(key, {}), **scoped.get(key, {})}, order)
     return out
 
 
-def merge_scoped_list(existing: list, scoped: list, key: str) -> list:
+def merge_scoped_list(existing: list, scoped: list, key: str, order) -> list:
     """The list-shaped twin of :func:`merge_scoped`: entries matched on ``entry[key]``,
-    a scoped entry replacing its old self in place, a new one appended.
+    a scoped entry replacing its old self, the result put in the full build's ``order``.
 
-    >>> merge_scoped_list([{"k": "a", "v": 1}, {"k": "b", "v": 2}],
-    ...                   [{"k": "b", "v": 3}, {"k": "c", "v": 4}], "k")
-    [{'k': 'a', 'v': 1}, {'k': 'b', 'v': 3}, {'k': 'c', 'v': 4}]
+    >>> merge_scoped_list([{"k": "a", "v": 1}, {"k": "c", "v": 2}],
+    ...                   [{"k": "c", "v": 3}, {"k": "b", "v": 4}], "k", "abc")
+    [{'k': 'a', 'v': 1}, {'k': 'b', 'v': 4}, {'k': 'c', 'v': 3}]
     """
     fresh = {e[key]: e for e in scoped}
     out = [fresh.pop(e[key], e) for e in existing]
-    return out + list(fresh.values())
+    return in_order(out + list(fresh.values()), order, key=lambda e: e[key])
 
 
-def merge_scoped_ids(existing: dict, scoped: dict, only) -> dict:
+def merge_scoped_ids(existing: dict, scoped: dict, only, order) -> dict:
     """Merge a scoped build of an id-keyed mapping into ``existing``.
 
-    Every id in ``only`` is re-decided by ``scoped`` (kept in place when it still has
-    candidates, dropped when it no longer does), every other entry is kept untouched, a
-    new id is appended. With no ``only`` the build was a full one and wins outright.
+    Every id in ``only`` is re-decided by ``scoped`` (kept when it still has candidates,
+    dropped when it no longer does), every other entry is kept untouched, and the result
+    is put in the full build's ``order``. With no ``only`` the build was a full one and
+    wins outright.
 
-    >>> merge_scoped_ids({"a": 1, "b": 2, "c": 3}, {"b": 9, "d": 4}, {"b", "c", "d"})
-    {'a': 1, 'b': 9, 'd': 4}
-    >>> merge_scoped_ids({"a": 1}, {"b": 2}, None)
+    >>> merge_scoped_ids({"a": 1, "c": 3, "d": 4}, {"b": 9}, {"b", "d"}, "abcd")
+    {'a': 1, 'b': 9, 'c': 3}
+    >>> merge_scoped_ids({"a": 1}, {"b": 2}, None, "ab")
     {'b': 2}
     """
     if not only:
         return scoped
     out = {k: v for k, v in existing.items() if k not in only or k in scoped}
     out.update(scoped)
-    return out
+    return in_order(out, order)
 
 
 def shown(path, root) -> Path:

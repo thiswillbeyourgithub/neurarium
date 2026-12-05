@@ -252,7 +252,8 @@ def main() -> int:
     only = {d.strip() for d in args.only.split(",") if d.strip()} if args.only else None
     wl = build(only)
     if only and args.out.exists():
-        wl = merge_scoped(json.loads(args.out.read_text("utf-8")), wl, "drugs")
+        wl = merge_scoped(json.loads(args.out.read_text("utf-8")), wl, "drugs",
+                          order=drugs_io.roster_ids())
     worklist_io.write(args.out, wl, name=OUT_PATH)
     n = sum(len(v["items"]) for v in wl["drugs"].values())
     print(f"{len(wl['drugs'])} drugs, {n} undecided claims -> {worklist_io.shown(args.out.resolve(), ROOT)}")
