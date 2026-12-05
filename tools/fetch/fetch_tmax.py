@@ -74,7 +74,7 @@ from lib.page_file import page_file, page_path, read_page, read_page_file  # noq
 from lib import worklist_io  # noqa: E402
 from lib.corpora import wikipedia as wikistore                            # noqa: E402 (page_for)
 from lib.parse.durations import (PEAK_RE, durations_in, durations_in_abstract,  # noqa: E402
-                                 durations_in_fr, sentences)
+                                 durations_in_fr, durations_for, sentences)
 import fetch_pharmacokinetics as pk                              # noqa: E402 (spans, units)
 import fetch_papers  # noqa: E402 (PAPERS)
 import fetch_europepmc as epmc  # noqa: E402 (PK_PAPERS, PAGES_DIR)
@@ -191,6 +191,15 @@ def dailymed_candidates(drug: dict, pattern=PEAK_RE, values=None) -> list[dict]:
                              pattern, values=values)
 
 
+def duration_parser(corpus: str, page) -> callable:
+    """The duration parser for a quote off ``page`` of ``corpus``: a held paper routed to
+    a drug (``drugs`` in ``fetch_papers.PAPERS``) is a PK study written like an abstract
+    ("10.99 h"), so it reads as Europe PMC does; else ``durations_for(corpus)``."""
+    if corpus == "papers" and fetch_papers.PAPERS.get(page, {}).get("drugs"):
+        return durations_in_abstract
+    return durations_for(corpus)
+
+
 @functools.lru_cache(maxsize=None)
 def _paper_sentences(key: str) -> tuple[tuple[int, str], ...]:
     return tuple(papers.sentences(key))
@@ -211,9 +220,8 @@ def papers_candidates(drug: dict, name: re.Pattern | None, pattern=PEAK_RE,
     A paper whose ``drugs`` lists the drug is a study OF it (hand-routed, like
     ``fetch_europepmc.PK_PAPERS``, and the only way in for a paper naming it by another
     INN: trimeprazine is alimemazine): ``routed=True`` offers every sentence of exactly
-    those papers, ``routed=False`` skips them, so no sentence is offered twice. A routed paper is a PK
-    study written like an abstract ("10.99 h"), so it is parsed by ``durations_in_abstract``
-    as :func:`europepmc_candidates` is."""
+    those papers, ``routed=False`` skips them, so no sentence is offered twice. Each paper is parsed by
+    :func:`duration_parser`, the same one the stored-figure guard re-reads it with."""
     out: list[dict] = []
     for key, paper in fetch_papers.PAPERS.items():
         if (drug["id"] in paper.get("drugs", ())) != routed:
@@ -224,7 +232,7 @@ def papers_candidates(drug: dict, name: re.Pattern | None, pattern=PEAK_RE,
         rows = [(pg, s) for pg, s in _paper_sentences(key) if whole or name.search(s)]
         pdf_page = dict((s, pg) for pg, s in reversed(rows))
         out += scan_lines([s for _, s in rows], "papers", key, pattern,
-                          durations_in_abstract if routed else durations_in, values,
+                          duration_parser("papers", key), values,
                           extra=lambda s: {"pdf_page": pdf_page[s]})
     return out
 

@@ -17,6 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from lib.parse import durations as D  # noqa: E402
+sys.path.insert(0, str(ROOT / "tools" / "fetch"))
+import fetch_tmax  # noqa: E402 (duration_parser: a routed paper reads like an abstract)
 
 CACHE = ROOT / "tools" / "generated_cache"
 
@@ -207,7 +209,8 @@ class StoredDurationTest(unittest.TestCase):
             if (owner, key) in NOT_REPARSED:
                 continue
             read = {_key(r) for s in sources
-                    for r in D.durations_for(s["corpus"])(s.get("quote", ""))}
+                    for r in fetch_tmax.duration_parser(s["corpus"], s.get("page"))(
+                        s.get("quote", ""))}
             with self.subTest(owner=owner, key=key):
                 self.assertIn(_key(val), read)
 
