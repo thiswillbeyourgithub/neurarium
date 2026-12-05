@@ -2,7 +2,7 @@
 // grouped by legend group), and the targets expressed in a structure.
 
 import { groupTargetsBySystem } from "../legend/targets.js";
-import { panelSection } from "./dom.js";
+import { appendCapped, panelSection } from "./dom.js";
 
 const { t } = window.__I18N__;
 
@@ -110,9 +110,7 @@ export function makeExpression(P) {
   // same amber non-human species tag) the receptor panel shows for this structure:
   // one node, two ends, never two gradings. Grouped by neurotransmitter system in the
   // Receptors & targets section's own order, biggest system in THIS region first.
-  // Capped per system, since a cortical lobe carries a hundred of them and a global
-  // cap would swallow whole systems (same reasoning as the drug-interactions groups).
-  const EXPRESSED_CAP = 8;
+  // Capped per system (appendCapped), since a cortical lobe carries a hundred of them.
 
   const appendExpressedTargets = (base) => {
     const entries = (data.targetsByStructure || new Map()).get(base) || [];
@@ -161,17 +159,7 @@ export function makeExpression(P) {
         }
         return li;
       };
-      for (const tgt of list.slice(0, EXPRESSED_CAP)) ul.appendChild(rowOf(tgt));
-      wrap.appendChild(ul);
-      const rest = list.slice(EXPRESSED_CAP);
-      if (rest.length) {
-        const more = el("button", "pk-more", t("info.more", { n: rest.length }));
-        more.addEventListener("click", () => {
-          for (const tgt of rest) ul.appendChild(rowOf(tgt));
-          more.remove();
-        });
-        wrap.appendChild(more);
-      }
+      appendCapped(wrap, ul, list, rowOf);
     }
     body.appendChild(wrap);
   };
@@ -213,6 +201,6 @@ export function makeExpression(P) {
   };
 
   return {
-    appendExpressedTargets, appendFoundIn, EXPRESSED_CAP, locationList, locationRow,
+    appendExpressedTargets, appendFoundIn, locationList, locationRow,
   };
 }

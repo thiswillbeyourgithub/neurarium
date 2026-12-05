@@ -220,6 +220,29 @@ export function lowerFirst(s) {
 }
 
 /**
+ * Fill `ul` (appended to `host`) with the first `cap` rows of `items` and offer the
+ * rest in place behind a "+n more" button, each row built by `rowOf` only when shown.
+ * Long lists cap per group, never globally, so no whole group is swallowed.
+ * @param {HTMLElement} host
+ * @param {HTMLElement} ul
+ * @param {Array} items
+ * @param {(item: any) => Node} rowOf
+ * @param {number} [cap]
+ */
+export function appendCapped(host, ul, items, rowOf, cap = 8) {
+  for (const item of items.slice(0, cap)) ul.appendChild(rowOf(item));
+  host.appendChild(ul);
+  if (items.length <= cap) return;
+  const more = el("button", "pk-more", window.__I18N__.t("info.more", { n: items.length - cap }));
+  more.type = "button";
+  more.addEventListener("click", () => {
+    for (const item of items.slice(cap)) ul.appendChild(rowOf(item));
+    more.remove();
+  });
+  host.appendChild(more);
+}
+
+/**
  * The one "nothing recorded yet" sentence of an empty panel section (i18n
  * `info.noData`): "No information about <section> for this <kind> yet.", so a reader
  * of one panel still learns the dataset tracks that section for other nodes.

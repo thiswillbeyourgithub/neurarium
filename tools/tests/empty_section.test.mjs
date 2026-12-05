@@ -12,7 +12,7 @@ window.__I18N__ = {
   t: (key, vars = {}) => Object.entries(vars)
     .reduce((s, [k, v]) => s.replaceAll(`{${k}}`, v), EN[key] ?? key),
 };
-const { lowerFirst, noDataText, sectionSelector, slugKey, uniqueKey } = await import("../../public/js/panel/dom.js");
+const { appendCapped, lowerFirst, noDataText, sectionSelector, slugKey, uniqueKey } = await import("../../public/js/panel/dom.js");
 
 test("sectionSelector finds a section by its tour anchor, else all its classes", () => {
   assert.equal(sectionSelector({ tourSec: "workup", cls: "info-locations" }),
@@ -56,4 +56,29 @@ test("uniqueKey suffixes a repeat so two same-named sections never share a key",
   assert.equal(uniqueKey("pathways", taken), "pathways-2");
   assert.equal(uniqueKey("pathways", taken), "pathways-3");
   assert.equal(uniqueKey("structures", taken), "structures");
+});
+
+// A bare stand-in for the few DOM calls appendCapped makes (el + appendChild + click).
+class FakeNode {
+  constructor(tag) { this.tag = tag; this.children = []; this.listeners = {}; this.parent = null; }
+  appendChild(c) { c.parent = this; this.children.push(c); return c; }
+  remove() { this.parent.children = this.parent.children.filter((c) => c !== this); }
+  addEventListener(type, fn) { this.listeners[type] = fn; }
+  set className(v) { this.cls = v; }
+}
+test("appendCapped shows the first rows, builds the rest only behind +n more", () => {
+  globalThis.document = { createElement: (tag) => new FakeNode(tag) };
+  const host = new FakeNode("div"), ul = new FakeNode("ul");
+  const built = [];
+  appendCapped(host, ul, [1, 2, 3, 4, 5], (n) => { built.push(n); return new FakeNode("li"); }, 3);
+  assert.deepEqual(built, [1, 2, 3]);
+  const more = host.children[1];
+  assert.equal(more.textContent, "+2 more");
+  more.listeners.click();
+  assert.deepEqual(built, [1, 2, 3, 4, 5]);
+  assert.equal(ul.children.length, 5);
+  assert.equal(host.children.length, 1); // the button is gone
+  const short = new FakeNode("div");
+  appendCapped(short, new FakeNode("ul"), [1], () => new FakeNode("li"), 3);
+  assert.equal(short.children.length, 1); // no button when nothing is hidden
 });

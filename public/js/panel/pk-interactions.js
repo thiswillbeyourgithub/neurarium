@@ -2,7 +2,7 @@
 // drugs this one meets at a shared enzyme, grouped by drug or by isoform. Split out of
 // panel/views/drug.js, which appends it last in the Metabolism section.
 
-import { btn, emptySection, heading, subSection } from "./dom.js";
+import { appendCapped, btn, emptySection, heading, subSection } from "./dom.js";
 import { loadPkGrouping, savePkGrouping } from "../legend/drugs.js";
 
 const { t } = window.__I18N__;
@@ -59,11 +59,7 @@ export function pkInteractionsSection(P, drug) {
     return li;
   };
 
-  // Capped per HEADING, not globally: a global cap would swallow whole headings
-  // (a CYP3A4 inhibitor legitimately meets dozens of substrates), so each one
-  // shows its first rows and offers the rest in place rather than in a dead-end
-  // count. Rows are built lazily so an unexpanded remainder costs nothing.
-  const GROUP_CAP = 8;
+  // Capped per heading (appendCapped): a CYP3A4 inhibitor meets dozens of substrates.
   // One group = a heading plus its `sections`, each `{label?, rows}`. A section
   // label is the direction sub-heading by-enzyme mode needs (by-drug mode passes
   // a single unlabelled section, since its own heading IS the direction).
@@ -88,19 +84,7 @@ export function pkInteractionsSection(P, drug) {
         target = el("div", "pk-dir-body");
         groupBody.appendChild(target);
       }
-      const ul = el("ul");
-      for (const make of section.rows.slice(0, GROUP_CAP)) ul.appendChild(make());
-      target.appendChild(ul);
-      if (section.rows.length > GROUP_CAP) {
-        const more = el("button", "pk-more",
-                        t("info.more", { n: section.rows.length - GROUP_CAP }));
-        more.type = "button";
-        more.addEventListener("click", () => {
-          for (const make of section.rows.slice(GROUP_CAP)) ul.appendChild(make());
-          more.remove();
-        });
-        target.appendChild(more);
-      }
+      appendCapped(target, el("ul"), section.rows, (make) => make());
     }
     box.appendChild(groupBody);
   };
