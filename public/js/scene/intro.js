@@ -1,7 +1,6 @@
 // The launch intro: hold, rotate, then assemble the exploded brain.
 
 import * as THREE from "three";
-import { applyExplode } from "./explode.js";
 
 // Intro animation: on a plain page load the brain starts fully blown out and
 // settles together into the assembled whole, the camera pulling in from the
@@ -39,13 +38,16 @@ const INTRO_ROTATION_TURNS = 0.75;
  * Advanced once per frame by `tick()` from the render loop. `cancel()` stops it
  * (and restores auto-rotate) so a manual grab of the explode slider always wins.
  * Uses easeInOutCubic for a smooth departure + gentle settle.
- * @param {{meshes:THREE.Mesh[], arrows:object[], slider:HTMLInputElement,
+ * Writes the amount through the shared spread (scene/spread.js), which it claims while
+ * it runs, so the slider and the URL follow every frame and an auto-spread started
+ * meanwhile (a deep focus) stops it instead of fighting it.
+ * @param {{spread:ReturnType<typeof import("./spread.js").createSpread>,
  *   camera:THREE.PerspectiveCamera, controls:OrbitControls,
  *   focus:ReturnType<typeof createCameraFocus>,
  *   retrim:ReturnType<typeof createArrowRetrim>,
  *   onSettle?:(completed:boolean)=>void}} deps
  */
-export function createIntroAnimation({ meshes, arrows, slider, camera, controls, focus, retrim, onSettle }) {
+export function createIntroAnimation({ spread, camera, controls, focus, retrim, onSettle }) {
   const FROM = 1; // fully blown out (slider max)
   const TO = 0; // assembled whole
   const SWEEP = INTRO_ROTATION_TURNS * Math.PI * 2; // radians to sweep in
@@ -68,10 +70,8 @@ export function createIntroAnimation({ meshes, arrows, slider, camera, controls,
   // assemble has settled. The per-frame scans were ~90% of an explode frame, so
   // paying them here is what made the assemble stutter.
   const applyAmount = (amount, fast = false) => {
-    // Set the slider directly (no input event) so this doesn't trip the
-    // user-input cancel listener wired alongside it.
-    slider.value = String(amount);
-    applyExplode(meshes, amount, arrows, fast);
+    // No input event, so this doesn't trip the user-input claim on the slider.
+    spread.set(amount, fast);
     if (fast && retrim) retrim.markDirty();
   };
 
@@ -85,13 +85,20 @@ export function createIntroAnimation({ meshes, arrows, slider, camera, controls,
   // "What's new" popup still has to appear on a load the user interrupted.
   const finish = (completed) => {
     running = false;
+    spread.release(yieldSpread);
     controls.autoRotate = wasAutoRotate;
     if (onSettle) onSettle(completed);
   };
 
-  return {
+  // Stopped because something else took the spread (a slider grab, a link's
+  // `explode=`, an auto-spread): that writer has set the amount, so leave it be.
+  const yieldSpread = () => {
+    if (running) finish(false);
+  };
+  const api = {
     start() {
       running = true;
+      spread.claim(yieldSpread);
       startTime = null;
       wasAutoRotate = controls.autoRotate;
       controls.autoRotate = false;
@@ -152,4 +159,5 @@ export function createIntroAnimation({ meshes, arrows, slider, camera, controls,
       return true; // animating (incl. the finishing frame), so keep rendering
     },
   };
+  return api;
 }

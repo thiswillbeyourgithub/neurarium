@@ -2,8 +2,8 @@
 // at launch, the assemble intro, and the loading overlay's dismissal coupled to it.
 
 import { animSettings } from "../anim-settings.js";
-import { applyExplode } from "../scene/explode.js";
 import { createIntroAnimation } from "../scene/intro.js";
+import { launchPlan } from "../scene/spread.js";
 import { createViewerTour } from "./tour-steps.js";
 import { AUTOMATED_VIEW, HAS_EXPLODE, TOUR_FORCED } from "./query.js";
 import { showDevNotice } from "../dev-notice.js";
@@ -12,15 +12,16 @@ import { showDevNotice } from "../dev-notice.js";
  * @param {object} deps the scene (arrows, camera, controls, meshes, meshById, focus,
  *   selection, autoSpread, arrowRetrim), the focus functions the tour drives, the
  *   popups (aboutModal, changelog, legendModal, sourcingModal), tabs, toolbar, the
- *   loading screen, and the Data browser (NODES_TAB_KEY, showNodeBrowser, setNo3d,
- *   the last possibly late-bound)
- * @returns {{intro: object}} the assemble intro (a focused deep link cancels it)
+ *   loading screen, the Data browser (NODES_TAB_KEY, showNodeBrowser, setNo3d,
+ *   the last possibly late-bound), and the shared Separate `spread` (scene/spread.js)
+ * @returns {{intro: object, markRestored: () => void}} the assemble intro, and the
+ *   hook main() calls once the URL hash has restored a view, which then stands
  */
 export function launchScene({
   aboutModal, arrowRetrim, arrows, autoSpread, camera, changelog, controls, data, focus,
   focusDrug, focusProjectionGroup, focusTarget, legendModal, loading, meshById, meshes,
-  NODES_TAB_KEY, selection, selectStructure, setNo3d, showNodeBrowser, sourcingModal, tabs,
-  toolbar,
+  NODES_TAB_KEY, selection, selectStructure, setNo3d, showNodeBrowser, sourcingModal, spread,
+  tabs, toolbar,
 }) {
   const {
     tour, tourEl,
@@ -88,11 +89,11 @@ export function launchScene({
   };
 
   // Auto-play the "assemble" intro on a plain load. Grabbing the explode slider
-  // cancels it so a manual drag wins. Skipped when ?explode= is pinned (deep
-  // links / headless screenshots) so the requested static amount is honored.
-  const explodeSlider = document.getElementById("explode");
+  // claims the spread, which cancels it, so a manual drag wins. Skipped when
+  // ?explode= is pinned (deep links / headless screenshots) or the hash restored a
+  // view, so the requested amount is honored (see launchPlan).
   const intro = createIntroAnimation(
-    { meshes, arrows, slider: explodeSlider, camera, controls, focus,
+    { spread, camera, controls, focus,
       // The assemble re-fits the arrows in `fast` mode, so it borrows the same
       // deferred precise re-trim the manual spread uses.
       retrim: arrowRetrim,
@@ -100,32 +101,35 @@ export function launchScene({
       // the Sources popup is open: see tryAutoTour). Fires on a cancel too, with
       // completed=false, which settles the scene without earning the tour.
       onSettle: settleScene });
-  explodeSlider.addEventListener("input", () => intro.cancel());
-  // The launch (assemble intro, or an instant settle when animations are off) is
-  // wrapped so it can fire exactly when the loading overlay is dismissed below.
+  // Set by main() when the URL hash restored a view (before the overlay click on an
+  // interactive load): the launch must then leave that view alone. `framed` = the
+  // view placed the camera too (a focused tab, a selection, or an explicit `cam=`).
+  let restored = false;
+  let framed = false;
+  const markRestored = () => {
+    restored = true;
+    framed = !!tabs.activeKey() || !!selection.getSelected()
+      || new URLSearchParams(location.hash.slice(1)).has("cam");
+    intro.cancel(); // an automated launch has already started it
+  };
+  // The launch (assemble intro, or an instant settle), wrapped so it can fire exactly
+  // when the loading overlay is dismissed below.
   const beginScene = () => {
-    if (!HAS_EXPLODE) {
-      // Seat the resting pose on the exact framing the reset button produces, so a
-      // fresh load already appears centered (not a hardcoded distance that only
-      // roughly matched). Done first, so the intro capture builds
-      // on the centered pose.
-      focus.frameAllNow();
-      // The assemble intro is a decorative animation, so honor the Animations toggle:
-      // when off, present the brain already whole (explode 0) instead of playing it in.
-      if (animSettings.enabled) {
-        intro.start();
-      } else {
-        applyExplode(meshes, 0, arrows);
-        // No assemble intro to finish (so onSettle never fires); settle after a short
-        // beat. It counts as completed: there was no animation for the user to cut
-        // short, so the tour is as welcome here as after a full assemble.
-        setTimeout(() => settleScene(true), 500);
-      }
-    } else if (TOUR_FORCED) {
-      // ?explode= pinned: the intro block above is skipped, so onSettle never fires.
-      // A forced tour still wants to run, so settle the gate condition after a beat.
-      setTimeout(() => settleScene(false), 500);
-    }
+    const plan = launchPlan({
+      pinned: HAS_EXPLODE, restored, framed, animations: animSettings.enabled });
+    // Seat the resting pose on the exact framing the reset button produces, so a
+    // fresh load already appears centered. Done first, so the intro capture builds
+    // on the centered pose.
+    if (plan.frame) focus.frameAllNow();
+    // The assemble intro is a decorative animation, so it honors the Animations
+    // toggle: when off, the brain is presented already whole instead.
+    if (plan.intro) intro.start();
+    if (plan.assemble) spread.set(0);
+    // No intro to finish (so onSettle never fires): settle after a short beat. Only
+    // an instant assemble counts as completed (no animation was cut short, so the
+    // tour is as welcome as after a full one); a pinned or restored view is the
+    // visitor's own, which the tour must not start over.
+    if (plan.settle) setTimeout(() => settleScene(plan.settle === "completed"), 500);
   };
   // Dismiss the loading overlay, coupled to the launch. An automated view (headless
   // ui=0, or an ?explode= deep-link / screenshot) drops it at once so a capture is
@@ -145,5 +149,5 @@ export function launchScene({
     });
   }
 
-  return { intro };
+  return { intro, markRestored };
 }

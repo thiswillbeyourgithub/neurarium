@@ -5,6 +5,7 @@ import * as THREE from "three";
 import { LIST_SEP } from "../url-state.js";
 import { animSettings } from "../anim-settings.js";
 import { applyExplode, createArrowRetrim, createAutoSpread } from "../scene/explode.js";
+import { createSpread } from "../scene/spread.js";
 import { openControlsBody } from "../panel/tabs.js";
 import { isWebUrl, issuesUrl } from "../web-url.js";
 import { wirePanelResize } from "./panel-resize.js";
@@ -205,8 +206,14 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   // are cheap/approximate; see createArrowRetrim). Advanced by its tick() in the
   // render loop.
   const arrowRetrim = createArrowRetrim(arrows);
+  // The one writer of the Separate amount (slider + layout + URL, see scene/spread.js).
+  const spread = createSpread({
+    slider: explode,
+    layout: (amount, fast) => applyExplode(meshes, amount, arrows, fast),
+    onChange: () => urlState.sync(SLIDER_SETTLE_MS),
+  });
   const applyExplodeAmount = (amount) => {
-    applyExplode(meshes, amount, arrows, true); // fast: reuse cached surface trims
+    spread.set(amount, true); // fast: reuse cached surface trims
     // Keep a double-clicked / searched structure centered as it blows outward,
     // by re-aiming (rotating) the camera rather than translating it.
     focus.reaimFocused();
@@ -221,9 +228,10 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   // Auto-spread: focusing a deep (non-lobe) structure from search / a detail panel
   // blows the brain fully apart so the structure isn't buried under the cortex.
   // A manual slider grab cancels it (so the user always wins).
-  const autoSpread = createAutoSpread({ slider: explode, apply: applyExplodeAmount });
+  const autoSpread = createAutoSpread({ spread, apply: applyExplodeAmount });
+  // A hand on the slider (or a link setting it) takes the spread from any animation.
   explode.addEventListener("input", () => {
-    autoSpread.cancel();
+    spread.claim(null);
     focus.releaseSpreadFraming();
   });
   // True when a focused set contains anything that isn't an outer lobe, i.e. a
@@ -354,8 +362,8 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   // Explode applies AFTER the focus views: focusing a deep structure auto-spreads the
   // brain, and a link that states an explode amount must win over that (setting the
   // slider cancels the auto-spread, see its `input` listener above).
-  registerControl("explode", explode, sliderView(explode, 0), "input", SLIDER_SETTLE_MS,
-    SCENE_URL_PRIORITY);
+  // Its URL sync rides spread.set (onChange above), which every writer goes through.
+  urlState.register("explode", sliderView(explode, 0), SCENE_URL_PRIORITY);
   registerControl("transparency", transparency, sliderView(transparency, 1), "input", SLIDER_SETTLE_MS);
   // Apply-only keys: still applied from a link (and reset by the toolbar), never written,
   // because the address bar would only carry noise. A still view always writes `cam=`,
@@ -445,5 +453,5 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   // Hand the auto-spread back to the caller: the focus helpers (selectStructure,
   // focusDrug, ...) live in the main scope and call autoSpreadIfDeep, and the
   // render loop advances autoSpread.tick() + arrowRetrim.tick().
-  return { autoSpread, autoSpreadIfDeep, arrowRetrim, expandPanel };
+  return { autoSpread, autoSpreadIfDeep, arrowRetrim, expandPanel, spread };
 }

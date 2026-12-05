@@ -208,7 +208,7 @@ async function main() {
     selectStructure, setNo3d: (...a) => setNo3d(...a), sourcingModal, urlState,
   });
 
-  const { autoSpread, autoSpreadIfDeep, arrowRetrim, expandPanel } = wireControls(
+  const { autoSpread, autoSpreadIfDeep, arrowRetrim, expandPanel, spread } = wireControls(
     { camera, controls, meshes, arrows, labels, focus, selection, projVis, seeThrough, urlState });
   // Hold arrows a constant apparent width as the camera zooms (advanced by its
   // tick() in the render loop, like arrowRetrim).
@@ -247,11 +247,11 @@ async function main() {
   );
 
 
-  const { intro } = launchScene({
+  const { intro, markRestored } = launchScene({
     aboutModal, arrowRetrim, arrows, autoSpread, camera, changelog, controls, data, focus,
     focusDrug, focusProjectionGroup, focusTarget, legendModal, loading, meshById, meshes,
     NODES_TAB_KEY, selection, selectStructure, setNo3d: (...a) => setNo3d(...a),
-    showNodeBrowser, sourcingModal, tabs, toolbar,
+    showNodeBrowser, sourcingModal, spread, tabs, toolbar,
   });
 
   wireUrlBindings({
@@ -266,7 +266,7 @@ async function main() {
   // assemble intro rather than fighting its explode tween), then keep the address bar
   // mirroring the UI: copying it is just selecting the URL bar, no dedicated button.
   // The sync also normalizes a legacy / hand-written link into the canonical fragment.
-  if (urlState.applyHash()) intro.cancel();
+  if (urlState.applyHash()) markRestored();
   urlState.sync();
   urlState.start();
 

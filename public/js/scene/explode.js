@@ -124,9 +124,12 @@ export function createArrowWidth({ arrows, camera, controls, focus }) {
  * keeps the apparent size exactly like a manual drag. Advanced by `tick()` in the
  * render loop. Only ever raises the spread (never collapses it), and never lowers
  * below the current value, so it composes with whatever the user already set.
- * @param {{slider:HTMLInputElement, apply:(amount:number)=>void}} deps
+ * Claims the shared spread (scene/spread.js) while it runs, so it stops the intro
+ * (or vice versa) instead of both writing the slider in the same frames.
+ * @param {{spread:ReturnType<typeof import("./spread.js").createSpread>,
+ *   apply:(amount:number)=>void}} deps `apply` writes through `spread.set`
  */
-export function createAutoSpread({ slider, apply }) {
+export function createAutoSpread({ spread, apply }) {
   const DURATION_MS = 600;
   const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   let running = false;
@@ -135,51 +138,66 @@ export function createAutoSpread({ slider, apply }) {
   let segStart = null; // performance.now() when the current segment began
   let segDur = DURATION_MS;
   // Start a segment from wherever the slider is now (so back-to-back segments chain).
-  const beginSegment = () => { segFrom = parseFloat(slider.value); segStart = null; };
+  const beginSegment = () => { segFrom = spread.get(); segStart = null; };
+  const stop = () => {
+    running = false;
+    frames = [];
+  };
+  const begin = () => {
+    beginSegment();
+    running = true;
+    spread.claim(stop);
+  };
+  const end = () => {
+    running = false;
+    spread.release(stop);
+  };
   return {
     /** Animate the spread up to `target` (0..1). No-op if already at/above it. */
     spreadTo(target) {
-      const current = parseFloat(slider.value);
-      if (current >= target - 1e-3) return; // already spread enough
+      if (spread.get() >= target - 1e-3) {
+        // Already spread enough: still take the spread, so an intro assembling the
+        // brain under this focus stops where it is instead of collapsing it.
+        spread.claim(stop);
+        spread.release(stop);
+        return;
+      }
       frames = [target];
       segDur = DURATION_MS;
-      beginSegment();
-      running = true;
+      begin();
     },
     /**
      * Play a scripted keyframe sweep from the current value through each target in
      * `keyframes` in turn (e.g. [0, 1, 0, 0.5] = down to off, out to max, back to
      * off, settle at the middle), one segment each. Used by the guided tour's
      * "Separate" demo; being
-     * re-callable, a step's before() replays the whole sweep on Back->Next. Setting
-     * slider.value here does NOT fire an "input" event, so it never trips the tour's
+     * re-callable, a step's before() replays the whole sweep on Back->Next. Writing
+     * through spread.set fires no "input" event, so it never trips the tour's
      * user-move gate.
      */
     playSequence(keyframes, { segMs = DURATION_MS } = {}) {
       if (!keyframes || !keyframes.length) return;
       frames = keyframes.slice();
       segDur = segMs;
-      beginSegment();
-      running = true;
+      begin();
     },
     /** Stop the auto-spread (a manual slider grab wins). */
     cancel() {
-      running = false;
-      frames = [];
+      stop();
+      spread.release(stop);
     },
     tick() {
       if (!running) return false;
-      if (!frames.length) { running = false; return false; }
+      if (!frames.length) { end(); return false; }
       if (segStart === null) segStart = performance.now();
       const target = frames[0];
       const t = Math.min(1, (performance.now() - segStart) / segDur);
       const amount = segFrom + (target - segFrom) * ease(t);
-      slider.value = String(amount);
       apply(amount);
       if (t >= 1) {
         frames.shift();
         if (frames.length) beginSegment(); // chain into the next keyframe
-        else running = false;
+        else end();
       }
       return true;
     },

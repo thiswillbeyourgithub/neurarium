@@ -71,6 +71,10 @@ export function createUrlState() {
   let seq = 0; // registration counter, the tie-break within a priority
   let applying = false; // suppress sync() while we are the ones writing the state
   let timer = null; // the pending debounced sync, if any
+  // False until the incoming hash has been read: a control initialised at boot may ask
+  // for a sync before then, and writing the still-default UI would wipe the link the
+  // page was opened with before anything applied it.
+  let loaded = false;
 
   /** Registered views, in apply/write order. */
   const ordered = () =>
@@ -119,7 +123,9 @@ export function createUrlState() {
 
   /** Apply the current `location.hash`. */
   function applyHash() {
-    return apply(new URLSearchParams(window.location.hash.replace(/^#/, "")));
+    const applied = apply(new URLSearchParams(window.location.hash.replace(/^#/, "")));
+    loaded = true;
+    return applied;
   }
 
   /** The fragment (with its leading `#`) describing the current UI, or "" when every
@@ -155,9 +161,10 @@ export function createUrlState() {
    *  a slider drag fires per frame) costs ONE history call, on the settled value.
    *  `delay` is how long to wait for the burst to end: 0 for a discrete action, a few
    *  hundred ms for a continuous one (a drag, a search box being typed into). A no-op
-   *  while we are applying a URL, so a pasted link is not rewritten mid-flight. */
+   *  while we are applying a URL, so a pasted link is not rewritten mid-flight, and
+   *  before the first applyHash, so a boot-time write cannot wipe the incoming link. */
   function sync(delay = 0) {
-    if (applying) return;
+    if (applying || !loaded) return;
     if (timer !== null) clearTimeout(timer);
     timer = setTimeout(() => {
       timer = null;
