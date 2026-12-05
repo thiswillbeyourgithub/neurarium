@@ -34,15 +34,16 @@ export function makeSections(P) {
   // receptor_effect (BETA) section heading: the label plus the same quiet "beta"
   // qualifier the Simulation section wears (.beta-tag, i18n sim.beta), then the
   // subtitle (withSubtitle) after the tag.
-  const betaHeading = (key, vars, sub, tag = "h3") => {
-    const h = el(tag, tag === "h4" ? "panel-subsec-title" : null, t(key, vars));
+  const betaHeading = (key, sub, tag = "h3") => {
+    const h = el(tag, tag === "h4" ? "panel-subsec-title" : null, t(key));
     h.appendChild(el("span", "beta-tag", t("sim.beta")));
     return withSubtitle(h, sub);
   };
 
   // The shell every list section of a panel shares (effects, release modulation,
   // demographics, variants, workup): a tour-anchored block, its heading (with the
-  // quiet "beta" tag unless `beta: false`, and the `subKey` subtitle), its caption, then either one list (`ul`)
+  // quiet "beta" tag unless `beta: false`, and the `subKey` lead), its `hintKey` caption
+  // (or, with no `subKey`, the hint itself as the lead), then either one list (`ul`)
   // or, `grouped`, one sub-heading + list per `group(label)` call (a label string, or
   // a ready heading node). `close()` appends the not-medical-advice style caveat
   // (`caveatKey`) after the content and mounts the section on the panel. `nested`
@@ -52,12 +53,12 @@ export function makeSections(P) {
   // shared "no information" line (dom.js emptySection), no caption; `close()` mounts
   // it the same way and the list builders are never used; `extra` follows that line.
   const betaSection = (tourSec, headingKey, hintKey,
-    { vars, grouped = false, caveatKey = null, beta = true, cls = "info-effects", subKey = null,
+    { grouped = false, caveatKey = null, beta = true, cls = "info-effects", subKey = null,
       nested = false, empty = null, extra = null } = {}) => {
-    const sub = subKey && t(subKey);
+    const sub = t(subKey || hintKey);
     const tag = nested ? "h4" : "h3";
-    const head = beta ? betaHeading(headingKey, vars, sub, tag)
-      : heading(tag, t(headingKey, vars), sub, nested ? "panel-subsec-title" : null);
+    const head = beta ? betaHeading(headingKey, sub, tag)
+      : heading(tag, t(headingKey), sub, nested ? "panel-subsec-title" : null);
     if (empty) {
       const sec = emptySection(head, empty, { tourSec, cls: `info-locations ${cls}`, extra });
       return { sec, close: () => (nested ? sec : body.appendChild(sec)) };
@@ -65,7 +66,7 @@ export function makeSections(P) {
     const sec = el("div", `info-locations ${cls}${nested ? " panel-subsec" : ""}`);
     sec.dataset.tourSec = tourSec;
     sec.appendChild(head);
-    sec.appendChild(el("p", "legend-caption", t(hintKey)));
+    if (subKey) sec.appendChild(el("p", "legend-caption", t(hintKey)));
     const ul = grouped ? null : sec.appendChild(el("ul"));
     const group = (label, headCls = "loc-group-label") => {
       sec.appendChild(typeof label === "string" ? el("h4", headCls, label) : label);
@@ -391,119 +392,72 @@ export function makeSections(P) {
     close();
   };
 
-  // A drug panel's "Checks before and during treatment" section (BETA): one row per
-  // drug_workup node, grouped by timing, each with its own pill (the RCP sentence on
-  // hover). Neutral wording ("the French label asks for"), plus the not-medical-advice
-  // caveat, since a label's checklist is a regulatory text, not a care plan.
-  const appendWorkup = (drug) => {
-    const hasWorkup = (d) => !!(d.workup && d.workup.length);
-    const has = hasWorkup(drug);
-    const { group, close } = betaSection("workup", "drug.workup", "drug.workupHint",
-      { grouped: true, caveatKey: "drug.workupCaveat", subKey: "drug.workupSub",
-        empty: has ? null : "drug", extra: otherFormsExtra(drug, "workup", hasWorkup) });
-    if (!has) return close();
-    for (const g of groupWorkup(drug.workup)) {
-      const list = group(t(`drug.workup.${g.timing}`));
-      for (const n of g.rows) {
-        const li = el("li", "eff-row");
-        li.appendChild(el("span", "loc-name", n.testLabel));
-        const cond = formatConditions(n, t("drug.workupOnlyIf"));
-        if (cond) li.appendChild(el("span", "workup-cond", cond));
-        li.appendChild(nodePill(n));
-        list.appendChild(li);
-      }
-    }
-    close();
-  };
-
-  // A drug panel's "Excretion" section (BETA): one row per drug_excretion node, grouped
-  // by aspect (route, unchanged share, kidney handling, urine pH), each with its pill.
-  const appendExcretion = (drug) => {
-    const hasExcretion = (d) => !!(d.excretion && d.excretion.length);
-    const has = hasExcretion(drug);
-    const { group, close } = betaSection("excretion", "drug.excretion", "drug.excretionHint",
-      { grouped: true, subKey: "drug.excretionSub", empty: has ? null : "drug",
-        extra: otherFormsExtra(drug, "excretion", hasExcretion) });
-    if (!has) return close();
-    for (const g of groupExcretion(drug.excretion, data.meta.excretionAspects)) {
-      const list = group(g.label);
-      for (const n of g.rows) {
-        const li = el("li", "eff-row");
-        li.appendChild(el("span", "loc-name", formatValue(n)));
-        li.appendChild(nodePill(n));
-        list.appendChild(li);
-      }
-    }
-    close();
-  };
-
-  // A drug panel's "Brain target occupancy" section (BETA): one row per drug_occupancy
-  // node (a human PET / SPECT figure), grouped by target, each with its pill.
-  const appendOccupancy = (drug) => {
-    const hasOccupancy = (d) => !!(d.occupancy && d.occupancy.length);
-    const has = hasOccupancy(drug);
-    const { group, close } = betaSection("occupancy", "drug.occupancy", "drug.occupancyHint",
-      { grouped: true, subKey: "drug.occupancySub", empty: has ? null : "drug",
-        extra: otherFormsExtra(drug, "occupancy", hasOccupancy) });
-    if (!has) return close();
-    for (const g of groupOccupancy(drug.occupancy)) {
-      const list = group(g.label);
-      for (const n of g.rows) {
-        const li = el("li", "eff-row");
-        li.appendChild(el("span", "loc-name", formatOccupancy(n, t("drug.occupancyAtDose"))));
-        li.appendChild(nodePill(n));
-        list.appendChild(li);
-      }
-    }
-    close();
-  };
-
-  // A drug panel's "Dose units (France)" section (BETA): one row per drug_dose_units
-  // node (a strength a French oral product offers), grouped by unit, the products
-  // offering it after the figure, each with its pill.
-  const appendDoseUnits = (drug) => {
-    const hasUnits = (d) => !!(d.doseUnits && d.doseUnits.length);
-    const has = hasUnits(drug);
-    const { group, close } = betaSection("doseUnits", "drug.doseUnits", "drug.doseUnitsHint",
-      { grouped: true, subKey: "drug.doseUnitsSub", empty: has ? null : "drug",
-        extra: otherFormsExtra(drug, "doseUnits", hasUnits) });
-    if (!has) return close();
-    for (const g of groupDoseUnits(drug.doseUnits)) {
-      const list = group(g.label);
-      for (const n of g.rows) {
-        const li = el("li", "eff-row");
-        li.appendChild(el("span", "loc-name", formatDoseUnit(n, t("drug.doseUnitsSplit"))));
-        li.appendChild(el("span", "workup-cond", formatProducts(n)));
-        li.appendChild(nodePill(n));
-        list.appendChild(li);
-      }
-    }
-    close();
-  };
-
-  // A drug panel's section for one drug-level effect kind (BETA, meta
-  // drug_effect_kinds, e.g. "Seizure threshold"): one row per node of kind `k`, keyed
-  // by its `section` (tour anchor, icon, drug.<section>* i18n keys).
-  const appendDrugEffects = (drug, k) => {
-    const nodes = (d) => (d.effectNodes || {})[k.field] || [];
-    const hasAny = (d) => nodes(d).length > 0;
-    const has = hasAny(drug);
-    const key = `drug.${k.section}`;
-    const { sec, ul, close } = betaSection(k.section, key, `${key}Hint`,
-      { subKey: `${key}Sub`, caveatKey: `${key}Caveat`,
-        empty: has ? null : "drug", extra: otherFormsExtra(drug, k.section, hasAny) });
-    // The section's addon slot (drug.sleep), drawn even when it has no row.
-    const slot = DRUG_EFFECT_SLOTS[k.section];
-    if (slot && sec) appendAddons(sec, "drug", drug.id, slot);
-    if (!has) return close();
-    for (const n of nodes(drug)) {
+  // One BETA drug-panel section over one list of the drug's nodes (work-up, excretion,
+  // occupancy, dose units, each drug-level effect kind): anchored and iconed by
+  // `section`, worded by the drug.<section>, ...Hint, ...Sub (and, `caveat`, ...Caveat)
+  // keys; a greyed bar (plus the other stereo form's link) when the drug has none, else
+  // one row per node (its `name`, an optional `note` after it, its pill), under
+  // `groups(nodes)`' `{label, rows}` headings when given. `slot`: the section's addon
+  // slot, drawn even when it has no row.
+  const drugNodeSection = (drug, { section, nodesOf, groups = null, name,
+    note = () => null, caveat = false, slot = null }) => {
+    const has = (d) => nodesOf(d).length > 0;
+    const key = `drug.${section}`;
+    const { sec, ul, group, close } = betaSection(section, key, `${key}Hint`,
+      { grouped: !!groups, subKey: `${key}Sub`, caveatKey: caveat ? `${key}Caveat` : null,
+        empty: has(drug) ? null : "drug", extra: otherFormsExtra(drug, section, has) });
+    if (slot) appendAddons(sec, "drug", drug.id, slot);
+    if (!has(drug)) return close();
+    const rowOf = (n) => {
       const li = el("li", "eff-row");
-      li.appendChild(el("span", "loc-name", n.label));
+      li.appendChild(el("span", "loc-name", name(n)));
+      const extra = note(n);
+      if (extra) li.appendChild(el("span", "workup-cond", extra));
       li.appendChild(nodePill(n));
-      ul.appendChild(li);
+      return li;
+    };
+    if (!groups) for (const n of nodesOf(drug)) ul.appendChild(rowOf(n));
+    else {
+      for (const g of groups(nodesOf(drug))) {
+        const list = group(g.label);
+        for (const n of g.rows) list.appendChild(rowOf(n));
+      }
     }
     close();
   };
+  const field = (f) => (d) => d[f] || [];
+
+  // "Checks before and during treatment": the French label's work-up, grouped by
+  // timing (the RCP sentence on each pill's hover). Neutral wording ("the French label
+  // asks for") plus the not-medical-advice caveat: a label's checklist is a regulatory
+  // text, not a care plan.
+  const appendWorkup = (drug) => drugNodeSection(drug, {
+    section: "workup", nodesOf: field("workup"), caveat: true,
+    groups: (ns) => groupWorkup(ns).map((g) => ({ label: t(`drug.workup.${g.timing}`), rows: g.rows })),
+    name: (n) => n.testLabel, note: (n) => formatConditions(n, t("drug.workupOnlyIf")),
+  });
+  // "Excretion": grouped by aspect (route, unchanged share, kidney handling, urine pH).
+  const appendExcretion = (drug) => drugNodeSection(drug, {
+    section: "excretion", nodesOf: field("excretion"),
+    groups: (ns) => groupExcretion(ns, data.meta.excretionAspects), name: formatValue,
+  });
+  // "Brain target occupancy": one human PET / SPECT figure per row, grouped by target.
+  const appendOccupancy = (drug) => drugNodeSection(drug, {
+    section: "occupancy", nodesOf: field("occupancy"), groups: groupOccupancy,
+    name: (n) => formatOccupancy(n, t("drug.occupancyAtDose")),
+  });
+  // "Dose units (France)": a strength a French oral product offers, grouped by unit,
+  // the products offering it after the figure.
+  const appendDoseUnits = (drug) => drugNodeSection(drug, {
+    section: "doseUnits", nodesOf: field("doseUnits"), groups: groupDoseUnits,
+    name: (n) => formatDoseUnit(n, t("drug.doseUnitsSplit")), note: formatProducts,
+  });
+  // One drug-level effect kind (meta drug_effect_kinds, e.g. "Seizure threshold"),
+  // keyed by its `section`.
+  const appendDrugEffects = (drug, k) => drugNodeSection(drug, {
+    section: k.section, nodesOf: (d) => (d.effectNodes || {})[k.field] || [], caveat: true,
+    slot: DRUG_EFFECT_SLOTS[k.section] || null, name: (n) => n.label,
+  });
 
   return {
     appendDemographics, appendExcretion, appendOccupancy, appendDoseUnits, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,

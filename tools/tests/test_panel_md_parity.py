@@ -38,12 +38,14 @@ from lib.structure_ids import base_id  # noqa: E402
 PANEL = ROOT / "public" / "js" / "panel"
 # The calls that build a panel heading (dom.js heading / subSection, info.js
 # appendSourcedHeading, pathways.js appendPathwayList, sections.js betaSection /
-# betaHeading) or a bare <h3>/<h4>/<h5>.
+# betaHeading / drugNodeSection) or a bare <h3>/<h4>/<h5>.
 HEAD_CALL = re.compile(r"\b(heading|subSection|appendSourcedHeading|appendPathwayList"
-                       r"|betaSection|betaHeading|panelSection|nestedSection|structuresSection|el)\(")
+                       r"|betaSection|betaHeading|drugNodeSection|panelSection|nestedSection|structuresSection|el)\(")
 T_KEY = re.compile(r'\bt\("([A-Za-z0-9_.]+)"')
 STR = re.compile(r'"([A-Za-z0-9_.]+)"')
 SUB_KEY = re.compile(r'\bsubKey:\s*"([A-Za-z0-9_.]+)"')
+# sections.js drugNodeSection builds its heading + lead keys off `section`.
+SECTION_KEY = re.compile(r'\bsection:\s*"([A-Za-z0-9_]+)"')
 MODES = ("kind", "sign")  # a projection group's `mode`, filling "group.{mode}Heading"
 
 
@@ -82,7 +84,9 @@ def panel_heading_keys() -> dict[str, str]:
             name = m.group(1)
             if name == "el" and not re.match(r'\s*"h[345]"', args):
                 continue
-            if name == "betaSection":
+            if name == "drugNodeSection":
+                keys = [f"drug.{s}{suffix}" for s in SECTION_KEY.findall(args) for suffix in ("", "Sub")]
+            elif name == "betaSection":
                 lits = STR.findall(args)
                 keys = lits[1:2] + SUB_KEY.findall(args)
             else:

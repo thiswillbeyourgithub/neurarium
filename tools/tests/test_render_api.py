@@ -116,7 +116,7 @@ class RenderApiTest(unittest.TestCase):
         self.assertIn("Kind: effect (BETA)", page)
         self.assertIn("#tabs=effect:nausea", page)
         self.assertIn("(/api/receptor/5ht3)", page)
-        self.assertIn("## " + api_sections.text("effect.drugs").split("{")[0], page)
+        self.assertIn("## " + api_sections.text("effect.drugs"), page)
         self.assertIn("(/api/drug/ondansetron)", self.pages["effect/antiemetic.md"])
         self.assertIn("(/api/effect/nausea)", self.pages["effect/index.md"])
 

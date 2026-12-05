@@ -333,7 +333,7 @@ class Renderer:
                  f"Index: [all pages]({API}/)."]
         owners_h, owners_intro = self.heading("effect", "owners", {})
         drugs_h, drugs_intro = self.heading("effect", "drugs", {})
-        lines += ["", "## " + AS.fill(owners_h, n=len(e["owners"])), ""] + owners_intro[:-1]
+        lines += ["", "## " + owners_h, ""] + owners_intro[:-1]
         for label, owners in effect_index.owners_by_mode(e, self.modes):
             lines += ["", f"### {label}", ""]
             for o in owners:
@@ -341,7 +341,7 @@ class Renderer:
                 doubt = ", ".join(u["kind"] for u in o["node"].get("uncertainty") or [])
                 note = f" (uncertain: {doubt})" if doubt else ""
                 lines.append(f"- {self.link(o['kind'], o['id'])}{note} {srcs}".rstrip())
-        lines += ["", "## " + AS.fill(drugs_h, n=len(e["drugs"])), ""] + drugs_intro
+        lines += ["", "## " + drugs_h, ""] + drugs_intro
         for d in sorted(e["drugs"], key=lambda d: str(d["drug"].get("name") or d["drug"]["id"]).lower()):
             via = ", ".join(f"{self.link('target', b['target'])} {b['action']}"
                             + (f" via {b['via_metabolite']}" if b.get("via_metabolite") else "")

@@ -25,7 +25,7 @@ export function showEffect(P, effect) {
   body.appendChild(el("p", "legend-caption", t("effect.hint")));
 
   const owners = betaSection("effectOwners", "effect.owners", "effects.hint",
-    { vars: { n: effect.owners.length }, grouped: true });
+    { grouped: true });
   for (const { rows } of groupByMode(effect.owners, (o) => o.node.mode, data.meta.effectModes)) {
     const group = rows.sort((a, b) => a.target.name.localeCompare(b.target.name));
     const ul = owners.group(group[0].node.modeLabel, "drug-cat");
@@ -39,8 +39,7 @@ export function showEffect(P, effect) {
   }
   owners.close();
 
-  const drugs = betaSection("effectDrugs", "effect.drugs", "effect.drugsHint",
-    { vars: { n: effect.drugs.length } });
+  const drugs = betaSection("effectDrugs", "effect.drugs", "effect.drugsHint");
   if (!effect.drugs.length) drugs.ul.appendChild(el("li", "info-desc", t("effect.noDrugs")));
   const sorted = [...effect.drugs]
     .sort((a, b) => a.drug.displayName.localeCompare(b.drug.displayName));

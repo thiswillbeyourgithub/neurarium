@@ -206,7 +206,7 @@ FIELDS: dict[str, dict[str, Label]] = {
     },
     # Not stored fields: the two lists of the derived BETA effect page (render_api.effect_page).
     "effect": {
-        "owners": Label("effect.owners", "effects.hint"),  # {n}: filled by effect_page
+        "owners": Label("effect.owners", "effects.hint"),
         "drugs": Label("effect.drugs", "effect.drugsHint"),
     },
 }
