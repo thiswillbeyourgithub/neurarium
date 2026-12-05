@@ -1,7 +1,7 @@
 // Pathway lists: the direction arrow glyph, one row per projection (left/right twins
 // collapsed), the headed list on a structure panel, and a connection's endpoint link.
 
-import { emptySection, btn } from "./dom.js";
+import { btn, panelSection } from "./dom.js";
 
 const { t } = window.__I18N__;
 
@@ -122,23 +122,20 @@ export function makePathways(P) {
   // pathwayRow per projection, each showing its full from -> to route (twins
   // collapsed via pathwayList).
   // `kind`: the panel's node kind ("circuit" | "group"), the empty section's wording.
-  const appendPathwayList = (titleText, projs, kind, tourSec = "") => {
+  const appendPathwayList = (titleText, lead, projs, kind, tourSec = null) => {
+    const opts = { key: tourSec, icon: "pathways" };
     if (!projs.length) {
-      body.appendChild(emptySection(el("h3", null, titleText), kind,
-        { tourSec, icon: "pathways" }));
+      body.appendChild(panelSection(titleText, lead, { ...opts, empty: kind }));
       return;
     }
-    const { ul, count } = pathwayList(projs, (proj) => {
+    const { ul } = pathwayList(projs, (proj) => {
       const glyph = proj.bidirectional ? "↔" : "→";
       return {
         dir: proj.bidirectional ? "both" : "out",
         label: `${baseNameOf(proj.from)} ${glyph} ${baseNameOf(proj.to)}`,
       };
     });
-    const wrap = el("div", "info-connections");
-    wrap.dataset.icon = "pathways";
-    if (tourSec) wrap.dataset.tourSec = tourSec; // guided-tour section anchor
-    wrap.appendChild(el("h3", null, `${titleText} (${count})`));
+    const wrap = panelSection(titleText, lead, { ...opts, cls: "info-connections" });
     wrap.appendChild(ul);
     body.appendChild(wrap);
   };

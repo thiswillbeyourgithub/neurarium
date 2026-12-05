@@ -3,7 +3,8 @@
 // that the viewer does not draw, and the pathways entering, leaving and inside it.
 
 import { partitionPathways } from "../../collective-pathways.js";
-import { structureList } from "./area.js";
+import { panelSection } from "../dom.js";
+import { structuresSection } from "./area.js";
 
 const { t } = window.__I18N__;
 
@@ -24,16 +25,12 @@ export function showCollective(P, col) {
   appendWikiImages(col.structureImage, col.structureImageGallery, col.name, "wiki");
   appendReference({ url: col.wikipedia, description: "", descriptionProvenance: null });
 
-  const where = el("div", "info-locations");
-  where.dataset.tourSec = "structures";
-  where.appendChild(el("h3", null, t("collective.structures")));
-  where.appendChild(structureList(P, col.structures));
-  body.appendChild(where);
+  body.appendChild(structuresSection(P, t("collective.structures"),
+    t("collective.structuresSub"), col.structures, { kind: "collective" }));
 
   if (col.unmodeled.length) {
-    const extra = el("div", "info-locations");
-    extra.dataset.icon = "structures";
-    extra.appendChild(el("h3", null, t("collective.unmodeled")));
+    const extra = panelSection(t("collective.unmodeled"), t("collective.unmodeledSub"),
+      { key: "unmodeled", icon: "structures", cls: "info-locations" });
     const ul = el("ul");
     for (const part of col.unmodeled) ul.appendChild(el("li", null, part));
     extra.appendChild(ul);
@@ -41,8 +38,11 @@ export function showCollective(P, col) {
   }
 
   const { incoming, outgoing, internal } = partitionPathways(data.projections, col.structures);
-  appendPathwayList(t("collective.pathwaysIn"), incoming, "collective", "pathways");
-  appendPathwayList(t("collective.pathwaysOut"), outgoing, "collective", "pathways");
-  appendPathwayList(t("collective.internal"), internal, "collective", "pathways");
+  appendPathwayList(t("collective.pathwaysIn"), t("collective.pathwaysInSub"), incoming,
+    "collective", "pathwaysIn");
+  appendPathwayList(t("collective.pathwaysOut"), t("collective.pathwaysOutSub"), outgoing,
+    "collective", "pathwaysOut");
+  appendPathwayList(t("collective.internal"), t("collective.internalSub"), internal,
+    "collective", "pathwaysInside");
   finishBody();
 }

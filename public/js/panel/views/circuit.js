@@ -1,7 +1,6 @@
 // The Circuit view: a named circuit's member regions and the pathways between them.
 
-import { emptySection } from "../dom.js";
-import { structureList } from "./area.js";
+import { structuresSection } from "./area.js";
 
 const { t } = window.__I18N__;
 
@@ -43,23 +42,15 @@ export function showCircuit(P, circuit) {
   });
 
   // Structures in the loop, deduped to bases (so the two hemispheres collapse
-  // to one row, structureList shared with the area / network / collective views),
+  // to one row, structuresSection shared with the area / network / collective views),
   // each a link that jumps to the region via onStructurePick (locationList wires the click; the `.info-locations` class
   // gives it the clickable link styling). No per-structure source pill: a
   // structure's membership in the loop is not a separate sourced claim, it is
   // part of the circuit node itself, which is already graded on the heading
   // above (`circuit.provenance`). Each linked structure carries its own anatomy
   // grade on its own panel.
-  if (circuit.structures.length) {
-    const where = el("div", "info-locations");
-    where.dataset.tourSec = "structures"; // guided-tour section anchor
-    where.appendChild(el("h3", null, t("circuit.structures")));
-    where.appendChild(structureList(P, circuit.structures));
-    body.appendChild(where);
-  } else {
-    body.appendChild(emptySection(el("h3", null, t("circuit.structures")), "circuit",
-      { tourSec: "structures" }));
-  }
+  body.appendChild(structuresSection(P, t("circuit.structures"), t("circuit.structuresSub"),
+    circuit.structures, { kind: "circuit" }));
 
   // Member pathways: every projection with both endpoints inside the loop (the
   // same rule the viewer uses to light a circuit's arrows), so the panel never
@@ -67,7 +58,8 @@ export function showCircuit(P, circuit) {
   const idSet = new Set(circuit.structures);
   const members = data.projections.filter(
     (p) => idSet.has(p.from) && idSet.has(p.to));
-  appendPathwayList(t("circuit.pathways"), members, "circuit", "pathways");
+  appendPathwayList(t("circuit.pathways"), t("circuit.pathwaysSub"), members, "circuit",
+    "pathways");
   // Headed sections start folded, like the drug panel (see foldSections).
   finishBody();
 }

@@ -2,6 +2,7 @@
 // and the modeled structures it lies in.
 
 import { stripSide } from "../../util.js";
+import { panelSection } from "../dom.js";
 
 const { t } = window.__I18N__;
 
@@ -26,6 +27,23 @@ export function structureList(P, ids) {
 }
 
 /**
+ * The "structures" section the area, network, circuit and collective panels share: the
+ * clickable structureList of `ids` under `title` + `lead`, an optional `note` paragraph
+ * first, or the standard empty bar (`kind` = the panel's node kind) when `ids` is empty.
+ * @param {object} P  the panel context
+ * @param {string} title @param {string} lead @param {string[]} ids
+ * @param {{kind: string, key?: string, icon?: ?string, note?: ?string}} opts
+ * @returns {HTMLDivElement}
+ */
+export function structuresSection(P, title, lead, ids, { kind, key = "structures", icon = null, note = null }) {
+  if (!ids.length) return panelSection(title, lead, { key, icon, empty: kind });
+  const sec = panelSection(title, lead, { key, icon, cls: "info-locations" });
+  if (note) sec.appendChild(P.el("p", "area-coarse", note));
+  sec.appendChild(structureList(P, ids));
+  return sec;
+}
+
+/**
  * Populate the panel for a functional area (a Functional areas legend row / search):
  * its name with the beta tag and the book quote's grade on the heading line, the
  * Wikipedia illustration + lead (the same appendWikiImages / appendReference a circuit
@@ -45,11 +63,9 @@ export function showArea(P, area) {
   appendWikiImages(area.structureImage, area.structureImageGallery, area.name, "wiki");
   appendReference({ url: area.wikipedia, description: "", descriptionProvenance: null });
 
-  const where = el("div", "info-locations");
-  where.dataset.tourSec = "structures";
-  where.appendChild(el("h3", null, t("area.structures")));
-  if (!area.own_shape) where.appendChild(el("p", "area-coarse", t("area.coarse")));
-  where.appendChild(structureList(P, area.structures));
-  body.appendChild(where);
+  // Until the area has its own drawn shape, the whole lobe is lit instead: said first.
+  const note = area.own_shape ? null : t("area.coarse");
+  body.appendChild(structuresSection(P, t("area.structures"), t("area.structuresSub"),
+    area.structures, { kind: "area", note }));
   finishBody();
 }

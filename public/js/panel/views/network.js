@@ -1,7 +1,8 @@
 // The Network view (BETA): one large-scale network, its Wikipedia lead, the
 // functional areas it spans and the modeled structures they lie in.
 
-import { structureList } from "./area.js";
+import { panelSection } from "../dom.js";
+import { structuresSection } from "./area.js";
 
 const { t } = window.__I18N__;
 
@@ -25,9 +26,8 @@ export function showNetwork(P, net) {
   appendReference({ url: net.wikipedia, description: "", descriptionProvenance: null });
 
   const areaById = new Map((data.functionalAreas || []).map((a) => [a.id, a]));
-  const areas = el("div", "info-locations");
-  areas.dataset.tourSec = "areas";
-  areas.appendChild(el("h3", null, t("network.areas")));
+  const areas = panelSection(t("network.areas"), t("network.areasSub"),
+    { key: "areas", cls: "info-locations" });
   const ul = el("ul");
   for (const id of net.areas) {
     const area = areaById.get(id);
@@ -39,10 +39,7 @@ export function showNetwork(P, net) {
   areas.appendChild(ul);
   body.appendChild(areas);
 
-  const where = el("div", "info-locations");
-  where.dataset.tourSec = "structures";
-  where.appendChild(el("h3", null, t("network.structures")));
-  where.appendChild(structureList(P, net.structures));
-  body.appendChild(where);
+  body.appendChild(structuresSection(P, t("network.structures"), t("network.structuresSub"),
+    net.structures, { kind: "network" }));
   finishBody();
 }

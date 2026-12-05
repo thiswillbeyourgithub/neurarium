@@ -1,7 +1,7 @@
 // The Projection group view: the pathways sharing one transmitter / sign, with the
 // regions they link.
 
-import { emptySection } from "../dom.js";
+import { panelSection } from "../dom.js";
 
 const { t } = window.__I18N__;
 
@@ -44,7 +44,7 @@ export function showProjectionGroup(P, group) {
   // list always matches what is lit on screen.
   const members = data.projections.filter((p) =>
     group.mode === "sign" ? p.sign === group.key : p.kind === group.key);
-  appendPathwayList(t("group.pathways"), members, "group");
+  appendPathwayList(t("group.pathways"), t("group.pathwaysSub"), members, "group");
 
   // Drugs acting on this system: the mirror of the drug panel's "Projections
   // affected". Every focusable drug whose flow overlay lights this group (its
@@ -59,10 +59,8 @@ export function showProjectionGroup(P, group) {
       .sort((a, b) => netTone(b, group.key) - netTone(a, group.key)
         || a.name.localeCompare(b.name));
     if (acting.length) {
-      const wrap = el("div", "info-bindings info-interactors");
-      wrap.dataset.icon = "drugs";
-      wrap.appendChild(el(
-        "h3", null, `${t("group.actingDrugs")} (${acting.length})`));
+      const wrap = panelSection(t("group.actingDrugs"), t("group.actingDrugsSub"),
+        { icon: "drugs", cls: "info-bindings info-interactors" });
       wrap.appendChild(el("p", "legend-caption", t("group.actingDrugsHint")));
       const ul = el("ul");
       for (const d of acting) {
@@ -85,8 +83,8 @@ export function showProjectionGroup(P, group) {
       wrap.appendChild(ul);
       body.appendChild(wrap);
     } else {
-      body.appendChild(emptySection(el("h3", null, t("group.actingDrugs")), "group",
-        { icon: "drugs" }));
+      body.appendChild(panelSection(t("group.actingDrugs"), t("group.actingDrugsSub"),
+        { icon: "drugs", empty: "group" }));
     }
   }
   // Headed sections start folded, like the drug panel (see foldSections).
