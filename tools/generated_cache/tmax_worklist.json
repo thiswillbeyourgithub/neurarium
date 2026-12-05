@@ -124,7 +124,7 @@
     "line": "The time to peak concentration was 3.3 ± 1.5 hours (range 1.5 to 8 hours).",
     "durations": [
      {
-      "hours": 1.5
+      "hours": 3.3
      },
      {
       "hours": 1.5,
@@ -624,7 +624,8 @@
     "line": "It takes several hours for peak blood levels to be reached and the half-life of the drug is between 24 and 48 hours.",
     "durations": [
      {
-      "hours": 48.0
+      "hours": 24.0,
+      "hours_max": 48.0
      }
     ],
     "qid": "8e16f975"
@@ -961,10 +962,12 @@
     "line": "Peak plasma levels occur between 30 and 90 minutes after oral administration and between 30 and 60 minutes after intramuscular administration;",
     "durations": [
      {
-      "hours": 1.5
+      "hours": 0.5,
+      "hours_max": 1.5
      },
      {
-      "hours": 1.0
+      "hours": 0.5,
+      "hours_max": 1.0
      }
     ],
     "qid": "0b23c0ee"
@@ -2209,7 +2212,8 @@
       "hours": 0.5
      },
      {
-      "hours": 3.0
+      "hours": 1.5,
+      "hours_max": 3.0
      }
     ],
     "qid": "df0910e8"
@@ -2231,7 +2235,8 @@
     "line": "Whereas peak plasma concentrations and subjective effects occurred between 2 and 4 hours following administration, drug effect measures had largely returned to baseline values by 8 hours despite continued exposure to the drug (mean half-life=8 hours following a 40 mg dose (Dolder et al., 2017)).",
     "durations": [
      {
-      "hours": 4.0
+      "hours": 2.0,
+      "hours_max": 4.0
      },
      {
       "hours": 8.0
@@ -3459,7 +3464,8 @@
     "line": "Following a single oral dose of sertraline, mean peak blood levels of sertraline occur between 4.5 and 8.4 hours.",
     "durations": [
      {
-      "hours": 8.4
+      "hours": 4.5,
+      "hours_max": 8.4
      }
     ],
     "qid": "1814219d"
@@ -4186,7 +4192,7 @@
     "line": "Since the half-life of nortropatepine is long (65.5 ± 7.95 hours), the range of variations in plasma concentration was smaller than that of tropatepine, i.e. between a Cmin of 6.5 ± 1.5 μg/L and a Cmax of 9.5 ± 3.2 μg/L.",
     "durations": [
      {
-      "hours": 7.95
+      "hours": 65.5
      }
     ],
     "pdf_page": 1,
@@ -4198,7 +4204,7 @@
     "line": "Tropatepine reached a Cmax of 29 ± 1.4 μg/L at a tmax of 6.5 ± 1.4 hours.",
     "durations": [
      {
-      "hours": 1.4
+      "hours": 6.5
      }
     ],
     "pdf_page": 5,
@@ -4830,7 +4836,8 @@
     "line": "Peak plasma levels usually occur between 30 and 60 minutes after oral dosing.",
     "durations": [
      {
-      "hours": 1.0
+      "hours": 0.5,
+      "hours_max": 1.0
      }
     ],
     "qid": "91729c43"
@@ -5431,7 +5438,8 @@
     "line": "Peak plasma concentrations are attained between 0.4 and 1.5 hours following administration, and steady-state concentrations achieved 24 to 48 hours after beginning administration 3 times a day.",
     "durations": [
      {
-      "hours": 1.5
+      "hours": 0.4,
+      "hours_max": 1.5
      },
      {
       "hours": 24.0,
@@ -5478,7 +5486,7 @@
     "line": "Maximum concentration was reached in 28 ± 27 min after administration.",
     "durations": [
      {
-      "hours": 0.45
+      "hours": 0.467
      }
     ],
     "qid": "0f8828af"
@@ -6025,7 +6033,8 @@
     "line": "Following oral administration of rufinamide, peak plasma concentrations occur between 4 and 6 hours (T",
     "durations": [
      {
-      "hours": 6.0
+      "hours": 4.0,
+      "hours_max": 6.0
      }
     ],
     "qid": "580dc9a6"

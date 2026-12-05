@@ -8,7 +8,7 @@
     "line": "Elimination half-life | 4.78 ± 0.59 hours",
     "durations": [
      {
-      "hours": 0.59
+      "hours": 4.78
      }
     ],
     "qid": "010d6b78"
@@ -57,10 +57,10 @@
       "hours_max": 44.0
      },
      {
-      "hours": 2.3
+      "hours": 22.6
      },
      {
-      "hours": 1.9
+      "hours": 11.4
      }
     ],
     "qid": "0ceaf69f"
@@ -71,7 +71,7 @@
     "line": "The elimination half-life of alpidem was mean 18.8 ± 0.8 hours (range 7 to 44 hours) following a single 50-mg oral dose given to young individuals.",
     "durations": [
      {
-      "hours": 0.8
+      "hours": 18.8
      },
      {
       "hours": 7.0,
@@ -86,7 +86,7 @@
     "line": "In elderly individuals, a trend toward a longer half-life was observed (22.6 ± 2.3 hours).",
     "durations": [
      {
-      "hours": 2.3
+      "hours": 22.6
      }
     ],
     "qid": "ec5e3603"
@@ -97,7 +97,7 @@
     "line": "Conversely, in children age 8 to 12 years, the half-life of alpidem was considerably reduced (11.4 ± 1.9 hours).",
     "durations": [
      {
-      "hours": 1.9
+      "hours": 11.4
      }
     ],
     "qid": "e66ac53b"
@@ -125,7 +125,7 @@
     "line": "The half-life was 17 ± 4 hours (range: 10 to 25 hours).",
     "durations": [
      {
-      "hours": 4.0
+      "hours": 17.0
      },
      {
       "hours": 10.0,
@@ -140,7 +140,7 @@
     "line": "Across other studies, amantadine plasma half-life has averaged 16 ± 6 hours (range: 9 to 31 hours) in 19 healthy volunteers.",
     "durations": [
      {
-      "hours": 6.0
+      "hours": 16.0
      },
      {
       "hours": 9.0,
@@ -155,7 +155,7 @@
     "line": "After single dose administration of 25 to 75 mg to 7 healthy, elderly male volunteers, the apparent plasma clearance of amantadine was 0.10 ± 0.04 L/hr/kg (range 0.06 to 0.17 L/hr/kg) and the half-life was 29 ± 7 hours (range 20 to 41 hours).",
     "durations": [
      {
-      "hours": 7.0
+      "hours": 29.0
      },
      {
       "hours": 20.0,
@@ -473,7 +473,8 @@
     "line": "In healthy adults, caffeine's half-life is between 3 and 7 hours.",
     "durations": [
      {
-      "hours": 7.0
+      "hours": 3.0,
+      "hours_max": 7.0
      }
     ],
     "qid": "dd010e31"
@@ -1718,10 +1719,10 @@
     "line": "In a more modern 2015 study, concentrations of LSD decreased following first-order kinetics with a half-life of 3.6 ± 0.9 hours and a terminal half-life of 8.9 ± 5.9 hours.",
     "durations": [
      {
-      "hours": 0.9
+      "hours": 3.6
      },
      {
-      "hours": 5.9
+      "hours": 8.9
      }
     ],
     "qid": "faae1d32"
@@ -1826,10 +1827,10 @@
     "line": "Likewise, the plasma half-life of ( R )-MDMA was significantly longer than that of the ( S )-enantiomer (5.8 ± 2.2 hours vs 3.6 ± 0.9 hours).",
     "durations": [
      {
-      "hours": 2.2
+      "hours": 5.8
      },
      {
-      "hours": 0.9
+      "hours": 3.6
      }
     ],
     "qid": "4a585332"
@@ -1862,7 +1863,8 @@
     "line": "Whereas peak plasma concentrations and subjective effects occurred between 2 and 4 hours following administration, drug effect measures had largely returned to baseline values by 8 hours despite continued exposure to the drug (mean half-life=8 hours following a 40 mg dose (Dolder et al., 2017)).",
     "durations": [
      {
-      "hours": 4.0
+      "hours": 2.0,
+      "hours_max": 4.0
      },
      {
       "hours": 8.0
@@ -1911,13 +1913,13 @@
     "line": "La demi-vie est comparable ou légèrement plus courte chez les enfants (0,67 ± 0,12 h pour les enfants prépubères et 0,78 ± 0,11 h pour les enfants pubères) par rapport aux adultes (0,79 ± 0,10 h).",
     "durations": [
      {
-      "hours": 0.12
+      "hours": 0.67
      },
      {
-      "hours": 0.11
+      "hours": 0.78
      },
      {
-      "hours": 0.1
+      "hours": 0.79
      }
     ],
     "qid": "2c92300a"
@@ -2074,7 +2076,8 @@
     "line": "Its elimination half-life ranges between 20 and 60 hours, contributing to its sedative effects and potential for accumulation with repeated dosing.",
     "durations": [
      {
-      "hours": 60.0
+      "hours": 20.0,
+      "hours_max": 60.0
      }
     ],
     "qid": "37558901"
@@ -2298,7 +2301,8 @@
     "line": "The half-life of nitrazepam is between 16.5 and 48.3 hours.",
     "durations": [
      {
-      "hours": 48.3
+      "hours": 16.5,
+      "hours_max": 48.3
      }
     ],
     "qid": "37097f65"
@@ -3304,7 +3308,7 @@
     "line": "Since the half-life of nortropatepine is long (65.5 ± 7.95 hours), the range of variations in plasma concentration was smaller than that of tropatepine, i.e. between a Cmin of 6.5 ± 1.5 μg/L and a Cmax of 9.5 ± 3.2 μg/L.",
     "durations": [
      {
-      "hours": 7.95
+      "hours": 65.5
      }
     ],
     "pdf_page": 1,
@@ -3398,10 +3402,10 @@
     "line": "Elimination half-life | 8.4±2 hours (parent compound) 19.4±3.6 hours (norzimelidine)",
     "durations": [
      {
-      "hours": 2.0
+      "hours": 8.4
      },
      {
-      "hours": 3.6
+      "hours": 19.4
      }
     ],
     "qid": "5a2d1323"
@@ -3816,7 +3820,7 @@
     "line": "A small study of six cannabis users found a highly variable half life of 32 ± 17 hours upon intravenous administration.",
     "durations": [
      {
-      "hours": 17.0
+      "hours": 32.0
      }
     ],
     "qid": "96de087b"
@@ -3968,7 +3972,7 @@
     "line": "The mean terminal plasma elimination half-lives of racemic tramadol and racemic M1 are 6.3 ± 1.4 and 7.4 ± 1.4 hours, respectively.",
     "durations": [
      {
-      "hours": 1.4
+      "hours": 7.4
      }
     ],
     "qid": "317d6471"
@@ -4030,7 +4034,8 @@
     "line": "Plasma half life is between 3 and 4 hours, and oral/intramuscular analgesic potency ratio is approximately equal to 1:1.5.",
     "durations": [
      {
-      "hours": 4.0
+      "hours": 3.0,
+      "hours_max": 4.0
      }
     ],
     "qid": "3fa7da50"
@@ -4539,7 +4544,7 @@
     "line": "An interesting fact may be the much shorter half-life (mean 74.1 ± 19.6 minutes i.v.",
     "durations": [
      {
-      "hours": 0.327
+      "hours": 1.235
      }
     ],
     "qid": "e37b85a3"
@@ -4550,7 +4555,7 @@
     "line": "When selecting adverse event profile rates, the shortest time period available was selected and analyzed (eg, day 1 instead of day 30) since the half-life of psilocin is 3 ± 1.1 hours when taken orally and the duration of action can range between 3 to 12 hours.12,13",
     "durations": [
      {
-      "hours": 1.1
+      "hours": 3.0
      },
      {
       "hours": 3.0,
@@ -4759,7 +4764,8 @@
     "line": "The half-life of elimination of propofol has been estimated to be between 2 and 24 hours.",
     "durations": [
      {
-      "hours": 24.0
+      "hours": 2.0,
+      "hours_max": 24.0
      }
     ],
     "qid": "50edde8a"
@@ -5940,10 +5946,10 @@
     "line": "Terminal half-life of l-hyoscamine was not affected by route of administration and was calculated to be 3 ± 1.2 hours (intravenous) and 2.5 ± 0.8 hours (topical ophthalmic).",
     "durations": [
      {
-      "hours": 1.2
+      "hours": 3.0
      },
      {
-      "hours": 0.8
+      "hours": 2.5
      }
     ],
     "qid": "972fddaf"
@@ -5954,16 +5960,16 @@
     "line": "Following intravenous administration, the mean (± SD) elimination half-life (t1/2) of atropine was reported to be longer in pediatric subjects under 2 years (6.9 ± 3.3 hours) and in geriatric patients 65 to 75 years (10.0 ± 7.3 hours), compared to in children over 2 years (2.5 ± 1.2 hours) and in adults 16 to 58 years (3.0 ± 0.9 hours).",
     "durations": [
      {
-      "hours": 3.3
+      "hours": 6.9
      },
      {
-      "hours": 7.3
+      "hours": 10.0
      },
      {
-      "hours": 1.2
+      "hours": 2.5
      },
      {
-      "hours": 0.9
+      "hours": 3.0
      }
     ],
     "qid": "b5bdc0d1"
@@ -6165,7 +6171,8 @@
     "line": "Its elimination half-life is between 36 and 200 hours , with wide variation among individuals;",
     "durations": [
      {
-      "hours": 200.0
+      "hours": 36.0,
+      "hours_max": 200.0
      }
     ],
     "qid": "35798b27"
@@ -6317,7 +6324,7 @@
     "line": "La clairance plasmatique est de 0,8 (0,4 - 1,8) l/min, et la demi-vie d'élimination (t1/2ß) de 134 ± 13 min.",
     "durations": [
      {
-      "hours": 0.217
+      "hours": 2.233
      }
     ],
     "qid": "e97fe228"
@@ -6328,7 +6335,7 @@
     "line": "La demi-vie d'élimination (101,5 ± 26,4 min) est semblable à celle observée chez les adultes.",
     "durations": [
      {
-      "hours": 0.44
+      "hours": 1.692
      }
     ],
     "qid": "b72ac4b4"
@@ -6356,10 +6363,10 @@
     "line": "Biological half-life in healthy persons was 37±12 hours in a study, and 48±19 hours in cancer patients.",
     "durations": [
      {
-      "hours": 12.0
+      "hours": 37.0
      },
      {
-      "hours": 19.0
+      "hours": 48.0
      }
     ],
     "qid": "f04816e1"
@@ -6392,10 +6399,10 @@
     "line": "After a single dose of AKYNZEO capsules, netupitant is eliminated from the body in a multi-exponential fashion and the mean ± SD of apparent elimination half-life was of 96 ± 59 hours in healthy subjects and 80 ± 29 hours in cancer patients.",
     "durations": [
      {
-      "hours": 59.0
+      "hours": 96.0
      },
      {
-      "hours": 29.0
+      "hours": 80.0
      }
     ],
     "qid": "1536e8e9"
@@ -6406,7 +6413,7 @@
     "line": "In patients, following intravenous infusion of AKYNZEO for injection, the mean ± SD total body clearance (CL) and terminal half-life (t 1/2 ) of netupitant were 14.1 ± 5.3 L/h and 144 ± 73 hours, respectively.",
     "durations": [
      {
-      "hours": 73.0
+      "hours": 144.0
      }
     ],
     "qid": "b92a46f5"
@@ -6417,10 +6424,10 @@
     "line": "Following oral administration of AKYNZEO capsules in healthy subjects and cancer patients, the mean ( ± SD) of half-life of palonosetron was 44 ± 15 hours and 50 ± 16 hours, respectively, whereas the mean ± SD of total body clearance (CL/F) was 9.6 ± 2.7 L/h and 10.0 ± 3.4 L/h, respectively.",
     "durations": [
      {
-      "hours": 15.0
+      "hours": 44.0
      },
      {
-      "hours": 16.0
+      "hours": 50.0
      }
     ],
     "qid": "8ec53b1f"
@@ -6431,7 +6438,7 @@
     "line": "The mean ± SD of terminal elimination half-life and systemic plasma clearance (CL) of fosnetupitant were respectively 0.75 ± 0.40 hours and 249 ± 270 L/h in cancer patients after a single IV dose of AKYNZEO.",
     "durations": [
      {
-      "hours": 0.4
+      "hours": 0.75
      }
     ],
     "qid": "298c4cc5"
@@ -6619,7 +6626,8 @@
     "line": "The elimination half-life of chlorphenamine has variously ranged between 13.9 and 43.4 hours in adults following a single dose in clinical studies.",
     "durations": [
      {
-      "hours": 43.4
+      "hours": 13.9,
+      "hours_max": 43.4
      }
     ],
     "qid": "4ece89be"
@@ -6652,7 +6660,7 @@
     "line": "Elimination half-life | 5.6 ± 2.7 minutes",
     "durations": [
      {
-      "hours": 0.045
+      "hours": 0.093
      }
     ],
     "qid": "5076da6a"
@@ -6668,7 +6676,7 @@
     "line": "Desflurane has a half life of 8.16 ± 3.15 minutes.",
     "durations": [
      {
-      "hours": 0.052
+      "hours": 0.136
      }
     ],
     "qid": "a61feb4c"

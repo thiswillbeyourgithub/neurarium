@@ -413,7 +413,8 @@
         "page": 91,
         "line": "Transdermal: maximum asenapine concentrations are typically reached between 12 and 24 hours, with sustained concentrations during wear time (24 hours); following removal, elimination half-life is approximately 30 hours",
         "parsed": {
-          "hours": 24.0
+          "hours": 12.0,
+          "hours_max": 24.0
         }
       }
     ],
