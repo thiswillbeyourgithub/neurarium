@@ -2152,6 +2152,25 @@
     ]
   },
   {
+    "metabolite": "Nortropatepine",
+    "parents": [
+      "tropatepine"
+    ],
+    "key": "nortropatepine",
+    "wiki_title": "Tropatepine",
+    "slug": "tropatepine",
+    "own_article": false,
+    "found": true,
+    "from_parent": true,
+    "ki_bindings": [],
+    "unresolved_ki": [],
+    "action_candidates": [],
+    "pages": [
+      "tropatepine"
+    ],
+    "pdsp_targets": []
+  },
+  {
     "metabolite": "Norzimelidine",
     "parents": [
       "zimelidine"
