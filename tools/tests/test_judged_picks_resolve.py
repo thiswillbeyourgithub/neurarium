@@ -41,6 +41,7 @@ FAST = {
 }
 SLOW = {
     "fetch_excretion": "excretion_judged.json",
+    "fetch_bioavailability": "bioavailability_judged.json",
 }
 
 

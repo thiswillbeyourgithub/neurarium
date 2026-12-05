@@ -185,28 +185,35 @@ def _paper_sentences(key: str) -> tuple[tuple[int, str], ...]:
 
 
 def papers_candidates(drug: dict, name: re.Pattern | None, pattern=PEAK_RE,
-                      values=None) -> list[dict]:
+                      values=None, titled: bool = False) -> list[dict]:
     """Candidates from the held full-text papers (corpus #25, ``page`` = paper key) whose
     sentence names the drug (its unique INN, whole word: ``nortropatepine`` is not
     tropatepine), papers in ``fetch_papers.PAPERS`` order. A paper is about whatever it
-    names, unlike a drug's own article or label, hence the name filter."""
+    names, unlike a drug's own article or label, hence the name filter.
+
+    ``titled`` also offers every sentence of a paper whose title names the drug, since
+    a single-drug study states its figures without repeating the name ("The
+    bioavailability was 76.1 ± 24%" in "Pharmacokinetics of Tropatepine ..."). Opt-in:
+    turning it on for an existing pass would shift that pass's judged indices."""
     if name is None:
         return []
     out: list[dict] = []
-    for key in fetch_papers.PAPERS:
-        rows = [(pg, s) for pg, s in _paper_sentences(key) if name.search(s)]
+    for key, paper in fetch_papers.PAPERS.items():
+        whole = titled and bool(name.search(paper.get("title") or ""))
+        rows = [(pg, s) for pg, s in _paper_sentences(key) if whole or name.search(s)]
         pdf_page = dict((s, pg) for pg, s in reversed(rows))
         out += scan_lines([s for _, s in rows], "papers", key, pattern, values=values,
                           extra=lambda s: {"pdf_page": pdf_page[s]})
     return out
 
 
-def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None
-          ) -> dict[str, dict]:
+def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None,
+          titled: bool = False) -> dict[str, dict]:
     """The worklist: ``drug id -> {name, candidates[]}``, drugs with none omitted.
 
     ``skip(drug)`` true leaves a drug out (a fact another pass already owns);
-    ``values`` is passed to :func:`candidates_in`.
+    ``values`` is passed to :func:`candidates_in`, ``titled`` to
+    :func:`papers_candidates`.
     """
     spans = pk.load_index() if stahl_index.INDEX.exists() else {}
     names = drugs_io.unique_name_patterns(drugs_io.load_drugs())
@@ -226,7 +233,8 @@ def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None
                  + dailymed_candidates(drug, pattern, values)
                  + bdpm_candidates(drug, pattern, values)
                  # Held papers last, so a newly held paper never shifts a judged index.
-                 + papers_candidates(drug, names.get(drug["id"]), pattern, values))
+                 + papers_candidates(drug, names.get(drug["id"]), pattern, values,
+                                     titled))
         if cands:
             worklist[drug["id"]] = {"name": drug.get("name") or drug["id"],
                                     "candidates": cands}

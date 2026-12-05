@@ -142,7 +142,7 @@ def drug_bioavailability(drug_id: str, quote_sources: Callable, data: dict | Non
                          ) -> dict[str, Any]:
     """The emitted ``bioavailability`` field of one drug: ``[{route, percent,
     percent_max?, sources}]`` in route order, or ``{}``. ``quote_sources`` is
-    ``provenance._quote_sources``. Re-runs :func:`node_error` against the quotes so a
+    ``provenance._quote_sources``. Re-runs :func:`node_error` against every quote so a
     hand edit of the cache fails the build instead of shipping an unbacked figure."""
     rows = ((data if data is not None else _DATA).get("drugs") or {}).get(drug_id) or []
     out, seen = [], set()
@@ -154,9 +154,10 @@ def drug_bioavailability(drug_id: str, quote_sources: Callable, data: dict | Non
         seen.add(route)
         if not r.get("sources"):
             raise ValueError(f"{what}: no source")
-        errors = [node_error(r, s.get("quote")) for s in r["sources"]]
-        if all(errors):
-            raise ValueError(f"{what}: {errors[0]}")
+        for s in r["sources"]:
+            why = node_error(r, s.get("quote"))
+            if why:
+                raise ValueError(f"{what}: {why} ({s.get('corpus')} {s.get('page')})")
         row = {"route": route, "percent": r["percent"]}
         if r.get("percent_max") is not None:
             row["percent_max"] = r["percent_max"]

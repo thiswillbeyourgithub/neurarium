@@ -57,6 +57,7 @@ STRICT = [
     ("apply_drug_holders", []),
     ("apply_drugsfda", []),
     ("apply_excretion", []),
+    ("apply_bioavailability", []),
     ("apply_occupancy", []),
     ("apply_seizure_threshold", []),
     ("apply_sleep", []),
