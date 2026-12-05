@@ -63,11 +63,16 @@ def parse_duration(line: str) -> dict | None:
 PEAK_RE = re.compile(
     r"(t\s*_?max\b|\bc\s*max\b|peak\s+(?:plasma|serum|blood)|"
     r"peak\s+(?:plasma\s+|serum\s+)?(?:concentration|level)|"
-    r"maximum\s+(?:plasma\s+|serum\s+)?concentration|time\s+to\s+peak|"
+    # "maximum plasma level", "maximal venous blood drug concentration": a level or a
+    # concentration must follow, so "maximum dose" / "maximal effect" stay out.
+    r"maxim(?:um|al)\s+(?:venous\s+|arterial\s+)?(?:plasma\s+|serum\s+|blood\s+)?"
+    r"(?:drug\s+)?(?:concentration|level)|time\s+to\s+peak|"
     r"reach(?:es|ed|ing)?\s+(?:its\s+)?peak|"
     # French (corpus #16 BDPM RCPs): "concentrations plasmatiques maximales", "pic
-    # plasmatique". Phrases no English page holds, so the English scan is unchanged.
+    # plasmatique", "taux plasmatique maximal". Phrases no English page holds, so the
+    # English scan is unchanged.
     r"concentrations?\s+(?:plasmatiques?\s+|s[ée]riques?\s+)?maximales?|"
+    r"taux\s+(?:plasmatiques?\s+|s[ée]riques?\s+)?maxim(?:al|aux|um)|"
     r"pics?\s+(?:plasmatiques?|s[ée]riques?|de\s+concentration))", re.IGNORECASE)
 
 
