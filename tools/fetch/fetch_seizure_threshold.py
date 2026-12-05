@@ -40,6 +40,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "tools" / "fetch"))
 import fetch_workup  # noqa: E402 (the RCP page reader + labels)
 import fetch_europepmc as epmc  # noqa: E402
+from fetch_demographics import abstract_lines  # noqa: E402 (the stored abstract's sentences)
 from data_generators import seizure_threshold as S  # noqa: E402
 from data_generators.provenance import corpus_page_path  # noqa: E402
 from lib import drugs_io, worklist_io  # noqa: E402
@@ -105,21 +106,11 @@ def _rcp_candidates(labels: dict) -> dict[str, list[dict]]:
     return out
 
 
-def _paper_lines(pmid: str) -> list[str]:
-    """The abstract / body sentences of a stored Europe PMC page (header lines dropped)."""
-    path = corpus_page_path("europepmc", pmid)
-    if not path or not path.exists():
-        return []
-    lines = path.read_text(encoding="utf-8").splitlines()
-    body = lines[next((i for i, l in enumerate(lines) if l.startswith("fetched:")), 0) + 1:]
-    return [l.strip() for l in body if l.strip() and not l.startswith("#")]
-
-
 def _paper_candidates(drugs: list[dict]) -> dict[str, list[dict]]:
     pats = drugs_io.unique_name_patterns(drugs)
     out: dict[str, list[dict]] = defaultdict(list)
     for pmid in SEIZURE_PAPERS:
-        for line in _paper_lines(pmid):
+        for line in abstract_lines(pmid):
             if not S.about_seizures(line):
                 continue
             for did, pat in pats.items():
