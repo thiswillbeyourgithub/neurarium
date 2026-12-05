@@ -53,8 +53,10 @@ Stdlib only; author-side (needs the gitignored ``data_sources/`` trees).
 Built with the help of Claude Code.
 """
 import argparse
+import functools
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -70,6 +72,8 @@ from lib import worklist_io  # noqa: E402
 from lib.corpora import wikipedia as wikistore                            # noqa: E402 (page_for)
 from lib.parse.durations import PEAK_RE, durations_in, durations_in_fr, sentences  # noqa: E402
 import fetch_pharmacokinetics as pk                              # noqa: E402 (spans, units)
+import fetch_papers  # noqa: E402 (PAPERS)
+from lib.corpora import papers  # noqa: E402 (sentences)
 
 OUT_PATH = ROOT / "tools" / "generated_cache" / "tmax_worklist.json"
 DAILYMED_PAGES = ROOT / "data_sources" / "dailymed" / "pages"
@@ -98,9 +102,16 @@ def candidates_in(text: str, corpus: str, page, pattern=PEAK_RE,
     list callable) replaces the duration filter for a fact that is not a duration
     (``fetch_excretion.py``: the vocabulary values a line names), stored as ``named``.
     """
+    return scan_lines(sentences(text), corpus, page, pattern, durations, values)
+
+
+def scan_lines(lines, corpus: str, page, pattern=PEAK_RE, durations=durations_in,
+               values=None, extra=None) -> list[dict]:
+    """:func:`candidates_in` over already-split ``lines``; ``extra(line)`` adds keys to
+    each candidate (a paper's ``pdf_page``)."""
     out: list[dict] = []
     seen: set[str] = set()
-    for s in sentences(text):
+    for s in lines:
         if len(s) > MAX_LINE or s in seen or not pattern.search(s):
             continue
         found = (values or durations)(s)
@@ -108,7 +119,7 @@ def candidates_in(text: str, corpus: str, page, pattern=PEAK_RE,
             continue
         seen.add(s)
         out.append({"corpus": corpus, "page": page, "line": s,
-                    "named" if values else "durations": found})
+                    "named" if values else "durations": found, **(extra(s) if extra else {})})
     return out
 
 
@@ -168,6 +179,28 @@ def dailymed_candidates(drug: dict, pattern=PEAK_RE, values=None) -> list[dict]:
                              pattern, values=values)
 
 
+@functools.lru_cache(maxsize=None)
+def _paper_sentences(key: str) -> tuple[tuple[int, str], ...]:
+    return tuple(papers.sentences(key))
+
+
+def papers_candidates(drug: dict, name: re.Pattern | None, pattern=PEAK_RE,
+                      values=None) -> list[dict]:
+    """Candidates from the held full-text papers (corpus #25, ``page`` = paper key) whose
+    sentence names the drug (its unique INN, whole word: ``nortropatepine`` is not
+    tropatepine), papers in ``fetch_papers.PAPERS`` order. A paper is about whatever it
+    names, unlike a drug's own article or label, hence the name filter."""
+    if name is None:
+        return []
+    out: list[dict] = []
+    for key in fetch_papers.PAPERS:
+        rows = [(pg, s) for pg, s in _paper_sentences(key) if name.search(s)]
+        pdf_page = dict((s, pg) for pg, s in reversed(rows))
+        out += scan_lines([s for _, s in rows], "papers", key, pattern, values=values,
+                          extra=lambda s: {"pdf_page": pdf_page[s]})
+    return out
+
+
 def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None
           ) -> dict[str, dict]:
     """The worklist: ``drug id -> {name, candidates[]}``, drugs with none omitted.
@@ -176,6 +209,7 @@ def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None
     ``values`` is passed to :func:`candidates_in`.
     """
     spans = pk.load_index() if stahl_index.INDEX.exists() else {}
+    names = drugs_io.unique_name_patterns(drugs_io.load_drugs())
     worklist: dict[str, dict] = {}
     for drug in drugs_io.load_drugs():
         if only and drug["id"] not in only:
@@ -190,7 +224,9 @@ def build(only: set[str] | None = None, pattern=PEAK_RE, skip=None, values=None
         cands = (wikipedia_candidates(drug, pattern, values)
                  + stahl_candidates(drug, spans, pattern, values)
                  + dailymed_candidates(drug, pattern, values)
-                 + bdpm_candidates(drug, pattern, values))
+                 + bdpm_candidates(drug, pattern, values)
+                 # Held papers last, so a newly held paper never shifts a judged index.
+                 + papers_candidates(drug, names.get(drug["id"]), pattern, values))
         if cands:
             worklist[drug["id"]] = {"name": drug.get("name") or drug["id"],
                                     "candidates": cands}
