@@ -1,10 +1,1378 @@
 {
+ "2cb": [],
+ "acamprosate": [
+  {
+   "index": 0,
+   "percent": 11,
+   "qid": "69ba4aba",
+   "route": "oral"
+  }
+ ],
+ "agomelatine": [
+  {
+   "index": 0,
+   "percent": 1,
+   "qid": "76fd1952",
+   "route": "oral"
+  }
+ ],
+ "alfentanil": [],
+ "almotriptan": [
+  {
+   "index": 0,
+   "percent": 70,
+   "qid": "c0b17142",
+   "route": "oral"
+  }
+ ],
+ "amisulpride": [
+  {
+   "index": 0,
+   "percent": 48,
+   "qid": "7b3a73bc",
+   "route": "oral"
+  }
+ ],
+ "amphetamine_d": [
+  {
+   "index": 0,
+   "percent": 90,
+   "qid": "f574956a",
+   "route": "oral"
+  }
+ ],
+ "amphetamine_dl": [
+  {
+   "index": 0,
+   "percent": 90,
+   "qid": "f574956a",
+   "route": "oral"
+  }
+ ],
+ "apomorphine": [
+  {
+   "index": 0,
+   "percent": 100,
+   "qid": "ab98927e",
+   "route": "subcutaneous"
+  }
+ ],
+ "aprepitant": [
+  {
+   "index": 0,
+   "percent": 60,
+   "percent_max": 65,
+   "qid": "232f9687",
+   "route": "oral"
+  }
+ ],
+ "aripiprazole": [
+  {
+   "index": 0,
+   "percent": 90,
+   "qid": "bea8c3b9",
+   "route": "oral"
+  }
+ ],
+ "asenapine": [
+  {
+   "index": 3,
+   "percent": 35,
+   "qid": "6ebe0bea",
+   "route": "sublingual"
+  }
+ ],
+ "biperiden": [
+  {
+   "index": 1,
+   "percent": 33,
+   "qid": "e014f254",
+   "route": "oral"
+  }
+ ],
+ "bremelanotide": [
+  {
+   "index": 0,
+   "percent": 100,
+   "qid": "0eb8f09e",
+   "route": "subcutaneous"
+  }
+ ],
+ "brexanolone": [],
+ "bromocriptine": [],
+ "buprenorphine": [
+  {
+   "index": 0,
+   "percent": 30,
+   "qid": "d46035f4",
+   "route": "sublingual"
+  },
+  {
+   "index": 0,
+   "percent": 48,
+   "qid": "d46035f4",
+   "route": "intranasal"
+  },
+  {
+   "index": 0,
+   "percent": 65,
+   "qid": "d46035f4",
+   "route": "buccal"
+  }
+ ],
+ "buspirone": [
+  {
+   "index": 0,
+   "percent": 3.9,
+   "qid": "1786b4b1",
+   "route": "oral"
+  }
+ ],
+ "butorphanol": [
+  {
+   "index": 1,
+   "percent": 5,
+   "percent_max": 17,
+   "qid": "640e798c",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 60,
+   "percent_max": 70,
+   "qid": "f6a85c82",
+   "route": "intranasal"
+  },
+  {
+   "index": 0,
+   "percent": 25,
+   "percent_max": 35,
+   "qid": "f6a85c82",
+   "route": "sublingual"
+  },
+  {
+   "index": 0,
+   "percent": 25,
+   "percent_max": 35,
+   "qid": "f6a85c82",
+   "route": "buccal"
+  }
+ ],
+ "cannabidiol": [
+  {
+   "index": 1,
+   "percent": 11,
+   "percent_max": 45,
+   "qid": "fff9ce2b",
+   "route": "inhaled"
+  },
+  {
+   "index": 2,
+   "percent": 12,
+   "percent_max": 35,
+   "qid": "a24e8589",
+   "route": "sublingual"
+  }
+ ],
+ "cannabinol": [
+  {
+   "index": 0,
+   "percent": 40,
+   "qid": "7eed1743",
+   "route": "inhaled"
+  }
+ ],
+ "carbamazepine": [],
+ "cariprazine": [],
+ "chlorpromazine": [
+  {
+   "index": 0,
+   "percent": 10,
+   "percent_max": 80,
+   "qid": "d9465143",
+   "route": "oral"
+  }
+ ],
+ "clobazam": [
+  {
+   "index": 0,
+   "percent": 87,
+   "percent_max": 95,
+   "qid": "2d925b89",
+   "route": "oral"
+  }
+ ],
+ "clomipramine": [
+  {
+   "index": 0,
+   "percent": 50,
+   "qid": "e0b3e37e",
+   "route": "oral"
+  }
+ ],
+ "clonidine": [
+  {
+   "index": 0,
+   "percent": 70,
+   "percent_max": 80,
+   "qid": "546fae2c",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 60,
+   "percent_max": 70,
+   "qid": "546fae2c",
+   "route": "transdermal"
+  }
+ ],
+ "clozapine": [
+  {
+   "index": 0,
+   "percent": 60,
+   "percent_max": 70,
+   "qid": "8a04c812",
+   "route": "oral"
+  }
+ ],
+ "cocaine": [
+  {
+   "index": 0,
+   "percent": 33,
+   "qid": "f0c56ddc",
+   "route": "oral"
+  }
+ ],
+ "codeine": [
+  {
+   "index": 0,
+   "percent": 60,
+   "qid": "fa726323",
+   "route": "oral"
+  }
+ ],
+ "cyclobenzaprine": [
+  {
+   "index": 1,
+   "percent": 33,
+   "percent_max": 55,
+   "qid": "af397b24",
+   "route": "oral"
+  }
+ ],
+ "dexmedetomidine": [
+  {
+   "index": 1,
+   "percent": 16,
+   "qid": "35d7a5c7",
+   "route": "oral"
+  },
+  {
+   "index": 1,
+   "percent": 72,
+   "qid": "35d7a5c7",
+   "route": "sublingual"
+  },
+  {
+   "index": 1,
+   "percent": 82,
+   "qid": "35d7a5c7",
+   "route": "buccal"
+  },
+  {
+   "index": 1,
+   "percent": 88,
+   "qid": "35d7a5c7",
+   "route": "transdermal"
+  }
+ ],
+ "diazepam": [
+  {
+   "index": 0,
+   "percent": 76,
+   "qid": "945596d5",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 81,
+   "qid": "945596d5",
+   "route": "rectal"
+  }
+ ],
+ "dihydrocodeine": [
+  {
+   "index": 1,
+   "percent": 21,
+   "qid": "10835f56",
+   "route": "oral"
+  }
+ ],
+ "dihydroergotamine": [],
+ "diphenhydramine": [
+  {
+   "index": 0,
+   "percent": 40,
+   "percent_max": 60,
+   "qid": "3e973c5a",
+   "route": "oral"
+  }
+ ],
+ "domperidone": [
+  {
+   "index": 0,
+   "percent": 13,
+   "percent_max": 17,
+   "qid": "d30f8f52",
+   "route": "oral"
+  },
+  {
+   "index": 1,
+   "percent": 90,
+   "qid": "937c8dfc",
+   "route": "intramuscular"
+  }
+ ],
+ "doxepin": [
+  {
+   "index": 0,
+   "percent": 29,
+   "qid": "3349c240",
+   "route": "oral"
+  }
+ ],
+ "doxylamine": [
+  {
+   "index": 1,
+   "percent": 24.7,
+   "qid": "775ab842",
+   "route": "oral"
+  },
+  {
+   "index": 1,
+   "percent": 70.8,
+   "qid": "775ab842",
+   "route": "intranasal"
+  }
+ ],
+ "duloxetine": [
+  {
+   "index": 0,
+   "percent": 50,
+   "qid": "6c3a5caa",
+   "route": "oral"
+  }
+ ],
+ "eletriptan": [
+  {
+   "index": 0,
+   "percent": 50,
+   "qid": "6118d128",
+   "route": "oral"
+  }
+ ],
+ "entacapone": [
+  {
+   "index": 1,
+   "percent": 35,
+   "qid": "e2259928",
+   "route": "oral"
+  }
+ ],
+ "ephedrine": [
+  {
+   "index": 0,
+   "percent": 88,
+   "qid": "f8d68630",
+   "route": "oral"
+  }
+ ],
+ "erenumab": [
+  {
+   "index": 0,
+   "percent": 82,
+   "qid": "85de9d22",
+   "route": "subcutaneous"
+  }
+ ],
+ "ergotamine": [
+  {
+   "index": 1,
+   "percent": 2,
+   "qid": "c51ba807",
+   "route": "oral"
+  },
+  {
+   "index": 1,
+   "percent": 6,
+   "qid": "c51ba807",
+   "route": "rectal"
+  }
+ ],
+ "esketamine": [
+  {
+   "index": 1,
+   "percent": 30,
+   "percent_max": 50,
+   "qid": "9105bdb3",
+   "route": "intranasal"
+  }
+ ],
+ "fentanyl": [
+  {
+   "index": 2,
+   "percent": 54,
+   "qid": "9de66fa0",
+   "route": "sublingual"
+  },
+  {
+   "index": 1,
+   "percent": 70,
+   "percent_max": 90,
+   "qid": "72618d69",
+   "route": "intranasal"
+  },
+  {
+   "index": 0,
+   "percent": 90,
+   "percent_max": 92,
+   "qid": "99ca4902",
+   "route": "transdermal"
+  },
+  {
+   "index": 0,
+   "percent": 35,
+   "qid": "99ca4902",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 56,
+   "percent_max": 96,
+   "qid": "99ca4902",
+   "route": "inhaled"
+  }
+ ],
+ "flibanserin": [
+  {
+   "index": 0,
+   "percent": 33,
+   "qid": "d90e9711",
+   "route": "oral"
+  }
+ ],
+ "flunitrazepam": [
+  {
+   "index": 0,
+   "percent": 64,
+   "percent_max": 77,
+   "qid": "ee87b6bd",
+   "route": "oral"
+  },
+  {
+   "index": 1,
+   "percent": 50,
+   "qid": "b2679905",
+   "route": "rectal"
+  }
+ ],
+ "flupenthixol": [
+  {
+   "index": 0,
+   "percent": 40,
+   "percent_max": 55,
+   "qid": "06ae8a73",
+   "route": "oral"
+  }
+ ],
+ "fluphenazine": [
+  {
+   "index": 0,
+   "percent": 2.7,
+   "qid": "16c495c6",
+   "route": "oral"
+  }
+ ],
+ "fosphenytoin": [
+  {
+   "index": 0,
+   "percent": 100,
+   "qid": "c9ca6acc",
+   "route": "intramuscular"
+  }
+ ],
+ "frovatriptan": [],
+ "furosemide": [
+  {
+   "index": 0,
+   "percent": 64,
+   "qid": "a16faf81",
+   "route": "oral"
+  }
+ ],
+ "gabapentin": [],
+ "galantamine": [
+  {
+   "index": 0,
+   "percent": 80,
+   "percent_max": 100,
+   "qid": "ece8f7c4",
+   "route": "oral"
+  }
+ ],
+ "granisetron": [
+  {
+   "index": 0,
+   "percent": 60,
+   "qid": "0312187f",
+   "route": "oral"
+  }
+ ],
+ "guanfacine": [
+  {
+   "index": 1,
+   "percent": 80,
+   "qid": "c2d5d4a7",
+   "route": "oral"
+  }
+ ],
+ "haloperidol": [
+  {
+   "index": 1,
+   "percent": 60,
+   "percent_max": 70,
+   "qid": "52a37b6e",
+   "route": "oral"
+  }
+ ],
+ "heroin": [
+  {
+   "index": 0,
+   "percent": 44,
+   "percent_max": 61,
+   "qid": "f1980080",
+   "route": "inhaled"
+  }
+ ],
+ "hydromorphone": [
+  {
+   "index": 1,
+   "percent": 24,
+   "qid": "7a5b781b",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 52,
+   "percent_max": 58,
+   "qid": "8674eb25",
+   "route": "intranasal"
+  }
+ ],
+ "iloperidone": [],
+ "imipramine": [
+  {
+   "index": 0,
+   "percent": 22,
+   "percent_max": 77,
+   "qid": "2fb164f9",
+   "route": "oral"
+  }
+ ],
+ "isocarboxazid": [],
+ "ketamine": [
+  {
+   "index": 1,
+   "percent": 93,
+   "qid": "23486188",
+   "route": "intramuscular"
+  },
+  {
+   "index": 2,
+   "percent": 45,
+   "percent_max": 50,
+   "qid": "09d44d2b",
+   "route": "intranasal"
+  },
+  {
+   "index": 2,
+   "percent": 16,
+   "percent_max": 20,
+   "qid": "09d44d2b",
+   "route": "oral"
+  },
+  {
+   "index": 3,
+   "percent": 25,
+   "percent_max": 50,
+   "qid": "67187ab9",
+   "route": "sublingual"
+  },
+  {
+   "index": 3,
+   "percent": 25,
+   "percent_max": 50,
+   "qid": "67187ab9",
+   "route": "rectal"
+  }
+ ],
+ "lacosamide": [
+  {
+   "index": 1,
+   "percent": 100,
+   "qid": "44ff8241",
+   "route": "oral"
+  }
+ ],
+ "levetiracetam": [
+  {
+   "index": 1,
+   "percent": 100,
+   "qid": "26c76b56",
+   "route": "oral"
+  }
+ ],
+ "levomilnacipran": [
+  {
+   "index": 0,
+   "percent": 92,
+   "qid": "4b28800c",
+   "route": "oral"
+  }
+ ],
+ "lisdexamfetamine": [
+  {
+   "index": 0,
+   "percent": 96.4,
+   "qid": "aee19d37",
+   "route": "oral"
+  }
+ ],
+ "lofexidine": [
+  {
+   "index": 0,
+   "percent": 90,
+   "qid": "f73c788a",
+   "route": "oral"
+  }
+ ],
+ "lorazepam": [
+  {
+   "index": 0,
+   "percent": 85,
+   "qid": "b90ef5bb",
+   "route": "oral"
+  }
+ ],
+ "lsd": [
+  {
+   "index": 1,
+   "percent": 80,
+   "qid": "8fb72d09",
+   "route": "oral"
+  }
+ ],
+ "lurasidone": [
+  {
+   "index": 0,
+   "percent": 9,
+   "percent_max": 19,
+   "qid": "7ddcf7e6",
+   "route": "oral"
+  }
+ ],
+ "melatonin": [
+  {
+   "index": 0,
+   "percent": 14,
+   "percent_max": 16,
+   "qid": "7e21e912",
+   "route": "oral"
+  }
+ ],
+ "melperone": [
+  {
+   "index": 0,
+   "percent": 87,
+   "qid": "03716dbe",
+   "route": "intramuscular"
+  },
+  {
+   "index": 0,
+   "percent": 65,
+   "qid": "03716dbe",
+   "route": "oral"
+  }
+ ],
+ "memantine": [
+  {
+   "index": 0,
+   "percent": 100,
+   "qid": "d60c119e",
+   "route": "oral"
+  }
+ ],
+ "mescaline": [],
+ "methadone": [
+  {
+   "index": 1,
+   "percent": 36,
+   "percent_max": 100,
+   "qid": "c87cdf51",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 76,
+   "qid": "4e8e2696",
+   "route": "rectal"
+  },
+  {
+   "index": 0,
+   "percent": 79,
+   "qid": "4e8e2696",
+   "route": "subcutaneous"
+  }
+ ],
+ "methamphetamine": [
+  {
+   "index": 1,
+   "percent": 67,
+   "qid": "849bc778",
+   "route": "oral"
+  },
+  {
+   "index": 1,
+   "percent": 79,
+   "qid": "849bc778",
+   "route": "intranasal"
+  },
+  {
+   "index": 1,
+   "percent": 67,
+   "percent_max": 90,
+   "qid": "849bc778",
+   "route": "inhaled"
+  }
+ ],
+ "methohexital": [
+  {
+   "index": 0,
+   "percent": 17,
+   "qid": "e22d23de",
+   "route": "rectal"
+  }
+ ],
+ "methylphenidate_dl": [
+  {
+   "index": 1,
+   "percent": 11,
+   "percent_max": 52,
+   "qid": "e0eec198",
+   "route": "oral"
+  }
+ ],
+ "methysergide": [
+  {
+   "index": 0,
+   "percent": 13,
+   "qid": "92c931a6",
+   "route": "oral"
+  }
+ ],
+ "metoclopramide": [
+  {
+   "index": 1,
+   "percent": 80,
+   "qid": "88a0bce6",
+   "route": "oral"
+  }
+ ],
+ "mianserin": [],
+ "midazolam": [
+  {
+   "index": 2,
+   "percent": 39.4,
+   "qid": "5998839c",
+   "route": "oral"
+  }
+ ],
+ "milnacipran": [
+  {
+   "index": 0,
+   "percent": 85,
+   "qid": "adfbdfed",
+   "route": "oral"
+  }
+ ],
+ "mirtazapine": [
+  {
+   "index": 1,
+   "percent": 50,
+   "qid": "5cd41d3b",
+   "route": "oral"
+  }
+ ],
+ "morphine": [],
+ "nabilone": [
+  {
+   "index": 0,
+   "percent": 20,
+   "qid": "afcf7db3",
+   "route": "oral"
+  }
+ ],
+ "nalbuphine": [],
+ "nalmefene": [
+  {
+   "index": 0,
+   "percent": 40,
+   "percent_max": 50,
+   "qid": "0ac596da",
+   "route": "oral"
+  }
+ ],
+ "naloxone": [
+  {
+   "index": 0,
+   "percent": 2,
+   "qid": "d3d5491b",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 43,
+   "percent_max": 54,
+   "qid": "d3d5491b",
+   "route": "intranasal"
+  },
+  {
+   "index": 0,
+   "percent": 98,
+   "qid": "d3d5491b",
+   "route": "intramuscular"
+  },
+  {
+   "index": 0,
+   "percent": 98,
+   "qid": "d3d5491b",
+   "route": "subcutaneous"
+  }
+ ],
+ "naltrexone": [
+  {
+   "index": 0,
+   "percent": 5,
+   "percent_max": 60,
+   "qid": "e299eb84",
+   "route": "oral"
+  }
+ ],
+ "naratriptan": [
+  {
+   "index": 0,
+   "percent": 70,
+   "qid": "55e6a6ba",
+   "route": "oral"
+  }
+ ],
+ "nicotine": [
+  {
+   "index": 0,
+   "percent": 80,
+   "percent_max": 90,
+   "qid": "475d6ca2",
+   "route": "inhaled"
+  },
+  {
+   "index": 0,
+   "percent": 60,
+   "percent_max": 80,
+   "qid": "475d6ca2",
+   "route": "intranasal"
+  },
+  {
+   "index": 0,
+   "percent": 68,
+   "percent_max": 100,
+   "qid": "475d6ca2",
+   "route": "transdermal"
+  }
+ ],
+ "nimetazepam": [],
+ "ondansetron": [
+  {
+   "index": 0,
+   "percent": 55,
+   "percent_max": 60,
+   "qid": "e38123ac",
+   "route": "oral"
+  }
+ ],
+ "oxetorone": [
+  {
+   "index": 0,
+   "percent": 10,
+   "qid": "f1b2ab08",
+   "route": "oral"
+  }
+ ],
+ "oxycodone": [
+  {
+   "index": 1,
+   "percent": 60,
+   "percent_max": 87,
+   "qid": "8723b157",
+   "route": "oral"
+  },
+  {
+   "index": 2,
+   "percent": 77,
+   "qid": "ef86a0ca",
+   "route": "intranasal"
+  },
+  {
+   "index": 3,
+   "percent": 55,
+   "qid": "5ba76f2f",
+   "route": "buccal"
+  }
+ ],
+ "oxymorphone": [
+  {
+   "index": 0,
+   "percent": 10,
+   "qid": "38dfe5d3",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 28,
+   "qid": "38dfe5d3",
+   "route": "buccal"
+  },
+  {
+   "index": 0,
+   "percent": 37.5,
+   "qid": "38dfe5d3",
+   "route": "sublingual"
+  },
+  {
+   "index": 0,
+   "percent": 43,
+   "qid": "38dfe5d3",
+   "route": "intranasal"
+  }
+ ],
+ "paliperidone": [
+  {
+   "index": 1,
+   "percent": 28,
+   "qid": "3183a8eb",
+   "route": "oral"
+  }
+ ],
+ "palonosetron": [
+  {
+   "index": 2,
+   "percent": 97,
+   "qid": "a36b12f4",
+   "route": "oral"
+  }
+ ],
+ "pentazocine": [
+  {
+   "index": 0,
+   "percent": 20,
+   "qid": "d1f59380",
+   "route": "oral"
+  }
+ ],
+ "pentobarbital": [
+  {
+   "index": 0,
+   "percent": 70,
+   "percent_max": 90,
+   "qid": "4401dad2",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 90,
+   "qid": "4401dad2",
+   "route": "rectal"
+  }
+ ],
+ "perphenazine": [
+  {
+   "index": 0,
+   "percent": 40,
+   "qid": "f317a5cf",
+   "route": "oral"
+  }
+ ],
+ "pethidine": [
+  {
+   "index": 0,
+   "percent": 50,
+   "percent_max": 60,
+   "qid": "dbf161fa",
+   "route": "oral"
+  }
+ ],
+ "phenobarbital": [
+  {
+   "index": 0,
+   "percent": 90,
+   "qid": "e32254ec",
+   "route": "oral"
+  }
+ ],
+ "phenytoin": [
+  {
+   "index": 0,
+   "percent": 70,
+   "percent_max": 100,
+   "qid": "8aca8f47",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 24.4,
+   "qid": "8aca8f47",
+   "route": "rectal"
+  }
+ ],
+ "pregabalin": [],
+ "primidone": [],
+ "propranolol": [
+  {
+   "index": 1,
+   "percent": 25,
+   "qid": "4e6d0e98",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 63,
+   "qid": "c68e652d",
+   "route": "sublingual"
+  },
+  {
+   "index": 0,
+   "percent": 100,
+   "qid": "c68e652d",
+   "route": "intranasal"
+  }
+ ],
+ "pseudoephedrine": [
+  {
+   "index": 0,
+   "percent": 100,
+   "qid": "dddab348",
+   "route": "oral"
+  }
+ ],
+ "psilocybin": [],
+ "ramelteon": [
+  {
+   "index": 0,
+   "percent": 1.8,
+   "qid": "0fcc43c5",
+   "route": "oral"
+  }
+ ],
+ "rasagiline": [
+  {
+   "index": 0,
+   "percent": 36,
+   "qid": "aa9553db",
+   "route": "oral"
+  }
+ ],
+ "remifentanil": [],
+ "risperidone": [
+  {
+   "index": 1,
+   "percent": 70,
+   "qid": "82e3aea8",
+   "route": "oral"
+  }
+ ],
+ "rivastigmine": [
+  {
+   "index": 0,
+   "percent": 40,
+   "qid": "30d44520",
+   "route": "oral"
+  }
+ ],
+ "rizatriptan": [
+  {
+   "index": 0,
+   "percent": 45,
+   "qid": "386f8b7f",
+   "route": "oral"
+  }
+ ],
+ "ropinirole": [],
+ "rotigotine": [
+  {
+   "index": 0,
+   "percent": 37,
+   "qid": "5adfc08e",
+   "route": "transdermal"
+  }
+ ],
+ "selegiline": [
+  {
+   "index": 1,
+   "percent": 4,
+   "percent_max": 10,
+   "qid": "0459e790",
+   "route": "oral"
+  },
+  {
+   "index": 1,
+   "percent": 75,
+   "qid": "0459e790",
+   "route": "transdermal"
+  }
+ ],
+ "serdexmethylphenidate": [],
+ "sildenafil": [
+  {
+   "index": 0,
+   "percent": 41,
+   "qid": "c0bfefab",
+   "route": "oral"
+  }
+ ],
+ "solriamfetol": [
+  {
+   "index": 0,
+   "percent": 95,
+   "qid": "128ce38d",
+   "route": "oral"
+  }
+ ],
+ "sufentanil": [
+  {
+   "index": 0,
+   "percent": 53,
+   "qid": "56b1c971",
+   "route": "sublingual"
+  }
+ ],
+ "sulpiride": [
+  {
+   "index": 0,
+   "percent": 25,
+   "percent_max": 35,
+   "qid": "b5c7af77",
+   "route": "oral"
+  }
+ ],
+ "sumatriptan": [
+  {
+   "index": 1,
+   "percent": 14,
+   "qid": "25cb4abd",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 96,
+   "qid": "381b7e60",
+   "route": "subcutaneous"
+  }
+ ],
+ "tapentadol": [
+  {
+   "index": 0,
+   "percent": 32,
+   "qid": "56ea3ffe",
+   "route": "oral"
+  }
+ ],
+ "tasimelteon": [
+  {
+   "index": 0,
+   "percent": 38.3,
+   "qid": "22c5402b",
+   "route": "oral"
+  }
+ ],
+ "temazepam": [],
+ "thc": [
+  {
+   "index": 0,
+   "percent": 6,
+   "percent_max": 20,
+   "qid": "b1267775",
+   "route": "oral"
+  },
+  {
+   "index": 1,
+   "percent": 25,
+   "qid": "24012875",
+   "route": "inhaled"
+  }
+ ],
+ "tiagabine": [
+  {
+   "index": 0,
+   "percent": 90,
+   "qid": "6d816315",
+   "route": "oral"
+  }
+ ],
+ "tiapride": [
+  {
+   "index": 0,
+   "percent": 75,
+   "qid": "c2de13a1",
+   "route": "oral"
+  }
+ ],
+ "tizanidine": [
+  {
+   "index": 1,
+   "percent": 40,
+   "qid": "354e3aab",
+   "route": "oral"
+  }
+ ],
+ "topiramate": [],
+ "tramadol": [
+  {
+   "index": 1,
+   "percent": 75,
+   "qid": "bde2991b",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 77,
+   "qid": "6074f43f",
+   "route": "rectal"
+  },
+  {
+   "index": 0,
+   "percent": 100,
+   "qid": "6074f43f",
+   "route": "intramuscular"
+  }
+ ],
+ "trazodone": [
+  {
+   "index": 1,
+   "percent": 63,
+   "percent_max": 80,
+   "qid": "87ebd34b",
+   "route": "oral"
+  }
+ ],
+ "triazolam": [
+  {
+   "index": 0,
+   "percent": 44,
+   "qid": "855cd969",
+   "route": "oral"
+  },
+  {
+   "index": 0,
+   "percent": 53,
+   "qid": "855cd969",
+   "route": "sublingual"
+  }
+ ],
  "tropatepine": [
   {
    "index": 3,
+   "percent": 76.1,
    "qid": "6df0cdf7",
-   "route": "oral",
-   "percent": 76.1
+   "route": "oral"
+  }
+ ],
+ "vilazodone": [
+  {
+   "index": 0,
+   "percent": 72,
+   "qid": "5dd330de",
+   "route": "oral"
+  }
+ ],
+ "vortioxetine": [
+  {
+   "index": 0,
+   "percent": 75,
+   "qid": "b9876ed3",
+   "route": "oral"
+  }
+ ],
+ "zaleplon": [
+  {
+   "index": 0,
+   "percent": 30,
+   "qid": "03f91d63",
+   "route": "oral"
+  }
+ ],
+ "ziprasidone": [
+  {
+   "index": 1,
+   "percent": 100,
+   "qid": "16dbf1bb",
+   "route": "intramuscular"
+  },
+  {
+   "index": 1,
+   "percent": 60,
+   "qid": "16dbf1bb",
+   "route": "oral"
+  }
+ ],
+ "zolmitriptan": [
+  {
+   "index": 2,
+   "percent": 40,
+   "qid": "3759a8cf",
+   "route": "oral"
+  }
+ ],
+ "zolpidem": [
+  {
+   "index": 0,
+   "percent": 70,
+   "qid": "ae2dd78c",
+   "route": "oral"
+  }
+ ],
+ "zopiclone": [
+  {
+   "index": 0,
+   "percent": 75,
+   "percent_max": 80,
+   "qid": "b1186301",
+   "route": "oral"
+  }
+ ],
+ "zotepine": [
+  {
+   "index": 0,
+   "percent": 7,
+   "percent_max": 13,
+   "qid": "5403a589",
+   "route": "oral"
+  }
+ ],
+ "zuclopenthixol": [
+  {
+   "index": 0,
+   "percent": 49,
+   "qid": "b3dc452d",
+   "route": "oral"
   }
  ]
 }

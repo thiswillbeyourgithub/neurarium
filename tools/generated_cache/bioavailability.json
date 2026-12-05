@@ -1,5 +1,2253 @@
 {
  "drugs": {
+  "acamprosate": [
+   {
+    "percent": 11,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "acamprosate",
+      "provenance": "verified",
+      "quote": "Acamprosate's absolute bioavailability from oral administration is approximately 11%, and its bioavailability is decreased when taken with food."
+     }
+    ]
+   }
+  ],
+  "agomelatine": [
+   {
+    "percent": 1,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "agomelatine",
+      "provenance": "verified",
+      "quote": "Agomelatine is well- absorbed with oral administration (≥80%), but it has very low oral bioavailability (~1%) due to extensive first-pass metabolism ."
+     }
+    ]
+   }
+  ],
+  "almotriptan": [
+   {
+    "percent": 70,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "64165648",
+      "provenance": "verified",
+      "quote": "L'almotriptan est bien absorbé avec une biodisponibilité orale d'environ 70 %."
+     }
+    ]
+   }
+  ],
+  "amisulpride": [
+   {
+    "percent": 48,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "amisulpride",
+      "provenance": "verified",
+      "quote": "The oral bioavailability of amisulpride is 48%."
+     }
+    ]
+   }
+  ],
+  "amphetamine_d": [
+   {
+    "percent": 90,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "dextroamphetamine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral: ~90%"
+     }
+    ]
+   }
+  ],
+  "amphetamine_dl": [
+   {
+    "percent": 90,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "amphetamine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral: ~90%"
+     }
+    ]
+   }
+  ],
+  "apomorphine": [
+   {
+    "percent": 100,
+    "route": "subcutaneous",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "apomorphine",
+      "provenance": "verified",
+      "quote": "While apomorphine has lower bioavailability when taken orally, due to not being absorbed well in the GI tract and undergoing heavy first-pass metabolism , it has a bioavailability of 100% when given subcutaneously."
+     }
+    ]
+   }
+  ],
+  "aprepitant": [
+   {
+    "percent": 60,
+    "percent_max": 65,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "696f9e80-9cae-403b-de9e-078343ce4713",
+      "provenance": "verified",
+      "quote": "At the dose range of 80 to 125 mg, the mean absolute oral bioavailability of EMEND is approximately 60 to 65%."
+     }
+    ]
+   }
+  ],
+  "aripiprazole": [
+   {
+    "percent": 90,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "aripiprazole",
+      "provenance": "verified",
+      "quote": "Bioavailability of the oral tablets is about 90% and the drug undergoes extensive hepatic metabolization (dehydrogenation, hydroxylation, and N -dealkylation), principally by the enzymes CYP2D6 and CYP3A4 ."
+     }
+    ]
+   }
+  ],
+  "asenapine": [
+   {
+    "percent": 35,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "16e1cc9f-7699-49ea-b179-acb65e162304",
+      "provenance": "verified",
+      "quote": "The absolute bioavailability of sublingual asenapine at 5 mg is 35%."
+     }
+    ]
+   }
+  ],
+  "biperiden": [
+   {
+    "percent": 33,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "biperiden",
+      "provenance": "verified",
+      "quote": "The oral bioavailability is only 33 ± 5% due to extensive first-pass metabolism ."
+     }
+    ]
+   }
+  ],
+  "bremelanotide": [
+   {
+    "percent": 100,
+    "route": "subcutaneous",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "bremelanotide",
+      "provenance": "verified",
+      "quote": "The bioavailability of bremelanotide with subcutaneous injection is about 100%."
+     }
+    ]
+   }
+  ],
+  "buprenorphine": [
+   {
+    "percent": 30,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "buprenorphine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Sublingual: 30% Intranasal: 48% Buccal: 65% IV/IM: 100%"
+     }
+    ]
+   },
+   {
+    "percent": 48,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "buprenorphine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Sublingual: 30% Intranasal: 48% Buccal: 65% IV/IM: 100%"
+     }
+    ]
+   },
+   {
+    "percent": 65,
+    "route": "buccal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "buprenorphine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Sublingual: 30% Intranasal: 48% Buccal: 65% IV/IM: 100%"
+     }
+    ]
+   }
+  ],
+  "buspirone": [
+   {
+    "percent": 3.9,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "buspirone",
+      "provenance": "verified",
+      "quote": "Buspirone has a low oral bioavailability of 3.9% relative to intravenous injection due to extensive first-pass metabolism ."
+     }
+    ]
+   }
+  ],
+  "butorphanol": [
+   {
+    "percent": 5,
+    "percent_max": 17,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "9822ca3f-aee2-46e5-8a96-495400e65d10",
+      "provenance": "verified",
+      "quote": "Oral bioavailability is only 5 to 17% because of extensive first pass metabolism of butorphanol."
+     }
+    ]
+   },
+   {
+    "percent": 60,
+    "percent_max": 70,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "butorphanol",
+      "provenance": "verified",
+      "quote": "Bioavailability | Intranasal : 60–70% Oral : 10% Sublingual / Buccal : 25–35%"
+     }
+    ]
+   },
+   {
+    "percent": 25,
+    "percent_max": 35,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "butorphanol",
+      "provenance": "verified",
+      "quote": "Bioavailability | Intranasal : 60–70% Oral : 10% Sublingual / Buccal : 25–35%"
+     }
+    ]
+   },
+   {
+    "percent": 25,
+    "percent_max": 35,
+    "route": "buccal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "butorphanol",
+      "provenance": "verified",
+      "quote": "Bioavailability | Intranasal : 60–70% Oral : 10% Sublingual / Buccal : 25–35%"
+     }
+    ]
+   }
+  ],
+  "cannabidiol": [
+   {
+    "percent": 11,
+    "percent_max": 45,
+    "route": "inhaled",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "cannabidiol",
+      "provenance": "verified",
+      "quote": "The oral bioavailability of cannabidiol is approximately 6% in fasting state and 36.5–57.3% in fed-state in humans, while its bioavailability via inhalation is 11–45% (mean 31%)."
+     }
+    ]
+   },
+   {
+    "percent": 12,
+    "percent_max": 35,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "cannabidiol",
+      "provenance": "verified",
+      "quote": "The sublingual bioavailability of cannabidiol is approximately 12–35%."
+     }
+    ]
+   }
+  ],
+  "cannabinol": [
+   {
+    "percent": 40,
+    "route": "inhaled",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "cannabinol",
+      "provenance": "verified",
+      "quote": "The bioavailability of CBN following administration via inhalation (e.g., smoking or vaporizing) is approximately 40% that of intravenous administration ."
+     }
+    ]
+   }
+  ],
+  "chlorpromazine": [
+   {
+    "percent": 10,
+    "percent_max": 80,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "chlorpromazine",
+      "provenance": "verified",
+      "quote": "Bioavailability | 10–80% (Oral; large interindividual variation)"
+     }
+    ]
+   }
+  ],
+  "clobazam": [
+   {
+    "percent": 87,
+    "percent_max": 95,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "clobazam",
+      "provenance": "verified",
+      "quote": "Bioavailability | Rapidly and extensively absorbed; 87%–95% (oral)"
+     }
+    ]
+   }
+  ],
+  "clomipramine": [
+   {
+    "percent": 50,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "clomipramine",
+      "provenance": "verified",
+      "quote": "The oral bioavailability of clomipramine is approximately 50%."
+     }
+    ]
+   }
+  ],
+  "clonidine": [
+   {
+    "percent": 70,
+    "percent_max": 80,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "clonidine",
+      "provenance": "verified",
+      "quote": "Bioavailability | 70–80% (oral), 60–70% (transdermal)"
+     }
+    ]
+   },
+   {
+    "percent": 60,
+    "percent_max": 70,
+    "route": "transdermal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "clonidine",
+      "provenance": "verified",
+      "quote": "Bioavailability | 70–80% (oral), 60–70% (transdermal)"
+     }
+    ]
+   }
+  ],
+  "clozapine": [
+   {
+    "percent": 60,
+    "percent_max": 70,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "clozapine",
+      "provenance": "verified",
+      "quote": "The absorption of clozapine is almost complete following oral administration, but the oral bioavailability is only 60 to 70% due to first-pass metabolism ."
+     }
+    ]
+   }
+  ],
+  "cocaine": [
+   {
+    "percent": 33,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "cocaine",
+      "provenance": "verified",
+      "quote": "Bioavailability | By mouth : 33% Insufflation : 60 –80% Nasal spray : 25 –43%"
+     }
+    ]
+   }
+  ],
+  "codeine": [
+   {
+    "percent": 60,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "codeine",
+      "provenance": "verified",
+      "quote": "Bioavailability | c. 60% (by mouth)"
+     }
+    ]
+   }
+  ],
+  "cyclobenzaprine": [
+   {
+    "percent": 33,
+    "percent_max": 55,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "b524d150-0a83-42d1-a884-b930e49760cd",
+      "provenance": "verified",
+      "quote": "Estimates of mean oral bioavailability of cyclobenzaprine range from 33% to 55%."
+     }
+    ]
+   }
+  ],
+  "dexmedetomidine": [
+   {
+    "percent": 16,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "dexmedetomidine",
+      "provenance": "verified",
+      "quote": "The bioavailability of dexmedetomidine is 16% orally (swallowed), 72% sublingually , 82% buccally , 88% transdermally , and 73 to 104% intramuscularly ."
+     }
+    ]
+   },
+   {
+    "percent": 72,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "dexmedetomidine",
+      "provenance": "verified",
+      "quote": "The bioavailability of dexmedetomidine is 16% orally (swallowed), 72% sublingually , 82% buccally , 88% transdermally , and 73 to 104% intramuscularly ."
+     }
+    ]
+   },
+   {
+    "percent": 82,
+    "route": "buccal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "dexmedetomidine",
+      "provenance": "verified",
+      "quote": "The bioavailability of dexmedetomidine is 16% orally (swallowed), 72% sublingually , 82% buccally , 88% transdermally , and 73 to 104% intramuscularly ."
+     }
+    ]
+   },
+   {
+    "percent": 88,
+    "route": "transdermal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "dexmedetomidine",
+      "provenance": "verified",
+      "quote": "The bioavailability of dexmedetomidine is 16% orally (swallowed), 72% sublingually , 82% buccally , 88% transdermally , and 73 to 104% intramuscularly ."
+     }
+    ]
+   }
+  ],
+  "diazepam": [
+   {
+    "percent": 76,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "diazepam",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral : 76% (64–97%) Rectal : 81% (62–98%)"
+     }
+    ]
+   },
+   {
+    "percent": 81,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "diazepam",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral : 76% (64–97%) Rectal : 81% (62–98%)"
+     }
+    ]
+   }
+  ],
+  "dihydrocodeine": [
+   {
+    "percent": 21,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "dihydrocodeine",
+      "provenance": "verified",
+      "quote": "The mean bioavailability of orally administered drug is 21%."
+     }
+    ]
+   }
+  ],
+  "diphenhydramine": [
+   {
+    "percent": 40,
+    "percent_max": 60,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "diphenhydramine",
+      "provenance": "verified",
+      "quote": "Oral bioavailability of diphenhydramine is in the range of 40% to 60%, and peak plasma concentration occurs about 2 to 3 hours after administration."
+     }
+    ]
+   }
+  ],
+  "domperidone": [
+   {
+    "percent": 13,
+    "percent_max": 17,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "domperidone",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral: 13–17% Intramuscular: 90%"
+     }
+    ]
+   },
+   {
+    "percent": 90,
+    "route": "intramuscular",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "domperidone",
+      "provenance": "verified",
+      "quote": "Conversely, its bioavailability is high via intramuscular injection (90%)."
+     }
+    ]
+   }
+  ],
+  "doxepin": [
+   {
+    "percent": 29,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "doxepin",
+      "provenance": "verified",
+      "quote": "Doxepin is well- absorbed from the gastrointestinal tract but between 55 and 87% undergoes first-pass metabolism in the liver , resulting in a mean oral bioavailability of approximately 29%."
+     }
+    ]
+   }
+  ],
+  "doxylamine": [
+   {
+    "percent": 24.7,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "doxylamine",
+      "provenance": "verified",
+      "quote": "The bioavailability of doxylamine is 24.7% for oral administration and 70.8% for intranasal administration ."
+     }
+    ]
+   },
+   {
+    "percent": 70.8,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "doxylamine",
+      "provenance": "verified",
+      "quote": "The bioavailability of doxylamine is 24.7% for oral administration and 70.8% for intranasal administration ."
+     }
+    ]
+   }
+  ],
+  "duloxetine": [
+   {
+    "percent": 50,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "duloxetine",
+      "provenance": "verified",
+      "quote": "Duloxetine has good oral bioavailability , averaging 50% after one 60 mg dose."
+     }
+    ]
+   }
+  ],
+  "eletriptan": [
+   {
+    "percent": 50,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "63476564",
+      "provenance": "verified",
+      "quote": "La biodisponibilité orale absolue chez l'homme et chez la femme est d'environ 50 %."
+     }
+    ]
+   }
+  ],
+  "entacapone": [
+   {
+    "percent": 35,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "65562898",
+      "provenance": "verified",
+      "quote": "La biodisponibilité de l’entacapone est d’environ 35 % après administration d’une dose orale."
+     }
+    ]
+   }
+  ],
+  "ephedrine": [
+   {
+    "percent": 88,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ephedrine",
+      "provenance": "verified",
+      "quote": "The oral bioavailability of ephedrine is 88%."
+     }
+    ]
+   }
+  ],
+  "erenumab": [
+   {
+    "percent": 82,
+    "route": "subcutaneous",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "erenumab",
+      "provenance": "verified",
+      "quote": "After subcutaneous injection , the erenumab has an estimated bioavailability of 82%."
+     }
+    ]
+   }
+  ],
+  "ergotamine": [
+   {
+    "percent": 2,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ergotamine",
+      "provenance": "verified",
+      "quote": "The bioavailability of ergotamine is around 2% orally , 6% rectally , and 100% by intramuscular or intravenous injection ."
+     }
+    ]
+   },
+   {
+    "percent": 6,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ergotamine",
+      "provenance": "verified",
+      "quote": "The bioavailability of ergotamine is around 2% orally , 6% rectally , and 100% by intramuscular or intravenous injection ."
+     }
+    ]
+   }
+  ],
+  "esketamine": [
+   {
+    "percent": 30,
+    "percent_max": 50,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "esketamine",
+      "provenance": "verified",
+      "quote": "When administered intranasally, esketamine's bioavailability is approximately 30–50%."
+     }
+    ]
+   }
+  ],
+  "fentanyl": [
+   {
+    "percent": 54,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "f969e2bc-6297-4e29-89d3-a3685a2c7c6b",
+      "provenance": "verified",
+      "quote": "The bioavailability of ABSTRAL sublingual tablets has been calculated to be 54%."
+     }
+    ]
+   },
+   {
+    "percent": 70,
+    "percent_max": 90,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "fentanyl",
+      "provenance": "verified",
+      "quote": "The bioavailability of intranasal fentanyl is about 70–90% but with some imprecision due to clotted nostrils, pharyngeal swallow, and incorrect administration."
+     }
+    ]
+   },
+   {
+    "percent": 90,
+    "percent_max": 92,
+    "route": "transdermal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "fentanyl",
+      "provenance": "verified",
+      "quote": "Bioavailability | Transdermal : 90–92% Intranasal : 89% Buccal : 51% (tablets), 71% (film) Sublingual : 54% (Abstral tablets), 76% (spray) Oral : 35% Inhalation : 56–96% IM & IV : 100%"
+     }
+    ]
+   },
+   {
+    "percent": 35,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "fentanyl",
+      "provenance": "verified",
+      "quote": "Bioavailability | Transdermal : 90–92% Intranasal : 89% Buccal : 51% (tablets), 71% (film) Sublingual : 54% (Abstral tablets), 76% (spray) Oral : 35% Inhalation : 56–96% IM & IV : 100%"
+     }
+    ]
+   },
+   {
+    "percent": 56,
+    "percent_max": 96,
+    "route": "inhaled",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "fentanyl",
+      "provenance": "verified",
+      "quote": "Bioavailability | Transdermal : 90–92% Intranasal : 89% Buccal : 51% (tablets), 71% (film) Sublingual : 54% (Abstral tablets), 76% (spray) Oral : 35% Inhalation : 56–96% IM & IV : 100%"
+     }
+    ]
+   }
+  ],
+  "flibanserin": [
+   {
+    "percent": 33,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+      "provenance": "verified",
+      "quote": "Absolute bioavailability of flibanserin following oral dosing is 33%."
+     }
+    ]
+   }
+  ],
+  "flunitrazepam": [
+   {
+    "percent": 64,
+    "percent_max": 77,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "flunitrazepam",
+      "provenance": "verified",
+      "quote": "Bioavailability | 64–77% (by mouth) 50% (suppository)"
+     }
+    ]
+   },
+   {
+    "percent": 50,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "flunitrazepam",
+      "provenance": "verified",
+      "quote": "While 80% of flunitrazepam that is taken orally is absorbed, bioavailability in suppository form is closer to 50%."
+     }
+    ]
+   }
+  ],
+  "flupenthixol": [
+   {
+    "percent": 40,
+    "percent_max": 55,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "flupentixol",
+      "provenance": "verified",
+      "quote": "Bioavailability | 40–55% (oral)"
+     }
+    ]
+   }
+  ],
+  "fluphenazine": [
+   {
+    "percent": 2.7,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "fluphenazine",
+      "provenance": "verified",
+      "quote": "Bioavailability | 2.7% (by mouth)"
+     }
+    ]
+   }
+  ],
+  "fosphenytoin": [
+   {
+    "percent": 100,
+    "route": "intramuscular",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "fosphenytoin",
+      "provenance": "verified",
+      "quote": "Bioavailability | 100% ( IM )"
+     }
+    ]
+   }
+  ],
+  "furosemide": [
+   {
+    "percent": 64,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "0b3d986c-eecc-adbe-e063-6294a90a0fb2",
+      "provenance": "verified",
+      "quote": "In fasted normal men, the mean bioavailability of furosemide from Furosemide tablets and Furosemide Oral Solution is 64% and 60%, respectively, of that from an intravenous injection of the drug."
+     }
+    ]
+   }
+  ],
+  "galantamine": [
+   {
+    "percent": 80,
+    "percent_max": 100,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "galantamine",
+      "provenance": "verified",
+      "quote": "It is well absorbed with absolute oral bioavailability between 80 and 100%."
+     }
+    ]
+   }
+  ],
+  "granisetron": [
+   {
+    "percent": 60,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "63420868",
+      "provenance": "verified",
+      "quote": "L’absorption du granisétron est rapide et complète, bien que la biodisponibilité orale soit réduite à environ 60 % à la suite du premier passage hépatique."
+     }
+    ]
+   }
+  ],
+  "guanfacine": [
+   {
+    "percent": 80,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "4248d53e-4dc3-452b-96f8-5d715c254c26",
+      "provenance": "verified",
+      "quote": "Relative to an intravenous dose of 3 mg, the absolute oral bioavailability of guanfacine is about 80 %."
+     }
+    ]
+   }
+  ],
+  "haloperidol": [
+   {
+    "percent": 60,
+    "percent_max": 70,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "haloperidol",
+      "provenance": "verified",
+      "quote": "The bioavailability of oral haloperidol ranges from 60 to 70%."
+     }
+    ]
+   }
+  ],
+  "heroin": [
+   {
+    "percent": 44,
+    "percent_max": 61,
+    "route": "inhaled",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "heroin",
+      "provenance": "verified",
+      "quote": "Bioavailability | <35% (by mouth), 44–61% (inhalation)"
+     }
+    ]
+   }
+  ],
+  "hydromorphone": [
+   {
+    "percent": 24,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "59d88866-e1ba-9d97-e063-6394a90a7b27",
+      "provenance": "verified",
+      "quote": "In vivo bioavailability following single-dose administration of the 8 mg tablet is approximately 24% (coefficient of variation 21%)."
+     }
+    ]
+   },
+   {
+    "percent": 52,
+    "percent_max": 58,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "hydromorphone",
+      "provenance": "verified",
+      "quote": "Bioavailability | By mouth: 25–50%, Intranasal: 52–58%, IV/IM: 100%"
+     }
+    ]
+   }
+  ],
+  "imipramine": [
+   {
+    "percent": 22,
+    "percent_max": 77,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "imipramine",
+      "provenance": "verified",
+      "quote": "Imipramine has a varied absolute oral bioavailability ranging from 22% to 77%, leading to significant variability in pharmacokinetics."
+     }
+    ]
+   }
+  ],
+  "ketamine": [
+   {
+    "percent": 93,
+    "route": "intramuscular",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ketamine",
+      "provenance": "verified",
+      "quote": "Intravenous ketamine bioavailability is 100% by definition, intramuscular injection bioavailability is slightly lower at 93%, and epidural bioavailability is 77%."
+     }
+    ]
+   },
+   {
+    "percent": 45,
+    "percent_max": 50,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ketamine",
+      "provenance": "verified",
+      "quote": "Among the less invasive routes, the intranasal route has the highest bioavailability (45–50%) and oral – the lowest (16–20%)."
+     }
+    ]
+   },
+   {
+    "percent": 16,
+    "percent_max": 20,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ketamine",
+      "provenance": "verified",
+      "quote": "Among the less invasive routes, the intranasal route has the highest bioavailability (45–50%) and oral – the lowest (16–20%)."
+     }
+    ]
+   },
+   {
+    "percent": 25,
+    "percent_max": 50,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ketamine",
+      "provenance": "verified",
+      "quote": "Sublingual and rectal bioavailabilities are intermediate at approximately 25–50%."
+     }
+    ]
+   },
+   {
+    "percent": 25,
+    "percent_max": 50,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ketamine",
+      "provenance": "verified",
+      "quote": "Sublingual and rectal bioavailabilities are intermediate at approximately 25–50%."
+     }
+    ]
+   }
+  ],
+  "lacosamide": [
+   {
+    "percent": 100,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+      "provenance": "verified",
+      "quote": "Lacosamide is completely absorbed after oral administration with negligible first-pass effect with a high absolute bioavailability of approximately 100%."
+     }
+    ]
+   }
+  ],
+  "levetiracetam": [
+   {
+    "percent": 100,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "60591091",
+      "provenance": "verified",
+      "quote": "La biodisponibilité orale absolue est proche de 100 %."
+     }
+    ]
+   }
+  ],
+  "levomilnacipran": [
+   {
+    "percent": 92,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "levomilnacipran",
+      "provenance": "verified",
+      "quote": "Levomilnacipran has a high oral bioavailability of 92% and a low plasma protein binding of 22%."
+     }
+    ]
+   }
+  ],
+  "lisdexamfetamine": [
+   {
+    "percent": 96.4,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "lisdexamfetamine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral : 96.4%"
+     }
+    ]
+   }
+  ],
+  "lofexidine": [
+   {
+    "percent": 90,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "lofexidine",
+      "provenance": "verified",
+      "quote": "Lofexidine's oral bioavailability is about 90%, with extensive oral absorption."
+     }
+    ]
+   }
+  ],
+  "lorazepam": [
+   {
+    "percent": 85,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "lorazepam",
+      "provenance": "verified",
+      "quote": "Bioavailability | By mouth : 85%"
+     }
+    ]
+   }
+  ],
+  "lsd": [
+   {
+    "percent": 80,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "lsd",
+      "provenance": "verified",
+      "quote": "In a subsequent higher-quality 2025 study, the oral bioavailability of LSD was about 80%."
+     }
+    ]
+   }
+  ],
+  "lurasidone": [
+   {
+    "percent": 9,
+    "percent_max": 19,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "lurasidone",
+      "provenance": "verified",
+      "quote": "Bioavailability | 9–19% (oral)"
+     }
+    ]
+   }
+  ],
+  "melatonin": [
+   {
+    "percent": 14,
+    "percent_max": 16,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "63820563",
+      "provenance": "verified",
+      "quote": "La biodisponibilité absolue de la mélatonine a été estimée dans deux études à une moyenne de 13 % de la dose administrée en solution et de 14 à 16 % de la dose administrée par comprimé."
+     }
+    ]
+   }
+  ],
+  "melperone": [
+   {
+    "percent": 87,
+    "route": "intramuscular",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "melperone",
+      "provenance": "verified",
+      "quote": "Bioavailability | 87% ( IM ), 54% (Oral via syrup), 65% (Oral, tablet)"
+     }
+    ]
+   },
+   {
+    "percent": 65,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "melperone",
+      "provenance": "verified",
+      "quote": "Bioavailability | 87% ( IM ), 54% (Oral via syrup), 65% (Oral, tablet)"
+     }
+    ]
+   }
+  ],
+  "memantine": [
+   {
+    "percent": 100,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "memantine",
+      "provenance": "verified",
+      "quote": "The oral bioavailability of memantine is 100%."
+     }
+    ]
+   }
+  ],
+  "methadone": [
+   {
+    "percent": 36,
+    "percent_max": 100,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "540edd43-165d-4257-b989-3bccc8f54afb",
+      "provenance": "verified",
+      "quote": "Following oral administration the bioavailability of methadone ranges between 36 to 100% and peak plasma concentrations are achieved between 1 to 7.5 hours."
+     }
+    ]
+   },
+   {
+    "percent": 76,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "methadone",
+      "provenance": "verified",
+      "quote": "Bioavailability | Rectal: 76% SC: 79% Oral: 41–99% IV/IM: 100%"
+     }
+    ]
+   },
+   {
+    "percent": 79,
+    "route": "subcutaneous",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "methadone",
+      "provenance": "verified",
+      "quote": "Bioavailability | Rectal: 76% SC: 79% Oral: 41–99% IV/IM: 100%"
+     }
+    ]
+   }
+  ],
+  "methamphetamine": [
+   {
+    "percent": 67,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "methamphetamine",
+      "provenance": "verified",
+      "quote": "The bioavailability of methamphetamine is 67% orally , 79% intranasally, 67 to 90% via inhalation ( smoking ), and 100% intravenously."
+     }
+    ]
+   },
+   {
+    "percent": 79,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "methamphetamine",
+      "provenance": "verified",
+      "quote": "The bioavailability of methamphetamine is 67% orally , 79% intranasally, 67 to 90% via inhalation ( smoking ), and 100% intravenously."
+     }
+    ]
+   },
+   {
+    "percent": 67,
+    "percent_max": 90,
+    "route": "inhaled",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "methamphetamine",
+      "provenance": "verified",
+      "quote": "The bioavailability of methamphetamine is 67% orally , 79% intranasally, 67 to 90% via inhalation ( smoking ), and 100% intravenously."
+     }
+    ]
+   }
+  ],
+  "methohexital": [
+   {
+    "percent": 17,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "methohexital",
+      "provenance": "verified",
+      "quote": "Bioavailability | I.V. ~100% Rectal ~17%"
+     }
+    ]
+   }
+  ],
+  "methylphenidate_dl": [
+   {
+    "percent": 11,
+    "percent_max": 52,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "methylphenidate",
+      "provenance": "verified",
+      "quote": "Methylphenidate taken by mouth has a bioavailability of 11–52% with a duration of action around 2–4 hours for immediate-release (IR) (i.e., Ritalin), 3–8 hours for sustained-release (i.e., Ritalin LA), and 8–12 hours for extended-release (ER) (i.e., Concerta)."
+     }
+    ]
+   }
+  ],
+  "methysergide": [
+   {
+    "percent": 13,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "methysergide",
+      "provenance": "verified",
+      "quote": "The oral bioavailability of methysergide is 13% due to high first-pass metabolism into methylergometrine ."
+     }
+    ]
+   }
+  ],
+  "metoclopramide": [
+   {
+    "percent": 80,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "595439ae-cf01-821c-e063-6294a90af16a",
+      "provenance": "verified",
+      "quote": "Relative to an intravenous dose of 20 mg, the absolute bioavailability of oral metoclopramide is 80% ± 15.5% as demonstrated in a crossover study of 18 subjects."
+     }
+    ]
+   }
+  ],
+  "midazolam": [
+   {
+    "percent": 39.4,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "62149015",
+      "provenance": "verified",
+      "quote": "La biodisponibilité absolue du midazolam administré par voie orale est de 39,4 % chez les adultes ayant reçu une dose de 15 mg d’OZALIN."
+     }
+    ]
+   }
+  ],
+  "milnacipran": [
+   {
+    "percent": 85,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "milnacipran",
+      "provenance": "verified",
+      "quote": "Milnacipran is well absorbed after oral dosing and has a bioavailability of 85%."
+     }
+    ]
+   }
+  ],
+  "mirtazapine": [
+   {
+    "percent": 50,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
+      "provenance": "verified",
+      "quote": "Mirtazapine has an absolute bioavailability of about 50% following oral administration."
+     }
+    ]
+   }
+  ],
+  "nabilone": [
+   {
+    "percent": 20,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "nabilone",
+      "provenance": "verified",
+      "quote": "It is completely absorbed from oral administration and highly plasma protein bound but with first pass metabolism the bioavailability is 20%."
+     }
+    ]
+   }
+  ],
+  "nalmefene": [
+   {
+    "percent": 40,
+    "percent_max": 50,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "nalmefene",
+      "provenance": "verified",
+      "quote": "Bioavailability | 40–50% (orally)"
+     }
+    ]
+   }
+  ],
+  "naloxone": [
+   {
+    "percent": 2,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "naloxone",
+      "provenance": "verified",
+      "quote": "Bioavailability | 2% ( by mouth , 90% absorption but high first-pass metabolism ) 43–54% (intranasal) 98% (intramuscular, subcutaneous)"
+     }
+    ]
+   },
+   {
+    "percent": 43,
+    "percent_max": 54,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "naloxone",
+      "provenance": "verified",
+      "quote": "Bioavailability | 2% ( by mouth , 90% absorption but high first-pass metabolism ) 43–54% (intranasal) 98% (intramuscular, subcutaneous)"
+     }
+    ]
+   },
+   {
+    "percent": 98,
+    "route": "intramuscular",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "naloxone",
+      "provenance": "verified",
+      "quote": "Bioavailability | 2% ( by mouth , 90% absorption but high first-pass metabolism ) 43–54% (intranasal) 98% (intramuscular, subcutaneous)"
+     }
+    ]
+   },
+   {
+    "percent": 98,
+    "route": "subcutaneous",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "naloxone",
+      "provenance": "verified",
+      "quote": "Bioavailability | 2% ( by mouth , 90% absorption but high first-pass metabolism ) 43–54% (intranasal) 98% (intramuscular, subcutaneous)"
+     }
+    ]
+   }
+  ],
+  "naltrexone": [
+   {
+    "percent": 5,
+    "percent_max": 60,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "naltrexone",
+      "provenance": "verified",
+      "quote": "The bioavailability of naltrexone with oral administration is 5 to 60% due to extensive first-pass metabolism ."
+     }
+    ]
+   }
+  ],
+  "naratriptan": [
+   {
+    "percent": 70,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "63ea356f-0895-4540-b242-8e611eacd938",
+      "provenance": "verified",
+      "quote": "Absorption: Naratriptan is well absorbed, with about 70% oral bioavailability."
+     }
+    ]
+   }
+  ],
+  "nicotine": [
+   {
+    "percent": 80,
+    "percent_max": 90,
+    "route": "inhaled",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "nicotine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Inhalation : 80–90% Intranasal : 60–80% Transdermal : 68–100%"
+     }
+    ]
+   },
+   {
+    "percent": 60,
+    "percent_max": 80,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "nicotine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Inhalation : 80–90% Intranasal : 60–80% Transdermal : 68–100%"
+     }
+    ]
+   },
+   {
+    "percent": 68,
+    "percent_max": 100,
+    "route": "transdermal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "nicotine",
+      "provenance": "verified",
+      "quote": "Bioavailability | Inhalation : 80–90% Intranasal : 60–80% Transdermal : 68–100%"
+     }
+    ]
+   }
+  ],
+  "ondansetron": [
+   {
+    "percent": 55,
+    "percent_max": 60,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "60530882",
+      "provenance": "verified",
+      "quote": "La biodisponibilité moyenne chez les sujets masculins sains après administration d’un comprimé unique de 8 mg est approximativement de 55 à 60 %."
+     }
+    ]
+   }
+  ],
+  "oxetorone": [
+   {
+    "percent": 10,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "69768949",
+      "provenance": "verified",
+      "quote": "Après administration orale d'une dose unique, l'absorption est rapide, la biodisponibilité est d'environ 10%, le pic sanguin maximum est atteint en 4 heures."
+     }
+    ]
+   }
+  ],
+  "oxycodone": [
+   {
+    "percent": 60,
+    "percent_max": 87,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "oxycodone",
+      "provenance": "verified",
+      "quote": "The bioavailability of oral administration of oxycodone averages within a range of 60 to 87%, with rectal administration yielding the same results;"
+     }
+    ]
+   },
+   {
+    "percent": 77,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "oxycodone",
+      "provenance": "verified",
+      "quote": "Intranasal administration of oxycodone has a bioavailability of ~77%, the same half life as oral oxycodone, along with faster Tmax previously reported as 47% for nasal spray administration due to the solution in the study exceeding the 0.3- to 0.4-mL nasal mucosa limit."
+     }
+    ]
+   },
+   {
+    "percent": 55,
+    "route": "buccal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "oxycodone",
+      "provenance": "verified",
+      "quote": "Buccal bioavailability ~55%, Tmax ~60 min."
+     }
+    ]
+   }
+  ],
+  "oxymorphone": [
+   {
+    "percent": 10,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "oxymorphone",
+      "provenance": "verified",
+      "quote": "Bioavailability | By mouth: 10% Buccal: 28% Sublingual: 37.5% Intranasal: 43% IV/IM/IT: 100%"
+     }
+    ]
+   },
+   {
+    "percent": 28,
+    "route": "buccal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "oxymorphone",
+      "provenance": "verified",
+      "quote": "Bioavailability | By mouth: 10% Buccal: 28% Sublingual: 37.5% Intranasal: 43% IV/IM/IT: 100%"
+     }
+    ]
+   },
+   {
+    "percent": 37.5,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "oxymorphone",
+      "provenance": "verified",
+      "quote": "Bioavailability | By mouth: 10% Buccal: 28% Sublingual: 37.5% Intranasal: 43% IV/IM/IT: 100%"
+     }
+    ]
+   },
+   {
+    "percent": 43,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "oxymorphone",
+      "provenance": "verified",
+      "quote": "Bioavailability | By mouth: 10% Buccal: 28% Sublingual: 37.5% Intranasal: 43% IV/IM/IT: 100%"
+     }
+    ]
+   }
+  ],
+  "paliperidone": [
+   {
+    "percent": 28,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "71985eb4-07df-41c9-8b9a-85f39e92b7d0",
+      "provenance": "verified",
+      "quote": "The absolute oral bioavailability of paliperidone following paliperidone administration is 28%."
+     }
+    ]
+   }
+  ],
+  "palonosetron": [
+   {
+    "percent": 97,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+      "provenance": "verified",
+      "quote": "Following oral administration, the absolute bioavailability of palonosetron was approximately 97%."
+     }
+    ]
+   }
+  ],
+  "pentazocine": [
+   {
+    "percent": 20,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "pentazocine",
+      "provenance": "verified",
+      "quote": "Bioavailability | ~20% orally"
+     }
+    ]
+   }
+  ],
+  "pentobarbital": [
+   {
+    "percent": 70,
+    "percent_max": 90,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "pentobarbital",
+      "provenance": "verified",
+      "quote": "Bioavailability | 70–90% (oral); 90% (rectal)"
+     }
+    ]
+   },
+   {
+    "percent": 90,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "pentobarbital",
+      "provenance": "verified",
+      "quote": "Bioavailability | 70–90% (oral); 90% (rectal)"
+     }
+    ]
+   }
+  ],
+  "perphenazine": [
+   {
+    "percent": 40,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "perphenazine",
+      "provenance": "verified",
+      "quote": "Perphenazine has an oral bioavailability of approximately 40% and a half-life of 8 to 12 hours (up to 20 hours), and is usually given in 2 or 3 divided doses each day."
+     }
+    ]
+   }
+  ],
+  "pethidine": [
+   {
+    "percent": 50,
+    "percent_max": 60,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "pethidine",
+      "provenance": "verified",
+      "quote": "Bioavailability | 50–60% (Oral), 80–90% (Oral, in cases of hepatic impairment)"
+     }
+    ]
+   }
+  ],
+  "phenobarbital": [
+   {
+    "percent": 90,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "phenobarbital",
+      "provenance": "verified",
+      "quote": "Phenobarbital has an oral bioavailability of about 90%."
+     }
+    ]
+   }
+  ],
+  "phenytoin": [
+   {
+    "percent": 70,
+    "percent_max": 100,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "phenytoin",
+      "provenance": "verified",
+      "quote": "Bioavailability | 70–100% (oral), 24.4% (rectal)"
+     }
+    ]
+   },
+   {
+    "percent": 24.4,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "phenytoin",
+      "provenance": "verified",
+      "quote": "Bioavailability | 70–100% (oral), 24.4% (rectal)"
+     }
+    ]
+   }
+  ],
+  "propranolol": [
+   {
+    "percent": 25,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "propranolol",
+      "provenance": "verified",
+      "quote": "Its oral bioavailability is approximately 25%."
+     }
+    ]
+   },
+   {
+    "percent": 63,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "propranolol",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral : 25% Sublingual : 63% Intranasal : ~100%"
+     }
+    ]
+   },
+   {
+    "percent": 100,
+    "route": "intranasal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "propranolol",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral : 25% Sublingual : 63% Intranasal : ~100%"
+     }
+    ]
+   }
+  ],
+  "pseudoephedrine": [
+   {
+    "percent": 100,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "pseudoephedrine",
+      "provenance": "verified",
+      "quote": "Its oral bioavailability is approximately 100%."
+     }
+    ]
+   }
+  ],
+  "ramelteon": [
+   {
+    "percent": 1.8,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ramelteon",
+      "provenance": "verified",
+      "quote": "The total absorption of ramelteon is 84% while its oral bioavailability is 1.8%."
+     }
+    ]
+   }
+  ],
+  "rasagiline": [
+   {
+    "percent": 36,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "rasagiline",
+      "provenance": "verified",
+      "quote": "Rasagiline is rapidly absorbed from the gastrointestinal tract with oral administration and has approximately 36% absolute bioavailability ."
+     }
+    ]
+   }
+  ],
+  "risperidone": [
+   {
+    "percent": 70,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+      "provenance": "verified",
+      "quote": "The absolute oral bioavailability of risperidone is 70% (CV=25%)."
+     }
+    ]
+   }
+  ],
+  "rivastigmine": [
+   {
+    "percent": 40,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "rivastigmine",
+      "provenance": "verified",
+      "quote": "When given orally, rivastigmine is well absorbed, with a bioavailability of about 40% in the 3-mg dose."
+     }
+    ]
+   }
+  ],
+  "rizatriptan": [
+   {
+    "percent": 45,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
+      "provenance": "verified",
+      "quote": "The mean oral absolute bioavailability of the rizatriptan benzoate tablet is about 45% and mean peak plasma concentrations (Cmax) are reached in approximately 1-1.5 hours (Tmax)."
+     }
+    ]
+   }
+  ],
+  "rotigotine": [
+   {
+    "percent": 37,
+    "route": "transdermal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "rotigotine",
+      "provenance": "verified",
+      "quote": "Bioavailability | 37% (transdermal)"
+     }
+    ]
+   }
+  ],
+  "selegiline": [
+   {
+    "percent": 4,
+    "percent_max": 10,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "selegiline",
+      "provenance": "verified",
+      "quote": "The bioavailability of the oral form of selegiline is 4–10%, of the ODT is 5 to 8 times that of the oral form, and of the transdermal patch is 75%."
+     }
+    ]
+   },
+   {
+    "percent": 75,
+    "route": "transdermal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "selegiline",
+      "provenance": "verified",
+      "quote": "The bioavailability of the oral form of selegiline is 4–10%, of the ODT is 5 to 8 times that of the oral form, and of the transdermal patch is 75%."
+     }
+    ]
+   }
+  ],
+  "sildenafil": [
+   {
+    "percent": 41,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+      "provenance": "verified",
+      "quote": "Sildenafil tablets are rapidly absorbed after oral administration, with a mean absolute bioavailability of 41% (range 25 to 63%)."
+     }
+    ]
+   }
+  ],
+  "solriamfetol": [
+   {
+    "percent": 95,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "solriamfetol",
+      "provenance": "verified",
+      "quote": "The oral bioavailability of solriamfetol is approximately 95%."
+     }
+    ]
+   }
+  ],
+  "sufentanil": [
+   {
+    "percent": 53,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "sufentanil",
+      "provenance": "verified",
+      "quote": "Bioavailability | Sublingual: 53% IV/IM/SC: 100%"
+     }
+    ]
+   }
+  ],
+  "sulpiride": [
+   {
+    "percent": 25,
+    "percent_max": 35,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "62344129",
+      "provenance": "verified",
+      "quote": "La biodisponibilité des formes orales est de 25 à 35%, avec une forte variabilité inter-individuelle."
+     }
+    ]
+   }
+  ],
+  "sumatriptan": [
+   {
+    "percent": 14,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "64676030",
+      "provenance": "verified",
+      "quote": "La biodisponibilité absolue par voie orale est de 14% en moyenne."
+     }
+    ]
+   },
+   {
+    "percent": 96,
+    "route": "subcutaneous",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "sumatriptan",
+      "provenance": "verified",
+      "quote": "Bioavailability | 15% ( oral ); 96% ( subcutaneous )"
+     }
+    ]
+   }
+  ],
+  "tapentadol": [
+   {
+    "percent": 32,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "tapentadol",
+      "provenance": "verified",
+      "quote": "Bioavailability | 32% (oral)"
+     }
+    ]
+   }
+  ],
+  "tasimelteon": [
+   {
+    "percent": 38.3,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+      "provenance": "verified",
+      "quote": "The absolute oral bioavailability is 38.3%."
+     }
+    ]
+   }
+  ],
+  "thc": [
+   {
+    "percent": 6,
+    "percent_max": 20,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "tetrahydrocannabinol",
+      "provenance": "verified",
+      "quote": "Bioavailability | Oral: 6–20% Inhalation: 10–35%"
+     }
+    ]
+   },
+   {
+    "percent": 25,
+    "route": "inhaled",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "tetrahydrocannabinol",
+      "provenance": "verified",
+      "quote": "The bioavailability of THC when smoking or inhaling is approximately 25%, with a range of 2% to 56% (although most commonly between 10–35%)."
+     }
+    ]
+   }
+  ],
+  "tiagabine": [
+   {
+    "percent": 90,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "tiagabine",
+      "provenance": "verified",
+      "quote": "Tiagabine is nearly completely absorbed (>95%) and has an oral bioavailability of 90%."
+     }
+    ]
+   }
+  ],
+  "tiapride": [
+   {
+    "percent": 75,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "tiapride",
+      "provenance": "verified",
+      "quote": "Bioavailability | ~75% (oral) ( T max = 1 hour)"
+     }
+    ]
+   }
+  ],
+  "tizanidine": [
+   {
+    "percent": 40,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "a42f3479-f2c2-8214-d547-c5cae9bfed1e",
+      "provenance": "verified",
+      "quote": "The absolute oral bioavailability of tizanidine is approximately 40% (CV = 24%), due to extensive first-pass hepatic metabolism."
+     }
+    ]
+   }
+  ],
+  "tramadol": [
+   {
+    "percent": 75,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+      "provenance": "verified",
+      "quote": "The mean absolute bioavailability of a 100 mg oral dose is approximately 75%."
+     }
+    ]
+   },
+   {
+    "percent": 77,
+    "route": "rectal",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "tramadol",
+      "provenance": "verified",
+      "quote": "Bioavailability | 68% (by mouth), 77% (rectal), 100% (IM)"
+     }
+    ]
+   },
+   {
+    "percent": 100,
+    "route": "intramuscular",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "tramadol",
+      "provenance": "verified",
+      "quote": "Bioavailability | 68% (by mouth), 77% (rectal), 100% (IM)"
+     }
+    ]
+   }
+  ],
+  "trazodone": [
+   {
+    "percent": 63,
+    "percent_max": 80,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "trazodone",
+      "provenance": "verified",
+      "quote": "Following oral administration, the absolute bioavailability of trazodone is estimated between 63% and 80%, primarily limited by first-pass metabolism."
+     }
+    ]
+   }
+  ],
+  "triazolam": [
+   {
+    "percent": 44,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "triazolam",
+      "provenance": "verified",
+      "quote": "Bioavailability | 44% (oral route), 53% (sublingual)"
+     }
+    ]
+   },
+   {
+    "percent": 53,
+    "route": "sublingual",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "triazolam",
+      "provenance": "verified",
+      "quote": "Bioavailability | 44% (oral route), 53% (sublingual)"
+     }
+    ]
+   }
+  ],
   "tropatepine": [
    {
     "percent": 76.1,
@@ -10,6 +2258,146 @@
       "page": "bun1997",
       "provenance": "verified",
       "quote": "A bioavailability of approximately 76.1 ± 24% is good for oral administration."
+     }
+    ]
+   }
+  ],
+  "vilazodone": [
+   {
+    "percent": 72,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "vilazodone",
+      "provenance": "verified",
+      "quote": "Bioavailability | 72% (oral, with food)"
+     }
+    ]
+   }
+  ],
+  "vortioxetine": [
+   {
+    "percent": 75,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "vortioxetine",
+      "provenance": "verified",
+      "quote": "Vortioxetine is well- absorbed when taken orally and has an oral bioavailability of 75%."
+     }
+    ]
+   }
+  ],
+  "zaleplon": [
+   {
+    "percent": 30,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "zaleplon",
+      "provenance": "verified",
+      "quote": "Bioavailability | 30% (oral)"
+     }
+    ]
+   }
+  ],
+  "ziprasidone": [
+   {
+    "percent": 100,
+    "route": "intramuscular",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ziprasidone",
+      "provenance": "verified",
+      "quote": "The systemic bioavailability of ziprasidone is 100% when administered intramuscularly and 60% when administered orally without food."
+     }
+    ]
+   },
+   {
+    "percent": 60,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "ziprasidone",
+      "provenance": "verified",
+      "quote": "The systemic bioavailability of ziprasidone is 100% when administered intramuscularly and 60% when administered orally without food."
+     }
+    ]
+   }
+  ],
+  "zolmitriptan": [
+   {
+    "percent": 40,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "bdpm",
+      "page": "68232350",
+      "provenance": "verified",
+      "quote": "Après administration orale, le zolmitriptan est rapidement absorbé chez l'homme (absorption ³ 64 %) avec une biodisponibilité de l’ordre de 40 %."
+     }
+    ]
+   }
+  ],
+  "zolpidem": [
+   {
+    "percent": 70,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "zolpidem",
+      "provenance": "verified",
+      "quote": "Bioavailability | 70% (by mouth)"
+     }
+    ]
+   }
+  ],
+  "zopiclone": [
+   {
+    "percent": 75,
+    "percent_max": 80,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "zopiclone",
+      "provenance": "verified",
+      "quote": "After oral administration, zopiclone is rapidly absorbed, with a bioavailability around 75–80%."
+     }
+    ]
+   }
+  ],
+  "zotepine": [
+   {
+    "percent": 7,
+    "percent_max": 13,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "zotepine",
+      "provenance": "verified",
+      "quote": "Bioavailability | 7–13% (oral)"
+     }
+    ]
+   }
+  ],
+  "zuclopenthixol": [
+   {
+    "percent": 49,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "wikipedia_pharm",
+      "page": "zuclopenthixol",
+      "provenance": "verified",
+      "quote": "Bioavailability | 49% (oral)"
      }
     ]
    }
