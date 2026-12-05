@@ -1,6 +1,36 @@
 {
   "versions": [
     {
+      "version": "3.198.0",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "added",
+          "text": "New beta \"Bioavailability\" section on drug pages, right after Excretion: the share of a dose that reaches the bloodstream, one row per route (\"Oral: 76.1%\"), each figure quoted from its source sentence with its own grade pill",
+          "commits": [
+            "5e8d213e",
+            "ee4e1264",
+            "8bad87a1"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "Bioavailability is also listed in the node browser and on the Markdown pages for AI agents (llms.txt and the /api/ drug pages)",
+          "commits": [
+            "8bad87a1",
+            "85f56ba8"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Tropatepine (Lepticur) is the first drug with a bioavailability: about 76% by mouth, from the 1997 pharmacokinetics study by Bun et al.",
+          "commits": [
+            "97736262"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.197.1",
       "date": "2026-12-05",
       "entries": [
