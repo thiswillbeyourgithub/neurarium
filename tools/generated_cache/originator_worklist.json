@@ -1,5 +1,5 @@
 {
- "instructions": "drugs: per drug answer {index, name, company} or null. `index` picks the candidate that says WHO discovered / first synthesized / developed the drug; `name` is the company or lab exactly as that sentence writes it (a verbatim substring, e.g. 'Lundbeck', 'Rhône-Poulenc'); `company` is the COMPANY_ARTICLES slug of that company's own article, or null. A person alone, a university or a government lab counts only as stated; a later licensee or marketer is not the originator. companies: per slug answer {country: {index, country} | null, now: {index, name} | null}: `country` is the vocabulary id of where the company is based, from a Headquarters row or a sentence naming it; `now` is the company's current name ONLY when a candidate says it was acquired / merged / renamed into it (`name` verbatim); a chain over several sentences is {picks: [{index, qid}, ...], name}. Every pick that names a candidate by `index` also copies that candidate's `qid` verbatim beside it.",
+ "instructions": "drugs: per drug answer {index, name, company} or null. `index` picks the candidate that says WHO discovered / first synthesized / developed the drug, or holds its original patent (French candidates too: découvert, mis au point, brevet); `name` is the company or lab exactly as that sentence writes it (a verbatim substring, e.g. 'Lundbeck', 'Rhône-Poulenc'); `company` is the COMPANY_ARTICLES slug of that company's own article, or null. A person alone, a university or a government lab counts only as stated; a later licensee, marketer or formulation patentee is not the originator. Optional `country` (vocabulary id) only when no company article applies and the picked sentence itself says where the drug was created. companies: per slug answer {country: {index, country} | null, now: {index, name} | null}: `country` is the vocabulary id of where the company is based, from a Headquarters row or a sentence naming it; `now` is the company's current name ONLY when a candidate says it was acquired / merged / renamed into it (`name` verbatim); a chain over several sentences is {picks: [{index, qid}, ...], name}. Every pick that names a candidate by `index` also copies that candidate's `qid` verbatim beside it.",
  "vocabulary": {
   "countries": {
    "us": "United States",
@@ -68,6 +68,24 @@
      "page": "agomelatine",
      "line": "However, the development for the US market was discontinued in October 2011, when the results from the last of those trials became available.",
      "qid": "fb11d563"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "agom_latine",
+     "line": "L'agomélatine a été développée par les Laboratoires Servier dans les années 1990 et 2000.",
+     "qid": "ca7f676c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "agom_latine",
+     "line": "Le brevet a été déposé en 1990 .",
+     "qid": "e1d7c167"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "agom_latine",
+     "line": "En mars 2006 , Novartis acquiert les droits pour développer et commercialiser le produit aux États-Unis , mais abandonne le développement pour ce marché en octobre 2011 .",
+     "qid": "f14febfd"
     }
    ]
   },
@@ -121,6 +139,48 @@
      "page": "alpidem",
      "line": "The developmental code name of alpidem was SL 80.0342 .",
      "qid": "601d19bd"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "alpidem",
+     "line": "Il était également en cours de développement pour une utilisation dans d’autres pays dans les années 1990, mais le développement a été interrompu et le médicament n’a jamais été commercialisé dans aucun autre pays , .",
+     "qid": "92bf3650"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "alpidem",
+     "line": "L'alpidem a été développé par Synthélabo Recherche (devenu Sanofi-Synthélabo et aujourd'hui Sanofi-Aventis ) , .",
+     "qid": "d4a5593e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "alpidem",
+     "line": "Il a été développé sous le nom de code SL 80.0342 et a été décrit pour la première fois dans la littérature en 1982 , , , .",
+     "qid": "a8c4dfda"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "alpidem",
+     "line": "Il a également été développé dans les années 1990 pour une utilisation dans d'autres pays, tels que les États-Unis , ainsi que dans des pays européens comme l' Allemagne , les Pays-Bas et l' Espagne .",
+     "qid": "c5018743"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "alpidem",
+     "line": "Cependant, le développement aux États-Unis a été interrompu en 1992 en raison de « résultats divergents » , .",
+     "qid": "9d2c0fcc"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "alpidem",
+     "line": "Tout développement dans d’autres pays a été interrompu en 1999 .",
+     "qid": "9e67d97b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "alpidem",
+     "line": "Le nom de code de développement de l'alpidem était SL 80.0342 , .",
+     "qid": "5d3fd084"
     }
    ]
   },
@@ -132,6 +192,12 @@
      "page": "alprazolam",
      "line": "Alprazolam was developed by Jackson Hester Jr.",
      "qid": "a0afe949"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "alprazolam",
+     "line": "at the Upjohn Company and patented in 1971 and approved for medical use in the United States in 1981.",
+     "qid": "2e72fcdf"
     }
    ]
   },
@@ -143,12 +209,24 @@
      "page": "amantadine",
      "line": "In 1968, its antiparkinsonian effects were serendipitously discovered.",
      "qid": "105cd153"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "amantadine",
+     "line": "En 1969, on a aussi découvert par accident que cette molécule diminuait les symptômes de la maladie de Parkinson, les syndromes extrapyramidaux iatrogènes (par exemple à cause des neuroleptiques ) et l' akathisie .",
+     "qid": "b1176776"
     }
    ]
   },
   "amisulpride": {
    "name": "Amisulpride",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "amisulpride",
+     "line": "Its patent expired by 2008, and generic formulations became available.",
+     "qid": "c399e5f4"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "amisulpride",
@@ -194,6 +272,12 @@
      "page": "amobarbital",
      "line": "If amobarbital is taken for extended periods of time, physical and psychological dependence can develop.",
      "qid": "4be9b05a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "amobarbital",
+     "line": "Synthétisé pour la première fois en Allemagne et commercialisé pour la première fois en 1923 aux États-Unis par Eli Lilly , il est considéré comme un barbiturique à durée d'action intermédiaire.",
+     "qid": "ed8f1ede"
     }
    ]
   },
@@ -205,6 +289,24 @@
      "page": "amphetamine",
      "line": "Amphetamine was discovered as a chemical in 1887 by Lazăr Edeleanu , and then as a drug in the late 1920s.",
      "qid": "a956c36a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "amph_tamine",
+     "line": "La première synthèse d' amphétamines fut réalisée le 18 janvier 1887 par le chimiste roumain Lazăr Edeleanu , qui lui donna le nom de phénylisopropylamine mais cette découverte tomba dans l'oubli.",
+     "qid": "df93b3ac"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "amph_tamine",
+     "line": "Les recherches reprirent de nombreuses années plus tard et l'amphétamine fut à nouveau découverte lors de recherches d'un produit ayant des propriétés bronchodilatatrices , par le chimiste américain Gordon Alles .",
+     "qid": "c02f6de7"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "amph_tamine",
+     "line": "En 1932, après le rachat du brevet, elle fut lancée sur le marché par le laboratoire Smith, Kline & French sous le nom générique de Benzédrine et prescrite comme bronchodilatateur , .",
+     "qid": "83df2aaa"
     }
    ]
   },
@@ -244,6 +346,24 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "aripiprazole",
+     "line": "Otsuka's US patent on aripiprazole expired on 20 October 2014, but due to a pediatric extension, a generic did not become available until 20 April 2015.",
+     "qid": "5a779319"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "aripiprazole",
+     "line": "Barr Laboratories (now Teva Pharmaceuticals ) initiated a patent challenge under the Hatch-Waxman Act in March 2007.",
+     "qid": "19d53634"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "aripiprazole",
+     "line": "Otsuka's European patent EP0367141 which would have expired on 26 October 2009, was extended by a Supplementary Protection Certificate (SPC) to 26 October 2014., The UK Intellectual Property Office decided on 4 March 2015 that the SPC could not be further extended by six months under Regulation (EC) No 1901/2006.",
+     "qid": "67618adb"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "aripiprazole",
      "line": "The introduction of aripiprazole has led to a paradigm shift from a dopamine antagonist-based approach to a dopamine agonist -based approach for antipsychotic drug development.",
      "qid": "7cd45451"
     }
@@ -257,6 +377,18 @@
      "page": "armodafinil",
      "line": "Adrafinil was discovered by the pharmaceutical company Lafon in France in 1974.",
      "qid": "b963b7d6"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "armodafinil",
+     "line": "Modafinil was then patented in 1979.",
+     "qid": "c0d595a8"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "armodafinil",
+     "line": "Armodafinil was patented in 1987.",
+     "qid": "a5ffd891"
     }
    ]
   },
@@ -266,8 +398,32 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "atomoxetine",
+     "line": "Atomoxetine is manufactured, marketed, and sold in the United States as the hydrochloride salt (atomoxetine HCl) under the brand name Strattera by Eli Lilly and Company , the original patent -filing company and current U.S.",
+     "qid": "00473357"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "atomoxetine",
+     "line": "patent owner.",
+     "qid": "d0f89d14"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "atomoxetine",
      "line": "Atomoxetine was initially intended to be developed as an antidepressant, but it was found to be insufficiently efficacious for treating depression.",
      "qid": "d3faa869"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "atomoxetine",
+     "line": "Its patent expired in May 2017.",
+     "qid": "e534e8ae"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "atomoxetine",
+     "line": "On 12 August 2010, Lilly lost a lawsuit that challenged its patent on Strattera, increasing the likelihood of an earlier entry of a generic into the US market.",
+     "qid": "2ea1b58b"
     }
    ]
   },
@@ -279,6 +435,24 @@
      "page": "baclofen",
      "line": "It was first synthesized at Ciba-Geigy by the Swiss chemist Heinrich Keberle in 1962.",
      "qid": "16365c84"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "baclof_ne",
+     "line": "Ce médicament visant originellement l' épilepsie fut d'abord synthétisé en 1962 par le chimiste suisse Heinrich Keberle de Ciba-Geigy .",
+     "qid": "517db11d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "baclof_ne",
+     "line": "directement au niveau de la moelle épinière ) a été développé pour contourner les difficultés liées à l'administration de fortes doses orales ayant trop d'effets indésirables.",
+     "qid": "0aaea39e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "baclof_ne",
+     "line": "Il publie alors sa propre expérience et sa découverte dans une revue médicale en 2004 et appelle à la mise en place d' essais cliniques utilisant les fortes doses de baclofène qu'il avait lui-même appliquées .",
+     "qid": "27e70468"
     }
    ]
   },
@@ -301,6 +475,30 @@
      "page": "biperiden",
      "line": "Biperiden was synthesized by the German chemist W.",
      "qid": "2bb461c0"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "biperiden",
+     "line": "In March 1953 a patent was applied for in Germany and subsequently in many other countries.",
+     "qid": "3f21e58c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "biperiden",
+     "line": "A US patent application was filed in March 1954 and granted in April 1957.",
+     "qid": "771f538e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "bip_rid_ne",
+     "line": "Le bipéridène a été synthétisé pour la première fois par le chimiste allemand Wilfried Klavehn de Knoll AG (en) ( Allemagne ).",
+     "qid": "25ffee77"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "bip_rid_ne",
+     "line": "Klavehn a fait breveter la synthèse en mars 1953 .",
+     "qid": "28c89d24"
     }
    ]
   },
@@ -363,6 +561,17 @@
     }
    ]
   },
+  "brexanolone": {
+   "name": "Brexanolone",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "allopr_gnanolone",
+     "line": "Son analogue 3β-méthylé, la ganaxolone est en cours de développement pour le traitement de certaines formes d'épilepsie.",
+     "qid": "6cadc663"
+    }
+   ]
+  },
   "brexpiprazole": {
    "name": "Brexpiprazole",
    "candidates": [
@@ -371,6 +580,59 @@
      "page": "brexpiprazole",
      "line": "Brexpiprazole was developed by Otsuka and Lundbeck , and is considered to be a successor to aripiprazole (Abilify).",
      "qid": "16f7a9eb"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "brexpiprazole",
+     "line": "A generic version was approved in August 2022, but is not yet available for sale due to multiple remaining patents expiring through 2029.",
+     "qid": "16941c71"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "brexpiprazole",
+     "line": "patent 8,071,600",
+     "qid": "794a80c3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "brexpiprazole",
+     "line": "Canadian patent: 2620688",
+     "qid": "d9c9c2bf"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "brexpiprazole",
+     "line": "Le brexpiprazole (code produit : OPC-34712 ) est un médicament antipsychotique de troisième génération , agoniste partiel des récepteurs de dopamine D 2 développé par Otsuka et Lundbeck .",
+     "qid": "829412b2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "brexpiprazole",
+     "line": "Pour Ostuka, le brexpiprazole est destiné à être le successeur de l'aripiprazole , dont le brevet américain a expiré en 2014 .",
+     "qid": "7d4bbdc6"
+    }
+   ]
+  },
+  "bromazepam": {
+   "name": "Bromazepam",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "bromazepam",
+     "line": "It was patented in 1961 by Roche and approved for medical use in 1974.",
+     "qid": "18d3ae09"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "bromaz_pam",
+     "line": "Le bromazépam , est un médicament anxiolytique appartenant à la classe des benzodiazépines découvert par le laboratoire Roche en 1963 .",
+     "qid": "a06204a5"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "bromaz_pam",
+     "line": "Son développement clinique date des années 1970 , .",
+     "qid": "f4a20888"
     }
    ]
   },
@@ -385,9 +647,26 @@
     }
    ]
   },
+  "brotizolam": {
+   "name": "Brotizolam",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "brotizolam",
+     "line": "It was patented in 1974 and came into medical use in 1984.",
+     "qid": "97c3a917"
+    }
+   ]
+  },
   "buprenorphine": {
    "name": "Buprenorphine",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "buprenorphine",
+     "line": "Buprenorphine was patented in 1965, FDA approved for medical use as an analgesic in 1981, and FDA approved for treating opioid use disorder in 2002.",
+     "qid": "f0392b51"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "buprenorphine",
@@ -422,6 +701,12 @@
      "page": "bupropion",
      "line": "Bupropion was invented by Nariman Mehta of Burroughs Wellcome (now GlaxoSmithKline ) in 1969, and the US patent for it was granted in 1974.",
      "qid": "ab6039ac"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "bupropion",
+     "line": "Initialement découvert et vendu comme antidépresseur, le bupropion a par la suite montré une certaine efficacité dans le sevrage tabagique.",
+     "qid": "31512a62"
     }
    ]
   },
@@ -445,6 +730,12 @@
      "page": "buspirone",
      "line": "It was initially developed as an antipsychotic acting on the D 2 receptor but was found to be ineffective in the treatment of psychosis ;",
      "qid": "72d2015b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "buspirone",
+     "line": "The patent expired in 2001, and buspirone is available as a generic drug .",
+     "qid": "3888cf84"
     }
    ]
   },
@@ -456,6 +747,12 @@
      "page": "butobarbital",
      "line": "It was developed by Poulenc Brothers (now part of Sanofi) in 1921.",
      "qid": "b9ef1980"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "butobarbital",
+     "line": "Il a été développé en 1921 par les établissements Poulenc frères (devenus par la suite le groupe Rhône-Poulenc ) .",
+     "qid": "c86f59d5"
     }
    ]
   },
@@ -497,6 +794,42 @@
      "page": "caffeine",
      "line": "a \" total synthesis \"), and two years later, he also derived the structural formula of the compound.",
      "qid": "f80f01c4"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "caf_ine",
+     "line": "Les premiers peuples ont découvert que mâcher les graines, l'écorce ou les racines de certaines plantes diminuait provisoirement la fatigue, et stimulait la vigilance ou améliorait l'humeur.",
+     "qid": "5f4bffb8"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "caf_ine",
+     "line": "De nombreuses cultures ont des légendes qui attribuent la découverte de telles plantes à des gens vivant il y a des milliers d'années.",
+     "qid": "b1fb62bf"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "caf_ine",
+     "line": "D'après une légende chinoise populaire, l' empereur de Chine Shennong a accidentellement découvert que, quand des feuilles étaient plongées dans de l'eau bouillante, une boisson caféinée, parfumée et reconstituante en résultait , , .",
+     "qid": "8e2ed87e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "caf_ine",
+     "line": "Une légende populaire attribue sa découverte à un gardien de chèvre nommé Kaldi, qui observa que ses chèvres devenaient euphoriques et restaient éveillées la nuit après avoir brouté des caféiers.",
+     "qid": "005ade8d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "caf_ine",
+     "line": "Durant cette période, des cafés ont été créés, les premiers étant ouverts à Constantinople et Venise .",
+     "qid": "fd795b8c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "caf_ine",
+     "line": "Récemment , on a fabriqué des alcools (maintenant interdits aux États-Unis ), des boissons énergisantes, des gommes, des poudres de thé ou granules de thé, des chewing-gums (dont un modèle breveté à relargage contrôlé ) contenant de la caféine et il a même été proposé de faire un spray nasal de microparticules .",
+     "qid": "440cf4fb"
     }
    ]
   },
@@ -508,6 +841,12 @@
      "page": "calcium_carbimide",
      "line": "Temposil was developed by Drs.",
      "qid": "60d3af95"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "calcium_carbimide",
+     "line": "It was patented in 1955 by the Alcoholism Research Foundation of Ontario.",
+     "qid": "7e5661c2"
     }
    ]
   },
@@ -531,6 +870,18 @@
      "page": "carbamazepine",
      "line": "Carbamazepine was discovered by chemist Walter Schindler at J.R.",
      "qid": "c1027cf1"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "carbamaz_pine",
+     "line": "Le coût de gros dans le monde en développement est d'environ 0,07 $ US à 0,24 $ US par jour en 2015.",
+     "qid": "de3f2648"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "carbamaz_pine",
+     "line": "La carbamazépine a été découverte par Walter Schindler en Suisse, en 1953 .",
+     "qid": "5b9763b0"
     }
    ]
   },
@@ -542,6 +893,24 @@
      "page": "cariprazine",
      "line": "Cariprazine , sold under the brand name Vraylar among others, is an atypical antipsychotic developed by Gedeon Richter , which is used in the treatment of schizophrenia and bipolar disorder .",
      "qid": "31a70720"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "cariprazine",
+     "line": "It was approved as a generic medication in 2022, but is covered by patents until 2029.",
+     "qid": "938fcd3f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "cariprazine",
+     "line": "La cariprazine (RGH-188) est un médicament antipsychotique de troisième génération découvert par Gedeon Richter .",
+     "qid": "db777f1f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "cariprazine",
+     "line": "Forest Laboratories a acquis en 2004 une licence pour le développement et les droits exclusifs de commercialisation aux États-Unis .",
+     "qid": "87515c0e"
     }
    ]
   },
@@ -595,12 +964,24 @@
      "page": "chloral_hydrate",
      "line": "In the 1930s, pentobarbital and secobarbital (better known by their original brand names Nembutal and Seconal, respectively) were synthesized.",
      "qid": "6a540bbb"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "hydrate_de_chloral",
+     "line": "Cette molécule peut produire un cocristal et est polymorphe (plusieurs formes peuvent en être synthétisées (forme α et forme β) )",
+     "qid": "3f628122"
     }
    ]
   },
   "chlordiazepoxide": {
    "name": "Chlordiazepoxide",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "chlordiazepoxide",
+     "line": "Chlordiazepoxide was patented in 1958 and approved for medical use in 1960.",
+     "qid": "f5a53040"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "chlordiazepoxide",
@@ -642,6 +1023,12 @@
      "page": "chlordiazepoxide",
      "line": "The discovery of Librium in 1957 was due largely to the dedicated work and observational ability of a gifted technician, Beryl Kappell.",
      "qid": "5bffe2a0"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlordiaz_poxide",
+     "line": "C'est la première benzodiazépine découverte, en 1957.",
+     "qid": "78191b2f"
     }
    ]
   },
@@ -671,6 +1058,54 @@
      "page": "chlorpromazine",
      "line": "From chlorpromazine several other similar antipsychotics were developed, leading to the discovery of antidepressants .",
      "qid": "46bacdf3"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorpromazine",
+     "line": "Nommé à l'origine \"4560 RP\" par son développeur la société pharmaceutique Rhône-Poulenc , elle fut vendue sous forme de chlorhydrate de chlorpromazine, dénommée Largactil en Europe et Thorazine aux États-Unis .",
+     "qid": "a348bd8e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorpromazine",
+     "line": "À partir du noyau de phénothiazine, c'est toute une série d' antihistaminiques (antiallergiques) qui ont été mis au point, comme le Phénergan ( prométhazine ), l' Antergan , etc.",
+     "qid": "178f4602"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorpromazine",
+     "line": "Après la découverte par Henry Dale , en 1910, du rôle de l' histamine dans le choc anaphylactique , les chercheurs s'intéressèrent aux antihistaminiques de synthèse.",
+     "qid": "ba3809da"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorpromazine",
+     "line": "Aux côtés d’Ernest Fourneau à l'Institut Pasteur, la biochimiste française Anne-Marie Staub a mené des recherches qui ont permis la mise au point des premiers antihistaminiques.",
+     "qid": "443e32b7"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorpromazine",
+     "line": "Dans le prolongement de ces découvertes, Halpern obtint, en 1942, la phenbenzamine, médicament actif et peu toxique.",
+     "qid": "2dba1859"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorpromazine",
+     "line": "Néanmoins, l'usage de la chlorpromazine amène Deniker et Delay à repenser totalement la catégorisation des molécules à effet psychotrope et à inventer le terme de « neuroleptique ».",
+     "qid": "e29a31b2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorpromazine",
+     "line": "Cette découverte majeure des qualités centrales d'une molécule issue des phénothiazines ne fera pourtant pas l'objet d'un prix Nobel pour Henri Laborit .",
+     "qid": "74832886"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorpromazine",
+     "line": "Il partagera le prix Albert-Lasker (petit Nobel américain) avec Lehman et Deniker en 1957 , tandis que Daniel Bovet obtient le prix Nobel la même année pour la découverte des antihistaminiques .",
+     "qid": "ade3105a"
     }
    ]
   },
@@ -682,6 +1117,12 @@
      "page": "chlorprothixene",
      "line": "Chlorprothixene was the first of the thioxanthene antipsychotics to be synthesized.",
      "qid": "72aa9e28"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "chlorprothix_ne",
+     "line": "Le chlorprothixène ( Truxal , Cloxan , Taractan ) est un antipsychotique de première génération appartenant à la classe des thioxanthènes , et le premier à avoir été synthétisé .",
+     "qid": "84c91a1c"
     }
    ]
   },
@@ -693,12 +1134,48 @@
      "page": "citalopram",
      "line": "Citalopram was first synthesized in 1972 by chemist Klaus Bøgesø and his research group at the pharmaceutical company Lundbeck and was first marketed in 1989 in Denmark.",
      "qid": "ec4ae87c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "citalopram",
+     "line": "The original patent expired in 2003, allowing other companies to legally produce and market generic versions.",
+     "qid": "a007af11"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "citalopram",
+     "line": "This was in response to Lundbeck entering an agreement with the companies to delay their sales of generic citalopram after Lundbeck's patent on the drug had expired, thus reducing competition in breach of European antitrust law .",
+     "qid": "935fb49e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "citalopram",
+     "line": "Le citalopram a été découvert en 1976 par le laboratoire pharmaceutique Lundbeck .",
+     "qid": "1ef05230"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "citalopram",
+     "line": "Le brevet sur le citalopram étant tombé dans le domaine public en 1997, le laboratoire Lundbeck a alors racheté tous les laboratoires avancés dans le développement des génériques du citalopram, pour interrompre leurs projets, et offert une indemnité aux autres pour qu’ils renoncent à le commercialiser.",
+     "qid": "f2b48021"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "citalopram",
+     "line": "En 2014, le brevet du Seroplex tombe à son tour dans le domaine public, et le laboratoire Lundbeck lance un nouvel antidépresseur, le Brintellix qui reçoit lui aussi un avis défavorable du fait qu'il n'apporte pas de progrès thérapeutique par rapport au Seroplex .",
+     "qid": "bd95da8f"
     }
    ]
   },
   "clobazam": {
    "name": "Clobazam",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "clobazam",
+     "line": "Clobazam is a 1,5-benzodiazepine with unique pharmacological characteristics that was patented in 1968.",
+     "qid": "858fd31b"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "clobazam",
@@ -721,6 +1198,12 @@
      "page": "clomethiazole",
      "line": "Clomethiazole (also called chlormethiazole ) is a sedative and hypnotic originally developed by Hoffmann-La Roche in the 1930s.",
      "qid": "7a23970d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clom_thiazole",
+     "line": "Clométhiazole (également appelé Chlorméthiazole ) est un sédatif et hypnotique développé à l'origine par Hoffmann-La Roche dans les années 1930 .",
+     "qid": "67cc5855"
     }
    ]
   },
@@ -738,6 +1221,51 @@
      "page": "clomipramine",
      "line": "Clomipramine was developed by Geigy as a chlorinated derivative of imipramine .",
      "qid": "b6ac68b4"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "clomipramine",
+     "line": "It was first referenced in the literature in 1961 and was patented in 1963.",
+     "qid": "061fe37e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clomipramine",
+     "line": "Il a été développé dans les années 1960 par le fabricant suisse Geigy (aujourd'hui Novartis ) et est resté en usage dans le monde entier depuis lors.",
+     "qid": "2ffa8aac"
+    }
+   ]
+  },
+  "clonazepam": {
+   "name": "Clonazepam",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "clonazepam",
+     "line": "Clonazepam was patented in 1960 and approved in 1975 in the United States from Roche .",
+     "qid": "fb1a8336"
+    }
+   ]
+  },
+  "clonidine": {
+   "name": "Clonidine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "clonidine",
+     "line": "Clonidine was patented in 1961 and came into medical use in 1966.",
+     "qid": "cad5b6bf"
+    }
+   ]
+  },
+  "clorazepate": {
+   "name": "Clorazepate",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "clorazepate",
+     "line": "It was patented in 1965 and approved for medical use in 1967.",
+     "qid": "5976ebc5"
     }
    ]
   },
@@ -761,6 +1289,60 @@
      "page": "clozapine",
      "line": "Furthermore, Northcott's sister, Kate Northcott Spall, successfully lobbied for the Medicines and Healthcare products Regulatory Agency (MHRA) to review the drug and collaborated with the Royal College of Psychiatrists to develop \"Wim's Protocol,\" a safety initiative to guide safer clozapine monitoring practices.",
      "qid": "7fd1d020"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "Découverte dans les années 1950, il s'agit du premier antipsychotique atypique .",
+     "qid": "5447629c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "La clozapine est disponible sous forme de générique , le brevet original (sous le nom de Leponex) ayant expiré dans les années 1990 .",
+     "qid": "fc7c6333"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "La découverte des effets antipsychotiques de la chlorpromazine en 1952, synthétisée deux ans plus tôt par Paul Charpentier , permet une révolution de la neuropsychiatrie .",
+     "qid": "fd766c5b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "Plusieurs antipsychotiques sont alors développés en espérant diminuer les effets indésirables particulièrement handicapant de la chlorpromazine.",
+     "qid": "07289127"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "La lévomépromazine est utilisée en essai clinique dès 1956 , puis l' halopéridol est synthétisé en février 1958 .",
+     "qid": "c1368c97"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "De très nombreux antipsychotiques sont découverts et utilisés dans les années 1960, mais aucun ne parvient à réellement s'affranchir des effets extrapyramidaux .",
+     "qid": "7ce65bc6"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "La découverte de l' imipramine , un antidépresseur tricyclique , incite les laboratoires Wander à rechercher d'autres antidépresseurs de ce type en 1958 .",
+     "qid": "36e02073"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "C'est ainsi que sera synthétisée pour la première fois la clozapine en 1959 .",
+     "qid": "c3b615f9"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "clozapine",
+     "line": "Ce changement de paradigme a ainsi permis le développement de nouvelles molécules comme la rispéridone en 1996, l' amisulpride à la fin des années 1990, l’ olanzapine en 1999 ou encore la quétiapine en 2006.",
+     "qid": "b53d6ccf"
     }
    ]
   },
@@ -790,6 +1372,42 @@
      "page": "cocaine",
      "line": "There is increasing support for shifting toward drug policies that focus on sustainable development and human rights instead of punitive measures.",
      "qid": "2ab78c3e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "coca_ne",
+     "line": "Des traces ont été découvertes en 1992 sur des momies égyptiennes, cependant la quantité était à la limite technique de détection et on ne peut expliquer comment une telle substance aurait pu être présente en Égypte au cours de l'Antiquité, alors qu'une contamination à l'époque moderne est possible , .",
+     "qid": "4f5b8739"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "coca_ne",
+     "line": "Des premiers dérivés de synthèse sont mis au point : l' eucaïne de Georg Merling , lancée par Schering à Berlin en 1897, l'orthoforme et le néo-orthoforme d' Alfred Einhorn et sa nirvanine , produite en 1898 par les usines de colorants de Hoechst , la benzocaïne , peu soluble, synthétisée chez Eduard Ritsert à Eberbach en 1902, et enfin la stovaïne d' Ernest Fourneau (1904) et la novocaïne d'Einhorn (1906).",
+     "qid": "0e7af223"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "coca_ne",
+     "line": "Non seulement Fleischl continuera à prendre de la morphine, mais il développera une telle dépendance à la cocaïne qu'il sera contacté par le laboratoire Merck qui « avait remarqué son importante consommation de cocaïne et voulait apprendre ce qu'il savait au sujet de la valeur thérapeutique de ce remède » .",
+     "qid": "ca3a15a8"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "coca_ne",
+     "line": "En 1871, le marché est dominé par une marque restée célèbre : le vin Mariani , du nom du pharmacien Angelo Mariani qui eut l'idée de commercialiser ce vin associé à un médecin , Charles Fauvel, ce qui lui confère une légitimité médicale (et autorise l'émission d'un brevet ).",
+     "qid": "778dc75c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "coca_ne",
+     "line": "Inventé en Corse en 1863, issu du mélange de vin de Bordeaux et d'extrait de coca, ce vin n’est qu’une des nombreuses productions de Mariani puisqu'en 1890, son officine du boulevard Haussmann à Paris , qui ne désemplit guère, propose des pastilles à la cocaïne, des infusions de cocaïer, du vin, un élixir, des toniques et ce, en vantant la coca et ses applications thérapeutiques.",
+     "qid": "e16720e4"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "coca_ne",
+     "line": "Quant au Coca-Cola , il est créé à l'origine (en 1886) pour satisfaire à la demande du marché américain pour une boisson populaire à base de cocaïne, mais ne donnant pas prise aux critiques des ligues de tempérance qui s'insurgent précisément contre les produits Mariani.",
+     "qid": "dccb1358"
     }
    ]
   },
@@ -801,6 +1419,46 @@
      "page": "cyclobarbital",
      "line": "Cyclobarbital , cyclobarbitol or cyclobarbitone is a barbiturate derivative developed in the early 1920s in Germany .",
      "qid": "0372a57c"
+    }
+   ]
+  },
+  "cyproheptadine": {
+   "name": "Cyproheptadine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "cyproheptadine",
+     "line": "Cyproheptadine was patented in 1959 and came into medical use in 1961.",
+     "qid": "71c4ebb7"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "cyproheptadine",
+     "line": "Cyproheptadine was patented in 1959 and was introduced for medical use in 1961.",
+     "qid": "b8068a26"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "cyproheptadine",
+     "line": "Il a été breveté en 1959 et est entré dans l'utilisation médicale en 1961 .",
+     "qid": "e9059d97"
+    }
+   ]
+  },
+  "cytisine": {
+   "name": "Cytisine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "cytisine",
+     "line": "La molécule a été découverte en 1818 et isolée en 1865 .",
+     "qid": "5f7667ed"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "cytisine",
+     "line": "Son activité nicotinique a été découverte dès 1912 .",
+     "qid": "31864ea4"
     }
    ]
   },
@@ -824,6 +1482,24 @@
      "page": "daridorexant",
      "line": "It was in development for 25 years by the husband-wife team Jean-Paul and Martine Clozel .",
      "qid": "b5727f88"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "daridorexant",
+     "line": "Le daridorexant a été développé par Actelion Pharmaceuticals ainsi qu'Idorsia , , .",
+     "qid": "225e2cd5"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "daridorexant",
+     "line": "Il a été breveté en 2013 et a été décrit pour la première fois dans la littérature scientifique en 2017 , , .",
+     "qid": "09224f54"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "daridorexant",
+     "line": "Il a été développé pendant 25 ans par le couple Jean-Paul et Martine Clozel .",
+     "qid": "5516eefa"
     }
    ]
   },
@@ -835,6 +1511,35 @@
      "page": "desipramine",
      "line": "Desipramine was developed by Geigy .",
      "qid": "1f9426a3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "desipramine",
+     "line": "It first appeared in the literature in 1959 and was patented in 1962.",
+     "qid": "8597ea42"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "d_sipramine",
+     "line": "La désipramine a été développée par Geigy ;",
+     "qid": "50a8536d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "d_sipramine",
+     "line": "le composé est apparu pour la première fois dans la littérature en 1959 et a été breveté en 1962 .",
+     "qid": "76c37d86"
+    }
+   ]
+  },
+  "desvenlafaxine": {
+   "name": "Desvenlafaxine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "desvenlafaxine",
+     "line": "Il a été développé par le laboratoire Wyeth (racheté depuis par Pfizer ), et est commercialisé sous le nom de Pristiq.",
+     "qid": "71c662b8"
     }
    ]
   },
@@ -884,6 +1589,18 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "diazepam",
+     "line": "Diazepam was patented in 1959 by Hoffmann-La Roche .",
+     "qid": "ec49cf9e"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "diazepam",
+     "line": "In 1985 the patent expired, and there are more than 500 brands available on the market.",
+     "qid": "b95f0d26"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "diazepam",
      "line": "Diazepam was the second benzodiazepine invented by Leo Sternbach of Hoffmann-La Roche at the company's Nutley, New Jersey , facility following chlordiazepoxide (Librium), which was approved for use in 1960.",
      "qid": "f59210d9"
     }
@@ -913,6 +1630,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "diphenhydramine",
+     "line": "Rieveschl then worked with Parke-Davis to test the compound, and the company licensed the patent from him.",
+     "qid": "3c753d97"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "diphenhydramine",
      "line": "This discovery led to a search for viable antidepressants with similar structures and fewer side effects, culminating in the invention of fluoxetine (Prozac), a selective serotonin reuptake inhibitor (SSRI).",
      "qid": "1b9a1afb"
     },
@@ -938,6 +1661,18 @@
      "page": "disulfiram",
      "line": "The chemists at Medicinalco discovered a new form of disulfiram while trying to purify a batch that had been contaminated with copper.",
      "qid": "8c02671e"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "disulfiram",
+     "line": "This form turned out to have better pharmacological properties, and the company patented it and used that form for the product that was introduced as Antabus (later anglicized to Antabuse).",
+     "qid": "21966b04"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "disulfirame",
+     "line": "L'action du médicament a été découverte par hasard en 1948 par les chercheurs Erik Jacobsen et Jens Hald dans le laboratoire pharmaceutique Medicinalco au Danemark .",
+     "qid": "710605b6"
     }
    ]
   },
@@ -979,6 +1714,24 @@
      "page": "dimethyltryptamine",
      "line": "Another historical milestone was the discovery of DMT in plants frequently used by Amazonian natives as additive to the vine Banisteriopsis caapi to make ayahuasca decoctions.",
      "qid": "9df2aa5a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "dim_thyltryptamine",
+     "line": "La substance est synthétisée pour la première fois en 1931 , par le chimiste organicien canadien d'origine berlinoise Richard Helmuth Frederick Manske (1901-1977).",
+     "qid": "2b9bd71c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "dim_thyltryptamine",
+     "line": "Utilisé et découvert dans les pays d'Amérique du Sud, où la racine pousse naturellement, cette substance est au coeur de pratiques culturelles chamaniques (depuis des millénaires).",
+     "qid": "54d796dd"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "dim_thyltryptamine",
+     "line": "C'est en 1956 que le psychiatre et chimiste hongrois Stephen Szára (1923 - 2021) découvre les effets psychotropes de la DMT",
+     "qid": "2130e18e"
     }
    ]
   },
@@ -1020,6 +1773,12 @@
      "page": "domperidone",
      "line": "This led to the discovery of domperidone as a strong antiemetic with minimal central effects.",
      "qid": "bb9fe6a4"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "domperidone",
+     "line": "Domperidone was patented in the United States in 1978, with the patent filed in 1976 .",
+     "qid": "bcb1048e"
     }
    ]
   },
@@ -1042,6 +1801,12 @@
      "page": "dosulepin",
      "line": "Dosulepin was developed by SPOFA.",
      "qid": "e750f163"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "dosulepin",
+     "line": "It was patented in 1962 and first appeared in the literature in 1962.",
+     "qid": "bc54a0eb"
     }
    ]
   },
@@ -1093,6 +1858,36 @@
      "page": "duloxetine",
      "line": "The first publication on the invention of the racemic form of duloxetine known as LY227942, was made in 1988.",
      "qid": "730de4a5"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "duloxetine",
+     "line": "Cymbalta generated sales of nearly US$5 billion in 2012, with $4 billion of that in the US, but its patent protection terminated 1 January 2014.",
+     "qid": "c03f8aef"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "dulox_tine",
+     "line": "La duloxétine a été découverte et brevetée par le laboratoire Eli Lilly .",
+     "qid": "6245b2aa"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "dulox_tine",
+     "line": "La duloxétine a été créée par les chercheurs David Robertson, David Wong (également codécouvreur de la fluoxétine ) et Joseph Krushinski, du laboratoire Eli Lilly.",
+     "qid": "d59a630c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "dulox_tine",
+     "line": "La demande de brevet a été déposée en 1986 et le brevet accordé en 1990 .",
+     "qid": "b5217114"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "dulox_tine",
+     "line": "La première publication sur la découverte de l'un des deux énantiomères de la duloxétine, connu sous le nom de LY227942, a été faite en 1988 , mais c'est le second énantiomère (+) LY248686 qui sera choisi pour la suite des études car il inhibait deux fois plus la recapture de sérotonine que l' énantiomère (–).",
+     "qid": "cd7899a6"
     }
    ]
   },
@@ -1116,6 +1911,72 @@
      "page": "escitalopram",
      "line": "The short time (3.5 years) it took to develop escitalopram can be attributed to the previous experience of Lundbeck and Forest with citalopram, which has similar pharmacology.",
      "qid": "120b661a"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "escitalopram",
+     "line": "District Court of Delaware decided in favor of Lundbeck regarding a patent infringement dispute and ruled the patent on escitalopram valid.",
+     "qid": "1bde921d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "escitalopram",
+     "line": "In 2006, Forest Laboratories was granted an 828-day (2 years and 3 months) extension on its US patent for escitalopram.",
+     "qid": "4ac2eea7"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "escitalopram",
+     "line": "This pushed the patent expiration date from 7 December 2009, to 14 September 2011.",
+     "qid": "aeb49dd0"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "escitalopram",
+     "line": "Succédant depuis 2004 au citalopram , qui était le mélange racémique (forme R + forme S) et avait la même action thérapeutique mais dont le brevet avait expiré, l'escitalopram (S-citalopram) est chimiquement son énantiomère de la forme S pure, la seule forme véritablement active du médicament.",
+     "qid": "9a98b849"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "escitalopram",
+     "line": "En 1989, les laboratoires pharmaceutiques Lundbeck et Forest Laboratories déposent le brevet de leur nouveau médicament, le Citalopram , un antidépresseur inhibiteur sélectif de la recapture de la sérotonine .",
+     "qid": "a1064dcf"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "escitalopram",
+     "line": "En 1997, voyant que le brevet du citalopram allait expirer, ils ont développé deux stratégies pour conserver les profits de ce médicament.",
+     "qid": "aa53281f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "escitalopram",
+     "line": "La première est de racheter tous les laboratoires avancés dans le développement des génériques du citalopram pour interrompre leurs projets, et d'offrir une indemnité aux autres pour qu’ils renoncent à le commercialiser.",
+     "qid": "92190e44"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "escitalopram",
+     "line": "La seconde est de concevoir une nouvelle molécule brevetable.",
+     "qid": "9046e9ca"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "escitalopram",
+     "line": "Pour cela, ils ont isolé la forme (S) du racémique qui est la seule active et l'ont brevetée sous le nom d' escitalopram .",
+     "qid": "08d8d903"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "escitalopram",
+     "line": "Il fut développé à partir de l'été 1997 et présenté à la FDA en mars 2001.",
+     "qid": "cd817e87"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "escitalopram",
+     "line": "En 2014, le brevet du Seroplex tombe à son tour dans de domaine public, et le laboratoire Lundbeck lance un nouvel antidépresseur, la vortioxétine commercialisée sous le nom de Trintellix aux États-Unis et de Brintellix en France.",
+     "qid": "767c454c"
     }
    ]
   },
@@ -1133,12 +1994,41 @@
      "page": "esketamine",
      "line": "It is also known as S(+)-ketamine , ( S )-ketamine , or (–)-ketamine ( (-) ketamine ), as well as by its developmental code name JNJ-54135419 .",
      "qid": "883c7e4e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "esk_tamine",
+     "line": "Elle est également connue sous le nom de S(+)-kétamine , (S)-kétamine ou (-)-kétamine ou encore son code de développement JNJ-54135419 , .",
+     "qid": "ad395fdc"
+    }
+   ]
+  },
+  "estazolam": {
+   "name": "Estazolam",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "estazolam",
+     "line": "It was patented in 1968 and came into medical use in 1975.",
+     "qid": "78361515"
     }
    ]
   },
   "eszopiclone": {
    "name": "Eszopiclone",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "eszopiclone",
+     "line": "However, Sepracor withdrew its authorization application in 2009 after the EMA stated it would not be granting eszopiclone 'new active substance' status, as it was essentially pharmacologically and therapeutically too similar to zopiclone to be considered a new patentable product.",
+     "qid": "db4e0869"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "eszopiclone",
+     "line": "Since the patent on zopiclone has expired, this ruling would have allowed rival companies to also legally produce cheaper generic versions of eszopiclone for the European market.",
+     "qid": "e9410d6f"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "eszopiclone",
@@ -1167,6 +2057,12 @@
      "page": "flibanserin",
      "line": "In October 2010, Boehringer announced that it would discontinue its development of flibanserin in light of the FDA's decision.",
      "qid": "9df15674"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "flibans_rine",
+     "line": "La mise au point de la flibansérine commence chez Boehringer Ingelheim mais est arrêtée en octobre 2010 à la suite d'une évaluation négative de la Food and Drug Administration (FDA) .",
+     "qid": "54969236"
     }
    ]
   },
@@ -1187,8 +2083,26 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "flunitrazepam",
+     "line": "Flunitrazepam was patented in 1962 and came into medical use in 1974.",
+     "qid": "408b296f"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "flunitrazepam",
      "line": "Flunitrazepam was discovered at Roche as part of the benzodiazepine work led by Leo Sternbach ;",
      "qid": "8f09b735"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "flunitrazepam",
+     "line": "the patent application was filed in 1960 and it was first marketed in 1972.",
+     "qid": "839d92a4"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "flunitraz_pam",
+     "line": "Le flunitrazépam est un médicament de la famille des benzodiazépines découvert dans les années 1970 par le laboratoire Hoffmann-La Roche et commercialisé sous le nom de Rohypnol .",
+     "qid": "cda444dd"
     }
    ]
   },
@@ -1228,8 +2142,44 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "fluoxetine",
+     "line": "the patent was licensed to his startup, Interneuron, which in turn sold it to Lilly.",
+     "qid": "ffa37a74"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fluoxetine",
+     "line": "To defend its Prozac revenue from generic competition, Lilly also fought a five-year, multimillion-dollar battle in court with the generic company Barr Pharmaceuticals to protect its patents on fluoxetine, and lost the cases for its line-extension patents, other than those for Sarafem, opening fluoxetine to generic manufacturers starting in 2001.",
+     "qid": "31c0010e"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fluoxetine",
+     "line": "When Lilly's patent expired in August 2001, generic drug competition decreased Lilly's sales of fluoxetine by 70% within two months.",
+     "qid": "4f034cd1"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fluoxetine",
      "line": "Lilly was accused of inventing a disease to make money, and for not innovating but rather just seeking ways to continue making money from existing drugs.",
      "qid": "d027b764"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fluox_tine",
+     "line": "La fluoxétine fut découverte par Eli Lilly en 1974 qui la commercialisa sous le nom Prozac en 1986 .",
+     "qid": "b92548d5"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fluox_tine",
+     "line": "Depuis l'automne 2001, le chlorhydrate de fluoxétine n'est plus protégé par son brevet et est produit par de nombreux autres laboratoires.",
+     "qid": "a983d139"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fluox_tine",
+     "line": "Le brevet du Prozac expirant en 2001 et dans le but de compenser la baisse de la part de marché du Prozac, Eli Lilly demande alors que la fluoxétine soit commercialisée sous le nom commercial Sarafem au lieu de Prozac , .",
+     "qid": "bcb9f7a6"
     }
    ]
   },
@@ -1262,6 +2212,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "flurazepam",
+     "line": "Flurazepam was patented in 1968 and came into medical use the same year.",
+     "qid": "341d6642"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "flurazepam",
      "line": "Flurazepam, developed by Roche Pharmaceuticals, was one of the first benzodiazepine hypnotic medications to be marketed.",
      "qid": "420e43fb"
     }
@@ -1289,6 +2245,17 @@
     }
    ]
   },
+  "furosemide": {
+   "name": "Furosemide",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "furosemide",
+     "line": "Furosemide was patented in 1959 and approved for medical use in 1964.",
+     "qid": "36727043"
+    }
+   ]
+  },
   "gabapentin": {
    "name": "Gabapentin",
    "candidates": [
@@ -1307,8 +2274,20 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "gabapentin",
+     "line": "After the corporate acquisition of the original patent holder, the pharmaceutical company Pfizer admitted that there had been violations of FDA guidelines regarding the promotion of unproven off-label uses for gabapentin in the Franklin v.",
+     "qid": "795e67d4"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gabapentin",
      "line": "Parke-Davis developed a drug called pregabalin , which is related in structure to gabapentin, as a successor to gabapentin.",
      "qid": "6d812c6f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "gabapentine",
+     "line": "Le brevet date de 1977 et l'utilisation médicale (aux États-Unis) de 1993 .",
+     "qid": "dfe455f3"
     }
    ]
   },
@@ -1383,6 +2362,30 @@
      "page": "haloperidol",
      "line": "It was developed in 1958 at the Belgian company Janssen Pharmaceutica and submitted to the first of clinical trials in Belgium later that year.",
      "qid": "0ceb78d4"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "halop_ridol",
+     "line": "Vers le milieu des années 1950, Paul Janssen , à la recherche d'un brevet pour l'entreprise familiale, avait entendu parler de l'effet psychotisant de l' amphétamine constaté chez des cyclistes dopés.",
+     "qid": "897e1c27"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "halop_ridol",
+     "line": "L'halopéridol a été synthétisé pour la première fois le 11 février 1958 .",
+     "qid": "5b42be5c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "halop_ridol",
+     "line": "Produit de recherches principalement par une équipe de chercheurs en psychiatrie à l' Université de Liège (un travail de Jean Bobon, « à qui sera attribuée la découverte des effets cliniques de l’Halopéridol » ), il se nomme ainsi en raison des deux substituts halogénés incorporés dans la molécule.",
+     "qid": "79a02ac9"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "halop_ridol",
+     "line": "Une molécule proche, créée par le même laboratoire, est la rispéridone qui agit comme antagoniste des récepteurs 5HT2A à la sérotonine en plus d'agir sur les récepteurs à dopamine.",
+     "qid": "c10c3803"
     }
    ]
   },
@@ -1458,6 +2461,12 @@
      "page": "imipramine",
      "line": "Therefore, it became extensively used as a standard antidepressant and later served as a prototypical drug for the development of the later-released TCAs.",
      "qid": "4f6d6e7f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "imipramine",
+     "line": "Elle fut d'abord synthétisée par les laboratoires Geigy , et ses propriétés d' antidépresseur furent découvertes par Roland Kuhn en 1957.",
+     "qid": "7a4eedfc"
     }
    ]
   },
@@ -1475,6 +2484,12 @@
      "page": "indalpine",
      "line": "However, it was preceded by the SSRI zimelidine (Zelmid), which was invented in 1969 and was introduced to the market in 1981 (then similarly withdrawn due to toxicity in 1983).",
      "qid": "27a28041"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "indalpine",
+     "line": "A patent for indalpine was filed in 1976 and granted in 1977.",
+     "qid": "14153e69"
     },
     {
      "corpus": "wikipedia_pharm",
@@ -1590,6 +2605,17 @@
     }
    ]
   },
+  "lamotrigine": {
+   "name": "Lamotrigine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lamotrigine",
+     "line": "1980 — initial patent filings are made by the Wellcome Foundation.",
+     "qid": "7cd4fd27"
+    }
+   ]
+  },
   "lemborexant": {
    "name": "Lemborexant",
    "candidates": [
@@ -1607,6 +2633,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "levetiracetam",
+     "line": "The patent for the extended release tablet will expire in 2028.",
+     "qid": "aa35e590"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levetiracetam",
      "line": "Levetiracetam was discovered during evaluation of various analogs of piracetam .",
      "qid": "3f3392ff"
     },
@@ -1621,6 +2653,17 @@
      "page": "levetiracetam",
      "line": "Later on etiracetam , an ethyl analog of piracetam, was synthesized.",
      "qid": "7a447757"
+    }
+   ]
+  },
+  "levomepromazine": {
+   "name": "Levomepromazine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "l_vom_promazine",
+     "line": "La lévomépromazine est un médicament antipsychotique de première génération ayant des propriétés antipsychotiques et sédatives particulièrement puissantes, ainsi qu'un effet analgésique , mis au point dans les années 1950 testé comme antidépresseur , contre la démence grave (dans les années 1950 ) ou encore en anesthésiologie ou encore à faible dose contre les nausées et vomissements , mais principalement utilisé comme antipsychotique .",
+     "qid": "9c741aa4"
     }
    ]
   },
@@ -1649,6 +2692,30 @@
      "page": "lisdexamfetamine",
      "line": "It was developed to create a longer-lasting and less-easily abused version of dextroamphetamine, as the requirement of conversion into dextroamphetamine via enzymes in the red blood cells delays its onset of action, regardless of the route of administration.",
      "qid": "ad3c54d7"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lisdexamfetamine",
+     "line": "The expiration date for patent protection of lisdexamphetamine in the US was 24 February 2023.",
+     "qid": "ecba2927"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lisdexamfetamine",
+     "line": "The Canadian patent expired 20 years from the filing date of 1 June 2004.",
+     "qid": "bd43043f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lisdexamf_tamine",
+     "line": "La lisdexamfétamine fut développée par New River Pharmaceuticals en partenariat avec Shire Pharmaceuticals (racheté par Takeda en 2018).",
+     "qid": "019d6cfe"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lisdexamf_tamine",
+     "line": "L’objectif annoncé est alors de développer une alternative ayant un potentiel d’abus plus faible et une durée d’action plus longue que les psychostimulants disponibles pour le traitement du TDAH .",
+     "qid": "3d8adedc"
     }
    ]
   },
@@ -1688,8 +2755,26 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "lithium_medication",
+     "line": "As it is a natural element , it cannot be patented .",
+     "qid": "a22d4b31"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lithium_medication",
+     "line": "As with cocaine in Coca-Cola , lithium was widely marketed as one of several patent medicine products popular in the late 19th and early 20th centuries and was claimed to be included in many drinks including lithia water and 7 Up .",
+     "qid": "0fa518ce"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lithium_medication",
      "line": "Louis-based company The Howdy Corporation, invented a formula for a lemon-lime soft drink in 1920.",
      "qid": "8c4c028f"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lithium_medication",
+     "line": "It claimed to contain the mood stabilizer lithium citrate , and was one of many patent medicine products popular in the late-19th and early-20th centuries.",
+     "qid": "3757a171"
     }
    ]
   },
@@ -1701,6 +2786,12 @@
      "page": "lofepramine",
      "line": "Lofepramine was developed by Leo Läkemedel AB .",
      "qid": "547265e2"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lofepramine",
+     "line": "It first appeared in the literature in 1969 and was patented in 1970.",
+     "qid": "d3a1d006"
     }
    ]
   },
@@ -1712,6 +2803,17 @@
      "page": "ethyl_loflazepate",
      "line": "In animal studies it was found to have low toxicity, although in rats evidence of pulmonary phospholipidosis occurred with pulmonary foam cells developing with long-term use of very high doses.",
      "qid": "5b93e1a7"
+    }
+   ]
+  },
+  "loprazolam": {
+   "name": "Loprazolam",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "loprazolam",
+     "line": "It was patented in 1975 and came into medical use in 1983.",
+     "qid": "c838019b"
     }
    ]
   },
@@ -1727,8 +2829,31 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "lorazepam",
+     "line": "Lorazepam was initially patented in 1963 and went on sale in the United States in 1977.",
+     "qid": "cb99db71"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lorazepam",
      "line": "The drug was developed by D.J.",
      "qid": "39fb4272"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lorazepam",
+     "line": "Wyeth 's original patent on lorazepam is expired in the United States.",
+     "qid": "056884ad"
+    }
+   ]
+  },
+  "lormetazepam": {
+   "name": "Lormetazepam",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lormetazepam",
+     "line": "It was patented in 1961 and came into medical use in 1980.",
+     "qid": "efe99696"
     }
    ]
   },
@@ -1774,6 +2899,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "lsd",
+     "line": "In 1963, the Sandoz patents on LSD expired and the Czech company Spofa began to produce the substance.",
+     "qid": "2f6b2ba6"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lsd",
      "line": "A similar movement developed in London, led by British academic Michael Hollingshead , who first tried LSD in America in 1961.",
      "qid": "fa5f558e"
     },
@@ -1800,6 +2931,60 @@
      "page": "lsd",
      "line": "Kary Mullis is reported to credit LSD with helping him develop DNA amplification technology, for which he received the Nobel Prize in Chemistry in 1993.",
      "qid": "da19d98c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "Il est synthétisé à partir d'autres dérivés de l'ergot de seigle en 1938 puis en 1943 par Albert Hofmann et Arthur Stoll chez Sandoz à Bâle en Suisse .",
+     "qid": "a54ac43b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "Ces derniers découvrent alors ses propriétés psychotropes et les décennies suivantes voient l'essor de sa consommation dans les milieux intellectuels et dans le milieu médical .",
+     "qid": "6aaa6b35"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "Le LSD est synthétisé pour la première fois en 1938 par les chimistes suisses Arthur Stoll et Albert Hofmann à Bâle .",
+     "qid": "713ff2ed"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "Ils utilisent la méthode qui leur servit à synthétiser l' ergométrine .",
+     "qid": "f3eb217b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "Arthur Stoll et Albert Hofmann déposent le brevet pour le d-Lysergic Acid Diethylamide aux États-Unis le 23 mars 1948 (en Suisse le 30 avril 1943 ).",
+     "qid": "475d3ef2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "Dès 1951, un ancien agent des services secrets américains, Alfred Hubbard, s'intéresse au LSD et le fait découvrir à l'écrivain Aldous Huxley en 1955.",
+     "qid": "6f5b326d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "Le développement des acuités sensorielles et cérébrales qu'il favoriserait permettrait de dépasser une vision restrictive de soi-même et de son environnement.",
+     "qid": "0151e898"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "De nombreuses communautés urbaines et rurales de cette mouvance psychédélique sont créées, en même temps que de nombreux jeunes sympathisants de cette mouvance se regroupent et s'installent dans certains quartiers comme Haight-Ashbury à San Francisco ou l' East Village à New York .",
+     "qid": "11a9814a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lsd",
+     "line": "En 1963, Sandoz perd les derniers brevets du LSD.",
+     "qid": "88ca72c1"
     }
    ]
   },
@@ -1811,6 +2996,12 @@
      "page": "lumateperone",
      "line": "It is developed by Intra-Cellular Therapies, licensed from Bristol-Myers Squibb .",
      "qid": "3e52bb9d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lumat_p_rone",
+     "line": "Elle a été développée par Intra-Cellular Therapies, et elle est utilisée dans le traitement la schizophrénie et de la dépression dans le trouble bipolaire .",
+     "qid": "f3dda493"
     }
    ]
   },
@@ -1840,6 +3031,12 @@
      "page": "lurasidone",
      "line": "In 2009, Sunovion decided to develop lurasidone for the treatment of bipolar depression.",
      "qid": "a1783cf3"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lurasidone",
+     "line": "La lurasidone est un antipsychotique de seconde génération développé par Dainippon Sumitomo Pharma .",
+     "qid": "dd9bf07e"
     }
    ]
   },
@@ -1890,6 +3087,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "mdma",
+     "line": "Merck wanted to avoid an existing patent held by Bayer for one such compound: hydrastinine .",
+     "qid": "a49437a2"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "mdma",
      "line": "Köllisch developed a preparation of a hydrastinine analogue , methylhydrastinine, at the request of fellow lab members, Walther Beckh and Otto Wolfes.",
      "qid": "47311be0"
     },
@@ -1904,6 +3107,12 @@
      "page": "mdma",
      "line": "On 24 December 1912, Merck filed two patent applications that described the synthesis and some chemical properties of MDMA and its subsequent conversion to methylhydrastinine.",
      "qid": "03c56c6a"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "mdma",
+     "line": "A 1920 Merck patent describes a chemical modification to MDMA.",
+     "qid": "4a0d7cbb"
     },
     {
      "corpus": "wikipedia_pharm",
@@ -1970,6 +3179,30 @@
      "page": "mdma",
      "line": "A small recreational market for MDMA developed by the late 1970s, consuming perhaps 10,000 doses in 1976.",
      "qid": "075026b6"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "mdma",
+     "line": "La MDMA est synthétisée pour la première fois en 1912 par Anton Köllisch , chimiste travaillant pour les laboratoires Merck à Darmstadt , en Allemagne, qui la fait breveter en 1914 .",
+     "qid": "1a5b1e76"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "mdma",
+     "line": "Merck voulait éviter un brevet existant détenu par Bayer pour un hémostatique : l’hydrastinine.",
+     "qid": "c45f9385"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "mdma",
+     "line": "La MDMA n'a pas été testée sur des êtres vivants par Merck, et les brevets et archives de l'époque n'indiquent pas qu'elle ait été d'intérêt comme anorexigène ou stimulant .",
+     "qid": "4d247875"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "mdma",
+     "line": "En 1983, Ralph Metzner invente le terme empathogène — qui génère l' empathie — pour qualifier les effets spécifiques de la MDMA.",
+     "qid": "7e337c24"
     }
    ]
   },
@@ -1991,6 +3224,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "melatonin",
+     "line": "The first patent for the therapeutic use of melatonin as a low-dose sleep aid was awarded to Richard Wurtman at the Massachusetts Institute of Technology in 1995.",
+     "qid": "685ab974"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "melatonin",
      "line": "This naming convention follows that of serotonin , another agent affecting skin color, discovered in 1948 as a modulator of vascular tone , which influenced its name based on its serum vasoconstrictor effect.",
      "qid": "f8c16038"
     },
@@ -1999,6 +3238,18 @@
      "page": "melatonin",
      "line": "Melatonin was thus aptly named to reflect its role in preventing the darkening of the skin, highlighting the intersection of biochemistry and linguistics in scientific discovery.",
      "qid": "9070fb3f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_latonine",
+     "line": "La mélatonine ou N-acétyl-5-méthoxytryptamine , souvent dénommée hormone du sommeil , est la molécule principale de la glande pinéale surtout connue comme étant l' hormone centrale de régulation des rythmes chronobiologiques en étant synthétisée surtout la nuit .",
+     "qid": "c9884b94"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_latonine",
+     "line": "Cette neurohormone est synthétisée à partir d'un neurotransmetteur , la sérotonine , qui dérive elle-même du tryptophane .",
+     "qid": "1ca26ca7"
     }
    ]
   },
@@ -2046,6 +3297,12 @@
      "page": "memantine",
      "line": "In 2000, Merz partnered with Forest to develop the drug for Alzheimer's disease in the United States under the brand name Namenda.",
      "qid": "d6ec5184"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "memantine",
+     "line": "In February 2014, as the July 2015 patent expiration for memantine neared, Actavis , which had acquired Forest, announced that it was launching an extended release (XR) form of memantine that could be taken once a day instead of twice a day as needed with the then-current \"immediate release\" (IR) version, and that it intended to stop selling the IR version in August 2014 and withdraw the marketing authorization.",
+     "qid": "1b06bcf5"
     }
    ]
   },
@@ -2063,6 +3320,12 @@
      "page": "meprobamate",
      "line": "He predicted the development of many chemicals \"capable of changing the quality of human consciousness\", in the next few years.",
      "qid": "8ccffd4b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "meprobamate",
+     "line": "government sought an order mandating that Carter make its meprobamate patent available at no charge to any company desiring to use it.",
+     "qid": "46951fbb"
     }
    ]
   },
@@ -2090,14 +3353,38 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "methadone",
+     "line": "On 11 September 1941 Bockmühl and Ehrhart filed an application for a patent for a synthetic substance they called Hoechst 10820 or Polamidon (a name still in regular use in Germany) and whose structure had little relation to morphine or other \"true opiates\" such as diamorphine (Heroin), desomorphine (Permonid), nicomorphine (Vilan), codeine , dihydrocodeine , oxymorphone (Opana), hydromorphone (Dilaudid), oxycodone (OxyContin), hydrocodone (Dicodid), and other closely related opium alkaloid derivatives and analogues.",
+     "qid": "c80cf8a4"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methadone",
      "line": "however, the production of methadone, then being developed under the designation Hoechst 10820, was not carried forward because of side effects discovered in the early research.",
      "qid": "92750956"
     },
     {
      "corpus": "wikipedia_pharm",
      "page": "methadone",
+     "line": "After the war, all German patents, trade names, and research records were requisitioned and expropriated by the Allies.",
+     "qid": "2c619583"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methadone",
      "line": "Isomethadone , noracymethadol , LAAM , and normethadone were first developed in Germany, the United Kingdom, Belgium, Austria, Canada, and the United States in the thirty or so years after the 1937 discovery of pethidine, the first synthetic opioid used in medicine.",
      "qid": "2e517e8d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methadone",
+     "line": "Since the patent rights of the I.G.",
+     "qid": "c2deaee1"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thadone",
+     "line": "La méthadone est un opioïde analgésique synthétisé en 1937 par les Allemands Max Bockmühl (en) et Gustav Ehrhart (en) de chez IG Farben qui cherchaient un analgésique de synthèse qui serait si possible d'un emploi plus aisé au cours d'une intervention chirurgicale et aurait de plus un moindre potentiel d' addiction .",
+     "qid": "0e9971ad"
     }
    ]
   },
@@ -2121,6 +3408,36 @@
      "page": "methamphetamine",
      "line": "While dextromethamphetamine is a more potent drug, racemic methamphetamine is illicitly produced more often, owing to the relative ease of synthesis and regulatory limits of chemical precursor availability.",
      "qid": "0b43d700"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thamph_tamine",
+     "line": "L' amphétamine , découverte avant la méthamphétamine, fut d'abord synthétisée en 1887 en Allemagne par le chimiste roumain Lazăr Edeleanu qui l'appela phénylisopropylamine , .",
+     "qid": "3ba7b4a4"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thamph_tamine",
+     "line": "Peu de temps après, la méthamphétamine fut synthétisée à partir de l' éphédrine en 1893 par le chimiste japonais Nagai Nagayoshi .",
+     "qid": "12bbaf29"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thamph_tamine",
+     "line": "Trois décennies plus tard, en 1919 , le chlorhydrate de méthamphétamine fut synthétisé par le pharmacologiste japonais Akira Ogata via la réduction de l'éphédrine en utilisant du phosphore rouge et de l'iode .",
+     "qid": "8db3f694"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thamph_tamine",
+     "line": "La forme HCl a été synthétisée, brevetée en 1937 et commercialisée dès 1938 par la société pharmaceutique allemande Temmler Werke GmbH sous la marque « Pervitin » .",
+     "qid": "95f1aa62"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thamph_tamine",
+     "line": "Sa consommation s'est développée à partir de la Corée et des Philippines sur la côte ouest des États-Unis vers 1985 , puis la côte est, au cours des années 1990 .",
+     "qid": "073a3afd"
     }
    ]
   },
@@ -2136,8 +3453,20 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "methaqualone",
+     "line": "In 1962, methaqualone was patented in the United States by Wallace and Tiernan .",
+     "qid": "9f2aa97a"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methaqualone",
      "line": "It was withdrawn from many developed markets in the early 1980s.",
      "qid": "308939a7"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thaqualone",
+     "line": "La méthaqualone a été synthétisée pour la première fois en Inde en 1951 par M.L.",
+     "qid": "1e96f8b2"
     }
    ]
   },
@@ -2178,6 +3507,24 @@
      "page": "methylphenidate",
      "line": ": 8–9 Brand names for methylphenidate include Ritalin (in honor of Rita, the wife of the molecule discoverer Leandro Panizzon), Rilatine (in Belgium to avoid a conflict of commercial name with the RIT pharmaceutical company), Concerta, Medikinet, Adaphen, Addwize, Inspiral, Methmild, Artige, Attenta, Cognil, Konsenidat, Equasym, Foquest, Methylin, Penid, Phenida, Prohiper, and Tradea.",
      "qid": "fc3b0796"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thylph_nidate",
+     "line": "formule développée du méthylphénidate avec ses centres stéreogènes marqués (en haut) Énantiomère (+)-(R,R)-méthylphénidate (en bas à gauche) et (-)-(S,S) (en bas à droite).",
+     "qid": "8cc0f35a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thylph_nidate",
+     "line": "Le chimiste Leandro Panizzon synthétisa la molécule en 1944 à Bâle , et son nom commercial, Ritaline, provient du prénom de son épouse Marguerite (qu'il surnommait « Rita »).",
+     "qid": "af849593"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_thylph_nidate",
+     "line": "Il a été breveté en 1954 par la Compagnie pharmaceutique Ciba (un précurseur de Novartis ) et fut d'abord prescrit comme traitement dans la dépression et la narcolepsie chronique sous le nom de « Ritalin » — sauf en Belgique où les lettres initiales « Rit » appartenant à la Société « RIT = Recherche et industrie thérapeutique » (actuellement GlaxoSmithKline ), il fut appelé « Rilatine ».",
+     "qid": "8107c768"
     }
    ]
   },
@@ -2189,6 +3536,12 @@
      "page": "mianserin",
      "line": "It was developed but not discovered by Organon International ;",
      "qid": "b057d8f4"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "mianserin",
+     "line": "the first patents were issued in The Netherlands in 1967, and it was launched in West Germany in 1975 , in France in 1979 under the brand name Athymil, and in the UK as Norval.",
+     "qid": "38bc2e42"
     }
    ]
   },
@@ -2198,8 +3551,37 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "midazolam",
+     "line": "Midazolam was patented in 1974 and came into medical use in 1982.",
+     "qid": "b005a238"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "midazolam",
      "line": "Midazolam is among about 35 benzodiazepines currently used medically, and was synthesized in 1975 by Walser and Fryer at Hoffmann-LaRoche, Inc in the United States.",
      "qid": "a76f3e09"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "midazolam",
+     "line": "Le midazolam a été synthétisé en 1976 et mis sur le marché en France en 1986.",
+     "qid": "84bd88e1"
+    }
+   ]
+  },
+  "milnacipran": {
+   "name": "Milnacipran",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "milnacipran",
+     "line": "Il a été développé par les laboratoires Pierre Fabre et est commercialisé sous le nom d'Ixel.",
+     "qid": "50060121"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "milnacipran",
+     "line": "Pierre Fabre et son partenaire Forest Laboratories ont développé comme successeur au milnacipran son énantiomère, le Levomilnacipran (ou F2695).",
+     "qid": "1d81f5b8"
     }
    ]
   },
@@ -2209,14 +3591,32 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "mirtazapine",
+     "line": "The patent expired in 2004, and generic versions are available.",
+     "qid": "3ca1cd43"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "mirtazapine",
      "line": "Mirtazapine was first synthesized at Organon and published in 1989, was first approved for use in major depressive disorder in the Netherlands in 1994, and was introduced in the United States in 1996 under the brand name Remeron.",
      "qid": "f34066af"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "mirtazapine",
+     "line": "Son brevet a expiré en 2004, des versions génériques sont donc disponibles .",
+     "qid": "04afaa1e"
     }
    ]
   },
   "moclobemide": {
    "name": "Moclobemide",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "moclobemide",
+     "line": "Initially, Aurorix was also marketed by Roche in South Africa, but was withdrawn after its patent rights expired and Cipla Medpro's Depnil and Pharma Dynamic's Clorix became available at half the cost.",
+     "qid": "2858265a"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "moclobemide",
@@ -2257,6 +3657,54 @@
      "page": "modafinil",
      "line": "Modafinil was developed in France by neurophysiology professor Michel Jouvet and Lafon Laboratories in the 1970s.",
      "qid": "3369101a"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "modafinil",
+     "line": "Generic versions of modafinil became available in the US in 2012 after extensive patent litigation.",
+     "qid": "4d075ebb"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "modafinil",
+     "line": "The original patent, U.S.",
+     "qid": "202dd750"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "modafinil",
+     "line": "patent 4,927,855 , was granted to Laboratoire L.",
+     "qid": "f44e5666"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "modafinil",
+     "line": "This patent expired in 2010.",
+     "qid": "a4dbd82a"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "modafinil",
+     "line": "In 1994, Cephalon filed a patent for modafinil in the form of particles of a defined size, represented by U.S.",
+     "qid": "b89bf27d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "modafinil",
+     "line": "patent 5,618,845 , which expired in 2015.",
+     "qid": "89974af3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "modafinil",
+     "line": "Following the nearing expiration of marketing rights in 2002, generic manufacturers, including Mylan and Teva, applied for US Food and Drug Administration approval to market a generic form of modafinil, leading to legal challenges by Cephalon regarding the particle size patent.",
+     "qid": "e8a90d2f"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "modafinil",
+     "line": "The patent RE 37,516 was declared invalid and unenforceable in 2011.",
+     "qid": "6bee56bd"
     }
    ]
   },
@@ -2283,9 +3731,50 @@
     }
    ]
   },
+  "nalmefene": {
+   "name": "Nalmefene",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "nalmefene",
+     "line": "Nalmefene was first reported in a patent in 1974.",
+     "qid": "c2c724de"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "nalm_f_ne",
+     "line": "Le nalméfène , connu à l'origine sous le nom de nalmétrène et commercialisé sous les noms de Revex aux États-Unis et Selincro en Europe , est un antagoniste des récepteurs opioïdes développé dans les années 1970 et utilisé principalement dans la gestion de la dépendance à l'alcool et également étudié pour le traitement des autres dépendances comme le jeu pathologique .",
+     "qid": "964f958e"
+    }
+   ]
+  },
   "naloxone": {
    "name": "Naloxone",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naloxone",
+     "line": "Naloxone was patented in 1961 and approved for opioid overdose in the United States in 1971.",
+     "qid": "85951234"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naloxone",
+     "line": "Naloxone was patented in 1961 by Mozes J.",
+     "qid": "d0c3a4ac"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naloxone",
+     "line": "The patent has expired and it is available as a generic medication .",
+     "qid": "d76743b2"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naloxone",
+     "line": "Several formulations use patented dispensers (spray mechanisms or autoinjectors), and patent disputes over the generic forms of the nasal spray were litigated between 2016 and 2020 when a judge ruled in favor of Teva, the generic manufacturer.",
+     "qid": "7e85bcb5"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "naloxone",
@@ -2394,6 +3883,18 @@
      "page": "nicotine",
      "line": "Although methods of production of synthetic nicotine have existed for decades, it was believed that the cost of making nicotine by laboratory synthesis was cost prohibitive compared to extracting nicotine from tobacco.",
      "qid": "57f1b149"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "nicotine",
+     "line": "Elle a été découverte et décrite en 1809 par le pharmacien et chimiste français Louis-Nicolas Vauquelin , , puis isolée en 1828 par deux Allemands, Wilhelm Heinrich Posselt (de) et Karl Ludwig Reimann (de) à l' université de Heidelberg .",
+     "qid": "6f493115"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "nicotine",
+     "line": "Sa structure moléculaire a été développée par Adolf Pinner (en) en 1895 .",
+     "qid": "557fbeeb"
     }
    ]
   },
@@ -2405,6 +3906,12 @@
      "page": "nimetazepam",
      "line": "It was first synthesized by a team at Hoffmann-La Roche in 1964.",
      "qid": "8e6f91dc"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "nim_taz_pam",
+     "line": "Le nimétazépam est une benzodiazépine développée dans les années 1960.",
+     "qid": "068dbf41"
     }
    ]
   },
@@ -2416,6 +3923,24 @@
      "page": "nitrazepam",
      "line": "It was first synthesized in the late 1950s by a team of researchers at Hoffmann-La Roche in Switzerland.",
      "qid": "cfde6e90"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "nitrazepam",
+     "line": "It was patented in 1961 and came into medical use in 1965.",
+     "qid": "5648d7cc"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "nitraz_pam",
+     "line": "Elle a été synthétisée pour la première fois à la fin des années 1950 par le laboratoire Hoffmann-La Roche en Suisse .",
+     "qid": "c96159d2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "nitraz_pam",
+     "line": "Elle fut brevetée en 1961 et fut commercialisée en 1965 , , ce qui en fait l'une des plus vieilles benzodiazépines encore utilisées de nos jours.",
+     "qid": "5ad2cfdf"
     }
    ]
   },
@@ -2427,12 +3952,24 @@
      "page": "nortriptyline",
      "line": "Nortriptyline was developed by Geigy .",
      "qid": "efcd1e0f"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "nortriptyline",
+     "line": "It first appeared in the literature in 1962 and was patented the same year.",
+     "qid": "e9db4de9"
     }
    ]
   },
   "olanzapine": {
    "name": "Olanzapine",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "olanzapine",
+     "line": "Olanzapine was patented in 1991 and approved for medical use in the United States in 1996.",
+     "qid": "e52dfc03"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "olanzapine",
@@ -2453,14 +3990,73 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "ondansetron",
+     "line": "Ondansetron was patented in 1984 and approved for medical use in 1990.",
+     "qid": "edb3ba40"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "ondansetron",
      "line": "Ondansetron (marketed under the brand name Zofran) was developed in the mid-1980s by GlaxoSmithKline in London.",
      "qid": "f42720d2"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "ondansetron",
+     "line": "patent protection in September 1987, received a use patent June 1988, and was approved by the U.S.",
+     "qid": "f17cd037"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "ondansetron",
+     "line": "It was granted another divisional patent in November 1996.",
+     "qid": "406a2dad"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "ondansetron",
+     "line": "Finally, owing to GlaxoSmithKline's research on pediatric use, ondansetron's patent protection was extended until December 2006.",
+     "qid": "24a932b9"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "ondansetron",
+     "line": "By this final year of its patent (2006), Zofran had become the 20th highest-selling brand-name drug in the United States, with sales of US$1.3 billion in the first 9 months of 2006 (80% from the US).",
+     "qid": "f7459f56"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "ondansetron",
+     "line": "In 2018, University of São Paulo and Biolab were granted a patent for an orodispersible form of the drug.",
+     "qid": "bfd71ce5"
+    }
+   ]
+  },
+  "oxazepam": {
+   "name": "Oxazepam",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "oxazepam",
+     "line": "It was patented in 1962 and approved for medical use in 1964.",
+     "qid": "b29309ce"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "oxaz_pam",
+     "line": "Étant elle-même un produit du métabolisme d'autres composés dont le diazépam et le témazépam , elle fut l'une des premières à être fabriquée alors que cette classe de médicaments était en plein développement.",
+     "qid": "7b67c6f2"
     }
    ]
   },
   "oxcarbazepine": {
    "name": "Oxcarbazepine",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "oxcarbazepine",
+     "line": "Oxcarbazepine was patented in 1969 and came into medical use in 1990.",
+     "qid": "0f5a8a75"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "oxcarbazepine",
@@ -2477,6 +4073,12 @@
      "page": "paliperidone",
      "line": "On January 17, 2020, a video titled \"Medical Help\" was uploaded to YouTube by 26-year-old Wail Ardab of Palatka, Florida , who developed dystonia and insomnia after taking Invega Trinza injections.",
      "qid": "a6a7791b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "palip_ridone",
+     "line": "La palipéridone est un antipsychotique de seconde génération dérivé de la pipéridine , synthétisé pour la première fois dans les années 1990 par la société Janssen Pharmaceutica .",
+     "qid": "944b2b35"
     }
    ]
   },
@@ -2550,6 +4152,12 @@
      "page": "phenazepam",
      "line": "Phenazepam (also known in Russia as bromdihydrochlorphenylbenzodiazepine ) is a benzodiazepine drug, first developed in the Soviet Union in 1975, and now produced in Russia and several other countries.",
      "qid": "d15c8954"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "ph_naz_pam",
+     "line": "Le phénazépam (nom commercial Fenazepam ) est une benzodiazépine développée dans les années 1970 en URSS .",
+     "qid": "a777181b"
     }
    ]
   },
@@ -2690,6 +4298,12 @@
      "page": "phenytoin",
      "line": "In contrast to the earlier accidental discovery of the antiseizure properties of potassium bromide and phenobarbital, phenytoin was the product of a search among nonsedative structural relatives of phenobarbital for agents capable of suppressing electroshock convulsions in laboratory animals.",
      "qid": "5146f98b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "phenytoin",
+     "line": "This was partially because Parke-Davis was reluctant to invest in a drug nearing the end of its patent life, and partially due to mixed results from various studies.",
+     "qid": "258d69f1"
     }
    ]
   },
@@ -2701,6 +4315,12 @@
      "page": "pimavanserin",
      "line": "Pimavanserin was developed by Acadia Pharmaceuticals .",
      "qid": "2c79207f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "pimavans_rine",
+     "line": "La pimavansérine est une molécule en cours de développement comme médicament antipsychotique par voie orale.",
+     "qid": "1d21a27e"
     }
    ]
   },
@@ -2723,6 +4343,34 @@
      "page": "pipamperone",
      "line": "Pipamperone was discovered at Janssen Pharmaceutica in 1961, and entered clinical trials in the United States in 1963.",
      "qid": "1760e8f0"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "pipamp_rone",
+     "line": "Elle a été développée par Janssen Pharmaceutica en 1960 .",
+     "qid": "41973989"
+    }
+   ]
+  },
+  "pipothiazine": {
+   "name": "Pipothiazine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "pipotiazine",
+     "line": "Le brevet a été déposé aux États-Unis le 8 janvier 1973 par le groupe Français Rhône-Poulenc aujourd'hui devenu Rhodia.",
+     "qid": "6c44427d"
+    }
+   ]
+  },
+  "pitolisant": {
+   "name": "Pitolisant",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "pitolisant",
+     "line": "Le pitolisant a été créé en France par l'équipe du professeur Jean-Charles Schwartz après sa découverte en 2011 des récepteurs H3 .",
+     "qid": "1114aae3"
     }
    ]
   },
@@ -2734,6 +4382,17 @@
      "page": "prazepam",
      "line": "Prazepam is a benzodiazepine derivative drug developed by Warner-Lambert in the 1960s.",
      "qid": "116e3c42"
+    }
+   ]
+  },
+  "prazosin": {
+   "name": "Prazosin",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "prazosin",
+     "line": "Prazosin was patented in 1965 and came into medical use in 1974.",
+     "qid": "f56232c6"
     }
    ]
   },
@@ -2769,6 +4428,36 @@
      "page": "pregabalin",
      "line": "After extensive development studies and clinical trials by Parke-Davis the drug was approved in the European Union in 2004.",
      "qid": "149b7169"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "pregabalin",
+     "line": "Northwestern University in the US holds the patent on pregabalin, exclusively licensed to Pfizer.",
+     "qid": "62d2523b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "pregabalin",
+     "line": "That patent, along with others, was challenged by generic manufacturers and was upheld in 2014, giving Pfizer exclusivity for Lyrica in the US until 2018.",
+     "qid": "dd4f9acc"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "pregabalin",
+     "line": "Pfizer's main patent for Lyrica, for seizure disorders, in the UK expired in 2013.",
+     "qid": "18b5cc08"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "pregabalin",
+     "line": "In November 2018, the Supreme Court of the United Kingdom ruled that Pfizer 's second patent on the drug, for the treatment of pain, was invalid because there was a lack of evidence for the conditions it covered—central and peripheral neuropathic pain.",
+     "qid": "7d6dbeb0"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "pregabalin",
+     "line": "From October 2015, GPs were forced to change people from generic pregabalin to branded until the second patent ran out in July 2017.",
+     "qid": "6f4f30cd"
     }
    ]
   },
@@ -2791,12 +4480,36 @@
      "page": "promethazine",
      "line": "Promethazine was first synthesized by a group at Rhone-Poulenc (which later became part of Sanofi ) led by Paul Charpentier in the 1940s.",
      "qid": "261bc335"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "prom_thazine",
+     "line": "Il s'agit d'une des premières molécules antihistaminiques découvertes de manière fortuite lors de recherches menées sur des composés de la famille des phenothiazines.",
+     "qid": "04a06817"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "prom_thazine",
+     "line": "Après la découverte du rôle de l' histamine dans les allergies, le laboratoire Rhône-Poulenc cherche à développer dès 1933 des antihistaminiques ;",
+     "qid": "245ec258"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "prom_thazine",
+     "line": "les chimistes synthétisent donc en 1947 un dérivé phénothiazinique, la prométhazine, qui possède des propriétés sédatives marquées.",
+     "qid": "7ae29372"
     }
    ]
   },
   "propranolol": {
    "name": "Propranolol",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "propranolol",
+     "line": "Propranolol was patented in 1962 and approved for medical use in 1964.",
+     "qid": "4310494e"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "propranolol",
@@ -2814,6 +4527,24 @@
      "page": "propranolol",
      "line": "both names are an homage to Alderley Park , the ICI headquarters where the drugs were first developed.",
      "qid": "084b9d38"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "propranolol",
+     "line": "Découvert par James W.",
+     "qid": "6c566e70"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "propranolol",
+     "line": "Black en 1960, c'est le premier bêta-bloquant découvert.",
+     "qid": "aa791439"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "propranolol",
+     "line": "Black a obtenu le prix Nobel de physiologie ou médecine en 1988 pour cette découverte.",
+     "qid": "1cbddd92"
     }
    ]
   },
@@ -2825,6 +4556,12 @@
      "page": "protriptyline",
      "line": "Protriptyline was developed by Merck .",
      "qid": "68157f8d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "protriptyline",
+     "line": "It was patented in 1962 and first appeared in the literature in 1964.",
+     "qid": "bc945b10"
     }
    ]
   },
@@ -2836,6 +4573,18 @@
      "page": "quazepam",
      "line": "Quazepam , sold under the brand name Doral among others, is a relatively long-acting benzodiazepine derivative drug developed by the Schering Corporation in the 1970s.",
      "qid": "82aab368"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "quazepam",
+     "line": "It was patented in 1970 and came into medical use in 1985.",
+     "qid": "1ed85201"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "quaz_pam",
+     "line": "Le quazépam est un produit chimique, une benzodiazépine développée par la Schering Corporation dans les années 1970.",
+     "qid": "24a3b3e8"
     }
    ]
   },
@@ -2847,6 +4596,18 @@
      "page": "quetiapine",
      "line": "Quetiapine was developed in 1985 and was approved for medical use in the United States in 1997.",
      "qid": "2135f27d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "quetiapine",
+     "line": "Patent protection for the product ended in 2012;",
+     "qid": "f6e6a96b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "quetiapine",
+     "line": "however, in a number of regions, the long-acting version remained under patent until 2017.",
+     "qid": "b8e5bb5b"
     }
    ]
   },
@@ -2878,14 +4639,43 @@
     }
    ]
   },
+  "risperidone": {
+   "name": "Risperidone",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "risperidone",
+     "line": "Janssen's patent on risperidone expired in December 2003, opening the market for cheaper generic versions from other companies, and Janssen's exclusive marketing rights expired in June 2004 (the result of a pediatric extension).",
+     "qid": "e323e763"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "risp_ridone",
+     "line": "Le laboratoire Français MedinCell développe avec TEVA Laboratoires une forme injectable sous cutanée qui devrait être mise sur le marché en 2022.",
+     "qid": "336d05f4"
+    }
+   ]
+  },
   "rivastigmine": {
    "name": "Rivastigmine",
    "candidates": [
     {
      "corpus": "wikipedia_pharm",
      "page": "rivastigmine",
+     "line": "It was patented in 1985 and came into medical use in 1997.",
+     "qid": "c4253d63"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "rivastigmine",
      "line": "Rivastigmine was developed by Marta Weinstock-Rosin of the Department of Pharmacology at the Hebrew University of Jerusalem and sold to Novartis by Yissum for commercial development.",
      "qid": "f4d3cb3e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "rivastigmine",
+     "line": "La rivastigmine a été développée pour la première fois par le laboratoire Novartis pour lutter contre la maladie d'Alzheimer .",
+     "qid": "81f4fa79"
     }
    ]
   },
@@ -2946,6 +4736,23 @@
     }
    ]
   },
+  "secobarbital": {
+   "name": "Secobarbital",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "secobarbital",
+     "line": "It was patented by Eli Lilly and Company in 1934 in the United States.",
+     "qid": "f5d77558"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "secobarbital",
+     "line": "While generic versions of the drug became available after Eli Lilly's patent on Seconal expired, no companies manufacture the drug anymore in the United States.",
+     "qid": "37756213"
+    }
+   ]
+  },
   "selegiline": {
    "name": "Selegiline",
    "candidates": [
@@ -2978,6 +4785,12 @@
      "page": "selegiline",
      "line": "Deprenyl , the racemic form of selegiline, was synthesized and discovered by Zoltan Ecseri at the Chinoin Pharmaceutical Company (part of Sanofi since 1993) in Budapest, Hungary .",
      "qid": "73667ea7"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "selegiline",
+     "line": "Chinoin received a patent on the drug in 1962 and the compound was first published in the scientific literature in English in 1965.",
+     "qid": "8d20286e"
     },
     {
      "corpus": "wikipedia_pharm",
@@ -3085,6 +4898,12 @@
      "page": "sertindole",
      "line": "Sertindole was developed by the Danish pharmaceutical company Lundbeck and marketed under license by Abbott Labs .",
      "qid": "a34f4d20"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sertindole",
+     "line": "Il a été mis au point par le laboratoire pharmaceutique danois H.",
+     "qid": "7f3eece8"
     }
    ]
   },
@@ -3132,6 +4951,18 @@
      "page": "sertraline",
      "line": "The group had to overcome initial bureaucratic reluctance to pursue sertraline development, as Pfizer was considering licensing an antidepressant candidate from another company.",
      "qid": "7ac7c9a9"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sertraline",
+     "line": "The US patent for Zoloft expired in 2006, and sertraline is available in generic form and is marketed under many brand names worldwide.",
+     "qid": "94323742"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sertraline",
+     "line": "La sertraline fut découverte par Steve Werner et Billy Dzomba, deux scientifiques américains travaillant pour Pfizer .",
+     "qid": "2cca761c"
     }
    ]
   },
@@ -3153,8 +4984,200 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "sildenafil",
+     "line": "The drug was patented in 1996, approved for use in erectile dysfunction by the FDA on 27 March 1998, becoming the first oral treatment approved to treat erectile dysfunction in the United States, and offered for sale in the United States later that year.",
+     "qid": "baac1bca"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "Pfizer's patents on Viagra expired outside the US in 2012;",
+     "qid": "b6557a6c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "The patent for Pfizer's Viagra sildenafil to treat erectile dysfunction expired in April 2020.",
+     "qid": "ac7f4973"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "In 1992, Pfizer filed a patent covering the substance sildenafil and its use to treat cardiovascular diseases.",
+     "qid": "c402eb7b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "The patent was published in 1993 and expired in 2012.",
+     "qid": "61a14bdd"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "The patent on Revatio (indicated for pulmonary arterial hypertension rather than erectile dysfunction) expired in late 2012.",
+     "qid": "09867229"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "In 1994, Pfizer filed a patent covering the use of sildenafil to treat erectile dysfunction.",
+     "qid": "5c2b63fd"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "This patent was published in 2002 and expired in 2019.",
+     "qid": "dd02c771"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "Teva sued to have the latter patent invalidated, but Pfizer prevailed in an August 2011 federal district court case.",
+     "qid": "c3f87044"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "In the United States, Pfizer received two patents for sildenafil: one for its indication to treat cardiovascular disease (marketed as Revatio) and another for its indication to treat erectile dysfunction (marketed as Viagra).",
+     "qid": "74fb5f6a"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "Sildenafil is available as a generic drug in the United States, labeled for pulmonary arterial hypertension, and to treat erectile dysfunction, as the patent expired in April 2020.",
+     "qid": "1c7a01e4"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "Pfizer's patent on sildenafil citrate expired in Brazil in 2010.",
+     "qid": "a5021b36"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "In Canada, Pfizer's patent 2,324,324 for Revatio (sildenafil used to treat pulmonary hypertension) was found invalid by the Federal Court in June 2010, on an application by Ratiopharm Inc.",
+     "qid": "1f86fafd"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "On 8 November 2012, the Supreme Court of Canada ruled that Pfizer's patent 2,163,446 on Viagra was invalid from the beginning because the company did not provide full disclosure in its application.",
+     "qid": "2cdf5af3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": ", pointed to section 27(3)(b) of The Patent Act which requires that disclosure must include sufficient information \"to enable any person skilled in the art or science to which it pertains\" to produce it.",
+     "qid": "52aafc82"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "It added further: \"As a matter of policy and sound statutory interpretation, patentees cannot be allowed to 'game' the system in this way.",
+     "qid": "36e73978"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "However, on 9 November 2012, Pfizer filed a motion for a re-hearing of the appeal in the Supreme Court of Canada, on the grounds that the court accidentally exceeded its jurisdiction by voiding the patent.",
+     "qid": "6875650d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "Finally, on 22 April 2013, the Supreme Court of Canada invalidated Pfizer's patent altogether.",
+     "qid": "c1a34ef1"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "Manufacture and sale of sildenafil citrate drugs is common in China, where Pfizer's patent claim is not widely enforced.",
+     "qid": "8f5b1834"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "In June 2013 Pfizer's patent on sildenafil citrate expired in some member countries of the European Union, including Austria, Denmark, France, Germany, Ireland, Italy, The Netherlands, Spain, Sweden, the United Kingdom, and Switzerland.",
+     "qid": "b572a5f9"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "A UK patent held by Pfizer on the use of PDE5 inhibitors (see below) as treatment of impotence was invalidated in 2000 because of obviousness ;",
+     "qid": "2e345f2c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "Manufacture and sale of sildenafil citrate drugs known as \"generic Viagra\" is common in India, where Pfizer's patent claim does not apply.",
+     "qid": "6f563ada"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "In 1999 South Korea granted two patents to Pfizer related to sildenafil.",
+     "qid": "5a0f503a"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
+     "line": "In 2011 Hanmi Pharmaceutical and CJ CheilJedang launched a suit against the exclusive use patent.",
+     "qid": "098956a0"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sildenafil",
      "line": "This development was credited largely \"due to the introduction of generic products.\" Generic sildenafil became publicly available in May.",
      "qid": "78deaab9"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sild_nafil",
+     "line": "Le citrate de sildénafil ( dénomination commune internationale ) est un médicament de la classe des inhibiteurs de la phosphodiestérase de type 5 (PDE5) développé par la firme pharmaceutique Pfizer .",
+     "qid": "33e1fd98"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sild_nafil",
+     "line": "En 1979 , Robert Furchgott a découvert une substance dans les cellules endothéliales qui détend les vaisseaux sanguins, l'appelant facteur de relâchement dérivé de l'endothélium ( Endothelium-derived relaxing factor , EDRF).",
+     "qid": "e2372d5f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sild_nafil",
+     "line": "Cette recherche a été importante dans la mise au point pharmacologique du Viagra.",
+     "qid": "cf9b515a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sild_nafil",
+     "line": "Le nom „Viagra“ a été créé par Arlene Teck, de la société Ixxéo Healthcare, en contractant « vigor » (énergie en latin) et « Niagara » .",
+     "qid": "983ec47d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sild_nafil",
+     "line": "Le sildénafil est découvert par le laboratoire Pfizer (Simbec) de Merthyr Tydfil au Royaume-Uni et breveté en 1996 sous son nom actuel de Viagra.",
+     "qid": "744762cd"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sild_nafil",
+     "line": "Ce succès fait du sildénafil un exemple emblématique de découverte par sérendipité .",
+     "qid": "c7729213"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sild_nafil",
+     "line": "Le brevet d'exclusivité du Viagra devait tomber vers juin 2011 , mais ce n'est en fait que le 21 juin 2013 que le brevet est arrivé à échéance en France comme partout ailleurs en Europe avec quelques jours de décalage.",
+     "qid": "9368df7c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sild_nafil",
+     "line": "Après la perte de son brevet, Pfizer a décidé de produire dans plusieurs pays européens, dont la France, son propre générique, sous le nom de Sildenafil Pfizer (présenté aussi sous le nom de Verventi ).",
+     "qid": "200ea8d8"
     }
    ]
   },
@@ -3166,6 +5189,30 @@
      "page": "sodium_oxybate",
      "line": "Orphan Medical had developed it and was acquired by Jazz Pharmaceuticals in 2005.",
      "qid": "cc0974ea"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sodium_oxybate",
+     "line": "By April 2017, seven companies had filed Abbreviated New Drug Applications (ANDAs) with the FDA to market generic versions of Xyrem, which resulted in Jazz Pharmaceuticals filing patent infringement cases against them.",
+     "qid": "65b27f5e"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sodium_oxybate",
+     "line": "under the agreement Hikma could begin selling an authorized generic in 2023 under Jazz Pharmaceuticals' REMS, and would have five years of exclusivity, however, those conditions could change if Jazz Pharmaceuticals' patents were invalidated.",
+     "qid": "286565aa"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "acide_gamma_hydroxybutyrique",
+     "line": "Le GHB est synthétisé pour la première fois en 1874 par le chimiste russe Aleksandr Mikhaïlovitch Zaïtsev mais ne rencontre aucune application scientifique ni pharmaceutique.",
+     "qid": "c33a78e1"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "acide_gamma_hydroxybutyrique",
+     "line": "Henri Laborit , au cours de ses études sur le neurotransmetteur GABA , le synthétise de nouveau en 1961 .",
+     "qid": "2f115ff0"
     }
    ]
   },
@@ -3189,6 +5236,36 @@
      "page": "solriamfetol",
      "line": "During development it has been called SKL-N05, ADX-N05, ARL-N05, and JZP-110.",
      "qid": "db49e04d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "solriamf_tol",
+     "line": "Il a également été découvert que le solriamfétol agit comme un agoniste du récepteur TAAR1, ce qui peut également être impliquée dans ses effets .",
+     "qid": "8c9815fb"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "solriamf_tol",
+     "line": "Le médicament a été découvert par une filiale du groupe SK , qui a accordé des droits de commercialisation pour une utilisation en dehors de onze pays d'Asie à Aerial Pharma en 2011 .",
+     "qid": "af2b577c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "solriamf_tol",
+     "line": "En plus de son indication approuvée pour la somnolence excessive, le solriamfétol est en cours de développement pour certaines autres utilisations, notamment le traitement du trouble déficitaire de l'attention avec hyperactivité (TDAH), du trouble de l'hyperphagie et des troubles du sommeil liés au rythme circadien .",
+     "qid": "f390e8ad"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "solriamf_tol",
+     "line": "Le médicament a été découvert par une filiale du groupe SK , qui a accordé des droits de commercialisation en dehors de onze pays d'Asie à Aerial Pharma en 2011 .",
+     "qid": "177df684"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "solriamf_tol",
+     "line": "Au cours de sa phase de développement, il a porté les noms : SKL-N05, ADX-N05, ARL-N05 et JZP-110 .",
+     "qid": "415003c9"
     }
    ]
   },
@@ -3250,6 +5327,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "suvorexant",
+     "line": "Suvorexant marketing exclusivity in the United States was set to expire in January 2023 and patent protection is set to expire in 2029 to 2033.",
+     "qid": "496b131c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "suvorexant",
      "line": "The medication was developed by Merck under the code name MK-4305 and is marketed under the brand name Belsomra.",
      "qid": "3c6493de"
     }
@@ -3261,8 +5344,20 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "temazepam",
+     "line": "Temazepam was patented in 1962 and came into medical use in 1969.",
+     "qid": "678857a1"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "temazepam",
      "line": "Temazepam was synthesized in 1964, but it came into use in 1981 when its ability to counter insomnia was realized.",
      "qid": "cdbf7a7b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "t_maz_pam",
+     "line": "Le témazépam a été d'abord synthétisé en 1964, mais il a été utilisé en 1969 pour sa capacité à traiter l'insomnie .",
+     "qid": "73ae53fc"
     }
    ]
   },
@@ -3274,6 +5369,12 @@
      "page": "tetrahydrocannabinol",
      "line": "Cannabidiol was isolated and identified from Cannabis sativa in 1940 by Roger Adams who was also the first to document the synthesis of THC (both delta-9-THC and delta-8-THC ) from the acid-based cyclization of CBD in 1942.",
      "qid": "a98df029"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "t_trahydrocannabinol",
+     "line": "Il est découvert et isolé en 1964 par le professeur Raphael Mechoulam et Yechiel Gaoni de l’ institut Weizmann de Rehovot, en Israël .",
+     "qid": "9eb8953a"
     }
    ]
   },
@@ -3285,6 +5386,12 @@
      "page": "sodium_thiopental",
      "line": "Sodium thiopental was discovered in the early 1930s by Ernest H.",
      "qid": "265a160b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "thiopental",
+     "line": "Le thiopental sodique a été découvert au début des années 1930 par Ernest H.",
+     "qid": "3d5da3de"
     }
    ]
   },
@@ -3330,6 +5437,12 @@
      "page": "tiagabine",
      "line": "The drug was co-developed with Abbott Laboratories , in a 40/60 cost sharing deal, with Abbott paying a premium for licensing the IP from the Danish company.",
      "qid": "4f22b40b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tiagabine",
+     "line": "United States patents on tiagabine listed in the Orange Book expired in April 2016.",
+     "qid": "b8c49022"
     }
    ]
   },
@@ -3359,6 +5472,12 @@
      "page": "tianeptine",
      "line": "In October 2023, Tonix Pharmaceuticals announced that it had discontinued its development of tianeptine as a monotherapy for major depressive disorder after disappointing phase-2 clinical trial results.",
      "qid": "14846a26"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "tianeptine",
+     "line": "Elle a été découverte par Science Union et C ie ( Servier ) dans les années 1960 .",
+     "qid": "2b390fb8"
     }
    ]
   },
@@ -3387,6 +5506,12 @@
      "page": "topiramate",
      "line": "Topiramate was discovered in 1979 by Bruce E.",
      "qid": "87785a84"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "topiramate",
+     "line": "The last patent for topiramate in the U.S.",
+     "qid": "379a53fd"
     }
    ]
   },
@@ -3427,6 +5552,23 @@
      "page": "trazodone",
      "line": "In sharp contrast to most other antidepressants available at the time of its development, trazodone showed minimal effects on muscarinic cholinergic receptors.",
      "qid": "8f609289"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "trazodone",
+     "line": "Trazodone was patented and marketed in many countries all over the world, starting with Italy in 1972 and West Germany in 1977.",
+     "qid": "9b7fdd69"
+    }
+   ]
+  },
+  "triazolam": {
+   "name": "Triazolam",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "triazolam",
+     "line": "Triazolam was initially patented in 1970 and went on sale in the United States in 1982.",
+     "qid": "93dddb53"
     }
    ]
   },
@@ -3444,6 +5586,18 @@
      "page": "triiodothyronine",
      "line": "While Gross & Pitt-Rivers are normally credited with discovering T 3 , this compound was actually first isolated by the biochemists Hird and Trikojus at the University of Melbourne in 1948.",
      "qid": "27b795c6"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "triiodothyronine",
+     "line": "Cette hormone affecte pratiquement tous les processus physiologiques de l'organisme, y compris la croissance biologique , le développement du corps , le métabolisme , la température corporelle et le rythme cardiaque .",
+     "qid": "ca0c6880"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "triiodothyronine",
+     "line": "De la T 3 est également produite dans la thyroïde et sécrétée avec la T 4 , mais en très faible quantité : environ 5 % synthétisée directement par la TPO sur la thyroglobuline, auxquels s'ajoutent 5 à 10 % issus de la désiodation de la T 4 dans la thyroïde elle-même.",
+     "qid": "adb21587"
     }
    ]
   },
@@ -3455,6 +5609,23 @@
      "page": "trimipramine",
      "line": "Trimipramine was developed by Rhône-Poulenc .",
      "qid": "b552a5b8"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "trimipramine",
+     "line": "It was patented in 1959 and first appeared in the literature in 1961.",
+     "qid": "b32b5afd"
+    }
+   ]
+  },
+  "valbenazine": {
+   "name": "Valbenazine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "valbenazine",
+     "line": "While Neurocrine Biosciences does not hold a final patent for valbenazine or elagolix , they do hold a patent for the VMAT2 inhibitor isoquinolin-2-yl]methanol and related compounds, which includes valbenazine.",
+     "qid": "57b27aed"
     }
    ]
   },
@@ -3484,6 +5655,29 @@
      "page": "valproate",
      "line": "In February 2026, a French man, Jean-Marc Laurent, filed what has been described as the first legal complaint related to paternal exposure to valproate, alleging that his child developed neurodevelopmental disorders after he had been treated with the drug prior to conception.",
      "qid": "6f7a0b71"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "acide_valpro_que",
+     "line": "En mai 2023 , une nouvelle alerte sur les effets du valproate sur le sperme de l'homme épileptique et des risques de troubles neuro-développementaux chez les enfants dont le père a été traité par valproate .",
+     "qid": "0e8668ff"
+    }
+   ]
+  },
+  "varenicline": {
+   "name": "Varenicline",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "varenicline",
+     "line": "2020 Form 10-K Annual Report, high-revenue products by the company include Chantix/Champix (varenicline) to treat nicotine addiction, which recorded direct product revenues of more than $1 billion in 2019, $919 million in 2020, and $398 million in 2021 (the lower 2021 revenue was due, in part, to the basic product patent expiration for Chantix in the US in November 2020 and in Europe in September 2021, and the aforementioned Pfizer voluntary recall across multiple markets and a global pause in shipments of Chantix.)",
+     "qid": "96ef262a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "var_nicline",
+     "line": "La varénicline , développée par les laboratoires Pfizer , est un agoniste partiel des récepteurs nicotiniques du système nerveux central .",
+     "qid": "cfe83c17"
     }
    ]
   },
@@ -3493,8 +5687,20 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "vilazodone",
+     "line": "The drug lost patent protection in June 2022 for adults and in July 2023 for pediatrics.",
+     "qid": "6d3a1b7e"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "vilazodone",
      "line": "It was developed by Merck KGaA and licensed by Clinical Data, a biotech company purchased by Forest Laboratories in 2011.",
      "qid": "252db243"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "vilazodone",
+     "line": "La vilazodone (EMD-68843, SB-659746-A) est un antidépresseur développé par Clinical Data pour le traitement de la dépression majeure , commercialisée sous le nom de ViiBryd .",
+     "qid": "602ffd22"
     }
    ]
   },
@@ -3530,6 +5736,12 @@
      "page": "viloxazine",
      "line": "As of 2015, Supernus Pharmaceuticals was developing extended release formulations of viloxazine as a treatment for ADHD and major depressive disorder under the names SPN-809 and SPN-812.",
      "qid": "9d3c35ea"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "viloxazine",
+     "line": "La viloxazine a été brevetée en 1969 et approuvée pour un usage médical au Royaume-Uni en 1974 , .",
+     "qid": "57b8c187"
     }
    ]
   },
@@ -3547,6 +5759,18 @@
      "page": "vortioxetine",
      "line": "In 2007, the compound was in Phase II clinical trials , and Lundbeck and Takeda entered into a partnership in which Takeda paid Lundbeck $40 million up-front, with promises of up to $345 million in milestone payments, and Takeda agreed to pay most of the remaining cost of developing the drug.",
      "qid": "97242fa8"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "vortiox_tine",
+     "line": "La vortioxétine (ou Lu AA21004 ) est un médicament développé par Lundbeck et Takeda pour le traitement de la dépression majeure et de l' anxiété généralisée .",
+     "qid": "e9815713"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "vortiox_tine",
+     "line": "Le terme « modulateur et stimulateur de la sérotonine » a été créé pour décrire spécifiquement cette molécule .",
+     "qid": "e2505a9b"
     }
    ]
   },
@@ -3603,6 +5827,12 @@
      "page": "ziprasidone",
      "line": "It was first synthesized in 1987 at the Pfizer central research campus in Groton, Connecticut .",
      "qid": "ea537715"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "ziprasidone",
+     "line": "Elle a été synthétisée pour la première fois en 1987 sur le campus de recherche central de Pfizer à Groton , dans le Connecticut .",
+     "qid": "c135b4ae"
     }
    ]
   },
@@ -3614,6 +5844,12 @@
      "page": "zolpidem",
      "line": "Chronic users of high doses are more likely to develop physical dependence on the drug, which may cause severe withdrawal symptoms, including seizures if abrupt withdrawal from zolpidem occurs.",
      "qid": "0afce052"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "zolpidem",
+     "line": "The United States patent for zolpidem was held by the French pharmaceutical corporation Sanofi-Aventis .",
+     "qid": "dcd0b6fd"
     }
    ]
   },
@@ -3642,6 +5878,18 @@
      "page": "zopiclone",
      "line": "Zopiclone was developed and first introduced in 1986 by Rhône-Poulenc S.A., now part of Sanofi , the main worldwide manufacturer.",
      "qid": "40447550"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "zopiclone",
+     "line": "This had the consequence of placing what is a generic drug in most of the world under patent control in the United States.",
+     "qid": "e3c95f3f"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "zopiclone",
+     "line": "Zopiclone is currently available off-patent in a number of European countries, Brazil, Canada, Hong Kong, and New Zealand.",
+     "qid": "0d7daeb2"
     }
    ]
   },
@@ -3676,12 +5924,24 @@
      "page": "reserpine",
      "line": "The first total synthesis was accomplished by R.",
      "qid": "88d2634e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "r_serpine",
+     "line": "La réserpine est un alcaloïde qui a été découvert dans le rhizome et la racine de Rauwolfia serpentina ( Apocynacées ).",
+     "qid": "2a679c54"
     }
    ]
   },
   "bromocriptine": {
    "name": "Bromocriptine",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "bromocriptine",
+     "line": "It was patented in 1968 and approved for medical use in 1975.",
+     "qid": "d025da91"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "bromocriptine",
@@ -3696,8 +5956,20 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "cabergoline",
+     "line": "Cabergoline was patented in 1980 and approved for medical use in 1993.",
+     "qid": "791c002c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "cabergoline",
      "line": "Cabergoline was first synthesized by scientists working for the Italian drug company Farmitalia-Carlo Erba in Milan who were experimenting with semisynthetic derivatives of the ergot alkaloids, and a patent application was filed in 1980.",
      "qid": "85319cbd"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "cabergoline",
+     "line": "It went generic in late 2005 following US patent expiration.",
+     "qid": "a84030a7"
     }
    ]
   },
@@ -3719,6 +5991,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "rasagiline",
+     "line": "N -methyl- N -propargyl-1-aminoindan) was patented in 1965.",
+     "qid": "334f650e"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "rasagiline",
      "line": "Racemic rasagiline was discovered and patented by Aspro Nicholas in the 1970s as a drug candidate for treatment of hypertension .",
      "qid": "01968ccb"
     },
@@ -3733,6 +6011,12 @@
      "page": "rasagiline",
      "line": "In 1996 Youdim, in collaboration with scientists from Technion and the US National Institutes of Health , and using compounds developed with Teva Pharmaceuticals , published a paper in which the authors wrote that they were inspired by the racemic nature of deprenyl and the greater activity of one of its stereoisomers, L-deprenyl, which became selegiline , to explore the qualities of the isomers of the Aspro compound, and they found that the R-isomer had almost all the activity;",
      "qid": "ab01fdf3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "rasagiline",
+     "line": "Teva and Technion filed patent applications for this racemically pure compound, methods to make it, and methods to use it to treat Parkinson's disease and other disorders, and Technion eventually assigned its rights to Teva.",
+     "qid": "9c43b26b"
     },
     {
      "corpus": "wikipedia_pharm",
@@ -3783,6 +6067,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "bumetanide",
+     "line": "Bumetanide was patented in 1968 and came into medical use in 1972.",
+     "qid": "74d20684"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "bumetanide",
      "line": "Bumetanide was an undisclosed active ingredient in the over-the-counter weight loss supplement StarCaps , which was removed from the market after its presence was discovered by the United States Food and Drug Administration .",
      "qid": "1ee71771"
     }
@@ -3814,6 +6104,18 @@
      "page": "cannabidiol",
      "line": "The 2018 Farm Bill requires that research and development of CBD for a therapeutic purpose would have to be conducted under notification and reporting to the FDA.",
      "qid": "06506992"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "cannabidiol",
+     "line": "Il est découvert en 1940 et fait partie des plus de 100 cannabinoïdes découverts (notamment les différents types de THC , le CBN , le CBG et d'autres composés organiques ainsi que des terpènes ou terpénoïdes et les flavonoïdes ) .",
+     "qid": "bc5d0d5a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "cannabidiol",
+     "line": "La production et la distribution de fleurs de chanvre étant aujourd'hui légales en France, de nouvelles variétés sont en développement en Europe, lesquelles sont cultivables par les professionnels à condition d'avoir été inscrites au catalogue européen des semences.",
+     "qid": "4b254342"
     }
    ]
   },
@@ -3865,6 +6167,12 @@
      "page": "rimonabant",
      "line": "Rimonabant was discovered and developed by Sanofi-Aventis .",
      "qid": "c53b4360"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "rimonabant",
+     "line": "Le 5 novembre 2008 , Sanofi Aventis annonce l'arrêt de tous les programmes de développement du produit, pour tous les usages .",
+     "qid": "b7914cec"
     }
    ]
   },
@@ -3936,6 +6244,125 @@
      "page": "morphine",
      "line": "In 2003, there was a discovery of endogenous morphine occurring naturally in the human body.",
      "qid": "12844a67"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "Plusieurs autres ont été synthétisés à partir de la thébaïne — un autre alcaloïde de l'opium — comme l' oxycodone , la buprénorphine et l' hydromorphone .",
+     "qid": "98df97fc"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "La morphine ne sera cependant vraiment découverte qu'à partir de 1804.",
+     "qid": "58c33735"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "La morphine fut découverte simultanément en 1804 par Armand Seguin et Bernard Courtois , ainsi que par Jean-François Derosne (« sel de Derosne ») , mais c’est à Friedrich Wilhelm Sertürner, jeune pharmacien d'Eimbeck près de Hanovre , que revient le mérite .",
+     "qid": "09489a25"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "Friedrich Sertüner publie en 1805 une étude préliminaire dans Journal der Pharmacie de Johann Trommsdorff puis en 1806 l'article final dans lequel il précise n'avoir pris connaissance des découvertes de Derosne qu'après avoir abouti à ses propres conclusions.",
+     "qid": "e86b6c16"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "La querelle de la priorité de la découverte de la morphine est tranchée en 1831 quand Sertürner reçoit le prix Montyon de l' Institut de France .",
+     "qid": "dfa1e7db"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "La découverte de la morphine et d'autres alcaloïdes est un point crucial dans le développement de la chimie organique dans l'histoire .",
+     "qid": "74f6a01e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "La morphine va rencontrer l’invention de la seringue hypodermique à aiguille creuse du médecin orthopédiste lyonnais Charles Pravaz en 1850 destiné au départ à l'injection de fer coagulant dans le traitement des anévrismes .",
+     "qid": "aebceffc"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "En 1874, Alder Wright découvre la diacétylmorphine , nommée « héroïne » en référence aux espoirs qu'elle suscite alors en tant que remplaçant éventuel de la morphine, source d'addictions.",
+     "qid": "0971f5ea"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "Ils découvriront ainsi les endomorphines, « morphines » naturellement produites par le corps humain, qu'ils nommeront « enképhalines ».",
+     "qid": "f7c9ff5f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "Cette découverte ouvrira la voie à une multitude d'autres qui permettront dans les années 1980 de mieux comprendre le fonctionnement de la douleur et de l'action de la morphine.",
+     "qid": "82ec02e3"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "Les années 1980 voient de nombreux progrès dans l'adaptation des doses aux besoins des patients et dans la mise au point de nouvelles voies d'administration.",
+     "qid": "3b616cd1"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "Le développement des centres de lutte contre la douleur en France et au Canada s'est fait au début des années 2000.",
+     "qid": "a5a86588"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "À partir de 2010, lorsque l'accès à l'oxycodone sur prescription se réduit et que son prix explose sur le marché noir , des patients ayant développé une dépendance se tournent vers d'autres opioïdes plus accessibles tels que l' héroïne pour gérer leurs symptômes de manque .",
+     "qid": "bc77c07e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "morphine",
+     "line": "Les premières victimes sont des femmes (60%), qui consomment initialement un opioïde pour soulager une douleur et développent une dépendance primaire à leur traitement .",
+     "qid": "ab088837"
+    }
+   ]
+  },
+  "tramadol": {
+   "name": "Tramadol",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tramadol",
+     "line": "Tramadol was patented in 1972 and launched under the brand name Tramal in 1977 by the West German pharmaceutical company Grünenthal GmbH .",
+     "qid": "ae105f3b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tramadol",
+     "line": "ER Tramadol was protected by US patents nos.",
+     "qid": "cbe473d4"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tramadol",
+     "line": "The FDA listed the patents' expiration as 10 May 2014.",
+     "qid": "86aae646"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tramadol",
+     "line": "However, in August 2009, the US District Court for the District of Delaware ruled the patents invalid, a decision upheld the following year by the Court of Appeals for the Federal Circuit.",
+     "qid": "fc7e8ced"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tramadol",
+     "line": "Manufacture and distribution of generic equivalents of Ultram ER in the United States was therefore permitted before the expiration of the patents.",
+     "qid": "5c673a1f"
     }
    ]
   },
@@ -3986,8 +6413,20 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "oxycodone",
+     "line": "The drug was expressly designed to provide what the patent application and package insert referred to as \"very deep analgesia and profound and intense euphoria\" as well as tranquillisation and anterograde amnesia useful for surgery and battlefield wounding cases.",
+     "qid": "11194145"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "oxycodone",
      "line": "In the early 1990s, Purdue Pharma , a privately held company based in Stamford, Connecticut, developed a controlled-release version of oxycodone: the prescription painkiller OxyContin (\"contin\" being short for \"continuous\", reflecting a longer duration of pain relief).",
      "qid": "f1139e77"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "oxycodone",
+     "line": "Synthétisé pour la première fois en 1916 en Allemagne , il est longtemps limité au traitement des douleurs cancéreuses, extrêmement sévères.",
+     "qid": "2910026c"
     }
    ]
   },
@@ -4059,12 +6498,30 @@
      "page": "fentanyl",
      "line": "Based on further research by investigators, fentanyl and analogues are likely synthesized in labs that have the appearance of a legal entity, or are diverted from pharmaceutical laboratories.",
      "qid": "a15fa23e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fentanyl",
+     "line": "Le fentanyl (R5240, sel citrique), appelé aussi apache ou dance fever , est une drogue à propriété analgésique opioïde , synthétisée pour la première fois par le docteur Paul Janssen ( Janssen Pharmaceutica ) en Belgique vers la fin des années 1950.",
+     "qid": "67ee147d"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fentanyl",
+     "line": "L' industrie pharmaceutique a développé divers analogues du fentanyl, notamment l' alfentanil ;",
+     "qid": "e98bc6a1"
     }
    ]
   },
   "hydromorphone": {
    "name": "Hydromorphone",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "hydromorphone",
+     "line": "Hydromorphone was patented in 1923.",
+     "qid": "379a8569"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "hydromorphone",
@@ -4120,14 +6577,32 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "pethidine",
+     "line": "It was patented in 1937 and approved for medical use in 1943.",
+     "qid": "61e098b0"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "pethidine",
      "line": "These were later discovered to be inaccurate assumptions, as it carries an equal risk of addiction and possesses no advantageous effects on biliary spasm or renal colic compared to other opioids.",
      "qid": "383a6d9c"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "p_thidine",
+     "line": "Elle est découverte accidentellement entre 1937 et 1939, par les chimistes allemands Otto Eisleb et Otto Schaumann, qui travaillent alors pour IG Farben .",
+     "qid": "4ec1049a"
     }
    ]
   },
   "pentazocine": {
    "name": "Pentazocine",
    "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "pentazocine",
+     "line": "It was patented in 1960 and approved for medical use in 1964.",
+     "qid": "51163017"
+    },
     {
      "corpus": "wikipedia_pharm",
      "page": "pentazocine",
@@ -4210,6 +6685,30 @@
      "page": "heroin",
      "line": "Following the discovery at a Jordanian airport of a toner cartridge that had been modified into an improvised explosive device , the resultant increased level of airfreight scrutiny led to a major shortage (drought) of heroin from October 2010 until April 2011.",
      "qid": "5e361d0b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "h_ro_ne",
+     "line": "Découverte par Charles Romley Alder Wright en 1874, c'est un opioïde obtenu par acétylation de la morphine , le principal alcaloïde issu du latex du pavot à opium .",
+     "qid": "aed5d4ec"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "h_ro_ne",
+     "line": "Elle est synthétisée pour la première fois à partir de la morphine , issue elle-même de l' opium , en 1874 par Charles Romley Alder Wright travaillant au St Mary's Hospital de Londres , mais son potentiel n'est pas reconnu.",
+     "qid": "6a48bbf8"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "h_ro_ne",
+     "line": "Elle est de nouveau synthétisée en 1898 par Heinrich Dreser (ou par Felix Hoffmann qui travaille pour Dreser), un chimiste allemand de l' entreprise pharmaceutique Bayer qui l’exploitera comme médicament pour différentes affections respiratoires dont la tuberculose .",
+     "qid": "8ad19557"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "h_ro_ne",
+     "line": "Sous la pression du laboratoire pharmaceutique Purdue Pharma et de son réseau d'influence national et international (médecins proéminents, associations de patients etc), qui affirment que moins de 1% des patients développent une accoutumance et que le traitement des douleurs est une cause majeure aux États-Unis , cet analgésique opioïde n'est plus réservé au traitement des douleurs intenses (chirurgie lourde, douleurs cancéreuse ) , , .",
+     "qid": "e28c140a"
     }
    ]
   },
@@ -4227,6 +6726,12 @@
      "page": "metoclopramide",
      "line": "may develop in patients treated with metoclopramide,\" and warned against use longer than 12 weeks, as that was how long the drug has been tested.",
      "qid": "7cdc8e93"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_toclopramide",
+     "line": "Mis au point et commercialisé par les laboratoires Delagrange en 1964 sous le nom de Primpéran ® , il est depuis le 6 avril 1982 dans le domaine public.",
+     "qid": "8455ddd3"
     }
    ]
   },
@@ -4238,6 +6743,29 @@
      "page": "granisetron",
      "line": "Granisetron was developed by chemists working at the British drug company Beecham c.",
      "qid": "a47a6c26"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "granisetron",
+     "line": "It was patented in 1985 and approved for medical use in 1991.",
+     "qid": "4570b9e7"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "granis_tron",
+     "line": "Le granisétron a été inventé en Grande-Bretagne vers 1988.",
+     "qid": "cae93546"
+    }
+   ]
+  },
+  "meclizine": {
+   "name": "Meclizine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "meclizine",
+     "line": "Meclizine was patented in 1951 and came into medical use in 1953.",
+     "qid": "ba9d0b9d"
     }
    ]
   },
@@ -4302,6 +6830,12 @@
      "page": "psilocybin",
      "line": "Leary obtained synthesized psilocybin from Hofmann through Sandoz Pharmaceuticals.",
      "qid": "dbc73980"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "psilocybine",
+     "line": "Des entreprises peuvent toutefois être autorisées à développer des thérapies expérimentales à base de psilocybine en vertu d'exceptions accordées par Santé Canada .",
+     "qid": "01038067"
     }
    ]
   },
@@ -4337,6 +6871,24 @@
      "page": "mescaline",
      "line": "In 1974, Shulgin synthesized 2C-B , a psychedelic phenylethylamine derivative, structurally similar to mescaline, and one of Shulgin's self-rated most important phenethylamine compounds together with mescaline, 2C-E , 2C-T-7 , and 2C-T-2 .",
      "qid": "7d4ad669"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "mescaline",
+     "line": "Les premiers travaux sur la mescaline datent de 1888 , mais la molécule n'a été isolée et identifiée qu'en 1894 par l' Allemand Arthur Heffter , puis synthétisée en 1919 par Ernst Späth (en) .",
+     "qid": "cbe98597"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "mescaline",
+     "line": "Il faut souligner que durant les cérémonies chamaniques, le chaman utilise le cactus entier, qui contient parfois d'autres principes actifs, et non de la mescaline purifiée ou synthétisée.",
+     "qid": "3b52e9d2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "mescaline",
+     "line": "Aldous Huxley la découvre en 1953 grâce au psychiatre Humphry Osmond , et à la suite de ses propos élogieux dans son ouvrage Les Portes de la perception , de nombreux psychiatres l'utiliseront comme moyen d'investigation du psychisme mais également dans un but thérapeutique.",
+     "qid": "30e2f3f2"
     }
    ]
   },
@@ -4400,6 +6952,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "ibogaine",
+     "line": "He contracted with a Belgian company to produce ibogaine in tablet form with the name Endabuse for clinical trials in the Netherlands, and was awarded a United States patent for the product in 1985.",
+     "qid": "ef621a48"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "ibogaine",
      "line": "some groups administered it systematically using well-developed methods and medical personnel, while others employed haphazard and possibly dangerous methodology.",
      "qid": "d23ade29"
     },
@@ -4408,6 +6966,12 @@
      "page": "ibogaine",
      "line": "Lotsof and his colleagues, committed to the traditional administration of ibogaine, developed treatment regimens themselves.",
      "qid": "69644722"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "ibogaine",
+     "line": "\"Patent Pending\".",
+     "qid": "9715e278"
     }
    ]
   },
@@ -4448,6 +7012,18 @@
      "page": "2c_b",
      "line": "The authors suggested that this compound was a by-product of 2C-B synthesis.",
      "qid": "a704b98f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "2c_b",
+     "line": "Le 2C-B (parfois désigné sous le nom de nexus ) est une drogue hallucinogène psychédélique synthétisée par Alexander Shulgin en 1974 .",
+     "qid": "257545dd"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "2c_b",
+     "line": "Il a été synthétisé par Alexander Shulgin en 1974 , qui le teste en 1975 .",
+     "qid": "291ebad7"
     }
    ]
   },
@@ -4471,6 +7047,12 @@
      "page": "nitrous_oxide_medication",
      "line": "In 1911, the anaesthetist Arthur Ernest Guedel first described the use of self-administration of a nitrous oxide and oxygen mix.",
      "qid": "b764fa8b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "m_lange_quimolaire_oxyg_ne_protoxyde_d_azote",
+     "line": "Le protoxyde d'azote, découvert en 1772 par le chimiste et pasteur anglais Joseph Priestley , a vu ses effets relaxant et analgésiant démontrés de façon médicale encadrée aux États-Unis en 1844 par le dentiste Horace Wells.",
+     "qid": "11f2cf7d"
     }
    ]
   },
@@ -4500,6 +7082,30 @@
      "page": "phencyclidine",
      "line": "The related 2023 animated film, City Hunter: Angel Dust , more directly moved the franchise's angel dust into the realm of fantasy, as it is portrayed as a science fiction nanomachine serum developed by a biotech company to create super-soldiers with a tendency to drive them berserk, side-stepping the real-life PCP.",
      "qid": "d99307c9"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "ph_ncyclidine",
+     "line": "D'abord développée en tant qu' anesthésique , elle a été retirée du marché à cause de ses effets secondaires ( hallucinations , agitation).",
+     "qid": "f9dd0a5f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "ph_ncyclidine",
+     "line": "Synthétisée aux États-Unis par Maddox et al.",
+     "qid": "f3adece0"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "ph_ncyclidine",
+     "line": "en 1956 , , à partir de l-piperidinocyclo- hexanecarbonitrile, un réactif synthétisé en 1926 , elle est commercialisée dans les années 1960 sous le nom « Sernyl » (comme anesthésique général ) et de « Sernylan » (comme anesthésiant à usage vétérinaire ).",
+     "qid": "3b344d31"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "ph_ncyclidine",
+     "line": "Elle est remplacée en 1970 par la kétamine , synthétisée en 1962 aux laboratoires Parke-Devis par Calvin Stevens, et toujours utilisée comme anesthésique général, analgésique et plus récemment (2019) comme antidépresseur .",
+     "qid": "c096be5b"
     }
    ]
   },
@@ -4592,6 +7198,48 @@
      "page": "xenon",
      "line": "Since then, many other xenon compounds have been discovered, in addition to some compounds of the noble gases argon , krypton , and radon , including argon fluorohydride (HArF), krypton difluoride ( KrF 2 ), and radon fluoride .",
      "qid": "e641b08e"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "x_non",
+     "line": "Ce nom vient du fait que le xénon a été découvert sous forme de « gaz inconnu, étranger » dans le krypton lors des identifications successives des gaz rares ( argon , krypton, xénon) à la fin du XIX e siècle .",
+     "qid": "0b65d404"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "x_non",
+     "line": "Le xénon a été découvert en 1898 par William Ramsay et par Morris William Travers par analyse spectrale de « résidus » de l'air dont on avait éliminé l' oxygène et l' azote .",
+     "qid": "fcecd5ad"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "x_non",
+     "line": "Le xénon a été découvert par les chimistes britanniques William Ramsay et Morris Travers le 12 juillet 1898 , peu après leur découverte du krypton et du néon .",
+     "qid": "bbf90df6"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "x_non",
+     "line": "Cette étude le conduisit à l'invention d'un stroboscope au xénon, au sein duquel la lumière était générée par une décharge de courant très brève dans un tube rempli de xénon.",
+     "qid": "8b69a832"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "x_non",
+     "line": "Reynolds (en) découvrit que certaines météorites contenaient un taux anormalement élevé de l' isotope 129 du xénon.",
+     "qid": "5d2b82e2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "x_non",
+     "line": "Cependant, alors qu'il enseignait à l' Université de la Colombie-Britannique , Neil Bartlett découvrit que l' hexafluorure de platine (PtF 6 ) est un agent oxydant très puissant, capable d'oxyder le dioxygène (O 2 ) pour former de l'hexafluoroplatinate de dioxygényle (O 2 + − ) .",
+     "qid": "8e55110a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "x_non",
+     "line": "Depuis lors, de nombreux autres composés du xénon ont été découverts , et quelques composés contenant d'autres gaz nobles ( argon , krypton et radon ) ont été identifiés, incluant notamment l' hydrofluorure d'argon , le difluorure de krypton , ou le fluorure de radon .",
+     "qid": "2be51600"
     }
    ]
   },
@@ -4632,6 +7280,30 @@
      "page": "lacosamide",
      "line": "After its purchase of Schwarz Pharma in 2006, UCB completed the clinical development program and obtained marketing approval for lacosamide.",
      "qid": "abac310c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lacosamide",
+     "line": "Lacosamide's US patent expired on March 17, 2022.",
+     "qid": "9a117ef2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lacosamide",
+     "line": "Le développement du lacosamide trace ses origines aux travaux du Dr Harold Kohn au Texas .",
+     "qid": "abe30963"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lacosamide",
+     "line": "En 1973, \"(l)'intérêt scientifique initial de Kohn était de comprendre le mécanisme d'action de la biotine , une coenzyme de faible poids moléculaire, nécessaire aux réactions biologiques de transfert de dioxyde de carbone.\" Ses études mènent au développement d'une structure chimique de base, sur laquelle on pourrait ajouter d'autres molécules pour améliorer les effets anticonvulsivantes de cette structure.",
+     "qid": "fcfba96b"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "lacosamide",
+     "line": "En 2000, Schwarz Pharma (Monnheim, Allemagne) et Harris FRC Corporation se sont associés dans le développement préclinique et clinique du lacosamide, et le composé a été approuvé pour la première fois pour une utilisation clinique en 2008 aux USA .",
+     "qid": "6afb057d"
     }
    ]
   },
@@ -4693,8 +7365,49 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "sumatriptan",
+     "line": "Sumatriptan was patented in 1982 and approved for medical use in 1992.",
+     "qid": "ba0c4b68"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sumatriptan",
+     "line": "Glaxo patents for sumatriptan expired in February 2009.",
+     "qid": "bd0a7f19"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sumatriptan",
+     "line": "Generic forms of the drug are available in US and European markets after Glaxo's patent protections expired in the respective countries.",
+     "qid": "1de36312"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sumatriptan",
      "line": "A nasal spray form of sumatriptan known as AVP-825 has been developed by Avanir and is generically available in some countries.",
      "qid": "7ed11d72"
+    }
+   ]
+  },
+  "rizatriptan": {
+   "name": "Rizatriptan",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "rizatriptan",
+     "line": "Rizatriptan was patented in 1991 and came into medical use in 1998.",
+     "qid": "fcb25e0b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "rizatriptan",
+     "line": "Rizatriptan was patented in 1991 and was introduced for medical use in 1998.",
+     "qid": "926d82f5"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "rizatriptan",
+     "line": "Le rizatriptan a été breveté en 1991 et est entré en usage médical en 1998 .",
+     "qid": "3010e3ce"
     }
    ]
   },
@@ -4706,6 +7419,12 @@
      "page": "flunarizine",
      "line": "The drug was discovered at Janssen Pharmaceutica (R14950) in 1968.",
      "qid": "5a04aa72"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "flunarizine",
+     "line": "Le médicament a été découvert par Janssen sous le nom de recherche R14950, en 1968.",
+     "qid": "042c92a8"
     }
    ]
   },
@@ -4745,6 +7464,12 @@
      "page": "rimegepant",
      "line": "Rimegepant was developed by Biohaven Pharmaceuticals, which markets the drug in the United States after receiving FDA approval in February 2020.",
      "qid": "f55c475f"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "rim_g_pant",
+     "line": "Le rimégépant a été développé par Biohaven Pharmaceuticals, qui commercialise le médicament aux États-Unis après avoir reçu l'approbation de la FDA en février 2020 .",
+     "qid": "fbf8a3f3"
     }
    ]
   },
@@ -4785,6 +7510,30 @@
      "page": "fenfluramine",
      "line": "Eligibility criteria required participants to be African American or Hispanic, based on researchers' belief that these groups faced an elevated risk of developing disruptive or aggressive behaviors.",
      "qid": "41ee2102"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fenfluramine",
+     "line": "En 1959, Paul Craig et Charles Zirkle (Smith Kline & French Laboratories) déposent une demande de brevet aux États-Unis couvrant la norfenfluramine (pour ses propriétés anorexigènes) .",
+     "qid": "ed4a7f39"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fenfluramine",
+     "line": "Le brevet sera délivré également en France, Belgique et Grande-Bretagne.",
+     "qid": "f8f046ae"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fenfluramine",
+     "line": "(groupe Servier) déposent une demande de brevet aux États-Unis couvrant la fenfluramine et des molécules apparentées (pour leurs propriétés anorexigènes) .",
+     "qid": "ca67cf57"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "fenfluramine",
+     "line": "Le brevet sera délivré également en France, Pays-Bas et Grande-Bretagne.",
+     "qid": "0f2d60a8"
     }
    ]
   },
@@ -4814,6 +7563,12 @@
      "page": "ephedrine",
      "line": "In saquinavir synthesis, the half-acid is resolved as its salt with l-ephedrine.",
      "qid": "e67e06a2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "ph_drine",
+     "line": "Il la synthétise avec Kanao en 1920 .",
+     "qid": "9d14148f"
     }
    ]
   },
@@ -4894,6 +7649,12 @@
      "page": "opipramol",
      "line": "Opipramol was developed by Geigy .",
      "qid": "b9f46cef"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "opipramol",
+     "line": "It first appeared in the literature in 1952 and was patented in 1961.",
+     "qid": "95da6efc"
     }
    ]
   },
@@ -4984,6 +7745,12 @@
      "page": "eslicarbazepine_acetate",
      "line": "Eslicarbazepine acetate was developed by the Portuguese pharmaceutical company Bial .",
      "qid": "0efeab89"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "eslicarbazepine_acetate",
+     "line": "In May 2025, the medication's primary US patents expired, and generic versions of the medication became available as a generic drug.",
+     "qid": "44478ed5"
     }
    ]
   },
@@ -5034,6 +7801,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "opium",
+     "line": "Among white Europeans, opium was more frequently consumed as laudanum or in patent medicines .",
+     "qid": "7cbe81d8"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "opium",
      "line": "Heroin , the first semi-synthetic opioid, was first synthesized in 1874, but was not pursued until its rediscovery in 1897 by Felix Hoffmann at the Bayer pharmaceutical company in Elberfeld , Germany .",
      "qid": "81e364df"
     }
@@ -5062,8 +7835,50 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "palonosetron",
+     "line": "In January 2003, Helsinn filed a provisional patent application on palonosetron.",
+     "qid": "127224a3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "palonosetron",
+     "line": "Over the next 10 years, Helsinn filed four patent applications that claimed priority to the January 2003 date.",
+     "qid": "241d287f"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "palonosetron",
+     "line": "Relevant here, Helsinn filed its fourth patent application in 2013.",
+     "qid": "254fb257"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "palonosetron",
+     "line": "That patent (the '219 patent) covers a fixed dose of 0.25 mg of palonosetron in a 5 ml solution.",
+     "qid": "04a188b5"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "palonosetron",
      "line": "While developing the drug, Helsinn entered into a confidential licensing agreement with a company called MGI to sell palonosetron in the United States.",
      "qid": "e1a7d6e3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "palonosetron",
+     "line": "However, Helsinn did not file for a patent on palonosetron until two years after they had signed their agreement with MGI.",
+     "qid": "aafcd154"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "palonosetron",
+     "line": "In 2011 Teva Pharmaceuticals - a generic drug manufacturer- challenged the validity of Helsinn's patent(s) by filing an application for a generic version of palonosetron with the FDA .",
+     "qid": "81fa80be"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "palonosetron",
+     "line": "Teva claimed that, because Helsinn disclosed/sold the 0.25 mg dose of palonosetron to MGI in 2003, which is more than a year (actually about 2 years) before the priority date of its '219 patent, this \"secret\" sale barred Helsinn from receiving a patent.",
+     "qid": "3305ba13"
     },
     {
      "corpus": "wikipedia_pharm",
@@ -5082,6 +7897,17 @@
      "page": "palonosetron",
      "line": "The SCOTUS agreed with the Federal Circuit , that in this case a commercial sale to a third party, who is required to keep the invention confidential, nevertheless placed the invention \"on sale\" under USC §102(a).",
      "qid": "5ee0dd01"
+    }
+   ]
+  },
+  "tropisetron": {
+   "name": "Tropisetron",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tropisetron",
+     "line": "It was patented in 1982 and approved for medical use in 1992.",
+     "qid": "167d894a"
     }
    ]
   },
@@ -5119,6 +7945,17 @@
     }
    ]
   },
+  "chlorphenamine": {
+   "name": "Chlorphenamine",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "chlorphenamine",
+     "line": "Chlorpheniramine was patented in 1948 and came into medical use in 1949.",
+     "qid": "cc43b851"
+    }
+   ]
+  },
   "remimazolam": {
    "name": "Remimazolam",
    "candidates": [
@@ -5149,6 +7986,18 @@
      "page": "remifentanil",
      "line": "Prior to the development of remifentanil, most short-acting hypnotics and amnestics faced issues with prolonged use, where accumulation would result in unfavorable lingering effects during post-operative recovery.",
      "qid": "a0aeb565"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "remifentanil",
+     "line": "Remifentanil was patented by Glaxo Wellcome Inc.",
+     "qid": "49a8425c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "remifentanil",
+     "line": "Its patent ended on the 10th of September 2017.",
+     "qid": "ebe1ed4c"
     }
    ]
   },
@@ -5160,6 +8009,12 @@
      "page": "sufentanil",
      "line": "Sufentanil was first synthesized at Janssen Pharmaceutica in 1974.",
      "qid": "685b2587"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "sufentanil",
+     "line": "Le sufentanil a été synthétisé pour la première fois chez Janssen Pharmaceutica en 1974.",
+     "qid": "72b291ad"
     }
    ]
   },
@@ -5171,6 +8026,12 @@
      "page": "alfentanil",
      "line": "Discovered at Janssen Pharmaceutica in 1976, alfentanil is classified as a Schedule II drug in the United States.",
      "qid": "15af4da3"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "alfentanil",
+     "line": "Il a été synthétisé pour la première fois en 1976 .",
+     "qid": "a92d528d"
     }
    ]
   },
@@ -5186,6 +8047,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "oxymorphone",
+     "line": "It was patented in 1955 and approved for medical use in 1959.",
+     "qid": "96bc1f6c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "oxymorphone",
      "line": "Oxymorphone was first developed in Germany in 1914, and patented in the US by Endo Pharmaceuticals in 1955.",
      "qid": "2ac574c1"
     },
@@ -5194,6 +8061,12 @@
      "page": "oxymorphone",
      "line": "Since 2013, with greatly increasing morbidity and deaths from overdoses of synthetic opioids, such as oxycodone , tramadol , and fentanyl , this issue has developed into a full-fledged epidemic.",
      "qid": "e530f7f2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "oxymorphone",
+     "line": "D’abord développée en Allemagne vers 1914, elle est brevetée aux États-Unis par la compagnie pharmaceutique Endo Pharmaceuticals en 1955 et introduite sur le marché américain en janvier 1959 et par la suite dans de nombreux autres pays à travers le monde.",
+     "qid": "7ff3bdc7"
     }
    ]
   },
@@ -5226,6 +8099,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "nalbuphine",
+     "line": "Nalbuphine was patented in 1968 and was introduced for medical use in the United States in 1979.",
+     "qid": "3d08b374"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "nalbuphine",
      "line": "Nalbuphine was first synthesized in 1965 and was introduced for medical use in the United States in 1979.",
      "qid": "7c9bde44"
     },
@@ -5245,6 +8124,18 @@
      "page": "butorphanol",
      "line": "Butorphanol is a morphinan -type synthetic agonist–antagonist opioid analgesic developed by Bristol-Myers .",
      "qid": "e11c0245"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "butorphanol",
+     "line": "It was patented in 1971 and approved for medical use in 1979.",
+     "qid": "2484be09"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "butorphanol",
+     "line": "Il est synthétisé par Monkovic en 1971 .",
+     "qid": "bd8e8dbb"
     }
    ]
   },
@@ -5266,6 +8157,12 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "orphenadrine",
+     "line": "Rieveschl worked with Parke-Davis to test the compound, and the company licensed the patent from him.",
+     "qid": "eddd8c04"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "orphenadrine",
      "line": "While he was there, he led the development of orphenadrine, an analog of diphenhydramine.",
      "qid": "85bd14bd"
     },
@@ -5274,6 +8171,12 @@
      "page": "orphenadrine",
      "line": "Prior to the development of amantadine in the late 1960s and then other drugs, anticholinergics like orphenadrine were the mainstay of Parkinson's treatment.",
      "qid": "7304a665"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "orph_nadrine",
+     "line": "L'orphénadrine a été développée dans les années 1940 et approuvée pour un usage médical aux États-Unis en 1957 , .",
+     "qid": "4a77214b"
     }
    ]
   },
@@ -5405,6 +8308,12 @@
      "page": "physostigmine",
      "line": "In 1934, while working at St Alfege's Hospital in London, Dr Mary Walker discovered that a subcutaneous injection of physostigmine could temporarily reverse the muscle weakness found in patients with myasthenia gravis .",
      "qid": "bcaa8b0a"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "physostigmine",
+     "line": "Elle fut isolée la première fois en 1864 par Amédée Vée et Manuel Leven et synthétisée en 1935 par Percy Lavon Julian .",
+     "qid": "924c8e55"
     }
    ]
   },
@@ -5416,6 +8325,17 @@
      "page": "mirogabalin",
      "line": "developmental code name DS-5565 ) is a gabapentinoid medication developed by Daiichi Sankyo .",
      "qid": "bc5ff3c7"
+    }
+   ]
+  },
+  "ziconotide": {
+   "name": "Ziconotide",
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "ziconotide",
+     "line": "Structure chimique semi-développée du Ziconotide (représentation de Cram) et modèle 3D de la molécule avec ses différentes chaînes.",
+     "qid": "44100888"
     }
    ]
   },
@@ -5450,6 +8370,12 @@
      "page": "dantrolene",
      "line": "Dantrolene was widely used in the management of spasticity before its efficacy in treating malignant hyperthermia was discovered by South African anesthesiologist Gaisford Harrison and reported in a landmark 1975 article published in the British Journal of Anaesthesia .",
      "qid": "1ae6f9d5"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "dantrol_ne",
+     "line": "Son efficacité dans l'hyperthermie maligne a été découverte en 1975 .",
+     "qid": "e91bbba6"
     }
    ]
   },
@@ -5459,8 +8385,96 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "zolmitriptan",
+     "line": "It was patented in 1990 and was approved for medical use in 1997.",
+     "qid": "b489abc0"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "zolmitriptan",
      "line": "Zolmitriptan was patented in 1990 and was first described in the scientific literature by 1994.",
      "qid": "44807760"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "zolmitriptan",
+     "line": "patent on Zomig tablets expired on November 14, 2012, and its pediatric exclusivity extension expired on May 14, 2013.",
+     "qid": "595ae0f9"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "zolmitriptan",
+     "line": "The patent in certain European countries has already expired too, and generic drug maker Actavis released a generic version in those countries, starting in March 2012.",
+     "qid": "fe5eadbe"
+    }
+   ]
+  },
+  "eletriptan": {
+   "name": "Eletriptan",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "eletriptan",
+     "line": "Patent no.",
+     "qid": "723136f3"
+    }
+   ]
+  },
+  "naratriptan": {
+   "name": "Naratriptan",
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naratriptan",
+     "line": "It was patented in 1987 and approved for medical use in 1997.",
+     "qid": "42f38684"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naratriptan",
+     "line": "Naratriptan was patented in 1987 and was introduced for medical use in 1997.",
+     "qid": "1cad2cf6"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naratriptan",
+     "line": "Patent no.",
+     "qid": "723136f3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naratriptan",
+     "line": "the FDA lists the patent as expiring on July 7, 2010.",
+     "qid": "f4f27b4c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naratriptan",
+     "line": "In July 2010, in the wake of the patent expiration, several drug manufacturers, including Roxane Labs , Sandoz and Teva Pharmaceuticals , announced that they were launching generic Naratriptan medications.",
+     "qid": "6d04879b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naratriptan",
+     "line": "The drug continued to be covered by European patent 0303507 in Germany, Spain, France and the United Kingdom through March 10, 2012, and by Australian patent 611469 in Australia through June 17, 2013.",
+     "qid": "b20d346b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naratriptan",
+     "line": "It had previously been covered by Canadian patent 1210968;",
+     "qid": "dbf94bb7"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "naratriptan",
+     "line": "but both Sandoz and Teva (formerly Novopharm) have offered generic equivalents in Canada since that patent's expiration December 1, 2009.",
+     "qid": "0c755af2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "naratriptan",
+     "line": "Le naratriptan a été breveté en 1987 et approuvé pour un usage médical en 1997 .",
+     "qid": "53f456f8"
     }
    ]
   },
@@ -5470,8 +8484,26 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "almotriptan",
+     "line": "Almotriptan was patented in 1992 and approved for medical use in 2000.",
+     "qid": "6a66ea67"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "almotriptan",
      "line": "It was discovered and developed by Almirall-Prodesfarma .",
      "qid": "692e233e"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "almotriptan",
+     "line": "Almotriptan was patented in 1992 and was approved for medical use in 2000.",
+     "qid": "a77b88e2"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "almotriptan",
+     "line": "Le médicament a été breveté en 1992 et approuvé pour un usage médical en 2000 .",
+     "qid": "f6988838"
     }
    ]
   },
@@ -5506,6 +8538,12 @@
      "page": "lasmiditan",
      "line": "Lasmiditan was discovered by Eli Lilly and Company and was then relicensed to CoLucid Pharmaceuticals in 2006, until CoLucid was bought by Eli Lilly in 2017, to allow Eli Lilly to reacquire the drug's intellectual property.",
      "qid": "51197fa0"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "lasmiditan",
+     "line": "The drug is protected by patents until 2031.",
+     "qid": "4fa1c34a"
     }
    ]
   },
@@ -6772,6 +9810,38 @@
      "page": "boots_company",
      "line": "Following the completion of Sycamore Partners acquisition of Walgreens Boots Alliance in August 2025, ownership of the company transferred to The Boots Group, a UK-headquartered private company comprising Boots UK & Ireland, Boots Opticians , No7 Beauty Company , Alliance Healthcare Germany, Farmacias Benavides in Mexico, retail pharmacies in Thailand, retail investments in China , and international franchise operations in the Middle East and Indonesia.",
      "qid": "5e3e9f27"
+    }
+   ]
+  },
+  "carter_wallace": {
+   "names": [
+    "Carter Products",
+    "Carter-Wallace"
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "carter_wallace",
+     "line": "Founded | 1859",
+     "qid": "3c138667"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "carter_wallace",
+     "line": "The company was formed by the merger of Carter Products and Wallace Laboratories .",
+     "qid": "126002cb"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "carter_wallace",
+     "line": "John Carter died in 1884 and his son, Samuel Carter took over.",
+     "qid": "75a8e021"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "carter_wallace",
+     "line": "In 2001 the consumer product line was sold to Church and Dwight and MedPointe bought the diagnostics and drug businesses.",
+     "qid": "405908f0"
     }
    ]
   },
@@ -8660,6 +11730,44 @@
     }
    ]
   },
+  "hoechst_ag": {
+   "names": [
+    "Hoechst",
+    "Hoechst AG"
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "hoechst_ag",
+     "line": "Founded | 1863 ; 163 years ago ( 1863 )",
+     "qid": "dd4ecb9c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "hoechst_ag",
+     "line": "Headquarters | Höchst , Frankfurt , Germany",
+     "qid": "0a032327"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "hoechst_ag",
+     "line": "Hoechst AG ( German pronunciation: ⓘ ) was a German chemicals , later life sciences, company that became Aventis Deutschland after its merger with France 's Rhône-Poulenc S.A.",
+     "qid": "7959bf1d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "hoechst_ag",
+     "line": "With the new company's 2004 merger with Sanofi-Synthélabo , it became a subsidiary of the resulting Sanofi-Aventis pharmaceuticals group.",
+     "qid": "4e56c9d6"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "hoechst_ag",
+     "line": "In 1916, the Hoechst AG was one of the co-founders of IG Farben , an advocacy group of Germany's chemicals industry to gain industrial power during and after World War I.",
+     "qid": "281db458"
+    }
+   ]
+  },
   "ig_farben": {
    "names": [
     "IG Farben"
@@ -9192,9 +12300,48 @@
     }
    ]
   },
+  "laboratoires_pierre_fabre": {
+   "names": [
+    "Pierre Fabre",
+    "Laboratoires Pierre Fabre"
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "laboratoires_pierre_fabre",
+     "line": "Founded | 1962 ( 1962 )",
+     "qid": "db2a73fd"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "laboratoires_pierre_fabre",
+     "line": "Headquarters | Castres , France",
+     "qid": "c2b39456"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "laboratoires_pierre_fabre",
+     "line": "Laboratoires Pierre Fabre ( French pronunciation: ) is a French multinational pharmaceutical and cosmetics company headquartered in the city of Castres , Midi-Pyrénées , France.",
+     "qid": "25547b56"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "laboratoires_pierre_fabre",
+     "line": "In 1986, Pierre Fabre Japan was established as a joint venture with Shiseido.",
+     "qid": "f8df0343"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "laboratoires_pierre_fabre",
+     "line": "In December 2014, the Group announced to trade unions the elimination of 551 positions in France (including nearly 200 in the Midi-Pyrénées region) and in Barcelona, during a central works council meeting.",
+     "qid": "3f9e8d6c"
+    }
+   ]
+  },
   "laboratoires_servier": {
    "names": [
-    "Servier Laboratories"
+    "Servier Laboratories",
+    "Servier"
    ],
    "candidates": [
     {
@@ -12621,14 +15768,14 @@
     {
      "corpus": "wikipedia_pharm",
      "page": "sanofi",
-     "line": "In 1993, Sanofi made a move into the Eastern Europe market by acquiring a controlling interest in Chinoin, a Hungarian drug company whose 1992, sales totaled about US$104 million.",
-     "qid": "ee89704d"
+     "line": "In 1993, Sanofi made a move into the Central and Eastern European market by acquiring a controlling interest in Chinoin, a Hungarian drug company whose 1992, sales totaled about US$104 million.",
+     "qid": "ad8fb074"
     },
     {
      "corpus": "wikipedia_pharm",
      "page": "sanofi",
-     "line": "In the same year, Sanofi made its first significant venture into the US, and strengthened its presence in Eastern Europe, by first partnering with Sterling Winthrop and then acquiring the prescription pharmaceuticals business in 1994.",
-     "qid": "c6f2a30f"
+     "line": "In the same year, Sanofi made its first significant venture into the US, and strengthened its presence in Central and Eastern Europe, by first partnering with Sterling Winthrop and then acquiring the prescription pharmaceuticals business in 1994.",
+     "qid": "0d638f07"
     },
     {
      "corpus": "wikipedia_pharm",
@@ -12947,6 +16094,12 @@
      "page": "sanofi",
      "line": "In December 2025, it was announced that Sanofi had agreed to acquire the Emeryville, California -based company, Dynavax Technologies in an all-cash transaction valued at approximately US$2.2 billion.",
      "qid": "3af48272"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "sanofi",
+     "line": "In November 2026, Sanofi struck a deal to acquire Insmed for US$41 billion.",
+     "qid": "63e9bf34"
     },
     {
      "corpus": "wikipedia_pharm",
@@ -13321,6 +16474,32 @@
      "page": "sterling_drug",
      "line": "The Lehn & Fink division was acquired by Reckitt & Colman (now Reckitt Benckiser ) at the time of the deal.",
      "qid": "a445aea8"
+    }
+   ]
+  },
+  "synth_labo": {
+   "names": [
+    "Synthélabo Recherche",
+    "Synthélabo"
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_fr",
+     "page": "synth_labo",
+     "line": "Création | 23 octobre 1970 (fusion des laboratoires Dausse avec Robert & Carrière)",
+     "qid": "75df1a72"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "synth_labo",
+     "line": "Siège social | Paris (1970-1982), le Plessis-Robinson (1982-1999) France",
+     "qid": "b40811d5"
+    },
+    {
+     "corpus": "wikipedia_fr",
+     "page": "synth_labo",
+     "line": "Synthélabo était un groupe pharmaceutique français , né le 23 octobre 1970 , filiale de L'Oréal depuis 1973 jusqu'à sa fusion avec le groupe Sanofi le 18 mai 1999 , pour former Sanofi-Synthélabo .",
+     "qid": "bf2ffeaf"
     }
    ]
   },

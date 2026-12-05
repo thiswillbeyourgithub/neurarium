@@ -39,17 +39,22 @@ from .provenance import _quote_sources
 HOLDER_MARKETS: tuple[str, ...] = ("us", "fr")
 
 # A sentence about where a drug came from says someone discovered, synthesized,
-# developed or invented it. The same pattern drives the fetcher (what is offered) and
-# the applier (what passes), so "offered" and "accepted" cannot drift.
+# developed or invented it, or holds its patent (an originator signal too), in English
+# (corpus #9) or French (corpus #10: découvert, synthétisé, développé, mis au point,
+# créé, inventé, brevet). The same pattern drives the fetcher (what is offered) and the
+# applier (what passes), so "offered" and "accepted" cannot drift. Whether the patent
+# names a holder, or the verb names a marketer instead, is the judge's call.
 ORIGINATOR_RE = re.compile(
-    r"\b(?:discover|synthesi[sz]|develop|invent|first (?:made|prepared|produced|described))",
+    r"\b(?:discover|synthesi[sz]|develop|invent|first (?:made|prepared|produced|described)"
+    r"|patent|découv|synthétis|développ|mise? au point|créée?s?\b|brevet)",
     re.IGNORECASE)
 
 # A company-article sentence giving a company's later name says it was acquired,
-# merged, renamed or absorbed. "now" alone is too loose ("now marketed").
+# merged, renamed or absorbed (EN, or FR "fusion" / "racheté" for a French company
+# article). "now" alone is too loose ("now marketed").
 SUCCESSOR_RE = re.compile(
     r"\b(?:acquir|merg|renam|became (?:part|a subsidiary)|absorbed|taken over|took over|"
-    r"bought|successor|now (?:part|known|a subsidiary|owned)|formerly)",
+    r"bought|successor|now (?:part|known|a subsidiary|owned)|formerly|fusion|rachet)",
     re.IGNORECASE)
 
 

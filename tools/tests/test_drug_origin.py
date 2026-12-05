@@ -177,6 +177,88 @@ class OriginatorTest(unittest.TestCase):
         self.assertNotIn("originator_country", d)
 
 
+class FrenchOriginatorTest(unittest.TestCase):
+    """A French-article (corpus #10) pick passes against pages_fr; a drug-level country
+    comes only from the originator quote itself and never beats the company's."""
+    FR_LINE = ("Le pitolisant a été créé en France par l'équipe du professeur "
+               "Jean-Charles Schwartz après sa découverte en 2011 des récepteurs H3 .")
+    CO_LINE = "Lundbeck is a Danish pharmaceutical company."
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        en, fr = Path(tmp.name, "en"), Path(tmp.name, "fr")
+        self.fr = fr
+        en.mkdir()
+        fr.mkdir()
+        (fr / "pitolisant.md").write_text("# Pitolisant\n\n" + self.FR_LINE + "\n", "utf-8")
+        (en / "lundbeck.md").write_text("# Lundbeck\n\n" + self.CO_LINE + "\n", "utf-8")
+        self.pages = PageGate({"wikipedia_pharm": en, "wikipedia_fr": fr})
+        self.wl = {"drugs": {"x": {"candidates": [
+            {"corpus": "wikipedia_fr", "page": "pitolisant", "line": self.FR_LINE}]}},
+            "companies": {"lundbeck": {"candidates": [
+                {"corpus": "wikipedia_pharm", "page": "lundbeck", "line": self.CO_LINE}]}}}
+
+    def run_apply(self, drug_pick, company_pick=None):
+        drugs = [{"id": "x"}]
+        judged = {"drugs": {"x": fill_tree(drug_pick, self.wl["drugs"]["x"]["candidates"])},
+                  "companies": {"lundbeck": fill_tree(
+                      company_pick or {}, self.wl["companies"]["lundbeck"]["candidates"])}}
+        AO.apply(self.wl, judged, drugs, self.pages, {"lundbeck": ["Lundbeck"]})
+        return drugs[0]
+
+    def test_french_quote_and_its_own_country(self):
+        d = self.run_apply({"index": 0, "name": "Jean-Charles Schwartz", "country": "fr"})
+        self.assertEqual(d["originator"], {"name": "Jean-Charles Schwartz"})
+        self.assertEqual(d["originator_sources"][0]["corpus"], "wikipedia_fr")
+        self.assertEqual(d["originator_country"], "fr")
+        self.assertEqual(d["originator_country_sources"], d["originator_sources"])
+
+    def test_drug_country_must_be_attested_by_its_quote(self):
+        d = self.run_apply({"index": 0, "name": "Jean-Charles Schwartz", "country": "de"})
+        self.assertNotIn("originator_country", d)
+
+    def test_company_country_wins(self):
+        line = self.FR_LINE.replace("Jean-Charles Schwartz", "Lundbeck")
+        self.wl["drugs"]["x"]["candidates"][0]["line"] = line
+        (self.fr / "pitolisant.md").write_text("# Pitolisant\n\n" + line + "\n", "utf-8")
+        d = self.run_apply({"index": 0, "name": "Lundbeck", "company": "lundbeck",
+                            "country": "fr"},
+                           {"country": {"index": 0, "country": "dk"}})
+        self.assertEqual(d["originator_country"], "dk")
+        self.assertEqual(d["originator_country_sources"][0]["quote"], self.CO_LINE)
+
+
+class OriginatorPatternTest(unittest.TestCase):
+    """``origin.ORIGINATOR_RE``: the EN + FR originator and patent wording it offers."""
+
+    def test_french_verbs_and_patent_wording_match(self):
+        for line in (
+                "Elle a été découverte par Science Union et Cie (Servier) dans les années 1960.",
+                "Il a été développé par les laboratoires Pierre Fabre.",
+                "Le pitolisant a été créé en France par l'équipe du professeur Schwartz.",
+                "La molécule a été synthétisée en 1961.",
+                "Elle a été mise au point par Delagrange.",
+                "Le brevet est détenu par Biocodex.",
+                "It was patented in 1961 by Roche and approved for medical use in 1974.",
+                "The patent holder was Carter Products."):
+            self.assertRegex(line, origin.ORIGINATOR_RE, line)
+
+    def test_marketing_wording_does_not_match(self):
+        for line in (
+                "Elle est commercialisée par les laboratoires Biocodex sous le nom de Stresam.",
+                "Le pitolisant ne crée apparemment aucune accoutumance.",
+                "It was introduced by Theraplix in France in 1972."):
+            self.assertNotRegex(line, origin.ORIGINATOR_RE, line)
+
+    def test_french_successor_wording_matches(self):
+        for line in (
+                "Synthélabo était un groupe pharmaceutique français jusqu'à sa fusion avec le groupe Sanofi.",
+                "Le laboratoire a été racheté par Sanofi en 1999."):
+            self.assertRegex(line, origin.SUCCESSOR_RE, line)
+        self.assertNotRegex("Il est maintenant commercialisé par Sanofi.", origin.SUCCESSOR_RE)
+
+
 class EmitTest(unittest.TestCase):
     def test_holders_validate_market_and_order(self):
         out = origin.drug_origin({"id": "x", "holders": [

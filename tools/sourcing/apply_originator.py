@@ -6,7 +6,7 @@ candidates with no verdict, an LLM answered by index into
 ``tools/generated_cache/originator_judged.json``::
 
     {"drugs":     {"<drug id>": {"index": 0, "qid": "...", "name": "Lundbeck",
-                                 "company": "lundbeck"}},
+                                 "company": "lundbeck", "country": "fr"?}},
      "companies": {"<slug>": {"country": {"index": 2, "qid": "...", "country": "dk"} | null,
                               "now": {"index": 5, "qid": "...", "name": "Novartis"} | null}}}
 
@@ -27,6 +27,9 @@ judged file:
   company's country), else the drug gets the originator only;
 * a country is a :data:`history.COUNTRIES` id (not a scope) that its quote attests
   (``history.attests``); a ``now`` name sits verbatim in one of its ``origin.SUCCESSOR_RE`` quotes;
+* a drug-level ``country`` (pitolisant: "créé en France par l'équipe du professeur
+  Jean-Charles Schwartz") is used only when no company country applies, attested by the
+  originator quote itself, which is then cited for it;
 * every quote is verbatim on its stored page (``pipeline.gate.PageGate``).
 
 Writes ``provenance: "verified"`` with no ``llm`` stamp, so
@@ -74,6 +77,11 @@ def _source(cand: dict, pages: PageGate) -> dict | None:
             "provenance": "verified"}
 
 
+def _country_ok(country, line: str) -> bool:
+    return (country in history.COUNTRIES and country not in history.SCOPES
+            and history.attests(history.COUNTRIES, country, line))
+
+
 def company_facts(slug: str, offered: dict, judged: dict, pages: PageGate) -> dict:
     """``{country, country_sources, now, now_sources}`` keys that pass, for one company."""
     cands = (offered.get(slug) or {}).get("candidates") or []
@@ -81,8 +89,7 @@ def company_facts(slug: str, offered: dict, judged: dict, pages: PageGate) -> di
     c = judged.get("country") or {}
     cand = _pick(cands, c)
     country = c.get("country")
-    if (cand and country in history.COUNTRIES and country not in history.SCOPES
-            and history.attests(history.COUNTRIES, country, cand["line"])):
+    if cand and _country_ok(country, cand["line"]):
         src = _source(cand, pages)
         if src:
             out["country"], out["country_sources"] = country, [src]
@@ -127,12 +134,10 @@ def apply(worklist: dict, judged: dict, drugs: list[dict], pages: PageGate,
         drug["originator_sources"] = [src]
         counts["drug_originator"] += 1
         slug = j.get("company")
-        if not slug:
-            continue
-        if name not in companies.get(slug, []):
+        if slug and name not in companies.get(slug, []):
             print(f"  [skip] {drug['id']}: {name!r} is not a listed name of {slug}",
                   file=sys.stderr)
-            continue
+            slug = None
         f = facts.get(slug) or {}
         if f.get("now") and f["now"] != name:
             drug["originator"]["now"] = f["now"]
@@ -141,7 +146,12 @@ def apply(worklist: dict, judged: dict, drugs: list[dict], pages: PageGate,
         if f.get("country"):
             drug["originator_country"] = f["country"]
             drug["originator_country_sources"] = f["country_sources"]
-            counts["drug_originator_country"] += 1
+        elif _country_ok(j.get("country"), cand["line"]):
+            drug["originator_country"] = j["country"]
+            drug["originator_country_sources"] = [src]
+        else:
+            continue
+        counts["drug_originator_country"] += 1
     return counts
 
 
@@ -156,8 +166,8 @@ def main() -> int:
         return 1
     judged = worklist_io.read(args.judged)
     drugs = drugs_io.load_drugs()
-    counts = apply(fo.build(), judged, drugs,
-                   PageGate({fo.CORPUS: Path(wikistore.PAGES_DIR)}))
+    pages = PageGate({c: Path(d) for c, d in wikistore.PAGES_BY_CORPUS.items()})
+    counts = apply(fo.build(), judged, drugs, pages)
     print(("[dry-run] " if args.dry_run else "") + ", ".join(
         f"{k} {v}" for k, v in counts.items()))
     if not args.dry_run:
