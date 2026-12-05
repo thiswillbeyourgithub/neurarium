@@ -5,7 +5,7 @@ import { appendDrugHistory } from "../../drug-history.js";
 import { appendPhyschemChips, hasPhyschem } from "../../physchem.js";
 import { appendTdmChips, valueChip } from "../../tdm.js";
 import { bindingKi, formatHalfLife } from "../format.js";
-import { flashRow, btn, emptySection, heading, noDataText, subSection } from "../dom.js";
+import { flashRow, btn, emptySection, heading, noDataText, panelSection, subSection } from "../dom.js";
 import { pkInteractionsSection } from "../pk-interactions.js";
 import { activeMetabolitesSubsection } from "../active-metabolites.js";
 import { variantsForDrug } from "../../receptor-variants.js";
@@ -56,6 +56,10 @@ export function showDrug(P, drug, opts = {}) {
   } = P;
   // An empty section's options, plus the link to another stereo form filling it.
   const other = (has, opts) => withOtherForms(drug, has, opts);
+  // A top-level section's panelSection opts, turned into its greyed bar (pointing at
+  // a stereo form that has the data, see other-forms.js) when `has` fails for this drug.
+  const emptyUnless = (has, opts) => (has(drug) ? opts : { ...opts, empty: "drug",
+    extra: withOtherForms(drug, has, { tourSec: opts.key, icon: opts.icon }).extra || null });
   clearBody("drug");
   body.appendChild(el("h2", "info-title", drug.label || drug.name));
   if (drug.category) body.appendChild(el("div", "info-group", drug.category));
@@ -216,9 +220,8 @@ export function showDrug(P, drug, opts = {}) {
   // Identification: the class and NbN nomenclature, the regulatory history (first
   // approval + years since, withdrawals) and the brands, i.e. what the drug is as a
   // named, marketed product rather than as a molecule.
-  const admin = el("div", "info-bindings info-admin");
-  admin.dataset.icon = "identity";
-  admin.appendChild(heading("h3", t("drug.admin"), t("drug.adminSub")));
+  const admin = panelSection(t("drug.admin"), t("drug.adminSub"),
+    { icon: "identity", cls: "info-bindings info-admin" });
   // Classification facts: the coarse class(es) and the NbN nomenclature line.
   // Both are clickable: each runs a search (class:"..." / nbn:"...") that filters
   // to the matching drugs, so you can pivot from one drug to its whole class. The
@@ -290,13 +293,11 @@ export function showDrug(P, drug, opts = {}) {
   const hasForms = (d) => (d.formulations || []).length;
   const hasPkTiming = (d) => d.halfLife || d.tmax || d.therapeuticRange || d.alertLevel
     || hasForms(d) || hasPhyschem(d);
+  const hlEl = panelSection(t("drug.pkTiming"), t("drug.pkTimingSub"),
+    emptyUnless(hasPkTiming, { icon: "pk", cls: "info-bindings info-halflife" }));
   if (!hasPkTiming(drug)) {
-    body.appendChild(emptySection(heading("h3", t("drug.pkTiming"), t("drug.pkTimingSub")),
-      "drug", other(hasPkTiming, { cls: "info-halflife", icon: "pk" })));
+    body.appendChild(hlEl);
   } else {
-    const hlEl = el("div", "info-bindings info-halflife");
-    hlEl.dataset.icon = "pk";
-    hlEl.appendChild(heading("h3", t("drug.pkTiming"), t("drug.pkTimingSub")));
     const chipHelpers = { el, nodePill, t,
                           lang: window.__I18N__.lang };
     if (drug.tmax) {
@@ -388,14 +389,10 @@ export function showDrug(P, drug, opts = {}) {
   // (Ki ranking uses the shared bindingKi helper.)
 
   // What it binds: one row per target, coloured by the action's net effect.
-  const actsHead = heading("h3", t("drug.actsOn"), t("drug.actsOnSub"));
-  if (!drug.prodrug && !drug.allBindings.length) {
-    body.appendChild(emptySection(actsHead, "drug",
-      other((d) => d.prodrug || d.allBindings.length, { tourSec: "bindings", cls: "info-bindings" })));
-  }
-  const acts = el("div", "info-bindings");
-  acts.dataset.tourSec = "bindings"; // guided-tour section anchor
-  acts.appendChild(actsHead);
+  const hasActs = (d) => d.prodrug || d.allBindings.length;
+  const acts = panelSection(t("drug.actsOn"), t("drug.actsOnSub"),
+    emptyUnless(hasActs, { key: "bindings", cls: "info-bindings" }));
+  if (!hasActs(drug)) body.appendChild(acts);
   // A prodrug's own graded claim (kind drug_prodrug): it binds nothing itself, so
   // every row below is borrowed from its active metabolite ("via ...").
   if (drug.prodrug) {
@@ -544,7 +541,7 @@ export function showDrug(P, drug, opts = {}) {
       other((d) => (d.flowKinds || []).length || (d.contextKinds || []).length,
         { cls: "info-connections info-tone" })));
   }
-  if (drug.prodrug || drug.allBindings.length) body.appendChild(acts);
+  if (hasActs(drug)) body.appendChild(acts);
 
   // Metabolism: pharmacokinetics has no anatomy, so it sits AFTER the sections that
   // do (Pharmacodynamics); only Pharmacogenomics and the BETA sections
@@ -555,14 +552,13 @@ export function showDrug(P, drug, opts = {}) {
   const enzymesOf = (d) => Boolean(d.enzymes && d.enzymes.length);
   const metabolitesOf = (d) => Boolean(d.metabolites && d.metabolites.length);
   const hasEnzymes = enzymesOf(drug);
-  const metabHead = heading("h3", t("drug.metabolism"), t("drug.metabolismSub"));
-  if (!metab.sec && !hasEnzymes) {
-    body.appendChild(emptySection(metabHead, "drug",
-      other((d) => metabolitesOf(d) || enzymesOf(d), { tourSec: "metabolism", cls: "info-bindings" })));
+  // The drug's own metab.sec decides, not metabolitesOf (an inactive-only list renders none).
+  const hasMetab = (d) => (d === drug ? Boolean(metab.sec) : metabolitesOf(d)) || enzymesOf(d);
+  const metabWrap = panelSection(t("drug.metabolism"), t("drug.metabolismSub"),
+    emptyUnless(hasMetab, { key: "metabolism", cls: "info-bindings" }));
+  if (!hasMetab(drug)) {
+    body.appendChild(metabWrap);
   } else {
-    const metabWrap = el("div", "info-bindings");
-    metabWrap.dataset.tourSec = "metabolism"; // guided-tour section anchor
-    metabWrap.appendChild(metabHead);
     // Each half its own subsection, the missing one as the shared empty line, so
     // the enzyme rows never read as part of the metabolites above.
     const subHead = (key) => heading("h4", t(key), t(`${key}Sub`), "panel-subsec-title");
@@ -640,16 +636,16 @@ export function showDrug(P, drug, opts = {}) {
   // wears its own tag). Omitted when the drug has neither.
   const pgx = pgxSection(drug);
   const variants = drugVariantsSubsection(drug); // its empty subsection when none
-  const pgxHead = heading("h3", t("drug.pharmacogenomics"), t("drug.pharmacogenomicsSub"));
   const pgxOf = (d) => (d.pgx || []).length;
-  if (!pgx && variants.classList.contains("panel-sec-empty")) {
-    body.appendChild(emptySection(pgxHead, "drug",
-      other((d) => pgxOf(d) || variantsForDrug(d.id, data.targets).length,
-        { tourSec: "pharmacogenomics", cls: "info-bindings" })));
+  // The drug's own built pieces decide (pgxSection may render nothing for listed rows).
+  const hasPgxOrVariants = (d) => (d === drug
+    ? Boolean(pgx) || !variants.classList.contains("panel-sec-empty")
+    : pgxOf(d) || variantsForDrug(d.id, data.targets).length);
+  const pgxWrap = panelSection(t("drug.pharmacogenomics"), t("drug.pharmacogenomicsSub"),
+    emptyUnless(hasPgxOrVariants, { key: "pharmacogenomics", cls: "info-bindings" }));
+  if (!hasPgxOrVariants(drug)) {
+    body.appendChild(pgxWrap);
   } else {
-    const pgxWrap = el("div", "info-bindings");
-    pgxWrap.dataset.tourSec = "pharmacogenomics"; // guided-tour section anchor
-    pgxWrap.appendChild(pgxHead);
     pgxWrap.appendChild(pgx || emptySection(heading("h4", t("drug.pgx"), t("drug.pgxSub"),
       "panel-subsec-title"), "drug", other(pgxOf, { tourSec: "pgx", cls: "info-pgx" })));
     pgxWrap.appendChild(variants);
