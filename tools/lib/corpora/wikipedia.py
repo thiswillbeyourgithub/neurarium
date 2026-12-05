@@ -33,6 +33,8 @@ PAGES_DIR = os.path.join(DATA_DIR, "pages")
 PAGES_FR_DIR = os.path.join(DATA_DIR, "pages_fr")
 RAW_FR_DIR = os.path.join(DATA_DIR, "raw_fr")
 BRAND_WORKLIST = os.path.join(REPO, "tools", "generated_cache", "brand_worklist.json")
+# Corpus id -> its quote-gate tree, for an applier's ``PageGate`` over both editions.
+PAGES_BY_CORPUS = {"wikipedia_pharm": PAGES_DIR, "wikipedia_fr": PAGES_FR_DIR}
 META_PATH = os.path.join(REPO, "public", "data", "meta.json")
 
 from lib.page_file import page_path  # noqa: E402 (refuses a path-like page)
