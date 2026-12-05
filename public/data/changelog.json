@@ -1,6 +1,27 @@
 {
   "versions": [
     {
+      "version": "3.198.1",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "data",
+          "text": "125 drugs now show their bioavailability, 175 figures in all (one per route: by mouth, under the tongue, nasal spray, patch, injection under the skin or into a muscle, rectal, inhaled), each quoted from the drug's Wikipedia article, its US label, its French SmPC or a held paper, and checked by a separate judge",
+          "commits": [
+            "05b14ba7",
+            "4cfea216"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The bioavailability search now reads a Wikipedia drugbox row that names its routes as a whole (\"Bioavailability | 70–100% (oral), 24.4% (rectal)\"), so a figure written there is no longer lost when the row is cut into sentences",
+          "commits": [
+            "50c39d70"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.198.0",
       "date": "2026-12-05",
       "entries": [
