@@ -40,6 +40,21 @@
   "candidates": [
    {
     "corpus": "europepmc",
+    "page": "2255680",
+    "line": "Median maximal venous blood drug concentration was 0.357 mumols.1(-1), 1-2 hr after oral ingestion, half-life 6.8 hr and AUC0-infinity h 2.758 mumols.1(-1) hr.",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 2.0
+     },
+     {
+      "hours": 6.8
+     }
+    ],
+    "qid": "0c73655c"
+   },
+   {
+    "corpus": "europepmc",
     "page": "2871150",
     "line": "The mean (+/- s.e.m.) times for peak blood concentrations were 3.5 +/- 0.22 h for the syrup and 4.5 +/- 0.43 h for the tablets.",
     "durations": [
@@ -452,6 +467,18 @@
  "bremelanotide": {
   "name": "Bremelanotide",
   "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "bremelanotide",
+    "line": "Following a subcutaneous injection of bremelanotide, maximal levels occur after about one hour, with a range of 0.5 to 1.0 hours.",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 1.0
+     }
+    ],
+    "qid": "aece6d6e"
+   },
    {
     "corpus": "stahl",
     "page": 112,
@@ -1973,6 +2000,20 @@
      }
     ],
     "qid": "c6dcc841"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "43806",
+    "line": "Maximum plasma level of active ingredient and total radioactivity were observed about 2 hours and 5 hours following oral administration.",
+    "durations": [
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 5.0
+     }
+    ],
+    "qid": "1e5fc699"
    }
   ]
  },
@@ -2010,6 +2051,21 @@
      }
     ],
     "qid": "27c455b3"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "lsd",
+    "line": "In a sample of 16 healthy subjects, a single mid-range 200 μg oral dose of LSD was found to produce mean maximal concentrations of 4.5 ng/mL at a median of 1.5 hours (range 0.5–4 hours) post-administration.",
+    "durations": [
+     {
+      "hours": 1.5
+     },
+     {
+      "hours": 0.5,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "1d1874d8"
    },
    {
     "corpus": "wikipedia_pharm",
@@ -2089,6 +2145,17 @@
    {
     "corpus": "wikipedia_pharm",
     "page": "maprotiline",
+    "line": "Maximal plasma concentration is reached 6 hours after use.",
+    "durations": [
+     {
+      "hours": 6.0
+     }
+    ],
+    "qid": "81285323"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "maprotiline",
     "line": "The mean time to peak is 12 hours.",
     "durations": [
      {
@@ -2132,6 +2199,20 @@
      }
     ],
     "qid": "27b45ef8"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "mdma",
+    "line": "The MDMA concentration in the bloodstream starts to rise after about 30 minutes, and reaches its maximal concentration between 1.5 and 3 hours after oral administration .",
+    "durations": [
+     {
+      "hours": 0.5
+     },
+     {
+      "hours": 3.0
+     }
+    ],
+    "qid": "df0910e8"
    },
    {
     "corpus": "wikipedia_pharm",
@@ -3849,6 +3930,18 @@
  "tianeptine": {
   "name": "Tianeptine",
   "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tianeptine",
+    "line": "Maximal concentration is reached in about an hour and the elimination half-life is 2.5 to 3 hours.",
+    "durations": [
+     {
+      "hours": 2.5,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "ab9f088b"
+   },
    {
     "corpus": "europepmc",
     "page": "2341111",
@@ -6250,6 +6343,28 @@
      }
     ],
     "qid": "45fdf45c"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+    "line": "Co-administration of almotriptan and fluoxetine (60 mg daily for 8 days), a potent inhibitor of CYP2D6, had no effect on almotriptan clearance, but maximal concentrations of almotriptan were increased 18%.",
+    "durations": [
+     {
+      "hours": 192.0
+     }
+    ],
+    "qid": "0f32a83b"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+    "line": "Co-administration of almotriptan and verapamil (120 mg sustained-release tablets twice daily for 7 days), an inhibitor of CYP3A4, resulted in a 20% increase in the area under the plasma concentration-time curve, and in a 24% increase in maximal plasma concentrations of almotriptan.",
+    "durations": [
+     {
+      "hours": 168.0
+     }
+    ],
+    "qid": "5af80952"
    },
    {
     "corpus": "bdpm",

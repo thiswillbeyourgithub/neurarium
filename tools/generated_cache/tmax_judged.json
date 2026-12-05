@@ -73,7 +73,7 @@
   "qid": "6c01eca3"
  },
  "bremelanotide": {
-  "index": 0,
+  "index": 1,
   "hours": 1.0,
   "qid": "185def34"
  },
@@ -337,7 +337,7 @@
   "qid": "a464ba16"
  },
  "lsd": {
-  "index": 2,
+  "index": 3,
   "hours": 1.4,
   "hours_max": 1.5,
   "qid": "1fdaa7cc"
@@ -355,7 +355,7 @@
   "qid": "d42c36b5"
  },
  "maprotiline": {
-  "index": 0,
+  "index": 1,
   "hours": 12.0,
   "qid": "e4c317b7"
  },
@@ -1064,7 +1064,7 @@
   "qid": "9313c978"
  },
  "alimemazine": {
-  "index": 0,
+  "index": 1,
   "hours": 4.5,
   "qid": "5349ca8a"
  },
@@ -1074,7 +1074,7 @@
   "qid": "bbab61f4"
  },
  "tianeptine": {
-  "index": 0,
+  "index": 1,
   "hours": 0.94,
   "qid": "446e7306"
  },
