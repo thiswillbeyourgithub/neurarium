@@ -84,6 +84,20 @@ import { applyVeil, buildOverlay, removeVeils } from "./overlay.js";
 import { clearHole, layoutStep, primaryTarget, ringStale, tapTarget } from "./layout.js";
 import { SCROLL_RECHECK_MS, createTourScroll, targetArrived } from "./scroll.js";
 
+/**
+ * Should the tour's click guard swallow this click? Only a real press (`isTrusted`) can be
+ * the visitor's mis-click: a step's own before() opens sections and menus through
+ * synthetic clicks, and swallowing those left a step ringing a control that never opened
+ * (it only worked when the toggle happened to be the previous step's tap target).
+ * @param {{isTrusted: boolean, target: Element}} e the click
+ * @param {{active: boolean, bubble: ?Element, isAllowed: (el: Element) => boolean}} st
+ */
+export function swallowsClick(e, { active, bubble, isAllowed }) {
+  if (!active || !e.isTrusted) return false;
+  if (bubble && bubble.contains(e.target)) return false;
+  return !isAllowed(e.target);
+}
+
 const ADVANCE_MS = 360; // let the tapped action (open a tab, spread) settle first
 const REVEAL_MS = 1000; // hold the dim + highlight back this long, then fade it in,
 // so the scene the step just set up reads for a beat before the overlay lands on it
@@ -173,9 +187,7 @@ export function createTour({ steps, labels, onEnd, seenKey }) {
   // and rotating the brain (pointer drag) are not clicks, so they are unaffected; a
   // tap on the 3D scene is separately made inert by the scene picking (handleSelect).
   function onClickCapture(e) {
-    if (!st.active) return;
-    if (st.bubble && st.bubble.contains(e.target)) return;
-    if (isClickAllowed(e.target)) return;
+    if (!swallowsClick(e, { active: st.active, bubble: st.bubble, isAllowed: isClickAllowed })) return;
     e.stopPropagation();
     e.preventDefault();
   }
