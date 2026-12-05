@@ -1,6 +1,44 @@
 {
   "versions": [
     {
+      "version": "3.199.4",
+      "date": "2026-12-05",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "Durations written as \"between 1.5 and 3 hours\", \"entre 2 et 4 heures\" or \"23–45-hour\" are now read as ranges, a decimal comma (\"1,5\") keeps its integer part, and a \"6.5 ± 1.5 h\" spread is one value, never a range; a test checks every figure is written in its sentence",
+          "commits": [
+            "6d3f38d8",
+            "02997b0a"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "The half-lives of mescaline (2.6 to 5.3 h) and vigabatrin (5 to 8 h) now match their quotes, and a test checks every stored duration against the sentence it cites",
+          "commits": [
+            "99283351"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "New time to peak for MDMA (1.5 to 3 h) and hydromorphone (30 to 60 min), new half-life for cannabinol (32 h) and desflurane (8 min)",
+          "commits": [
+            "941a6bec",
+            "34a600b0",
+            "99283351"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The active-metabolite binding scan now covers nortropatepine, and the seizure-threshold worklist is checked to rebuild identically",
+          "commits": [
+            "896d75fb",
+            "f588bffe"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.199.3",
       "date": "2026-12-05",
       "entries": [
