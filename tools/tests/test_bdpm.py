@@ -283,5 +283,55 @@ class BrandApplyTest(unittest.TestCase):
                 _drug_brands("x", [{"name": "Tranxene", "region": bad}])
 
 
+class FetchSelectionTest(unittest.TestCase):
+    """``fetch_bdpm``: which 5.2 is worth a page, and a local copy standing in for an
+    ANSM page that holds no 5.2 (tianeptine, etifoxine, stiripentol, pitolisant were
+    skipped before)."""
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(ROOT / "tools" / "fetch"))
+        import fetch_bdpm
+        cls.F = fetch_bdpm
+
+    def test_non_breaking_hyphen_half_life_states_pk(self):
+        # Stablon's 5.2 writes "demi\u2011vie" (U+2011), which a plain "-" missed.
+        self.assertTrue(self.F.states_pk(["une demi\u2011vie terminale courte de 3 h"]))
+
+    def test_bioavailability_or_excretion_line_states_pk(self):
+        self.assertTrue(self.F.states_pk(["La biodisponibilité est de 50 %."]))
+        self.assertTrue(self.F.states_pk(["il s'élimine principalement par voie urinaire"]))
+        # No figure, no route: nothing a pass could read.
+        self.assertFalse(self.F.states_pk(["Sans objet.", "La biodisponibilité est bonne."]))
+        self.assertFalse(self.F.states_pk(
+            ["Les données de pharmacocinétique avec l'alimémazine font défaut."]))
+
+    def test_pk_copy_takes_the_freshest_copy_stating_pk(self):
+        html = ('<p class="AmmAnnexeTitre2"><a name="RcpPropPharmacocinetiques"></a>'
+                '5.2. Propriétés pharmacocinétiques</p><p>{}</p>'
+                '<p class="AmmAnnexeTitre2">5.3. Données de sécurité</p>')
+        old = {"html": html.format("La demi-vie est de 3 heures."), "fetched": "2026-01-01"}
+        new = {"html": html.format("La demi-vie est de 4 heures."), "fetched": "2026-06-01"}
+        empty = {"html": html.format("Sans objet."), "fetched": "2026-12-01"}
+        copy, lines = self.F.pk_copy([old, new, empty])
+        self.assertIs(copy, new)
+        self.assertEqual(lines, ["La demi-vie est de 4 heures."])
+        self.assertIsNone(self.F.pk_copy([empty]))
+
+    def test_page_header_names_the_copy(self):
+        prod = product("61501691", "DIACOMIT 250 mg, gélule", form="gélule")
+        copy = {"fetched": "2026-11-02", "date_source": "data-ema-fetched",
+                "copied_from": "justelesRCP data/eu/61501691.html.gz",
+                "source": "https://www.ema.europa.eu/x.pdf", "licence": "EMA"}
+        text = self.F.page_text(prod, ["Tmax 1,5 heure."], copy)
+        self.assertIn("route: orale\n", text)
+        self.assertIn("source: https://www.ema.europa.eu/x.pdf\n", text)
+        self.assertIn("fetched: 2026-11-02\ndate_source: data-ema-fetched\n", text)
+        self.assertTrue(text.endswith("\n\nTmax 1,5 heure.\n"))
+        plain = self.F.page_text(prod, ["x"])
+        self.assertIn("source: " + B.RCP_URL.format(cis="61501691"), plain)
+        self.assertNotIn("copied_from", plain)
+
+
 if __name__ == "__main__":
     unittest.main()

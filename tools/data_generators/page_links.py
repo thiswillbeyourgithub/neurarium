@@ -40,7 +40,9 @@ HEADER_LINKS: dict[str, tuple[re.Pattern, str]] = {
     "papers": (re.compile(r"^source:\s*(https?://\S+)"), "{}"),  # doi.org unless PAPERS `url`
     # A centrally authorised product's RCP is EMA's SmPC PDF, not the ANSM page the
     # corpus template builds (fetch_bdpm_rcp.ema_copies); national ones keep the template.
+    # A #16 5.2 page read off the same EMA copy (fetch_bdpm.local_copies) likewise.
     "bdpm_rcp": (re.compile(r"^source:\s*(https://www\.ema\.europa\.eu/\S+)"), "{}"),
+    "bdpm": (re.compile(r"^source:\s*(https://www\.ema\.europa\.eu/\S+)"), "{}"),
 }
 
 

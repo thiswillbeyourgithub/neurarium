@@ -538,7 +538,10 @@
     "name": "Nausicalm",
     "quote": "NAUSICALM"
    }
-  ]
+  ],
+  "cis": "60173964",
+  "denomination": "NAUSICALM ADULTES 50 mg, gélule",
+  "why": "plain oral, brand-name product"
  },
  "disulfiram": {
   "brands": [
@@ -677,7 +680,10 @@
     "name": "Nuctalon",
     "quote": "NUCTALON"
    }
-  ]
+  ],
+  "cis": "69888457",
+  "denomination": "NUCTALON 2 mg, comprimé",
+  "why": "plain oral, brand-name product"
  },
  "eszopiclone": {
   "brands": []
@@ -701,7 +707,10 @@
     "name": "Stresam",
     "quote": "STRESAM"
    }
-  ]
+  ],
+  "cis": "63136857",
+  "denomination": "STRESAM, gélule",
+  "why": "plain oral, brand-name product"
  },
  "etomidate": {
   "brands": [
@@ -919,7 +928,10 @@
     "name": "Marsilid",
     "quote": "MARSILID"
    }
-  ]
+  ],
+  "cis": "61561635",
+  "denomination": "MARSILID 50 mg, comprimé sécable",
+  "why": "plain oral, brand-name product"
  },
  "isoflurane": {
   "brands": [
@@ -1187,7 +1199,10 @@
   "why": "plain oral, brand-name product"
  },
  "milnacipran": {
-  "brands": []
+  "brands": [],
+  "cis": "60068034",
+  "denomination": "MILNACIPRAN EG 25 mg, gélule",
+  "why": "plain oral"
  },
  "mirtazapine": {
   "brands": [
@@ -1565,7 +1580,10 @@
     "name": "Wakix",
     "quote": "WAKIX"
    }
-  ]
+  ],
+  "cis": "60227166",
+  "denomination": "OZAWADE 18 mg, comprimé pelliculé",
+  "why": "plain oral, brand-name product"
  },
  "pizotifen": {
   "brands": [
@@ -1883,7 +1901,10 @@
     "name": "Diacomit",
     "quote": "DIACOMIT"
    }
-  ]
+  ],
+  "cis": "61501691",
+  "denomination": "DIACOMIT 250 mg, poudre pour suspension buvable en sachet",
+  "why": "plain oral, brand-name product"
  },
  "sufentanil": {
   "brands": [
@@ -1971,7 +1992,10 @@
     "name": "Stablon",
     "quote": "STABLON"
    }
-  ]
+  ],
+  "cis": "65411280",
+  "denomination": "STABLON 12,5 mg, comprimé enrobé",
+  "why": "plain oral, brand-name product"
  },
  "tiapride": {
   "brands": [
@@ -1980,7 +2004,10 @@
     "name": "Tiapridal",
     "quote": "TIAPRIDAL"
    }
-  ]
+  ],
+  "cis": "67890598",
+  "denomination": "TIAPRIDAL 100 mg, comprimé sécable",
+  "why": "plain oral, brand-name product"
  },
  "tolcapone": {
   "brands": [

@@ -43,7 +43,11 @@ The representative RCP: commercialised, active authorisation, plain oral (not
 "LP" / "à libération prolongée" / modified-release / gastro-resistant: a prolonged-release
 product states a real Tmax of a different product, the Seroquel XR gotcha), brand-name
 product before a generic; up to ``MAX_TRIES`` are downloaded until one's 5.2 states a
-peak or a half-life. Only when no plain-oral product exists is a non-modified-release
+peak, a half-life, a bioavailability figure or an excretion route (:func:`states_pk`).
+When the downloaded page's 5.2 states none, justelesRCP's local copy of the same product
+stands in (its ANSM scrape, or EMA's French SmPC for a centrally authorised product such
+as Diacomit or Wakix, whose ANSM page holds no 5.2), the page header then dating it by
+that copy and naming it (``date_source:``, ``copied_from:``). Only when no plain-oral product exists is a non-modified-release
 product of another route tried, and ``why`` says so.
 
 Brands: the denomination's brand part, see :func:`brand_of` (the generic-exclusion rule
@@ -64,6 +68,7 @@ Built with the help of Claude Code.
 from __future__ import annotations
 
 import argparse
+import functools
 import json
 import sys
 import time
@@ -80,7 +85,9 @@ from lib import drugs_io                                                 # noqa:
 from lib import cache_io  # noqa: E402
 from lib import polite_http                                              # noqa: E402 (the one polite GET)
 import fetch_half_life                                          # noqa: E402 (HALF_LIFE_RE)
+import fetch_bdpm_rcp  # noqa: E402 (justelesRCP's local RCP copies, EMA SmPCs included)
 from lib.parse import durations  # noqa: E402
+from data_generators import bioavailability, excretion  # noqa: E402 (what a 5.2 line states)
 
 MAX_TRIES = 4        # RCPs downloaded per drug before giving up on it
 
@@ -95,24 +102,65 @@ def section_52(page_html: str) -> list[str]:
 
 
 def states_pk(lines: list[str]) -> bool:
-    """Whether any line names a peak or a half-life AND carries a duration."""
-    return any((durations.PEAK_RE.search(ln) or fetch_half_life.HALF_LIFE_RE.search(ln))
-               and durations.durations_in_fr(ln) for ln in lines)
+    """Whether any line states a pharmacokinetic fact a pass reads off section 5.2: a
+    peak or a half-life with a duration, a bioavailability with a figure, or an
+    excretion route / share (etifoxine's 5.2 states only "il s'élimine principalement
+    par voie urinaire", still worth a page)."""
+    return any(((durations.PEAK_RE.search(ln) or fetch_half_life.HALF_LIFE_RE.search(ln))
+                and durations.durations_in_fr(ln))
+               or (bioavailability.ABOUT.search(ln) and bioavailability.figures_in(ln))
+               or excretion.named(ln) for ln in lines)
 
 
-def page_text(product: dict, lines: list[str]) -> str:
-    """The stored page: provenance header, then the 5.2 lines (none for a brand page)."""
+def page_text(product: dict, lines: list[str], copy: dict | None = None) -> str:
+    """The stored page: provenance header, then the 5.2 lines (none for a brand page).
+    A ``copy`` read off a local RCP copy (:func:`local_copies`) dates the page by its
+    own download and names where it was copied from (and EMA's SmPC as the source of a
+    centrally authorised product, whose ANSM page holds no 5.2 text)."""
+    copy = copy or {}
     head = [f"# {product['denomination']}", f"cis: {product['cis']}",
             f"form: {product['form']}", f"route: {product['route']}",
-            f"holder: {product['holder']}", f"source: {bdpm.RCP_URL.format(cis=product['cis'])}",
-            f"fetched: {time.strftime('%Y-%m-%d')}", ""]
-    return "\n".join(head + lines) + "\n"
+            f"holder: {product['holder']}",
+            f"source: {copy.get('source') or bdpm.RCP_URL.format(cis=product['cis'])}",
+            f"fetched: {copy.get('fetched') or time.strftime('%Y-%m-%d')}"]
+    if copy:
+        head += [f"date_source: {copy['date_source']}", f"copied_from: {copy['copied_from']}"]
+        if copy.get("licence"):
+            head.append(f"licence: {copy['licence']}")
+    return "\n".join(head + [""] + lines) + "\n"
 
 
-def write_page(product: dict, lines: list[str]) -> None:
+def write_page(product: dict, lines: list[str], copy: dict | None = None) -> None:
     bdpm.PAGES_DIR.mkdir(parents=True, exist_ok=True)
-    page_path(bdpm.PAGES_DIR, product['cis']).write_text(page_text(product, lines),
+    page_path(bdpm.PAGES_DIR, product['cis']).write_text(page_text(product, lines, copy),
                                                     encoding="utf-8")
+
+
+@functools.lru_cache(maxsize=None)
+def _manifests(repo: Path) -> tuple[dict, dict]:
+    return (fetch_bdpm_rcp.load_manifest(repo),
+            fetch_bdpm_rcp.load_manifest(repo, ".scrape-ema-manifest.json"))
+
+
+def local_copies(cis: str, repo: Path = fetch_bdpm_rcp.JUSTELESRCP) -> list[dict]:
+    """justelesRCP's copies of product ``cis`` (its ANSM scrape, then EMA's French SmPC
+    for a centrally authorised product), each ``{html, fetched, date_source,
+    copied_from, source?, licence?}``. Our own ``raw/`` download is left out: the
+    caller has read it already."""
+    rcp, ema = _manifests(repo)
+    found = fetch_bdpm_rcp.copies(cis, repo, rcp) + fetch_bdpm_rcp.ema_copies(cis, repo, ema)
+    return [c for c in found if c["copied_from"].startswith("justelesRCP")]
+
+
+def pk_copy(copies: list[dict]) -> tuple[dict, list[str]] | None:
+    """The most recently fetched copy whose 5.2 states pharmacokinetics, with its
+    lines (ties: first listed), or None."""
+    best = None
+    for c in copies:
+        lines = section_52(c["html"])
+        if states_pk(lines) and (best is None or c["fetched"] > best[0]["fetched"]):
+            best = (c, lines)
+    return best
 
 
 def fetch_rcp(drug: dict, ranked: list[tuple[dict, str]], *, refresh: bool,
@@ -134,10 +182,15 @@ def fetch_rcp(drug: dict, ranked: list[tuple[dict, str]], *, refresh: bool,
             raw_path.write_text(body, encoding="utf-8")
         else:
             body = raw_path.read_text(encoding="utf-8", errors="replace")
-        lines = section_52(body)
-        if not lines or not states_pk(lines):
-            continue
-        write_page(product, lines)
+        lines, copy = section_52(body), None
+        if not states_pk(lines):
+            # The ANSM page may hold no 5.2 (a centrally authorised product) or an
+            # older text than justelesRCP's copy: a local copy stating PK stands in.
+            got = pk_copy(local_copies(product["cis"]))
+            if not got:
+                continue
+            copy, lines = got
+        write_page(product, lines, copy)
         entry["cis"] = product["cis"]
         entry["denomination"] = product["denomination"]
         entry["why"] = why

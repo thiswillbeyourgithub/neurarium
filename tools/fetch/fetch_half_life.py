@@ -38,9 +38,11 @@ OUT_PATH = fetch_tmax.ROOT / "tools" / "generated_cache" / "half_life_worklist.j
 
 # A line worth offering names an elimination half-life. Permissive like the peak
 # pattern (a worklist vetoes nothing): a distribution or absorption half-life is
-# offered too and left for the judge to refuse.
-HALF_LIFE_RE = re.compile(r"(half[\s-]?li(?:fe|ves)|\bt\s*(?:½|1/2|_?\{?1/2\}?)|"
-                          r"\bt-half\b|demi[\s-]?vies?)", re.IGNORECASE)  # FR: #16 RCPs
+# offered too and left for the judge to refuse. The hyphen may be a typographic one
+# (U+2010, or the non-breaking U+2011 of Stablon's RCP: "demi‑vie terminale").
+_HYPHEN = r"[\s\-‐‑]"
+HALF_LIFE_RE = re.compile(rf"(half{_HYPHEN}?li(?:fe|ves)|\bt\s*(?:½|1/2|_?\{{?1/2\}}?)|"
+                          rf"\bt-half\b|demi{_HYPHEN}?vies?)", re.IGNORECASE)  # FR: #16 RCPs
 
 
 def stahl_owned(drug: dict) -> bool:
