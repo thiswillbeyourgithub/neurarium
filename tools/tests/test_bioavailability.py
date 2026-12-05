@@ -14,6 +14,7 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -24,6 +25,8 @@ import fetch_bioavailability as F  # noqa: E402
 from judged_fixture import fill  # noqa: E402
 from data_generators import bioavailability as B  # noqa: E402
 from data_generators.provenance import _quote_sources  # noqa: E402
+import fetch_tmax  # noqa: E402
+from lib.page_file import page_file, read_page_file  # noqa: E402
 
 LINE0 = "A bioavailability of approximately 76.1 ± 24% is good for oral administration."
 LINE1 = "The oral bioavailability ranges from 60 to 80%."
@@ -210,6 +213,114 @@ class GeneratorTest(unittest.TestCase):
         data = json.loads(B.CACHE.read_text(encoding="utf-8"))
         for did in data["drugs"]:
             B.drug_bioavailability(did, _quote_sources, data)
+
+
+# A BDPM RCP page as fetch_bdpm writes it: a header block, a blank line, then section 5.2.
+RCP = ("# NOZINAN 25 mg, comprimé pelliculé sécable\ncis: 67348996\nform: comprimé\n"
+       "{route}\nholder: X\n\n5.2. Propriétés pharmacocinétiques\n"
+       "La biodisponibilité est de 50 %.\n"
+       "La biodisponibilité par voie rectale est de 30 %.\n")
+BARE = "La biodisponibilité est de 50 %."
+RECTAL = "La biodisponibilité par voie rectale est de 30 %."
+
+
+class HeaderRouteTest(unittest.TestCase):
+    """A route-less French RCP sentence takes the route its page header names alone."""
+
+    def test_header_words(self):
+        self.assertEqual(B.header_route("route: orale"), "oral")
+        self.assertEqual(B.header_route("route: nasale"), "intranasal")
+        for bad in ("route: intramusculaire;intraveineuse", "route: intraveineuse;orale",
+                    "route: voie buccale autre", "route: intraveineuse", "orale", None):
+            self.assertIsNone(B.header_route(bad), bad)
+
+    def test_header_route_used(self):
+        page = RCP.format(route="route: orale")
+        self.assertEqual(F.page_route_line(page), "route: orale")
+        cands = F.header_candidates(page, "67348996")
+        # Only the route-less line: the rectal one names its own route, so the plain scan
+        # offers it, never the header.
+        self.assertEqual(cands, [{"corpus": "bdpm", "page": "67348996", "line": BARE,
+                                  "named": ["oral"], "route_line": "route: orale"}])
+        node = {"route": "oral", "percent": 50}
+        self.assertIsNone(B.node_error(node, BARE, "route: orale"))
+        self.assertIn("does not name the oral route", B.node_error(node, BARE))
+
+    def test_multi_route_header_refused(self):
+        page = RCP.format(route="route: intramusculaire;intraveineuse")
+        self.assertEqual(F.header_candidates(page, "1"), [])
+        self.assertEqual(F.header_candidates(RCP.format(route="form: x"), "1"), [])
+        self.assertIn("alone", B.node_error({"route": "intramuscular", "percent": 50}, BARE,
+                                            "route: intramusculaire;intraveineuse"))
+
+    def test_sentence_route_wins(self):
+        # An oral header never re-routes a sentence naming the rectal route.
+        self.assertIn("another route", B.node_error({"route": "oral", "percent": 30},
+                                                    RECTAL, "route: orale"))
+        self.assertIsNone(B.node_error({"route": "rectal", "percent": 30}, RECTAL,
+                                       "route: orale"))
+
+    def gate(self, pick, page_text):
+        cand = {"index": 0, "corpus": "bdpm", "page": "67348996", "line": BARE,
+                "named": ["oral"], "route_line": "route: orale"}
+        offered = {"levomepromazine": {"name": "Levomepromazine", "candidates": [cand]}}
+        judged = {"levomepromazine": [fill(dict(pick), [cand])]}
+        with mock.patch.object(A, "read_page_file", lambda _path: page_text):
+            return A.gate(judged, offered, {"levomepromazine"}, FakePages(page_text))
+
+    def test_applier_stores_the_header_as_route_sources(self):
+        out, rej = self.gate({"index": 0, "route": "oral", "percent": 50},
+                             RCP.format(route="route: orale"))
+        self.assertEqual(rej, [])
+        self.assertEqual(out["levomepromazine"][0]["route_sources"], [
+            {"corpus": "bdpm", "page": "67348996", "quote": "route: orale",
+             "provenance": "verified", "extraction": "code"}])
+
+    def test_applier_rereads_the_header(self):
+        # The page's header changed since the worklist: the offered route is stale.
+        out, rej = self.gate({"index": 0, "route": "oral", "percent": 50},
+                             RCP.format(route="route: orale;rectale"))
+        self.assertEqual(out, {})
+        self.assertIn("not the page's route line", rej[0])
+        out, rej = self.gate({"index": 0, "route": "rectal", "percent": 50},
+                             RCP.format(route="route: orale"))
+        self.assertEqual(out, {})
+        self.assertIn("alone", rej[0])
+
+    def test_generator_emits_and_validates_route_sources(self):
+        src = [{"corpus": "bdpm", "page": "67348996", "quote": BARE, "provenance": "verified"}]
+        hdr = [{"corpus": "bdpm", "page": "67348996", "quote": "route: orale",
+                "provenance": "verified", "extraction": "code"}]
+        run = lambda row: B.drug_bioavailability("x", _quote_sources, {"drugs": {"x": [row]}})
+        row = run({"route": "oral", "percent": 50, "sources": src, "route_sources": hdr})
+        self.assertEqual(len(row["bioavailability"][0]["route_sources"]), 1)
+        self.assertIn("route_line", F.__doc__)
+        self.assertIn("route: orale", B.claim_en({"route": "oral", "percent": 50,
+                                                  "route_sources": hdr}, "Levomepromazine"))
+        other_page = [dict(hdr[0], page="1")]
+        multi = [dict(hdr[0], quote="route: orale;rectale")]
+        for bad in (other_page, multi, []):
+            with self.assertRaises(ValueError):
+                run({"route": "oral", "percent": 50, "sources": src, "route_sources": bad})
+
+    def test_stored_route_sources_are_the_page_header_line(self):
+        # check_data's quote gate is a substring match, so "route: orale" would also pass
+        # on a "route: orale;rectale" page: re-read the exact line here (author-side).
+        if not B.CACHE.exists():
+            self.skipTest("no bioavailability cache yet")
+        data = json.loads(B.CACHE.read_text(encoding="utf-8"))
+        checked = 0
+        for did, nodes in data["drugs"].items():
+            for n in nodes:
+                for h in n.get("route_sources") or []:
+                    path = page_file(fetch_tmax.BDPM_PAGES, h["page"])
+                    if not Path(path).exists():
+                        continue
+                    checked += 1
+                    self.assertEqual(F.page_route_line(read_page_file(path)), h["quote"],
+                                     f"{did} {n['route']}")
+        if not checked:
+            self.skipTest("no route_sources with a page on disk")
 
 
 if __name__ == "__main__":

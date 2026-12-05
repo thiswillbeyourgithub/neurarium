@@ -47,7 +47,7 @@ from data_generators import excretion as X                      # noqa: E402
 JUDGED_PATH = ROOT / "tools" / "generated_cache" / "excretion_judged.json"
 
 
-def check(p: dict, line: str) -> tuple[str, dict, str | None]:
+def check(p: dict, line: str, cand: dict | None = None) -> tuple[str, dict, str | None]:
     """Gates 3 and 5 for one pick (``drug_effect_gate.gate_picks`` runs the rest)."""
     aspect, value, amount = p.get("aspect"), p.get("value"), p.get("amount")
     key = f"{aspect}:{value}"

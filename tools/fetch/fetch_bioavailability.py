@@ -21,6 +21,14 @@ is offered whole (:func:`drugbox_rows`), since the shared sentence split cuts a 
 "c." or ";" ("Bioavailability | c. 60% (by mouth)" would leave "60% (by mouth)", which no
 longer names bioavailability); the whole row replaces its fragments in place.
 
+The one exception is a French RCP (BDPM #16) whose page header names exactly one route
+(``route: orale``, :func:`bioavailability.header_route`): its route-less lines ("La
+biodisponibilité est de 50 %.") are offered too, AFTER the drug's other candidates so no
+judged index shifts, each carrying ``route_line`` (the header line, verbatim), which the
+applier re-reads off the page and stores as the node's second citation
+(``route_sources``). A multi-route header ("intramusculaire;intraveineuse") offers none
+(:func:`header_candidates`).
+
 Usage (repo root), offline::
 
     python tools/fetch/fetch_bioavailability.py [--only tropatepine]
@@ -77,6 +85,32 @@ def with_rows(cands: list[dict], rows: list[dict]) -> list[dict]:
     return head + out
 
 
+def page_route_line(text: str | None) -> str | None:
+    """The ``route:`` line of a BDPM page's header block (before its first blank line)."""
+    for raw in (text or "").splitlines():
+        line = raw.strip()
+        if not line:
+            return None
+        if line.startswith("route:"):
+            return line
+    return None
+
+
+def header_candidates(text: str | None, page) -> list[dict]:
+    """The route-less bioavailability lines of a BDPM page ``text`` whose header names
+    exactly one route, each offered with that route and its ``route_line``; ``[]`` when
+    the header names none, several, or one outside :data:`bioavailability.HEADER_ROUTES`.
+    A line naming a route itself is left to the plain scan (it wins over the header)."""
+    route_line = page_route_line(text)
+    route = B.header_route(route_line)
+    if not route:
+        return []
+    return fetch_tmax.scan_lines(
+        fetch_tmax.sentences(text), "bdpm", page, B.ABOUT,
+        values=lambda s: [route] if B.figures_in(s) and not B.routes_in(s) else [],
+        extra=lambda s: {"route_line": route_line})
+
+
 def build(only: set[str] | None = None) -> dict[str, dict]:
     """The worklist: ``drug id -> {name, candidates[{corpus, page, line, named}]}``."""
     worklist = fetch_tmax.build(only, B.ABOUT, values=B.named, titled=True)
@@ -85,10 +119,13 @@ def build(only: set[str] | None = None) -> dict[str, dict]:
             continue
         path = wikistore.page_for(drug)
         rows = drugbox_rows(read_page_file(path), Path(path).stem) if path else []
-        if rows:
+        cis, rcp = fetch_tmax.label_page(drug, fetch_tmax.BDPM_LABELS, "cis",
+                                         fetch_tmax.BDPM_PAGES)
+        extra = header_candidates(read_page_file(rcp), cis) if rcp else []
+        if rows or extra:
             entry = worklist.setdefault(drug["id"], {"name": drug.get("name") or drug["id"],
                                                      "candidates": []})
-            entry["candidates"] = with_rows(entry["candidates"], rows)
+            entry["candidates"] = with_rows(entry["candidates"], rows) + extra
     return {d["id"]: worklist[d["id"]] for d in drugs_io.load_drugs() if d["id"] in worklist}
 
 

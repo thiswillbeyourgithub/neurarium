@@ -169,7 +169,8 @@ export function resolveDrugFacts(d, v) {
     routeLabel: (bioavailabilityRoutes || {})[x.route] || x.route,
     percent: x.percent,
     percentMax: x.percent_max ?? null,
-    sources: mapSources(x.sources),
+    // A route-less French label sentence cites its page header's route line too.
+    sources: mapSources([...(x.sources || []), ...(x.route_sources || [])]),
     provenance: strongestGrade(x.sources),
   }));
   // PET / SPECT target occupancy (kind drug_occupancy, BETA): one node per (target,

@@ -54,7 +54,7 @@ JUDGED_PATH = ROOT / "tools" / "generated_cache" / "drug_occupancy_judged.json"
 
 def checker(targets: set[str]):
     """Gate 3 for one pick, against the modeled ``targets``."""
-    def check(p: dict, line: str) -> tuple[str, dict, str | None]:
+    def check(p: dict, line: str, cand: dict | None = None) -> tuple[str, dict, str | None]:
         fields = {k: p.get(k) for k in O.FIELDS}
         why = O.node_error(fields, line, targets)
         try:

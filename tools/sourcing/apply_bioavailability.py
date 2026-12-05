@@ -10,7 +10,9 @@ Every pick is re-gated, never trusted from the judged file:
 1. the drug is in the dataset and the fresh ``fetch_bioavailability.build()`` offers it;
 2. ``index`` + ``qid`` resolve to the candidate it was judged on (``pipeline.judged``);
 3. ``bioavailability.node_error`` accepts the pick against the line: ``route`` in
-   ``ROUTES`` and named by the line, every figure written in it (a ± spread is not a
+   ``ROUTES`` and named by the line (or, for a route-less French RCP line offered on its
+   page header's one route, the header line re-read off the page, stored as the node's
+   ``route_sources``), every figure written in it (a ± spread is not a
    range: "76.1 ± 24%" backs ``percent`` 76.1, never ``percent_max`` 24);
 4. the line is verbatim on the page it cites (``PageGate`` over every corpus's
    ``pages_dir``).
@@ -43,20 +45,37 @@ sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
 
 import drug_effect_gate as G                                    # noqa: E402
 import fetch_bioavailability                                    # noqa: E402
+import fetch_tmax                                               # noqa: E402
+from lib.page_file import page_file, read_page_file             # noqa: E402
 from data_generators import bioavailability as B                # noqa: E402
 
 JUDGED_PATH = ROOT / "tools" / "generated_cache" / "bioavailability_judged.json"
 
 
-def check(p: dict, line: str) -> tuple[str, dict, str | None]:
+def check(p: dict, line: str, cand: dict | None = None) -> tuple[str, dict, str | None]:
     """Gate 3 for one pick (``drug_effect_gate.gate_picks`` runs the rest). The node key
     carries the figures, so a second line stating another figure for the same route
-    lands as a second node, which the generator then refuses as a duplicate route."""
+    lands as a second node, which the generator then refuses as a duplicate route.
+
+    A candidate offered on its page header's route (``route_line``) passes only when that
+    header line is, verbatim, the ``route:`` line its BDPM page holds now and names the
+    picked route alone; it then becomes the node's ``route_sources`` (a code read)."""
     fields = {"route": p.get("route"), "percent": p.get("percent"),
               "percent_max": p.get("percent_max")}
     key = f"{fields['route']}:{fields['percent']}:{fields['percent_max']}"
-    why = B.node_error(fields, line)
-    return key, ({} if why else fields), why
+    header = (cand or {}).get("route_line")
+    if header is not None:
+        held = fetch_bioavailability.page_route_line(
+            read_page_file(page_file(fetch_tmax.BDPM_PAGES, cand.get("page"))))
+        if cand.get("corpus") != "bdpm" or held != header:
+            return key, {}, f"route_line {header!r} is not the page's route line ({held!r})"
+    why = B.node_error(fields, line, header)
+    if why:
+        return key, {}, why
+    if header is not None and not B.says(fields["route"], line):
+        fields["route_sources"] = [{"corpus": "bdpm", "page": cand["page"], "quote": header,
+                                    "provenance": "verified", "extraction": "code"}]
+    return key, fields, None
 
 
 def gate(judged: dict, offered: dict, drug_ids: set[str], pages

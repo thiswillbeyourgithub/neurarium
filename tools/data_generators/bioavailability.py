@@ -22,7 +22,12 @@ The figure gate (:func:`node_error`), shared by the applier and the generator:
 * a fraction written in the quote counts as its percent ("F = 0.76" backs 76), which is
   the only case: the quote must still name bioavailability, so a bare 0.76 elsewhere
   in an unrelated sentence is never offered;
-* the quote names bioavailability (:data:`ABOUT`) and the route.
+* the quote names bioavailability (:data:`ABOUT`) and the route, or names no route at all
+  while the node's ``route_sources`` carry the header line of the same French RCP page
+  (:func:`header_route`): levomepromazine's 5.2 says only "La biodisponibilité est de
+  50 %.", and its page header ``route: orale`` (the BDPM product's one route, code-read)
+  is the second citation that makes it oral, like a formulation's ``release_sources``.
+  A route the sentence names always wins: a header never re-routes a sentence naming one.
 
 Data lives in the committed ``tools/generated_cache/bioavailability.json``
 (``tools/sourcing/apply_bioavailability.py``-written, never hand-edited).
@@ -66,6 +71,27 @@ ROUTES: dict[str, dict[str, str]] = {
 }
 
 
+# BDPM ``route:`` header word -> route. Only a single-route header maps: a multi-route
+# one ("intramusculaire;intraveineuse") or a word outside this map ("intraveineuse",
+# "cutanée", "voie buccale autre", which may be buccal or sublingual) maps to nothing.
+HEADER_ROUTES: dict[str, str] = {
+    "orale": "oral", "intramusculaire": "intramuscular", "sous-cutanée": "subcutaneous",
+    "rectale": "rectal", "sublinguale": "sublingual", "nasale": "intranasal",
+    "transdermique": "transdermal", "inhalée": "inhaled",
+}
+_HEADER_LINE = re.compile(r"^route:\s*(\S.*?)\s*$")
+
+
+def header_route(line: str | None) -> str | None:
+    """The route a BDPM page's ``route:`` header line names, or ``None``.
+
+    >>> header_route("route: orale"), header_route("route: intramusculaire;intraveineuse")
+    ('oral', None)
+    """
+    m = _HEADER_LINE.match(line or "")
+    return HEADER_ROUTES.get(m.group(1).lower()) if m else None
+
+
 def says(route: str, *texts: str | None) -> bool:
     """Whether any of ``texts`` names ``route`` (its ``attests`` pattern)."""
     return attests(ROUTES, route, *texts)
@@ -90,11 +116,27 @@ def named(text: str) -> list[str]:
     and writes a figure (the fetcher's ``values``), else ``[]``."""
     if not ABOUT.search(text or "") or not figures_in(text):
         return []
+    return routes_in(text)
+
+
+def routes_in(text: str | None) -> list[str]:
+    """Every route ``text`` names, figure or not."""
     return [r for r in ROUTES if says(r, text)]
 
 
-def node_error(node: dict, quote: str | None) -> str | None:
-    """Why ``node`` is not backed by ``quote`` (see the module docstring), or ``None``."""
+def route_quote(node: dict, src: dict) -> str | None:
+    """The ``route_sources`` header line on ``src``'s own page, or ``None``: a header
+    attests the route only of a sentence on the same RCP page."""
+    for r in node.get("route_sources") or []:
+        if (r.get("corpus"), str(r.get("page"))) == (src.get("corpus"), str(src.get("page"))):
+            return r.get("quote")
+    return None
+
+
+def node_error(node: dict, quote: str | None, header: str | None = None) -> str | None:
+    """Why ``node`` is not backed by ``quote`` (see the module docstring), or ``None``.
+    ``header`` is the page's ``route:`` line, consulted only when ``quote`` names no
+    route."""
     route = node.get("route")
     if route not in ROUTES:
         return f"route {route!r} not in bioavailability.ROUTES"
@@ -112,8 +154,14 @@ def node_error(node: dict, quote: str | None) -> str | None:
         return f"{', '.join(missing)} not written in the quote"
     if not ABOUT.search(quote or ""):
         return "the quote does not name bioavailability"
-    if not says(route, quote):
+    if says(route, quote):
+        return None
+    if routes_in(quote):
+        return f"the quote names another route than {route} ({', '.join(routes_in(quote))})"
+    if header is None:
         return f"the quote does not name the {route} route"
+    if header_route(header) != route:
+        return f"the page header {header!r} does not name the {route} route alone"
     return None
 
 
@@ -124,9 +172,16 @@ def figure(node: dict) -> str:
 
 
 def claim_en(node: dict, name: str) -> str:
-    """The node's claim in one English sentence (the recheck judge reads it)."""
-    return (f"The {ROUTES[node['route']]['en']} bioavailability of drug {name} is "
-            f"{figure(node)}.")
+    """The node's claim in one English sentence (the recheck judge reads it). A route
+    taken off the page header says so, so the judge reads the header as context."""
+    claim = (f"The {ROUTES[node['route']]['en']} bioavailability of drug {name} is "
+             f"{figure(node)}.")
+    headers = sorted({r.get("quote") for r in node.get("route_sources") or []})
+    if headers:
+        claim += (f" The sentence names no route: the route comes from the French label's "
+                  f"header line {' / '.join(repr(h) for h in headers)}, the product's only "
+                  f"route, so judge whether the sentence gives that product's figure.")
+    return claim
 
 
 def meta_labels() -> dict[str, dict[str, str]]:
@@ -141,7 +196,7 @@ _DATA = caches.load(CACHE.name, required=False)
 def drug_bioavailability(drug_id: str, quote_sources: Callable, data: dict | None = None
                          ) -> dict[str, Any]:
     """The emitted ``bioavailability`` field of one drug: ``[{route, percent,
-    percent_max?, sources}]`` in route order, or ``{}``. ``quote_sources`` is
+    percent_max?, sources, route_sources?}]`` in route order, or ``{}``. ``quote_sources`` is
     ``provenance._quote_sources``. Re-runs :func:`node_error` against every quote so a
     hand edit of the cache fails the build instead of shipping an unbacked figure."""
     rows = ((data if data is not None else _DATA).get("drugs") or {}).get(drug_id) or []
@@ -155,13 +210,19 @@ def drug_bioavailability(drug_id: str, quote_sources: Callable, data: dict | Non
         if not r.get("sources"):
             raise ValueError(f"{what}: no source")
         for s in r["sources"]:
-            why = node_error(r, s.get("quote"))
+            why = node_error(r, s.get("quote"), route_quote(r, s))
             if why:
                 raise ValueError(f"{what}: {why} ({s.get('corpus')} {s.get('page')})")
+        for h in r.get("route_sources") or []:
+            if header_route(h.get("quote")) != route:
+                raise ValueError(f"{what}: route_sources {h.get('quote')!r} does not name "
+                                 f"the {route} route alone")
         row = {"route": route, "percent": r["percent"]}
         if r.get("percent_max") is not None:
             row["percent_max"] = r["percent_max"]
         row["sources"] = quote_sources(r["sources"], what)
+        if r.get("route_sources"):
+            row["route_sources"] = quote_sources(r["route_sources"], f"{what} route")
         out.append(row)
     order = {k: i for i, k in enumerate(ROUTES)}
     out.sort(key=lambda r: order[r["route"]])

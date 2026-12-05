@@ -388,6 +388,11 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
             for q in _qids(x.get("sources", [])):
                 add(q, claim, CS.site("drug", d["id"],
                                       f"bioavailability[{CS.bioavailability_key(x)}]"))
+            for q in _qids(x.get("route_sources", [])):
+                add(q, f"The French label of drug {nm} names one administration route for "
+                       f"the product: {BIO.ROUTES[x['route']]['en']}.",
+                    CS.site("drug", d["id"],
+                            f"bioavailability[{CS.bioavailability_key(x)}]/route"))
         kind["now"] = "drug_occupancy"
         for x in d.get("occupancy", []):
             claim = OCC.claim_en(x, nm, target_names.get(x["target"], x["target"]))

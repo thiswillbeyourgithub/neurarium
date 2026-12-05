@@ -199,11 +199,17 @@ def _workup_site(path: list) -> str | None:
 
 def _drug_effect_site(field: str):
     """A drug-keyed node-list cache (``seizure_threshold.json``, ``excretion.json``,
-    ``bioavailability.json``, ``drug_occupancy.json``): ``drugs/<drug>/<node key>/sources``."""
+    ``bioavailability.json``, ``drug_occupancy.json``): ``drugs/<drug>/<node key>/sources``.
+    A node's second citation list (bioavailability's ``route_sources``) is addressed
+    under it: ``drug:levomepromazine/bioavailability[oral]/route``."""
     def resolve(path: list) -> str | None:
         if len(path) < 3 or path[0] != "drugs":
             return None
-        return site("drug", path[1], f"{field}[{path[2]}]")
+        facet = f"{field}[{path[2]}]"
+        second = path[3] if len(path) > 3 else "sources"
+        if isinstance(second, str) and second.endswith("_sources"):
+            facet += "/" + second.removesuffix("_sources")
+        return site("drug", path[1], facet)
     return resolve
 
 

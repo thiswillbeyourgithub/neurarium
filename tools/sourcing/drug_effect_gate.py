@@ -24,8 +24,11 @@ from lib import cache_io, drugs_io, worklist_io
 from pipeline.gate import PageGate, registry_pages
 from pipeline.judged import resolve, text_of
 
-# check(pick, line) -> (node key, node fields without sources, rejection reason or None)
-Check = Callable[[dict, str], "tuple[str, dict, str | None]"]
+# check(pick, line, candidate) -> (node key, node fields without sources, rejection
+# reason or None). The candidate is there for a kind whose candidate carries more than
+# its line (bioavailability's ``route_line``); a list-valued field (a second citation,
+# ``route_sources``) is merged member by member across the node's picks.
+Check = Callable[[dict, str, dict], "tuple[str, dict, str | None]"]
 
 
 def gate_picks(judged: dict, offered: dict, drug_ids: set[str], pages, check: Check,
@@ -51,7 +54,7 @@ def gate_picks(judged: dict, offered: dict, drug_ids: set[str], pages, check: Ch
                 rejected.append(f"{did}[{p.get('index')}]: {why}")
                 continue
             line = text_of(cand)
-            key, fields, why = check(p, line)
+            key, fields, why = check(p, line, cand)
             what = f"{did}[{p.get('index')}] {key}"
             if why:
                 rejected.append(f"{what}: {why}")
@@ -64,7 +67,10 @@ def gate_picks(judged: dict, offered: dict, drug_ids: set[str], pages, check: Ch
             src.update({k: p[k] for k in src_fields if p.get(k)})
             node = nodes.setdefault(key, {"sources": []})
             for k, v in fields.items():
-                if v is not None:
+                if isinstance(v, list):
+                    have = node.setdefault(k, [])
+                    have += [x for x in v if x not in have]
+                elif v is not None:
                     node.setdefault(k, v)
             if src not in node["sources"]:
                 node["sources"].append(src)
@@ -108,7 +114,7 @@ def run(doc: str, judged_path: Path, build, gate_fn, cache: Path, label: str) ->
 def gate(kind, judged: dict, offered: dict, drug_ids: set[str], pages
          ) -> tuple[dict[str, list[dict]], list[str]]:
     """A drug-level effect kind's gate. Returns ``({drug: [{effect, sources}]}, rejections)``."""
-    def check(p, line):
+    def check(p, line, cand=None):
         effect = p.get("effect")
         if effect not in kind.effects:
             return str(effect), {}, f"not in the {kind.kind} vocabulary"

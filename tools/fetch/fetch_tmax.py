@@ -156,15 +156,22 @@ def _label_candidates(drug: dict, labels_path: Path, key: str, pages: Path,
     (``fetch_dailymed.py`` / ``fetch_bdpm.py``), so it is made once, reviewably, in the
     fetcher rather than re-litigated here. ``key`` names the page id field.
     """
+    page, path = label_page(drug, labels_path, key, pages)
+    if not path:
+        return []
+    return candidates_in(read_page_file(path),
+                         corpus, page, pattern, durations, values)
+
+
+def label_page(drug: dict, labels_path: Path, key: str, pages: Path):
+    """``(page id, path)`` of the label page a corpus fetcher chose for this drug, or
+    ``(page id or None, None)`` when it has none stored."""
     if labels_path not in _LABELS:
         _LABELS[labels_path] = (json.loads(labels_path.read_text(encoding="utf-8"))
                                 if labels_path.exists() else {})
     page = (_LABELS[labels_path].get(drug["id"]) or {}).get(key)
     path = page_file(pages, page)
-    if not path or not path.exists():
-        return []
-    return candidates_in(read_page_file(path),
-                         corpus, page, pattern, durations, values)
+    return page, (path if path and path.exists() else None)
 
 
 def bdpm_candidates(drug: dict, pattern=PEAK_RE, values=None) -> list[dict]:

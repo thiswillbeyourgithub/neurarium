@@ -72,6 +72,9 @@ def iter_drug_sources(drug):
     for bi, x in enumerate(drug.get("bioavailability", []) or []):
         yield from _listed(f"{did} bioavailability[{bi}] sources", x.get("sources"), True,
                            "bioavailability", x)
+        # Its page header's route line ("route: orale"), short by design.
+        yield from _listed(f"{did} bioavailability[{bi}] route_sources",
+                           x.get("route_sources"), True, "bioavailability_route", x)
     for oi, x in enumerate(drug.get("occupancy", []) or []):
         yield from _listed(f"{did} occupancy[{oi}] sources", x.get("sources"), False,
                            "occupancy", x)
