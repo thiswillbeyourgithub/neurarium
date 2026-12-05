@@ -1046,5 +1046,11 @@
   "index": 1,
   "hours": 0.75,
   "qid": "70179ef4"
+ },
+ "tropatepine": {
+  "index": 1,
+  "hours": 6.0,
+  "hours_max": 7.0,
+  "qid": "30f19fb1"
  }
 }

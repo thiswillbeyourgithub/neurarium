@@ -9282,6 +9282,21 @@
     "value": "renal"
    }
   ],
+  "tropatepine": [
+   {
+    "amount": "2%",
+    "aspect": "unchanged",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "bun1997",
+      "provenance": "verified",
+      "quote": "The metabolism of tropatepine is important because only 2% of the parent drug was collected in the urine."
+     }
+    ],
+    "value": "urine"
+   }
+  ],
   "tropisetron": [
    {
     "aspect": "route",

@@ -6418,5 +6418,14 @@
    "qid": "cbdacf02",
    "value": "renal"
   }
+ ],
+ "tropatepine": [
+  {
+   "amount": "2%",
+   "aspect": "unchanged",
+   "index": 12,
+   "qid": "c4ae9b99",
+   "value": "urine"
+  }
  ]
 }

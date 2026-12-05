@@ -19507,5 +19507,164 @@
     "qid": "cbdacf02"
    }
   ]
+ },
+ "tropatepine": {
+  "name": "Tropatepine",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "A good correlation was found between dose (10, 15 and 20mg) and maximum plasma concentration (Cmax) [6.5 ± 4.5 μg/L, 8.5 ± 6.2 μg/L and 18.2 ± 8.2 μg/L, respectively] and total quantity of tropatepine excreted in urine over a period of 120 hours (200 ± 67μg, 254 ± 93μg and 351 ± 139μg, respectively).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "ab57176f"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "After multiple-dose administration, the ratio of urinary excretion of nortropatepine to tropatepine was higher (152%) than that after single-dose administration (62%).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "cb065399"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "Urine was subsequently collected in pooled 24-hour fractions up to 5 days (120 hours) to study the administration of different doses of tropatepine in the same subject.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "6f1f7888"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "Concentrations of tropatepine and nortropatepine in plasma and urine samples were determined by high performance liquid chromatography (HPLC) using a previously described technique, [8,9] slightly modified to achieve higher sensitivity (2 μg/L).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "4be24698"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "For urine samples the total excretion of tropatepine and nortropatepine was obtained by adding the quantity of drug in each fraction as determined by multiplying concentration by fraction volume.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "c0291228"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "The total quantity of tropatepine excreted in urine over a period of 120 hours was 351 ± 139μg after administration of 20mg of tropatepine, 254 ± 93μg after 15mg, and 200 ± 67μg after 10mg, i.e.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "ba93a42f"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "0.8%, 0.9%, and 1.1% of the administered dose, respectively, and 45%, 51%, and 55% of the total quantity of tropatepine in urine, respectively (table I).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "16f10fcf"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "We also studied urinary excretion of unchanged tropatepine.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 7,
+    "qid": "bd44185f"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "Tropatepine S-oxide is the main metabolite found in the bile and urine of rats, [9] but desmethylated tropatepine (nortropatepine) is the active metabolite.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "pdf_page": 7,
+    "qid": "976d71df"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "The metabolite/parent drug ratio of AUC was 33%, but the amount of nortropatepine excreted in urine was as low (0.8 to 1.1% of the administered dose) as that of tropatepine, and corresponded to the metabolism demonstrated in the rat.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 7,
+    "qid": "66448a9e"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "After single-dose administration of tropatepine, the amount of nortropatepine in urine increased slightly with the dose administered.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "27d859a9"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "After multiple-dose administration, urinary excretion of nortropatepine (446 ± 27.5μg) was significantly higher than that of tropatepine (294 ± 25.4μg).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "72b92014"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "The metabolism of tropatepine is important because only 2% of the parent drug was collected in the urine.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 8,
+    "qid": "c4ae9b99"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "However, nortropatepine is not the major metabolite (in plasma the AUC of nortropatepine was 33% of tropatepine), and urinary excretion was low (2.2%).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 8,
+    "qid": "bdf0f91d"
+   },
+   {
+    "corpus": "papers",
+    "page": "nigam2021",
+    "line": "10 Tropatepine is a common drug, marketed since 1975, that may induce atropinic side effects (urine retention, constipation, blurred vision,rareconfusion).Thebenefit-to-riskratiowasexcellentin our patients, as side effects were limited to nondisturbing dry mouth.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "5008646b"
+   }
+  ]
  }
 }

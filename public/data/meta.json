@@ -12250,6 +12250,7 @@
       "editable": false,
       "page_urls": {
         "bates2026": "https://doi.org/10.2458/001c.161875",
+        "bun1997": "https://link.springer.com/article/10.2165/00044011-199714010-00007",
         "monti2011": "https://doi.org/10.1016/j.smrv.2010.11.003",
         "watson2010": "https://doi.org/10.1016/j.jsmc.2010.08.003",
         "wichniak2017": "https://doi.org/10.1007/s11920-017-0816-4",
@@ -12732,8 +12733,8 @@
         "unknown": 0
       },
       "drug_half_life": {
-        "total": 321,
-        "verified": 310,
+        "total": 322,
+        "verified": 311,
         "uncertain": 6,
         "sourced": 0,
         "llm": 0,
@@ -12742,8 +12743,8 @@
         "unknown": 0
       },
       "drug_tmax": {
-        "total": 193,
-        "verified": 193,
+        "total": 194,
+        "verified": 194,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12892,8 +12893,8 @@
         "unknown": 0
       },
       "drug_excretion": {
-        "total": 597,
-        "verified": 597,
+        "total": 598,
+        "verified": 598,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13243,15 +13244,15 @@
       }
     },
     "nodes": {
-      "total": 12823,
-      "verified": 11955,
+      "total": 12826,
+      "verified": 11958,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 12404,
+      "backed": 12407,
       "pct_backed": 97
     },
     "ki_coverage": {

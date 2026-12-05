@@ -7760,6 +7760,9 @@
 "q_7e831a41a89c": {
 "drug:flurazepam/brands[Dalmadorm]": "sonnet"
 },
+"q_7e870ea80c5f": {
+"drug:tropatepine/tmax": "opus"
+},
 "q_7e98a7df8196": {
 "drug:etifoxine/half_life": "opus"
 },
@@ -8690,6 +8693,9 @@
 "q_8c8dbdf40de6": {
 "receptor:5ht3/locations[amygdala]": "sonnet",
 "receptor:5ht3/locations[hippocampus]": "sonnet"
+},
+"q_8ca09dbc042d": {
+"drug:tropatepine/excretion[unchanged:urine]": "opus"
 },
 "q_8ca8cf560694": {
 "drug:prazepam/excretion[route:renal]": "opus"
@@ -10430,6 +10436,9 @@
 },
 "q_a67e3bb0c269": {
 "receptor:mglur1/effects[antagonism:ataxia]": "opus"
+},
+"q_a689364eaf03": {
+"drug:tropatepine/half_life": "opus"
 },
 "q_a689fa98235b": {
 "drug:methylphenidate_dl/nbn": "sonnet"

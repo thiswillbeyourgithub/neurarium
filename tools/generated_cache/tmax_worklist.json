@@ -6078,5 +6078,59 @@
     "qid": "70179ef4"
    }
   ]
+ },
+ "tropatepine": {
+  "name": "Tropatepine",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "A good correlation was found between dose (10, 15 and 20mg) and maximum plasma concentration (Cmax) [6.5 ± 4.5 μg/L, 8.5 ± 6.2 μg/L and 18.2 ± 8.2 μg/L, respectively] and total quantity of tropatepine excreted in urine over a period of 120 hours (200 ± 67μg, 254 ± 93μg and 351 ± 139μg, respectively).",
+    "durations": [
+     {
+      "hours": 120.0
+     }
+    ],
+    "pdf_page": 1,
+    "qid": "ab57176f"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "Time to reach Cmax (tmax) was 6 to 7 hours for tropatepine and nortropatepine.",
+    "durations": [
+     {
+      "hours": 6.0,
+      "hours_max": 7.0
+     }
+    ],
+    "pdf_page": 1,
+    "qid": "30f19fb1"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "Since the half-life of nortropatepine is long (65.5 ± 7.95 hours), the range of variations in plasma concentration was smaller than that of tropatepine, i.e. between a Cmin of 6.5 ± 1.5 μg/L and a Cmax of 9.5 ± 3.2 μg/L.",
+    "durations": [
+     {
+      "hours": 7.95
+     }
+    ],
+    "pdf_page": 1,
+    "qid": "c78ce8da"
+   },
+   {
+    "corpus": "papers",
+    "page": "bun1997",
+    "line": "Tropatepine reached a Cmax of 29 ± 1.4 μg/L at a tmax of 6.5 ± 1.4 hours.",
+    "durations": [
+     {
+      "hours": 1.4
+     }
+    ],
+    "pdf_page": 5,
+    "qid": "20dab775"
+   }
+  ]
  }
 }
