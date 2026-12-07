@@ -44,10 +44,12 @@ RCP = ('<html><a name="RcpPosoAdmin"></a><p class="AmmAnnexeTitre2">4.2. Posolog
 class PageBuilderTest(unittest.TestCase):
     def test_sections_subheadings_and_items(self):
         secs = R.rcp_sections(RCP)
-        self.assertEqual(sorted(secs), ["4.2", "4.4"])  # no 4.3 in this page, 4.5 not read
+        self.assertEqual(sorted(secs), ["4.2", "4.4", "4.5"])  # no 4.3 in this page
         self.assertIn("### Examens à pratiquer avant le traitement :", secs["4.4"])
         self.assertIn("- Ionogramme sanguin, numération et formule sanguine.", secs["4.4"])
+        # 4.5 (food interactions) is its own section, never bled into 4.4.
         self.assertFalse(any("Hors sujet" in ln for ln in secs["4.4"]))
+        self.assertIn("Hors sujet.", secs["4.5"])
 
     def test_page_text_header_cites_the_official_page(self):
         copy = {"fetched": "2026-10-01", "date_source": "file mtime",
