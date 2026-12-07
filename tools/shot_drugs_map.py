@@ -34,7 +34,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from shot import REPO_ROOT, dev_server  # noqa: E402
+from shot import REPO_ROOT, dev_server, set_lang  # noqa: E402
 
 DEFAULT_OUT_DIR = REPO_ROOT / "public" / "drugs-map"
 LANGS = ("en", "fr")
@@ -78,8 +78,7 @@ UNFOLD_BELOW_PLOT = """() => {
 
 def open_map(page, base: str, view_hash: str, lang: str) -> None:
     """Load the map in ``lang`` on ``view_hash`` and wait for its first dots."""
-    # i18n.js reads the stored choice (its STORAGE_KEY) before anything renders.
-    page.add_init_script(f"try {{ localStorage.setItem('neurarium:lang', '{lang}'); }} catch (e) {{}}")
+    set_lang(page, lang)
     page.goto(f"{base}drugs-map.html{view_hash}")
     page.wait_for_selector("#drugmap-body circle", timeout=30000)
 

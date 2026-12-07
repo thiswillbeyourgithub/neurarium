@@ -108,6 +108,15 @@ def _autocrop(path: Path, margin: int) -> None:
     image.crop(crop).save(path)
 
 
+def set_lang(page, lang: str) -> None:
+    """Make every later load of ``page`` boot in UI language ``lang`` ("en" | "fr").
+
+    i18n.js reads the stored choice (its STORAGE_KEY) before anything renders, so an
+    init script seeding it is enough. Shared by the README picture scripts.
+    """
+    page.add_init_script(f"try {{ localStorage.setItem('neurarium:lang', '{lang}'); }} catch (e) {{}}")
+
+
 @contextmanager
 def dev_server():
     """Serve the repo with tools/serve.py on a free port; yield its base URL.
