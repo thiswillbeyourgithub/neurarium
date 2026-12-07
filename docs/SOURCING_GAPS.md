@@ -27,14 +27,14 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | `drug_metabolite_bindings` | 213 | 198 | 15 | 0 | 0 | 0 | 0 |
 | `drug_sleep` | 51 | 44 | 7 | 0 | 0 | 0 | 0 |
 | `drug_enzymes` | 616 | 613 | 3 | 0 | 0 | 0 | 0 |
-| `drug_metabolites` | 81 | 78 | 2 | 1 | 0 | 0 | 0 |
+| `drug_metabolites` | 83 | 80 | 2 | 1 | 0 | 0 | 0 |
 
 Facts no stored source states yet (absent, so outside the tally), over the 362 roster drugs:
 
 - 161 carry no time-to-peak (`tmax`).
 - 37 carry no half-life (`half_life`).
 - 91 carry no first approval (`first_approval`).
-- 64 of 81 drug -> active-metabolite links name no forming enzyme.
+- 64 of 83 drug -> active-metabolite links name no forming enzyme.
 - 19 of 24 modeled enzymes carry no metabolizer-phenotype profile.
 - 100 of 326 drugs with bindings carry no measured Ki; 1707 of 2056 bindings (83%) carry one.
 <!-- SOURCING_GAPS:END -->
