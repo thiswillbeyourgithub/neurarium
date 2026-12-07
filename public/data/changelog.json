@@ -1,6 +1,33 @@
 {
   "versions": [
     {
+      "version": "3.202.0",
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "The drug panel has fewer top-level sections: Bioavailability, Food interactions and Excretion now sit inside Pharmacokinetics, Predicted effects, Presynaptic modulation and Brain target occupancy inside Pharmacodynamics, and Dose units, Monitoring, Seizure threshold and Sleep inside a new Prescribing section",
+          "commits": [
+            "4760c5a7"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The drug binding section is now titled Pharmacodynamics",
+          "commits": [
+            "1c68c03b"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Cyamemazine gains two active metabolites, N-desmethylcyamemazine and cyamemazine sulfoxide, with the CYP enzymes that form each, read from a 2022 review on its drug monitoring",
+          "commits": [
+            "b34f4e85"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.201.0",
       "date": "2026-12-07",
       "entries": [
