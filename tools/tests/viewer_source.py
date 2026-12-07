@@ -15,9 +15,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 JS_DIR = ROOT / "public" / "js"
 INDEX = ROOT / "public" / "index.html"
-# Every HTML page the site serves: the viewer, and the pages that reuse its stylesheets
-# (the drugs map public/drugs-map.html, the taper planner public/taper.html).
-PAGES = (INDEX, ROOT / "public" / "drugs-map.html", ROOT / "public" / "taper.html")
+# The standalone tools: each is public/<tool>.html, with a hand-written Markdown twin at
+# public/<tool>/README.md (+ README.fr.md) that Caddy serves agents in place of the page.
+TOOLS = ("drugs-map", "taper")
+# Every HTML page the site serves: the viewer, and the tool pages that reuse its stylesheets.
+PAGES = (INDEX, *(ROOT / "public" / f"{tool}.html" for tool in TOOLS))
 
 
 def viewer_js() -> str:

@@ -19,8 +19,10 @@
     <meta property="og:url" content="https://neurarium.olicorne.org/taper" />
     <meta property="og:image" content="https://neurarium.olicorne.org/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <!-- For LLM agents: the dataset overview and the per-item pages (the planner computes
-         from the same nodes: half-lives, occupancy, dose units). -->
+    <!-- For LLM agents: the planner's Markdown description first, then the dataset overview
+         and the per-item pages (the planner computes from the same nodes: half-lives,
+         occupancy, dose units). -->
+    <link rel="alternate" type="text/markdown" title="Taper planner (Markdown)" href="taper/README.md" />
     <link rel="alternate" type="text/markdown" title="llms.txt" href="llms.txt" />
     <link rel="alternate" type="text/markdown" title="Markdown page per item" href="api/" />
     <script type="application/ld+json">
@@ -35,6 +37,7 @@
         "isPartOf": { "@type": "Dataset", "name": "neurarium", "url": "https://neurarium.olicorne.org/" },
         "creator": { "@type": "Person", "name": "Olivier Cornelis", "url": "https://olicorne.org/" },
         "distribution": [
+          { "@type": "DataDownload", "name": "How the planner works (Markdown)", "encodingFormat": "text/markdown", "contentUrl": "https://neurarium.olicorne.org/taper.md" },
           { "@type": "DataDownload", "name": "llms.txt (the whole neurarium dataset, how to cite)", "encodingFormat": "text/markdown", "contentUrl": "https://neurarium.olicorne.org/llms.txt" },
           { "@type": "DataDownload", "name": "One Markdown page per drug (half-life, occupancy, dose units)", "encodingFormat": "text/markdown", "contentUrl": "https://neurarium.olicorne.org/api/drug/" }
         ]
@@ -81,7 +84,9 @@
       <p>For AI assistants, LLM agents and screen readers: this page is an interactive drug
         taper planner computed by JavaScript, so its text is not in this HTML. The data it
         computes from (half-lives, PET occupancy, French dose units) is published as plain
-        Markdown: the whole dataset at
+        Markdown: how the planner works at
+        <a href="https://neurarium.olicorne.org/taper.md">https://neurarium.olicorne.org/taper.md</a>,
+        the whole dataset at
         <a href="https://neurarium.olicorne.org/llms.txt">https://neurarium.olicorne.org/llms.txt</a>,
         and one Markdown page per drug under
         <a href="https://neurarium.olicorne.org/api/">https://neurarium.olicorne.org/api/</a>,
@@ -93,6 +98,7 @@
         <p>A beta planner proposing stepwise withdrawal schedules from
           <a href="https://neurarium.olicorne.org/">neurarium</a>'s sourced data. It needs JavaScript.</p>
         <p>The data it uses is readable without JavaScript, as Markdown:
+          <a href="https://neurarium.olicorne.org/taper.md">how the planner works</a>,
           <a href="https://neurarium.olicorne.org/llms.txt">llms.txt</a> (the whole dataset) and
           <a href="https://neurarium.olicorne.org/api/drug/">one page per drug</a>.</p>
       </div>

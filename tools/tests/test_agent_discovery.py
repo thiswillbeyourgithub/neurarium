@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "public"
 SITE = "https://neurarium.olicorne.org"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from viewer_source import PAGES  # noqa: E402
+from viewer_source import PAGES, TOOLS  # noqa: E402
 PAGE_NAMES = tuple(p.name for p in PAGES)
 
 
@@ -131,8 +131,6 @@ class CaddyNegotiationTest(unittest.TestCase):
 
     def test_link_header_and_aliases(self):
         self.assertRegex(self.caddy, r'header @viewer_shell Link `</llms.txt>; rel="alternate"; type="text/markdown"')
-        # The map's header names its own README first, like its <head>, not the viewer's overview.
-        self.assertRegex(self.caddy, r'header @map_shell Link `</drugs-map.md>; rel="alternate"; type="text/markdown"')
         for alias in ("/.well-known/llms.txt", "/llms-full.txt", "/index.html.md"):
             self.assertIn(alias, self.caddy)
 
@@ -143,6 +141,47 @@ class CaddyNegotiationTest(unittest.TestCase):
         # Serving Googlebot different content than a browser would be cloaking.
         for bot in ("Googlebot", "bingbot", "facebookexternalhit"):
             self.assertNotIn(bot, agent_re)
+
+
+class ToolReadmeTwinTest(unittest.TestCase):
+    """Each tool page points an agent at its own README first, at every layer.
+
+    An agent that reads only the first link should land on the page it fetched, not on the
+    viewer's overview (llms.txt), so the README leads the <head> alternates and the Link
+    header, sits in the JSON-LD distribution, and answers the guessed `.md` addresses and
+    content negotiation.
+    """
+
+    def setUp(self):
+        self.caddy = (ROOT / "docker" / "Caddyfile").read_text(encoding="utf-8")
+
+    def test_readme_exists(self):
+        for tool in TOOLS:
+            for name in ("README.md", "README.fr.md"):
+                self.assertTrue((PUBLIC / tool / name).is_file(), f"{tool}/{name}")
+
+    def test_head_leads_with_readme(self):
+        for tool in TOOLS:
+            with self.subTest(tool=tool):
+                text, page = _parse(f"{tool}.html")
+                md = [a["href"] for a in page.alternates if a.get("type") == "text/markdown"]
+                self.assertEqual(md[0], f"{tool}/README.md")
+                urls = [d["contentUrl"] for d in page.ld_json[0]["distribution"]]
+                self.assertEqual(urls[0], f"{SITE}/{tool}.md")
+                for block in (r'<div id="agent-note".*?</div>', r"<noscript>.*?</noscript>"):
+                    self.assertIn(f"{SITE}/{tool}.md", re.search(block, text, re.S).group(0))
+
+    def test_caddy_serves_readme(self):
+        agent = re.search(r"handle @agent_md \{.*?\n\t\}", self.caddy, re.S).group(0)
+        for tool in TOOLS:
+            with self.subTest(tool=tool):
+                alias = re.search(rf"@(\w+) path /{tool}\.md /{tool}\.html\.md\n", self.caddy)
+                self.assertIsNotNone(alias, f"no /{tool}.md alias")
+                self.assertIn(f"rewrite @{alias.group(1)} /{tool}/README.md", self.caddy)
+                shell = re.search(rf"@(\w+) path /{tool} /{tool}\.html\n", self.caddy)
+                self.assertIsNotNone(shell, f"no @..._shell matcher for /{tool}")
+                self.assertRegex(self.caddy, rf'header @{shell.group(1)} Link `</{tool}\.md>; rel="alternate"')
+                self.assertRegex(agent, rf"rewrite @\w+ /{tool}/README\.md")
 
 
 if __name__ == "__main__":

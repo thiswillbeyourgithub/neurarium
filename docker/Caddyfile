@@ -139,8 +139,8 @@
 	# its own `rewrite / /drugs-map.html` in the OUTER proxy (public/drugs-map/README.md).
 	redir /drugs-map/ /drugs-map 308
 	rewrite /drugs-map /drugs-map.html
-	# The taper planner likewise at /taper (its scripts live under js/taper/, so no folder
-	# shadows it, but a trailing slash would still break its relative asset paths).
+	# The taper planner likewise at /taper. Exactly /taper too: its scripts live under
+	# js/taper/, and the public/taper/ folder only holds its README + pictures.
 	redir /taper/ /taper 308
 	rewrite /taper /taper.html
 
@@ -160,28 +160,33 @@
 	rewrite @llms_alias /llms.txt
 	@drugs_map_md path /drugs-map.md /drugs-map.html.md
 	rewrite @drugs_map_md /drugs-map/README.md
+	@taper_md path /taper.md /taper.html.md
+	rewrite @taper_md /taper/README.md
 
 	# (2) The pages advertise their Markdown twin in a header, which a harness sees even
 	# when it discards the <head>. Vary because (3) answers the same URL two ways.
-	# `header` runs before `rewrite`, so the short /drugs-map address is listed itself.
-	# The map lists its own README first, as its <head> does: an agent that reads only the
-	# first link should land on the page it fetched, not on the viewer's overview. The
+	# `header` runs before `rewrite`, so the short /drugs-map and /taper addresses are listed
+	# themselves. The map and the taper planner each list their own README first, as their
+	# <head> does: an agent that reads only the first link should land on the page it
+	# fetched, not on the viewer's overview. The
 	# links are root-relative so they resolve on drugsmap.olicorne.org too (the outer proxy
 	# rewrites its `/` to /drugs-map.html, so that host's root matches @map_shell here).
 	@shell path / /index.html /drugs-map /drugs-map.html /taper /taper.html
-	# The taper planner (taper.html) has no README of its own: it points at the viewer's twin.
-	@viewer_shell path / /index.html /taper /taper.html
+	@viewer_shell path / /index.html
 	@map_shell path /drugs-map /drugs-map.html
+	@taper_shell path /taper /taper.html
 	header @viewer_shell Link `</llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/>; rel="alternate"; type="text/markdown"; title="Markdown page per item"`
 	header @map_shell Link `</drugs-map.md>; rel="alternate"; type="text/markdown"; title="DrugsMap (Markdown)", </llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/drug/>; rel="alternate"; type="text/markdown"; title="Markdown page per drug"`
+	header @taper_shell Link `</taper.md>; rel="alternate"; type="text/markdown"; title="Taper planner (Markdown)", </llms.txt>; rel="alternate"; type="text/markdown"; title="llms.txt", </api/drug/>; rel="alternate"; type="text/markdown"; title="Markdown page per drug"`
 	header @shell X-Llms-Txt /llms.txt
 	header @shell Vary "Accept, User-Agent"
 
 	# (3) Content negotiation. A client asking for Markdown (Accept: text/markdown, as
 	# several agent harnesses send) or one known not to run JavaScript (an AI assistant
 	# fetching for a user, an AI search or dataset crawler, a bare HTTP library) gets the
-	# Markdown instead of the shell: llms.txt for the viewer, the map's README for the
-	# map. Classic search engines and link-preview bots (Googlebot, Bingbot, Slackbot,
+	# Markdown instead of the shell: llms.txt for the viewer, each tool's own README for
+	# the drugs map and the taper planner. Classic search engines and link-preview bots
+	# (Googlebot, Bingbot, Slackbot,
 	# facebookexternalhit, ...) are deliberately absent: they read the HTML's title, OG
 	# tags and JSON-LD, and showing a search engine other content than browsers see is
 	# cloaking. A browser never matches, so no visitor ever gets the Markdown.
@@ -192,6 +197,8 @@
 	handle @agent_md {
 		@drugs_map_page path /drugs-map.html
 		rewrite @drugs_map_page /drugs-map/README.md
+		@taper_page path /taper.html
+		rewrite @taper_page /taper/README.md
 		rewrite * /llms.txt
 		header Content-Type "text/markdown; charset=utf-8"
 		file_server
