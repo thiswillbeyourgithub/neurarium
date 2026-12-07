@@ -440,96 +440,24 @@
       "field": "food_interactions",
       "section": "food",
       "effects": {
-        "meal_increases": {
-          "en": "Food increases its absorption",
-          "fr": "La prise alimentaire augmente son absorption",
-          "group": "meal"
-        },
-        "meal_decreases": {
-          "en": "Food decreases its absorption",
-          "fr": "La prise alimentaire diminue son absorption",
-          "group": "meal"
-        },
-        "meal_delays": {
-          "en": "Food delays its absorption",
-          "fr": "La prise alimentaire retarde son absorption",
-          "group": "meal"
-        },
-        "meal_no_effect": {
-          "en": "Food does not change its absorption",
-          "fr": "La prise alimentaire ne modifie pas son absorption",
-          "group": "meal"
-        },
-        "grapefruit_raises": {
-          "en": "Grapefruit juice may raise its levels",
-          "fr": "Le jus de pamplemousse peut augmenter ses concentrations",
-          "group": "grapefruit"
-        },
-        "grapefruit_avoid": {
-          "en": "Avoid grapefruit juice",
-          "fr": "Éviter le jus de pamplemousse",
-          "group": "grapefruit"
-        },
-        "grapefruit_no_effect": {
-          "en": "Grapefruit juice has no relevant effect",
-          "fr": "Le jus de pamplemousse n'a pas d'effet notable",
-          "group": "grapefruit"
-        },
-        "alcohol_potentiates": {
-          "en": "Alcohol adds to its effects",
-          "fr": "L'alcool majore ses effets",
-          "group": "alcohol"
-        },
-        "alcohol_avoid": {
-          "en": "Avoid alcohol",
-          "fr": "Éviter l'alcool",
-          "group": "alcohol"
-        },
-        "alcohol_no_effect": {
-          "en": "No interaction with alcohol found",
-          "fr": "Pas d'interaction retrouvée avec l'alcool",
-          "group": "alcohol"
-        },
-        "st_johns_wort_lowers": {
-          "en": "St John's wort may lower its levels",
-          "fr": "Le millepertuis peut diminuer ses concentrations",
-          "group": "st_johns_wort"
-        },
-        "st_johns_wort_serotonin": {
-          "en": "St John's wort adds a serotonin syndrome risk",
-          "fr": "Le millepertuis ajoute un risque de syndrome sérotoninergique",
-          "group": "st_johns_wort"
-        },
-        "tyramine_hypertensive": {
-          "en": "Tyramine-rich food can cause a hypertensive reaction",
-          "fr": "Les aliments riches en tyramine peuvent provoquer une poussée hypertensive",
-          "group": "tyramine"
-        },
-        "tyramine_no_restriction": {
-          "en": "No dietary tyramine restriction needed",
-          "fr": "Pas de restriction alimentaire en tyramine nécessaire",
-          "group": "tyramine"
-        },
-        "acidic_lowers": {
-          "en": "Fruit juice and vitamin C lower its absorption or levels",
-          "fr": "Les jus de fruits et la vitamine C diminuent son absorption ou ses concentrations",
-          "group": "acidic"
-        },
-        "protein_lowers": {
-          "en": "Protein-rich meals lower its absorption or effect",
-          "fr": "Les repas riches en protéines diminuent son absorption ou son effet",
-          "group": "protein"
-        },
-        "salt_changes": {
-          "en": "Salt or fluid intake changes its levels",
-          "fr": "Les apports en sel ou en eau modifient ses concentrations",
-          "group": "salt"
-        },
-        "caffeine_changes": {
-          "en": "Caffeine changes its levels or effects",
-          "fr": "La caféine modifie ses concentrations ou ses effets",
-          "group": "caffeine"
-        }
+        "meal_increases": "Food increases its absorption",
+        "meal_decreases": "Food decreases its absorption",
+        "meal_delays": "Food delays its absorption",
+        "meal_no_effect": "Food does not change its absorption",
+        "grapefruit_raises": "Grapefruit juice may raise its levels",
+        "grapefruit_avoid": "Avoid grapefruit juice",
+        "grapefruit_no_effect": "Grapefruit juice has no relevant effect",
+        "alcohol_potentiates": "Alcohol adds to its effects",
+        "alcohol_avoid": "Avoid alcohol",
+        "alcohol_no_effect": "No interaction with alcohol found",
+        "st_johns_wort_lowers": "St John's wort may lower its levels",
+        "st_johns_wort_serotonin": "St John's wort adds a serotonin syndrome risk",
+        "tyramine_hypertensive": "Tyramine-rich food can cause a hypertensive reaction",
+        "tyramine_no_restriction": "No dietary tyramine restriction needed",
+        "acidic_lowers": "Fruit juice and vitamin C lower its absorption or levels",
+        "protein_lowers": "Protein-rich meals lower its absorption or effect",
+        "salt_changes": "Salt or fluid intake changes its levels",
+        "caffeine_changes": "Caffeine changes its levels or effects"
       },
       "groups": {
         "meal": "Meals",
@@ -541,6 +469,26 @@
         "protein": "Protein-rich meals",
         "salt": "Salt and fluids",
         "caffeine": "Caffeine"
+      },
+      "effect_groups": {
+        "meal_increases": "meal",
+        "meal_decreases": "meal",
+        "meal_delays": "meal",
+        "meal_no_effect": "meal",
+        "grapefruit_raises": "grapefruit",
+        "grapefruit_avoid": "grapefruit",
+        "grapefruit_no_effect": "grapefruit",
+        "alcohol_potentiates": "alcohol",
+        "alcohol_avoid": "alcohol",
+        "alcohol_no_effect": "alcohol",
+        "st_johns_wort_lowers": "st_johns_wort",
+        "st_johns_wort_serotonin": "st_johns_wort",
+        "tyramine_hypertensive": "tyramine",
+        "tyramine_no_restriction": "tyramine",
+        "acidic_lowers": "acidic",
+        "protein_lowers": "protein",
+        "salt_changes": "salt",
+        "caffeine_changes": "caffeine"
       }
     },
     {
@@ -12208,8 +12156,12 @@
         "62154820": "https://www.ema.europa.eu/fr/documents/product-information/fintepla-epar-product-information_fr.pdf",
         "62205873": "https://www.ema.europa.eu/fr/documents/product-information/inovelon-epar-product-information_fr.pdf",
         "62847721": "https://www.ema.europa.eu/fr/documents/product-information/ongentys-epar-product-information_fr.pdf",
+        "63957761": "https://www.ema.europa.eu/fr/documents/product-information/selincro-epar-product-information_fr.pdf",
         "64617815": "https://www.ema.europa.eu/fr/documents/product-information/sunosi-epar-product-information_fr.pdf",
+        "65899221": "https://www.ema.europa.eu/fr/documents/product-information/vydura-epar-product-information_fr.pdf",
         "67077388": "https://www.ema.europa.eu/fr/documents/product-information/tasmar-epar-product-information_fr.pdf",
+        "67801165": "https://www.ema.europa.eu/fr/documents/product-information/quviviq-epar-product-information_fr.pdf",
+        "67880725": "https://www.ema.europa.eu/fr/documents/product-information/aquipta-epar-product-information_fr.pdf",
         "68722379": "https://www.ema.europa.eu/fr/documents/product-information/byfavo-epar-product-information_fr.pdf",
         "EMEA-H-C-000743": "https://www.ema.europa.eu/fr/documents/product-information/ivemend-epar-product-information_fr.pdf",
         "EMEA-H-C-001177": "https://www.ema.europa.eu/fr/documents/product-information/sycrest-epar-product-information_fr.pdf",
@@ -12217,7 +12169,10 @@
         "EMEA-H-C-002770": "https://www.ema.europa.eu/fr/documents/product-information/reagila-epar-product-information_fr.pdf",
         "EMEA-H-C-003759": "https://www.ema.europa.eu/fr/documents/product-information/intuniv-epar-product-information_fr.pdf",
         "EMEA-H-C-003841": "https://www.ema.europa.eu/fr/documents/product-information/rxulti-epar-product-information_fr.pdf",
-        "EMEA-H-C-005825": "https://www.ema.europa.eu/fr/documents/product-information/ztalmy-epar-product-information_fr.pdf"
+        "EMEA-H-C-005332": "https://www.ema.europa.eu/fr/documents/product-information/rayvow-epar-product-information_fr.pdf",
+        "EMEA-H-C-005825": "https://www.ema.europa.eu/fr/documents/product-information/ztalmy-epar-product-information_fr.pdf",
+        "EMEA-H-C-006371": "https://www.ema.europa.eu/fr/documents/product-information/austedo-epar-product-information_fr.pdf",
+        "EMEA-H-C-006488": "https://www.ema.europa.eu/fr/documents/product-information/zurzuvae-epar-product-information_fr.pdf"
       }
     },
     "cpic": {
@@ -12383,9 +12338,13 @@
       "page_kind": "paper",
       "editable": false,
       "page_urls": {
+        "agranoff1957": "https://doi.org/10.3181/00379727-96-23449",
         "bates2026": "https://doi.org/10.2458/001c.161875",
+        "benvenuti1989": "https://doi.org/10.1007/bf00562556",
+        "bourin2004": "https://doi.org/10.1111/j.1527-3458.2004.tb00023.x",
         "bun1997": "https://link.springer.com/article/10.2165/00044011-199714010-00007",
         "monti2011": "https://doi.org/10.1016/j.smrv.2010.11.003",
+        "nandi2011": "https://doi.org/10.1055/s-0031-1296171",
         "watson2010": "https://doi.org/10.1016/j.jsmc.2010.08.003",
         "wichniak2017": "https://doi.org/10.1007/s11920-017-0816-4",
         "zilles2009": "https://doi.org/10.1097/WCO.0b013e32832d95db"
@@ -13067,8 +13026,8 @@
         "unknown": 0
       },
       "drug_food_interactions": {
-        "total": 0,
-        "verified": 0,
+        "total": 568,
+        "verified": 568,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13398,15 +13357,15 @@
       }
     },
     "nodes": {
-      "total": 13048,
-      "verified": 12180,
+      "total": 13616,
+      "verified": 12748,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 12629,
+      "backed": 13197,
       "pct_backed": 97
     },
     "ki_coverage": {

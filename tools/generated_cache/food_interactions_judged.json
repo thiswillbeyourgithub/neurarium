@@ -1,0 +1,5169 @@
+{
+ "acamprosate": [
+  {
+   "index": 5,
+   "qid": "69ba4aba",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 8,
+   "qid": "9979d9a4",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 12,
+   "qid": "3acdc367",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 13,
+   "qid": "6ee5eceb",
+   "effect": "alcohol_no_effect"
+  },
+  {
+   "index": 14,
+   "qid": "ae321a56",
+   "effect": "meal_decreases"
+  }
+ ],
+ "agomelatine": [
+  {
+   "index": 0,
+   "qid": "1cda33f3",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "9a8877fe",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "b7f39822",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "83a10279",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 5,
+   "qid": "3b9e66af",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "alimemazine": [
+  {
+   "index": 0,
+   "qid": "4108160e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "4108160e",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "8d9c57e5",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "9faac0f1",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "alpidem": [
+  {
+   "index": 0,
+   "qid": "32e34d46",
+   "effect": "meal_increases"
+  }
+ ],
+ "alprazolam": [
+  {
+   "index": 0,
+   "qid": "c309c8a6",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "9d0b30ce",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 4,
+   "qid": "3e5d3fe1",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "amantadine": [
+  {
+   "index": 0,
+   "qid": "153936bb",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "f8aa8d55",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "371240af",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "371240af",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "amisulpride": [
+  {
+   "index": 0,
+   "qid": "cabe8e8f",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "e3369fd8",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "amitriptyline": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "881782d8",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "5f146890",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 4,
+   "qid": "39c9cca0",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "amoxapine": [
+  {
+   "index": 0,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "amphetamine_d": [
+  {
+   "index": 3,
+   "qid": "6d69cc7d",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "78c27254",
+   "effect": "acidic_lowers"
+  },
+  {
+   "index": 6,
+   "qid": "bd1fda4a",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "amphetamine_dl": [
+  {
+   "index": 4,
+   "qid": "581e19dd",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 10,
+   "qid": "78f15c9a",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 11,
+   "qid": "12139153",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 12,
+   "qid": "78c27254",
+   "effect": "acidic_lowers"
+  }
+ ],
+ "aripiprazole": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "15ecfc73",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "2deda0eb",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "13770716",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "cc09352a",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "armodafinil": [
+  {
+   "index": 0,
+   "qid": "8851907e",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "8851907e",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "asenapine": [
+  {
+   "index": 0,
+   "qid": "7ecff3a9",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "1c3f4662",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 2,
+   "qid": "1c5ab51d",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 3,
+   "qid": "89269617",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "atomoxetine": [
+  {
+   "index": 0,
+   "qid": "ffba5086",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 0,
+   "qid": "ffba5086",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "3ffeb6c8",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "baclofen": [
+  {
+   "index": 2,
+   "qid": "ef94d5c2",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "benztropine": [
+  {
+   "index": 1,
+   "qid": "e32f58f2",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "biperiden": [
+  {
+   "index": 0,
+   "qid": "44a8c4b3",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "blonanserin": [
+  {
+   "index": 0,
+   "qid": "66675234",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 0,
+   "qid": "66675234",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "e2b1459b",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "e983bbce",
+   "effect": "meal_increases"
+  }
+ ],
+ "brexanolone": [],
+ "brexpiprazole": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "837a354b",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "bromazepam": [
+  {
+   "index": 2,
+   "qid": "f074e961",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "7813794b",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "50ea0e4c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "82432695",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "82432695",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "buprenorphine": [
+  {
+   "index": 0,
+   "qid": "cfb2ab22",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "cfb2ab22",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "bupropion": [
+  {
+   "index": 1,
+   "qid": "d86bfce9",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 2,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "3dbf561c",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "28f8fcab",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 6,
+   "qid": "31e6c629",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 7,
+   "qid": "6893a012",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 8,
+   "qid": "06f0f29d",
+   "effect": "meal_increases"
+  }
+ ],
+ "buspirone": [
+  {
+   "index": 0,
+   "qid": "3f74b709",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 2,
+   "qid": "c2f120f1",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 3,
+   "qid": "ce2d524d",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 3,
+   "qid": "ce2d524d",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "0a6bde90",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 5,
+   "qid": "57cda5bf",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 5,
+   "qid": "57cda5bf",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "caffeine": [
+  {
+   "index": 5,
+   "qid": "b8cf01b7",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "calcium_carbimide": [
+  {
+   "index": 0,
+   "qid": "862d016d",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "caprylidene": [],
+ "carbamazepine": [
+  {
+   "index": 0,
+   "qid": "46b0e822",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "7ad55554",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 2,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "424197be",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "1894330e",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 5,
+   "qid": "c1320aa0",
+   "effect": "grapefruit_raises"
+  }
+ ],
+ "cariprazine": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "1f87aa72",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "1fc842b0",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "622f0cf7",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "23df176d",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "chlordiazepoxide": [],
+ "chlorpromazine": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "f62b7e84",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "3e5d3fe1",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "chlorprothixene": [],
+ "citalopram": [
+  {
+   "index": 1,
+   "qid": "347992bb",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "882c6c51",
+   "effect": "st_johns_wort_serotonin"
+  },
+  {
+   "index": 5,
+   "qid": "882fd823",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 8,
+   "qid": "18b83c8f",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 8,
+   "qid": "18b83c8f",
+   "effect": "alcohol_no_effect"
+  }
+ ],
+ "clobazam": [
+  {
+   "index": 0,
+   "qid": "dc1bb39e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "32d110bb",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "4a3a185e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "84259bfe",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "29528e7c",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 7,
+   "qid": "6978a54c",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 8,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 9,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 10,
+   "qid": "2e4ff1d8",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 10,
+   "qid": "2e4ff1d8",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "clomipramine": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "c379ff8f",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "c379ff8f",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "clonazepam": [
+  {
+   "index": 0,
+   "qid": "3b531808",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "3b531808",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "647f64df",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "e4c9162d",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 8,
+   "qid": "c5bca6cb",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 10,
+   "qid": "0049fed2",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 10,
+   "qid": "0049fed2",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 11,
+   "qid": "9e75e9a7",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 12,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "clonidine": [
+  {
+   "index": 2,
+   "qid": "ab4d9fd4",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "clorazepate": [
+  {
+   "index": 0,
+   "qid": "2bcc8c69",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "eeffeaf7",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "3e5d3fe1",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "clotiazepam": [
+  {
+   "index": 0,
+   "qid": "db31c959",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "db31c959",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "clozapine": [
+  {
+   "index": 0,
+   "qid": "3c12d453",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "e9ccfd00",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "e9ccfd00",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "f522bcf3",
+   "effect": "caffeine_changes"
+  }
+ ],
+ "cocaine": [
+  {
+   "index": 2,
+   "qid": "9cecb7a2",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "cfb9f9ac",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "cyamemazine": [
+  {
+   "index": 0,
+   "qid": "27b95074",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "011117c1",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "3e5d3fe1",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "cyproheptadine": [
+  {
+   "index": 0,
+   "qid": "e52f66e9",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "df320905",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "1c505408",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "cytisine": [],
+ "daridorexant": [
+  {
+   "index": 0,
+   "qid": "c38dd47a",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "5a898182",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 2,
+   "qid": "bf587d07",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "972b16ee",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 3,
+   "qid": "972b16ee",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 3,
+   "qid": "972b16ee",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "1798718a",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 5,
+   "qid": "58d0b319",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 6,
+   "qid": "9c75317a",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 7,
+   "qid": "c57d5789",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 9,
+   "qid": "baed14ad",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 10,
+   "qid": "e742a840",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 10,
+   "qid": "e742a840",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 10,
+   "qid": "e742a840",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "desipramine": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "desvenlafaxine": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "deutetrabenazine": [
+  {
+   "index": 0,
+   "qid": "d88cdfde",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 0,
+   "qid": "d88cdfde",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "7970b45b",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "5456f309",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "adc0e5f1",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "1dd03b3d",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 4,
+   "qid": "1dd03b3d",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "b547193e",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "dextromethorphanbupropion": [
+  {
+   "index": 3,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "dextromethorphanquinidine": [
+  {
+   "index": 0,
+   "qid": "8a2c0f98",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "diazepam": [
+  {
+   "index": 1,
+   "qid": "23241c36",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "b696cddb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "a6bc9238",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "23e3efe9",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "6c149551",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 9,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 10,
+   "qid": "e1d7a70e",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 10,
+   "qid": "e1d7a70e",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 12,
+   "qid": "a38657fd",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 13,
+   "qid": "6e54f28a",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 14,
+   "qid": "9e75e9a7",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 15,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 16,
+   "qid": "3aa8ce9b",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 17,
+   "qid": "32b64a65",
+   "effect": "meal_decreases"
+  }
+ ],
+ "diphenhydramine": [
+  {
+   "index": 0,
+   "qid": "3f50c0df",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "8257ab91",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "disulfiram": [
+  {
+   "index": 0,
+   "qid": "1f31e242",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "41a70f74",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "5e6d068e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "e9df78c8",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "d47e2fc7",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 12,
+   "qid": "45a32df2",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 13,
+   "qid": "64b783c5",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 15,
+   "qid": "117bafe8",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 18,
+   "qid": "f9679732",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 19,
+   "qid": "dd092bf2",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 20,
+   "qid": "e5088ac6",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 21,
+   "qid": "cae38b90",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 23,
+   "qid": "944c07c5",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 24,
+   "qid": "927d7c8c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 28,
+   "qid": "c105ac4f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 29,
+   "qid": "8608d9f7",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "dmt": [],
+ "domperidone": [
+  {
+   "index": 1,
+   "qid": "f2f09f3a",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "fe2a138d",
+   "effect": "meal_delays"
+  }
+ ],
+ "donepezil": [
+  {
+   "index": 0,
+   "qid": "163990b5",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "ce690e5c",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "5882f376",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "dothiepin": [
+  {
+   "index": 0,
+   "qid": "a93896f5",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "doxepin": [
+  {
+   "index": 0,
+   "qid": "650ed4d5",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "a42dc40d",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "3e5d3fe1",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "duloxetine": [
+  {
+   "index": 0,
+   "qid": "9a254815",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "9a254815",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "535c7f5d",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "bbe467e1",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "b39e8513",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "escitalopram": [
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "c18c1422",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "a4f80d07",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 5,
+   "qid": "15755afd",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 5,
+   "qid": "15755afd",
+   "effect": "alcohol_no_effect"
+  }
+ ],
+ "esketamine": [
+  {
+   "index": 0,
+   "qid": "fd15b914",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "4db95de1",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "estazolam": [
+  {
+   "index": 0,
+   "qid": "1ce12f3d",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "26550803",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "eszopiclone": [
+  {
+   "index": 1,
+   "qid": "d14957fd",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "7485215b",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 2,
+   "qid": "7485215b",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 3,
+   "qid": "620a6e42",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 4,
+   "qid": "e618cf3c",
+   "effect": "meal_decreases"
+  }
+ ],
+ "flibanserin": [
+  {
+   "index": 0,
+   "qid": "58b60abd",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "727d9174",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "9191b87d",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "507f30a2",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "abbe5628",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "flumazenil": [
+  {
+   "index": 2,
+   "qid": "c3213903",
+   "effect": "alcohol_no_effect"
+  }
+ ],
+ "flunitrazepam": [
+  {
+   "index": 0,
+   "qid": "b3da4c10",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "21b62a14",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "21d2dde9",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "fluoxetine": [
+  {
+   "index": 0,
+   "qid": "c9ffaf6b",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "72f343c2",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "9145178f",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "flupenthixol": [
+  {
+   "index": 0,
+   "qid": "a361ea57",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "27726e54",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "fluphenazine": [
+  {
+   "index": 0,
+   "qid": "f62b7e84",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "flurazepam": [
+  {
+   "index": 0,
+   "qid": "b3da4c10",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "fluvoxamine": [
+  {
+   "index": 0,
+   "qid": "d467d5b7",
+   "effect": "st_johns_wort_serotonin"
+  },
+  {
+   "index": 1,
+   "qid": "ebe27809",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "b9a944fc",
+   "effect": "st_johns_wort_serotonin"
+  },
+  {
+   "index": 3,
+   "qid": "97e0f7cb",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "0a853392",
+   "effect": "caffeine_changes"
+  }
+ ],
+ "furosemide": [
+  {
+   "index": 0,
+   "qid": "453dd717",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "237853dd",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "f9d132c6",
+   "effect": "meal_delays"
+  }
+ ],
+ "gabapentin": [
+  {
+   "index": 0,
+   "qid": "5ef058e7",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 1,
+   "qid": "96a9951e",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 3,
+   "qid": "ecf1a320",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "galantamine": [
+  {
+   "index": 0,
+   "qid": "4e6c90b8",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "4e6c90b8",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "75185749",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 2,
+   "qid": "75185749",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "75185749",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "4cc99c31",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 3,
+   "qid": "4cc99c31",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "0121e31d",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "0121e31d",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "guanfacine": [
+  {
+   "index": 0,
+   "qid": "7461d9bc",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 1,
+   "qid": "d7475283",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "be47e07b",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "be47e07b",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "5503b555",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "c612cce7",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "7e1f30f1",
+   "effect": "meal_increases"
+  }
+ ],
+ "haloperidol": [
+  {
+   "index": 1,
+   "qid": "ca93a0b7",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "db0b1247",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "hydroxyzine": [
+  {
+   "index": 0,
+   "qid": "3154b4e9",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "d2352013",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "e48d205c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "093df91b",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "iloperidone": [
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "imipramine": [
+  {
+   "index": 0,
+   "qid": "bd61a757",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "b09ef21b",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "f9ba8d40",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "400fad8a",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "isocarboxazid": [
+  {
+   "index": 0,
+   "qid": "3efa6021",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 2,
+   "qid": "fc245792",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 3,
+   "qid": "d5e8b9f1",
+   "effect": "tyramine_hypertensive"
+  }
+ ],
+ "ketamine": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "f4c43e3f",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "lamotrigine": [
+  {
+   "index": 0,
+   "qid": "a0098af0",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "60ab58e7",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "82a50499",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "1d11dfac",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "0ddf1980",
+   "effect": "meal_delays"
+  }
+ ],
+ "lemborexant": [
+  {
+   "index": 0,
+   "qid": "00841636",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "69733dda",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "58d0b319",
+   "effect": "meal_delays"
+  }
+ ],
+ "levetiracetam": [
+  {
+   "index": 0,
+   "qid": "c2205942",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "c2205942",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "1d11dfac",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "345dc1a9",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 2,
+   "qid": "345dc1a9",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "345dc1a9",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "levomepromazine": [
+  {
+   "index": 0,
+   "qid": "57f8c59d",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "06217a38",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "3e5d3fe1",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "levomilnacipran": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "b6b1761e",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "lisdexamfetamine": [
+  {
+   "index": 3,
+   "qid": "a7c36932",
+   "effect": "acidic_lowers"
+  },
+  {
+   "index": 7,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 8,
+   "qid": "78c27254",
+   "effect": "acidic_lowers"
+  },
+  {
+   "index": 9,
+   "qid": "3e2b986e",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "lithium": [
+  {
+   "index": 3,
+   "qid": "4af052c5",
+   "effect": "salt_changes"
+  },
+  {
+   "index": 8,
+   "qid": "8001aad3",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 9,
+   "qid": "b21b06a9",
+   "effect": "salt_changes"
+  },
+  {
+   "index": 10,
+   "qid": "d7b84345",
+   "effect": "salt_changes"
+  },
+  {
+   "index": 11,
+   "qid": "9d071544",
+   "effect": "caffeine_changes"
+  }
+ ],
+ "lofepramine": [
+  {
+   "index": 0,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "lofexidine": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "loflazepate": [
+  {
+   "index": 1,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "loprazolam": [
+  {
+   "index": 0,
+   "qid": "b3da4c10",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "9a114363",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 2,
+   "qid": "26550803",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "lorazepam": [
+  {
+   "index": 1,
+   "qid": "b3da4c10",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "12f47f9f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "f2c5736b",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 6,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 7,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "lormetazepam": [
+  {
+   "index": 0,
+   "qid": "933cba08",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "loxapine": [
+  {
+   "index": 0,
+   "qid": "75417dac",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "2d36256e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "lsd": [
+  {
+   "index": 0,
+   "qid": "2c030cfc",
+   "effect": "meal_decreases"
+  }
+ ],
+ "lumateperone": [
+  {
+   "index": 0,
+   "qid": "c8c489ff",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "affbbcc2",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "1f04ddd7",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "1f04ddd7",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 3,
+   "qid": "4f3d4f0c",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 3,
+   "qid": "4f3d4f0c",
+   "effect": "grapefruit_avoid"
+  }
+ ],
+ "lurasidone": [
+  {
+   "index": 0,
+   "qid": "75d28fd4",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 1,
+   "qid": "4eca55f6",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 2,
+   "qid": "c5069e52",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 7,
+   "qid": "02719435",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 8,
+   "qid": "5fb0a615",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 9,
+   "qid": "0776adeb",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 9,
+   "qid": "0776adeb",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 10,
+   "qid": "8df7ac3b",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 11,
+   "qid": "8be664d5",
+   "effect": "meal_increases"
+  }
+ ],
+ "maprotiline": [
+  {
+   "index": 0,
+   "qid": "79f59f7f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "38ebdd8c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "38ebdd8c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "mdma": [
+  {
+   "index": 1,
+   "qid": "bf471252",
+   "effect": "caffeine_changes"
+  }
+ ],
+ "melatonin": [
+  {
+   "index": 0,
+   "qid": "2f36954f",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "a8239b04",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "172be91e",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 4,
+   "qid": "e42b9815",
+   "effect": "caffeine_changes"
+  },
+  {
+   "index": 6,
+   "qid": "4824de3a",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "memantine": [
+  {
+   "index": 0,
+   "qid": "d46e1b83",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "42bc94db",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "b9b3ff3e",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "methadone": [
+  {
+   "index": 0,
+   "qid": "16ffa613",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "15cab667",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "cb8b7cfb",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "3749d867",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 5,
+   "qid": "628f3d29",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "2900cac0",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "methamphetamine": [],
+ "methylfolate_l": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "methylphenidate_d": [
+  {
+   "index": 0,
+   "qid": "cdf8e67c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "c6327735",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "df5a9423",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "14809e69",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 6,
+   "qid": "d3b6e1cf",
+   "effect": "meal_delays"
+  }
+ ],
+ "methylphenidate_dl": [
+  {
+   "index": 0,
+   "qid": "c6327735",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "df5a9423",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "1ab2f570",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 4,
+   "qid": "1ea7a4b2",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 4,
+   "qid": "1ea7a4b2",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 6,
+   "qid": "672fe426",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 7,
+   "qid": "6d69cc7d",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 8,
+   "qid": "86bb3434",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 9,
+   "qid": "c050c1f8",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 10,
+   "qid": "45f79752",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 11,
+   "qid": "a1660f9d",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "mianserin": [
+  {
+   "index": 0,
+   "qid": "cb2d1cb0",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "239a743e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "239a743e",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "1857a247",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "midazolam": [
+  {
+   "index": 1,
+   "qid": "9f7b7c41",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "6aa8451a",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 3,
+   "qid": "07cd59d6",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 4,
+   "qid": "0d4843bf",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "88ea00b9",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 6,
+   "qid": "39d9790c",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 7,
+   "qid": "0887624e",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 8,
+   "qid": "7d97823b",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 8,
+   "qid": "7d97823b",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 9,
+   "qid": "99fa5822",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "milnacipran": [
+  {
+   "index": 0,
+   "qid": "0f5d08c0",
+   "effect": "alcohol_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "63b27643",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "ced10873",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "ced10873",
+   "effect": "alcohol_no_effect"
+  }
+ ],
+ "mirtazapine": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "239a743e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "239a743e",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "2d4961d8",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "c59b702a",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "c59b702a",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "moclobemide": [
+  {
+   "index": 0,
+   "qid": "16a2f88c",
+   "effect": "tyramine_no_restriction"
+  },
+  {
+   "index": 6,
+   "qid": "940eb3e2",
+   "effect": "tyramine_no_restriction"
+  },
+  {
+   "index": 7,
+   "qid": "7a6d4953",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 8,
+   "qid": "41b975b4",
+   "effect": "tyramine_no_restriction"
+  },
+  {
+   "index": 9,
+   "qid": "cec6c11a",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 9,
+   "qid": "cec6c11a",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 10,
+   "qid": "1826c526",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 11,
+   "qid": "a7fbd5eb",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 12,
+   "qid": "55be7cca",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 12,
+   "qid": "55be7cca",
+   "effect": "alcohol_no_effect"
+  },
+  {
+   "index": 13,
+   "qid": "20db1d72",
+   "effect": "tyramine_no_restriction"
+  }
+ ],
+ "modafinil": [
+  {
+   "index": 0,
+   "qid": "a062d750",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "a062d750",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "1ffb1c0d",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "1ffb1c0d",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "nalmefene": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "518a7f0c",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "naltrexone": [],
+ "naltrexonebupropion": [
+  {
+   "index": 1,
+   "qid": "967e6493",
+   "effect": "meal_increases"
+  }
+ ],
+ "nicotine": [],
+ "nimetazepam": [],
+ "nitrazepam": [
+  {
+   "index": 0,
+   "qid": "4fdcc9a2",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "766dea00",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "1efa5c33",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "07f6ecfe",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "nortriptyline": [
+  {
+   "index": 0,
+   "qid": "bd167a1d",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "olanzapine": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "aa7a8605",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "5856c3d3",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "olanzapinesamidorphan": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "08454905",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "oxazepam": [
+  {
+   "index": 0,
+   "qid": "3b45818d",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "0ed4e042",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "2e5564f4",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "oxcarbazepine": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "1d11dfac",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "85fffec9",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "e95a02d1",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "8ec622dc",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "paliperidone": [
+  {
+   "index": 0,
+   "qid": "fb2aa5ca",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 1,
+   "qid": "f0ea3092",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "9ddf19b2",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 4,
+   "qid": "e944304d",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 6,
+   "qid": "0374e60f",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 6,
+   "qid": "0374e60f",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "pargyline": [
+  {
+   "index": 0,
+   "qid": "a498cc6c",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 1,
+   "qid": "88253565",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 2,
+   "qid": "5b334e24",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 3,
+   "qid": "94b2383c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "a389852a",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "paroxetine": [
+  {
+   "index": 0,
+   "qid": "c5184fa3",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "c00ab589",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "pentobarbital": [
+  {
+   "index": 0,
+   "qid": "684b6838",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "perampanel": [
+  {
+   "index": 0,
+   "qid": "6965570c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "f2cd8f45",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 2,
+   "qid": "f2cd8f45",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "48397d26",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "21532883",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "b1d8693a",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 6,
+   "qid": "b92de726",
+   "effect": "meal_delays"
+  }
+ ],
+ "perphenazine": [
+  {
+   "index": 0,
+   "qid": "cd59ed56",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "phenazepam": [
+  {
+   "index": 0,
+   "qid": "861e7251",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "phenelzine": [
+  {
+   "index": 1,
+   "qid": "ad53b5a3",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 2,
+   "qid": "6080c655",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 3,
+   "qid": "de2d9aae",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 5,
+   "qid": "1edb793c",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 7,
+   "qid": "d5e8b9f1",
+   "effect": "tyramine_hypertensive"
+  }
+ ],
+ "phenobarbital": [
+  {
+   "index": 3,
+   "qid": "e8b5e702",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "e8b5e702",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 5,
+   "qid": "d5051b07",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "phenterminetopiramate": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "phenytoin": [],
+ "pimavanserin": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "pimozide": [
+  {
+   "index": 0,
+   "qid": "ceca343f",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 1,
+   "qid": "e888af2d",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "27726e54",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "pipamperone": [
+  {
+   "index": 0,
+   "qid": "b369e342",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "2d36256e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "pipothiazine": [
+  {
+   "index": 0,
+   "qid": "011117c1",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "09d6822f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "09d6822f",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "pitolisant": [
+  {
+   "index": 0,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "pramipexole": [
+  {
+   "index": 0,
+   "qid": "33e2f601",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "f7e396bd",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "189559d5",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "11b37f3d",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 6,
+   "qid": "13795685",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "prazepam": [
+  {
+   "index": 0,
+   "qid": "65553d95",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "26550803",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "63d039e7",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "pregabalin": [
+  {
+   "index": 1,
+   "qid": "b73aa200",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "b8107b15",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "97925dd4",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "2b801e85",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 5,
+   "qid": "2b801e85",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 6,
+   "qid": "25e3e9a9",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 6,
+   "qid": "25e3e9a9",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 7,
+   "qid": "b81858c2",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 8,
+   "qid": "e2d77644",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 9,
+   "qid": "ecf1a320",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "primidone": [
+  {
+   "index": 1,
+   "qid": "17b8eea2",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "promethazine": [
+  {
+   "index": 0,
+   "qid": "e1ef23f6",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "e68c4d87",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "38ebdd8c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "38ebdd8c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "propranolol": [
+  {
+   "index": 0,
+   "qid": "fae1f76c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "e19cf736",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "protriptyline": [
+  {
+   "index": 0,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "quazepam": [],
+ "quetiapine": [
+  {
+   "index": 0,
+   "qid": "7c593187",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "1dd98599",
+   "effect": "grapefruit_avoid"
+  }
+ ],
+ "ramelteon": [
+  {
+   "index": 0,
+   "qid": "069287a6",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 0,
+   "qid": "069287a6",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "3da4fbed",
+   "effect": "meal_delays"
+  }
+ ],
+ "risperidone": [
+  {
+   "index": 0,
+   "qid": "3211ff60",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "a7c102d7",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "5ee7cc57",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "42892320",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "8b25009b",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "rivastigmine": [
+  {
+   "index": 0,
+   "qid": "e6d66144",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "e4667e21",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 1,
+   "qid": "e4667e21",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "e4667e21",
+   "effect": "meal_delays"
+  }
+ ],
+ "ropinirole": [
+  {
+   "index": 0,
+   "qid": "82d64295",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 0,
+   "qid": "82d64295",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "82d64295",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "9c54af66",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "9c54af66",
+   "effect": "meal_delays"
+  }
+ ],
+ "rotigotine": [
+  {
+   "index": 0,
+   "qid": "c3302a66",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "b927c1a9",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "scopolamine": [
+  {
+   "index": 0,
+   "qid": "104bbdbe",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 1,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "selegiline": [
+  {
+   "index": 0,
+   "qid": "01009de7",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 1,
+   "qid": "63e91b19",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 3,
+   "qid": "04f65b20",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 5,
+   "qid": "a73a308b",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 7,
+   "qid": "be84f0e8",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 10,
+   "qid": "a1d6c852",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 10,
+   "qid": "a1d6c852",
+   "effect": "tyramine_no_restriction"
+  },
+  {
+   "index": 14,
+   "qid": "07ae2a94",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 15,
+   "qid": "8f30c88a",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 15,
+   "qid": "8f30c88a",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 16,
+   "qid": "663a37f8",
+   "effect": "tyramine_no_restriction"
+  }
+ ],
+ "serdexmethylphenidate": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "sertraline": [
+  {
+   "index": 1,
+   "qid": "b07f5477",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "1648b792",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 4,
+   "qid": "d8058e32",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 5,
+   "qid": "ff14ea11",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 6,
+   "qid": "33ff3165",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 8,
+   "qid": "9c2136c4",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 9,
+   "qid": "35da22d8",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 9,
+   "qid": "35da22d8",
+   "effect": "grapefruit_avoid"
+  },
+  {
+   "index": 10,
+   "qid": "2f9e0d32",
+   "effect": "st_johns_wort_lowers"
+  }
+ ],
+ "sildenafil": [
+  {
+   "index": 0,
+   "qid": "a4a9baf8",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 2,
+   "qid": "20378943",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 3,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "d848e6f2",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 4,
+   "qid": "d848e6f2",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 5,
+   "qid": "f5a16aa1",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 5,
+   "qid": "f5a16aa1",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 6,
+   "qid": "6dd4af1d",
+   "effect": "grapefruit_raises"
+  }
+ ],
+ "sodium_oxybate": [
+  {
+   "index": 0,
+   "qid": "72095cd3",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "f9b3eb72",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "6af12121",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 5,
+   "qid": "72c3df7c",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 6,
+   "qid": "6246a397",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 6,
+   "qid": "6246a397",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 7,
+   "qid": "1e036096",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 9,
+   "qid": "982717e6",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 10,
+   "qid": "74d82f0d",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "solriamfetol": [
+  {
+   "index": 0,
+   "qid": "c00c7e42",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "149173b4",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "551a1955",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "551a1955",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "sulpiride": [
+  {
+   "index": 0,
+   "qid": "011117c1",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "suvorexant": [
+  {
+   "index": 0,
+   "qid": "d2a7e9d4",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 1,
+   "qid": "e2477a38",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "788fffad",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "4dd825ed",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "c34ced4c",
+   "effect": "meal_delays"
+  }
+ ],
+ "tasimelteon": [
+  {
+   "index": 1,
+   "qid": "56dbb5aa",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "56dbb5aa",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "fb869a3c",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "temazepam": [
+  {
+   "index": 0,
+   "qid": "2b16be18",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "b3da4c10",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "195d3e1d",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "fa27388f",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "tetrabenazine": [
+  {
+   "index": 0,
+   "qid": "c97508b8",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "a77fb0ce",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "95fc3047",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "ec304910",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "thc": [
+  {
+   "index": 0,
+   "qid": "42e2c3a7",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 0,
+   "qid": "42e2c3a7",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "2a6accf5",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "0f711e46",
+   "effect": "meal_increases"
+  }
+ ],
+ "thioridazine": [
+  {
+   "index": 0,
+   "qid": "602bee5c",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "tiagabine": [
+  {
+   "index": 0,
+   "qid": "65705d7c",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 0,
+   "qid": "65705d7c",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "65705d7c",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "104e00b4",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "1d11dfac",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "1354f456",
+   "effect": "alcohol_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "d39a99eb",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 5,
+   "qid": "44b3b8ca",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 5,
+   "qid": "44b3b8ca",
+   "effect": "meal_delays"
+  }
+ ],
+ "tianeptine": [
+  {
+   "index": 1,
+   "qid": "d9edeb8d",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "tizanidine": [
+  {
+   "index": 0,
+   "qid": "7319c2cd",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "927a0014",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "288fdeaa",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "topiramate": [
+  {
+   "index": 0,
+   "qid": "bf90df84",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "1d11dfac",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "2a07ac77",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "10a73673",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 7,
+   "qid": "89812af4",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 8,
+   "qid": "80c795e7",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "tranylcypromine": [
+  {
+   "index": 0,
+   "qid": "96d4a9ff",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 1,
+   "qid": "9b1d5de5",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 2,
+   "qid": "46b36cd1",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 3,
+   "qid": "b562dc7f",
+   "effect": "tyramine_hypertensive"
+  }
+ ],
+ "trazodone": [
+  {
+   "index": 0,
+   "qid": "a96cbe58",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 1,
+   "qid": "7eaf4062",
+   "effect": "meal_delays"
+  }
+ ],
+ "triazolam": [
+  {
+   "index": 0,
+   "qid": "2a6eac2a",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "b3da4c10",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "ea98512a",
+   "effect": "caffeine_changes"
+  },
+  {
+   "index": 3,
+   "qid": "d8bf96aa",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "de1ebaa4",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 6,
+   "qid": "20487e1b",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "trifluoperazine": [
+  {
+   "index": 0,
+   "qid": "602bee5c",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "trihexyphenidyl": [
+  {
+   "index": 0,
+   "qid": "44a8c4b3",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "e32f58f2",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "trimipramine": [
+  {
+   "index": 0,
+   "qid": "c655546c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "c655546c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "9a73648f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "valbenazine": [
+  {
+   "index": 0,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "valproate": [
+  {
+   "index": 0,
+   "qid": "c9e83e10",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "69aca922",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 2,
+   "qid": "82d2f6df",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "varenicline": [
+  {
+   "index": 0,
+   "qid": "fec384ad",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "b5bc2e18",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "ffa91de8",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "ff6c6580",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "venlafaxine": [
+  {
+   "index": 1,
+   "qid": "f8f70170",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "5aa50270",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "5aa50270",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "vilazodone": [
+  {
+   "index": 0,
+   "qid": "fec87b9f",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 3,
+   "qid": "7e43746f",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 6,
+   "qid": "5fde85bc",
+   "effect": "alcohol_no_effect"
+  }
+ ],
+ "viloxazine": [
+  {
+   "index": 0,
+   "qid": "e97856ff",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 0,
+   "qid": "e97856ff",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "d08f0dd1",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "vortioxetine": [
+  {
+   "index": 0,
+   "qid": "2b3214e5",
+   "effect": "st_johns_wort_serotonin"
+  },
+  {
+   "index": 1,
+   "qid": "28faaec3",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "abb5d330",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "3edc7e11",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "97d17dfa",
+   "effect": "st_johns_wort_serotonin"
+  }
+ ],
+ "xanomeline": [],
+ "zaleplon": [],
+ "zimelidine": [
+  {
+   "index": 1,
+   "qid": "c5f03c8b",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "ziprasidone": [
+  {
+   "index": 1,
+   "qid": "cc2df447",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "c1a58c11",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 3,
+   "qid": "f6d6ec2c",
+   "effect": "meal_increases"
+  }
+ ],
+ "zolpidem": [
+  {
+   "index": 0,
+   "qid": "b8ea3a5e",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "3f0eec64",
+   "effect": "caffeine_changes"
+  },
+  {
+   "index": 3,
+   "qid": "39b0cd8d",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 3,
+   "qid": "39b0cd8d",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "fe81082f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "e77c29de",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "5112626f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 7,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "zonisamide": [
+  {
+   "index": 0,
+   "qid": "90437e4d",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "1d11dfac",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "10aac2a0",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "zopiclone": [
+  {
+   "index": 0,
+   "qid": "d4d57d0d",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "9c32524a",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "23e724f3",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "9433aa64",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "47c3d1dd",
+   "effect": "caffeine_changes"
+  },
+  {
+   "index": 5,
+   "qid": "ace5c2a3",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 6,
+   "qid": "747fbc56",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 7,
+   "qid": "d3d63df8",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 7,
+   "qid": "d3d63df8",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 7,
+   "qid": "d3d63df8",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 8,
+   "qid": "17740717",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 9,
+   "qid": "5112626f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 10,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "zuclopenthixol": [
+  {
+   "index": 1,
+   "qid": "2d36256e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "zuranolone": [
+  {
+   "index": 2,
+   "qid": "0ba45fef",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "ae328555",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 4,
+   "qid": "ae328555",
+   "effect": "grapefruit_avoid"
+  }
+ ],
+ "ethanol": [],
+ "apomorphine": [
+  {
+   "index": 0,
+   "qid": "3e5d3fe1",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "bromocriptine": [
+  {
+   "index": 0,
+   "qid": "4d5400a5",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "cabergoline": [
+  {
+   "index": 1,
+   "qid": "35996961",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "7d6e5659",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "rasagiline": [
+  {
+   "index": 0,
+   "qid": "92b12152",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 1,
+   "qid": "4bb3f420",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 2,
+   "qid": "518cef82",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "a147d752",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "bumetanide": [
+  {
+   "index": 0,
+   "qid": "d88a6867",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "cannabidiol": [
+  {
+   "index": 3,
+   "qid": "83fd1f5e",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 4,
+   "qid": "b1d6af8e",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 5,
+   "qid": "b4682bc3",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 7,
+   "qid": "fbbceb0a",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 8,
+   "qid": "81fd711b",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "nabilone": [
+  {
+   "index": 0,
+   "qid": "799b1a4e",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "morphine": [
+  {
+   "index": 2,
+   "qid": "ce784a8e",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "4cbe0dbd",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "5d41455e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "5d41455e",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "tramadol": [
+  {
+   "index": 0,
+   "qid": "c0742047",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "347f9a45",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "6528cc1f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "6528cc1f",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "codeine": [
+  {
+   "index": 0,
+   "qid": "27f6a8c0",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "c6578764",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "oxycodone": [
+  {
+   "index": 1,
+   "qid": "410646b0",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "410646b0",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "7e694d3e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "a7505937",
+   "effect": "grapefruit_raises"
+  },
+  {
+   "index": 5,
+   "qid": "9c0a1d22",
+   "effect": "st_johns_wort_lowers"
+  }
+ ],
+ "hydromorphone": [
+  {
+   "index": 0,
+   "qid": "e43a3678",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "b2dcb8ec",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 2,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "tapentadol": [
+  {
+   "index": 0,
+   "qid": "70997507",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "a7a2c6d0",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "b28fe157",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "d683a091",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "0cecb7c2",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 6,
+   "qid": "36301a60",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "heroin": [
+  {
+   "index": 0,
+   "qid": "350f8f0a",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "acc33a39",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "metoclopramide": [
+  {
+   "index": 0,
+   "qid": "e2f3ca01",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "meclizine": [
+  {
+   "index": 0,
+   "qid": "1a77b264",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 1,
+   "qid": "21176d0c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 2,
+   "qid": "26061e31",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "38ebdd8c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "38ebdd8c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "dimenhydrinate": [
+  {
+   "index": 0,
+   "qid": "3ba6cdd2",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "093df91b",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "psilocybin": [
+  {
+   "index": 0,
+   "qid": "8aff7c63",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "phencyclidine": [],
+ "propofol": [],
+ "sevoflurane": [],
+ "etomidate": [
+  {
+   "index": 0,
+   "qid": "067eb471",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "vigabatrin": [
+  {
+   "index": 0,
+   "qid": "6d9d0bda",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 0,
+   "qid": "6d9d0bda",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "cb145d15",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "lacosamide": [
+  {
+   "index": 0,
+   "qid": "dee0dff7",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "5622f7dd",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "5839f75d",
+   "effect": "st_johns_wort_lowers"
+  }
+ ],
+ "brivaracetam": [
+  {
+   "index": 0,
+   "qid": "e4f2978a",
+   "effect": "alcohol_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "95b3d914",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "663695de",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "1a60fab0",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 4,
+   "qid": "1a60fab0",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 5,
+   "qid": "2d18bd3a",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 6,
+   "qid": "ed834a88",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 8,
+   "qid": "b8660878",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 8,
+   "qid": "b8660878",
+   "effect": "meal_delays"
+  }
+ ],
+ "levodopa": [
+  {
+   "index": 1,
+   "qid": "0b7f500a",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "0b7f500a",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "0b7f500a",
+   "effect": "protein_lowers"
+  }
+ ],
+ "carbidopa": [],
+ "entacapone": [
+  {
+   "index": 0,
+   "qid": "7073119a",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 4,
+   "qid": "46757745",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "tolcapone": [
+  {
+   "index": 0,
+   "qid": "ae8b32db",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "ff0cfa12",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "0a641441",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "istradefylline": [],
+ "sumatriptan": [
+  {
+   "index": 0,
+   "qid": "354cc8fa",
+   "effect": "alcohol_no_effect"
+  }
+ ],
+ "rizatriptan": [
+  {
+   "index": 0,
+   "qid": "6e6e72df",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "6e6e72df",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "a06315bf",
+   "effect": "meal_delays"
+  }
+ ],
+ "flunarizine": [
+  {
+   "index": 0,
+   "qid": "5c249b79",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "pizotifen": [
+  {
+   "index": 0,
+   "qid": "ae3c60b8",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "10a3974e",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "2900cac0",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "rimegepant": [
+  {
+   "index": 0,
+   "qid": "4f8b3ba6",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "phentermine": [
+  {
+   "index": 0,
+   "qid": "0b82764b",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "fenfluramine": [
+  {
+   "index": 0,
+   "qid": "e230dc32",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "49602d3b",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "928029b6",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "ephedrine": [],
+ "pseudoephedrine": [
+  {
+   "index": 0,
+   "qid": "a0ca176f",
+   "effect": "acidic_lowers"
+  }
+ ],
+ "tiapride": [
+  {
+   "index": 2,
+   "qid": "5e4d2ce3",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 3,
+   "qid": "3376e3db",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "cd235c06",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 5,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 6,
+   "qid": "2ef0d7d6",
+   "effect": "meal_increases"
+  }
+ ],
+ "opipramol": [],
+ "betahistine": [
+  {
+   "index": 1,
+   "qid": "3e759fb9",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "3e759fb9",
+   "effect": "meal_delays"
+  }
+ ],
+ "periciazine": [
+  {
+   "index": 0,
+   "qid": "703df868",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "3e5d3fe1",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "2900cac0",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "iproniazid": [
+  {
+   "index": 0,
+   "qid": "ce86f5ba",
+   "effect": "tyramine_hypertensive"
+  },
+  {
+   "index": 1,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "etifoxine": [
+  {
+   "index": 1,
+   "qid": "14c02141",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "935e740e",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 3,
+   "qid": "de3c5785",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 4,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "nefopam": [
+  {
+   "index": 1,
+   "qid": "8062fdeb",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "piribedil": [
+  {
+   "index": 0,
+   "qid": "9072a4be",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "eslicarbazepine_acetate": [
+  {
+   "index": 1,
+   "qid": "5a155b1f",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "valpromide": [
+  {
+   "index": 0,
+   "qid": "d22e46e0",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "d22e46e0",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "oxetorone": [
+  {
+   "index": 0,
+   "qid": "abbcba05",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "abbcba05",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "12698dae",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "12698dae",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "opium": [],
+ "droperidol": [
+  {
+   "index": 0,
+   "qid": "8dd63f45",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "d5b22312",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "metopimazine": [
+  {
+   "index": 0,
+   "qid": "9e88e6af",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 1,
+   "qid": "6bbc3547",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "remimazolam": [
+  {
+   "index": 1,
+   "qid": "3a22396c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "3a22396c",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "remifentanil": [
+  {
+   "index": 0,
+   "qid": "eec3ecab",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "sufentanil": [
+  {
+   "index": 0,
+   "qid": "154c74a1",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "c76368aa",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "95547d6f",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "95547d6f",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "alfentanil": [
+  {
+   "index": 0,
+   "qid": "837eff88",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "d68ddf74",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "759ed557",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "214f6295",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "dihydrocodeine": [
+  {
+   "index": 0,
+   "qid": "80622afe",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 1,
+   "qid": "b88c8a68",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "nalbuphine": [
+  {
+   "index": 0,
+   "qid": "e8647679",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "e8647679",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "carisoprodol": [
+  {
+   "index": 1,
+   "qid": "7017d23d",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "opicapone": [
+  {
+   "index": 0,
+   "qid": "2acfb967",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 0,
+   "qid": "2acfb967",
+   "effect": "meal_delays"
+  }
+ ],
+ "cenobamate": [
+  {
+   "index": 0,
+   "qid": "9bfe36b6",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "48bab961",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "rufinamide": [
+  {
+   "index": 0,
+   "qid": "1e51e962",
+   "effect": "meal_increases"
+  }
+ ],
+ "felbamate": [
+  {
+   "index": 0,
+   "qid": "3808aff6",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "f101f6a7",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "fosphenytoin": [
+  {
+   "index": 0,
+   "qid": "d9b55d87",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "ganaxolone": [
+  {
+   "index": 0,
+   "qid": "d5b50d97",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 2,
+   "qid": "2b4b1d79",
+   "effect": "st_johns_wort_lowers"
+  },
+  {
+   "index": 3,
+   "qid": "92f14a5c",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 3,
+   "qid": "92f14a5c",
+   "effect": "alcohol_avoid"
+  },
+  {
+   "index": 4,
+   "qid": "c1b3749b",
+   "effect": "meal_increases"
+  }
+ ],
+ "riluzole": [
+  {
+   "index": 0,
+   "qid": "ca1659da",
+   "effect": "meal_decreases"
+  }
+ ],
+ "aprepitant": [
+  {
+   "index": 0,
+   "qid": "a51ac85a",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 3,
+   "qid": "1ea43a0f",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "dantrolene": [
+  {
+   "index": 0,
+   "qid": "a6a9d643",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 0,
+   "qid": "a6a9d643",
+   "effect": "alcohol_avoid"
+  }
+ ],
+ "zolmitriptan": [
+  {
+   "index": 0,
+   "qid": "2a1e3bf5",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "68ac4be9",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "eletriptan": [
+  {
+   "index": 0,
+   "qid": "f3b3f8e9",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 1,
+   "qid": "19346720",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 2,
+   "qid": "c38d08b9",
+   "effect": "meal_increases"
+  },
+  {
+   "index": 3,
+   "qid": "116ff4a1",
+   "effect": "meal_increases"
+  }
+ ],
+ "naratriptan": [
+  {
+   "index": 0,
+   "qid": "f7223d13",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "almotriptan": [
+  {
+   "index": 0,
+   "qid": "827622c2",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "e828b00d",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "frovatriptan": [
+  {
+   "index": 0,
+   "qid": "f1b29d20",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 0,
+   "qid": "f1b29d20",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "d2b05ee2",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 1,
+   "qid": "d2b05ee2",
+   "effect": "meal_no_effect"
+  }
+ ],
+ "lasmiditan": [
+  {
+   "index": 1,
+   "qid": "8e9228c9",
+   "effect": "meal_delays"
+  },
+  {
+   "index": 4,
+   "qid": "bd4b9052",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 5,
+   "qid": "307d05bd",
+   "effect": "alcohol_potentiates"
+  }
+ ],
+ "ubrogepant": [
+  {
+   "index": 0,
+   "qid": "8d47e0a6",
+   "effect": "meal_decreases"
+  },
+  {
+   "index": 0,
+   "qid": "8d47e0a6",
+   "effect": "meal_delays"
+  }
+ ],
+ "atogepant": [
+  {
+   "index": 0,
+   "qid": "7ac6a844",
+   "effect": "meal_no_effect"
+  },
+  {
+   "index": 1,
+   "qid": "fe103e2f",
+   "effect": "meal_decreases"
+  }
+ ],
+ "dihydroergotamine": [
+  {
+   "index": 0,
+   "qid": "82c12d6b",
+   "effect": "grapefruit_raises"
+  }
+ ],
+ "gbl": [
+  {
+   "index": 0,
+   "qid": "c4a65305",
+   "effect": "alcohol_potentiates"
+  },
+  {
+   "index": 1,
+   "qid": "2376d1a4",
+   "effect": "alcohol_potentiates"
+  }
+ ]
+}

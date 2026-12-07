@@ -2006,10 +2006,20 @@
   "9951565": "https://doi.org/10.1016/s0006-3223(98)00007-9"
  },
  "papers": {
+  "agranoff1957": "https://doi.org/10.3181/00379727-96-23449",
   "bates2026": "https://doi.org/10.2458/001c.161875",
+  "benvenuti1989": "https://doi.org/10.1007/bf00562556",
+  "bourin2004": "https://doi.org/10.1111/j.1527-3458.2004.tb00023.x",
   "bun1997": "https://link.springer.com/article/10.2165/00044011-199714010-00007",
+  "jenner1973": "https://doi.org/10.1111/j.2042-7158.1973.tb10060.x",
+  "mckay1982": "https://doi.org/10.1016/s0378-4347(00)81778-8",
   "monti2011": "https://doi.org/10.1016/j.smrv.2010.11.003",
+  "nandi2011": "https://doi.org/10.1055/s-0031-1296171",
   "nigam2021": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8020693/",
+  "potgieter2002": "https://doi.org/10.1055/s-0031-1299910",
+  "schmitt1989": "https://doi.org/10.1016/s0378-4347(00)82871-6",
+  "seyberth1983": "https://doi.org/10.1007/bf00613941",
+  "smith1979": "https://doi.org/10.1007/bf00563121",
   "watson2010": "https://doi.org/10.1016/j.jsmc.2010.08.003",
   "wichniak2017": "https://doi.org/10.1007/s11920-017-0816-4",
   "zilles2009": "https://doi.org/10.1097/WCO.0b013e32832d95db"

@@ -1,1 +1,361 @@
-[]
+[
+ {
+  "qid": "q_068ac1c26202",
+  "corpus": "bdpm_rcp",
+  "page": "60078765",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Comparativement, un repas léger n'a aucun effet significatif sur la Cmax ou sur l'ASC de la quétiapine. Il est donc recommandé de prendre quétiapine une fois par jour, en dehors des repas.",
+  "claims": [
+   "drug:quetiapine/food_interactions[meal_no_effect] | Drug Quetiapine: food does not change its absorption."
+  ],
+  "note": "window: high-fat meal raises XR Cmax/AUC; only a light meal has no effect and label advises taking outside meals"
+ },
+ {
+  "qid": "q_10783a4629f9",
+  "corpus": "bdpm_rcp",
+  "page": "67329056",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Les médicaments et les substances potentialisant l’activité de l’isoenzyme cytochrome P450 CYP2E1, tels que l’isoniazide et l’alcool, peuvent augmenter le métabolisme du sévoflurane et entraîner une hausse significative des concentrations plasmatiques en fluor. L’utilisation concomitante du sévoflurane et d’isoniazide peut potentialiser l’effet hépatotoxique de l'isoniazide.",
+  "claims": [
+   "drug:sevoflurane/food_interactions[alcohol_potentiates] | Drug Sevoflurane: alcohol adds to its effects."
+  ],
+  "note": "alcohol induces CYP2E1 raising sevoflurane metabolism/fluoride levels; not a potentiation of its effects"
+ },
+ {
+  "qid": "q_1edb0e4609fb",
+  "corpus": "stahl",
+  "page": 914,
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Zaleplon is not absorbed as quickly if taken with high-fat foods, which may reduce onset of action",
+  "claims": [
+   "drug:zaleplon/food_interactions[meal_decreases] | Drug Zaleplon: food decreases its absorption."
+  ],
+  "note": "says absorption is slower with fat (a delay); states no decrease in exposure"
+ },
+ {
+  "qid": "q_1f97bdcb5e9b",
+  "corpus": "bdpm_rcp",
+  "page": "EMEA-H-C-006488",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Zurzuvae doit être pris par voie orale, en une prise par jour le soir avec un repas ou une collation comportant des aliments contenant des graisses (par exemple laitages entiers, viandes et poissons gras, avocat, houmous, produits à base de soja, fruits à coque, beurre de cacahuète, chocolat ou barres ou boissons nutritives contenant des graisses (voir rubrique 5.2).",
+  "claims": [
+   "drug:zuranolone/food_interactions[meal_increases] | Drug Zuranolone: food increases its absorption."
+  ],
+  "note": "only instructs taking with a fatty meal; never states food raises exposure"
+ },
+ {
+  "qid": "q_2d012b834c68",
+  "corpus": "stahl",
+  "page": 504,
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Namzaric can be taken with or without food, whole or sprinkled on applesauce;",
+  "claims": [
+   "drug:memantine/food_interactions[meal_no_effect] | Drug Memantine: food does not change its absorption. [cited here alongside 3 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "subject is Namzaric, the memantine/donepezil combination, not memantine alone"
+ },
+ {
+  "qid": "q_38717c2665f0",
+  "corpus": "wikipedia_pharm",
+  "page": "levodopa",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Nausea , which is often reduced by taking the drug with food, although protein reduces drug absorption.",
+  "claims": [
+   "drug:levodopa/food_interactions[meal_decreases] | Drug Levodopa: food decreases its absorption. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "says food reduces nausea and that protein (not a meal as such) reduces absorption; backs protein, not meal_decreases"
+ },
+ {
+  "qid": "q_6a3667059148",
+  "corpus": "bdpm_rcp",
+  "page": "60616445",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "l’utilisation d’autres agents pouvant entraîner une sédation (ex. benzodiazépines, opiacés, alcool).",
+  "claims": [
+   "drug:propofol/food_interactions[alcohol_potentiates] | Drug Propofol: alcohol adds to its effects."
+  ],
+  "note": "a discharge-advice list item naming other sedating agents incl. alcohol; states no additive effect with propofol"
+ },
+ {
+  "qid": "q_6f21c48bdbb6",
+  "corpus": "stahl",
+  "page": 272,
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Namzaric can be taken with or without food, whole, or sprinkled on applesauce;",
+  "claims": [
+   "drug:donepezil/food_interactions[meal_no_effect] | Drug Donepezil: food does not change its absorption. [cited here alongside 3 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "subject is Namzaric, the memantine/donepezil combination, not donepezil alone"
+ },
+ {
+  "qid": "q_772fa8c677d6",
+  "corpus": "stahl",
+  "page": 924,
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Zolpidem is not absorbed as quickly if taken with food, which could reduce onset of action",
+  "claims": [
+   "drug:zolpidem/food_interactions[meal_decreases] | Drug Zolpidem: food decreases its absorption. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "says absorption is slower with food (a delay); states no decrease in exposure"
+ },
+ {
+  "qid": "q_8fec56cb3e27",
+  "corpus": "bdpm_rcp",
+  "page": "60126594",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "La prudence est recommandée chez les patients qui consomment de l’alcool ou qui sont traités par des médicaments dépresseurs du système nerveux central.",
+  "claims": [
+   "drug:olanzapine/food_interactions[alcohol_potentiates] | Drug Olanzapine: alcohol adds to its effects."
+  ],
+  "note": "only urges caution in alcohol drinkers; never states alcohol adds to olanzapine effects"
+ },
+ {
+  "qid": "q_c5668ec0d449",
+  "corpus": "wikipedia_pharm",
+  "page": "zimelidine",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "In a small randomized crossover study in six healthy men, ethanol reduced the conversion of zimelidine to its active metabolite, norzimelidine, but did not alter their combined exposure.",
+  "claims": [
+   "drug:zimelidine/food_interactions[alcohol_no_effect] | Drug Zimelidine: no interaction with alcohol found."
+  ],
+  "note": "ethanol reduced conversion to norzimelidine and the next sentence says zimelidine enhanced ethanol impairments; not a no-effect statement"
+ },
+ {
+  "qid": "q_ccd0d41b2e27",
+  "corpus": "dailymed",
+  "page": "1c08d30d-7c27-a09a-5240-7050771d5cc7",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "the possibility of interaction with other psychoactive drugs or alcohol will be enhanced.",
+  "claims": [
+   "drug:temazepam/food_interactions[alcohol_potentiates] | Drug Temazepam: alcohol adds to its effects. [cited here alongside 3 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "generic conditional principle about long half-life hypnotics accumulating, not a statement that alcohol adds to temazepam"
+ },
+ {
+  "qid": "q_e1b49b33a3b0",
+  "corpus": "wikipedia_pharm",
+  "page": "etifoxine",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Caution is warranted with regard to combining etifoxine and other central depressants such as benzodiazepines , central analgesics , antipsychotics , sedative antihistamines , and alcohol .",
+  "claims": [
+   "drug:etifoxine/food_interactions[alcohol_potentiates] | Drug Etifoxine: alcohol adds to its effects. [cited here alongside 2 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "only urges caution combining with central depressants; never states alcohol adds to etifoxine effects"
+ },
+ {
+  "qid": "q_e4310c7cc75e",
+  "corpus": "wikipedia_pharm",
+  "page": "tapentadol",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Food intake has a minor impact on the drug's peak plasma concentration : increasing it by approximately 8% for immediate-release (IR) and 18% for extended-release (ER) formulations.",
+  "claims": [
+   "drug:tapentadol/food_interactions[meal_increases] | Drug Tapentadol: food increases its absorption. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "the 8-18% Cmax rise is called not clinically significant in the very next sentence"
+ },
+ {
+  "qid": "q_e4f38063c567",
+  "corpus": "stahl",
+  "page": 749,
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Studies show that 200–400 mg of tyramine in the fasted state (and even more ingestion of tyramine in the fed state) may be required for a hypertensive response with administration of the low-dose transdermal patch (6 mg/24 hours);",
+  "claims": [
+   "drug:selegiline/food_interactions[tyramine_hypertensive] | Drug Selegiline: tyramine-rich food can cause a hypertensive reaction. [cited here alongside 6 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "quote argues the low-dose patch needs no tyramine precaution (200-400 mg needed); it is a no-restriction statement, not a hypertensive warning"
+ },
+ {
+  "qid": "q_ecddd887b9c6",
+  "corpus": "wikipedia_pharm",
+  "page": "pregabalin",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "The manufacturer notes potential pharmacological interactions with opioids , benzodiazepines , barbiturates , ethanol ( alcohol ), and other central nervous system depressants.",
+  "claims": [
+   "drug:pregabalin/food_interactions[alcohol_potentiates] | Drug Pregabalin: alcohol adds to its effects. [cited here alongside 4 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "only lists potential pharmacological interactions with ethanol and CNS depressants; states no direction or additive effect"
+ },
+ {
+  "qid": "q_f58db3e6c681",
+  "corpus": "wikipedia_pharm",
+  "page": "lasmiditan",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "It should be used with caution if taken in combination with alcohol or other CNS depressants.",
+  "claims": [
+   "drug:lasmiditan/food_interactions[alcohol_potentiates] | Drug Lasmiditan: alcohol adds to its effects. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "only urges caution combining with alcohol; never states alcohol adds to lasmiditan effects"
+ },
+ {
+  "qid": "q_143ea9b0207f",
+  "corpus": "wikipedia_pharm",
+  "page": "zopiclone",
+  "heading": null,
+  "present": true,
+  "supports": true,
+  "quote": "Due to these risks and the increased risk for dependence, alcohol should be avoided when using zopiclone.",
+  "claims": [
+   "drug:zopiclone/food_interactions[alcohol_potentiates] | Drug Zopiclone: alcohol adds to its effects. [cited here alongside 7 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]",
+   "drug:zopiclone/food_interactions[alcohol_avoid] | Drug Zopiclone: avoid alcohol. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "quote only says alcohol should be avoided \"due to these risks\"; the additive effect is stated in the previous, uncited sentence",
+  "sites": [
+   "drug:zopiclone/food_interactions[alcohol_potentiates]"
+  ]
+ },
+ {
+  "qid": "q_368c42e85104",
+  "corpus": "wikipedia_pharm",
+  "page": "tetrahydrocannabinol",
+  "heading": null,
+  "present": true,
+  "supports": true,
+  "quote": "A high-fat meal delays time to peak concentrations of oral THC by 4 hours on average and increases area-under-the-curve exposure by 2.9-fold, but peak concentrations are not significantly altered.",
+  "claims": [
+   "drug:thc/food_interactions[meal_increases] | Drug Tetrahydrocannabinol: food increases its absorption. [cited here alongside 2 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]",
+   "drug:thc/food_interactions[meal_delays] | Drug Tetrahydrocannabinol: food delays its absorption.",
+   "drug:thc/food_interactions[meal_no_effect] | Drug Tetrahydrocannabinol: food does not change its absorption."
+  ],
+  "note": "a high-fat meal raises THC AUC 2.9-fold; only the peak is unchanged, so food is not without effect",
+  "sites": [
+   "drug:thc/food_interactions[meal_no_effect]"
+  ]
+ },
+ {
+  "qid": "q_4f8833d7ed94",
+  "corpus": "wikipedia_pharm",
+  "page": "flupentixol",
+  "heading": null,
+  "present": true,
+  "supports": true,
+  "quote": "It should be avoided in patients on CNS depressants such as opioids, alcohol and barbiturates.",
+  "claims": [
+   "drug:flupenthixol/food_interactions[alcohol_potentiates] | Drug Flupenthixol: alcohol adds to its effects. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]",
+   "drug:flupenthixol/food_interactions[alcohol_avoid] | Drug Flupenthixol: avoid alcohol. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "quote only says to avoid it with CNS depressants; no additive effect stated",
+  "sites": [
+   "drug:flupenthixol/food_interactions[alcohol_potentiates]"
+  ]
+ },
+ {
+  "qid": "q_57e17b151eec",
+  "corpus": "bdpm_rcp",
+  "page": "60290800",
+  "heading": null,
+  "present": true,
+  "supports": true,
+  "quote": "L’utilisation concomitante de Valium et d’alcool (éthanol) (boisson alcoolisée ou médicaments contenant de l’alcool) et/ou de dépresseurs du système nerveux central doit être évitée.",
+  "claims": [
+   "drug:diazepam/food_interactions[alcohol_potentiates] | Drug Diazepam: alcohol adds to its effects. [cited here alongside 6 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]",
+   "drug:diazepam/food_interactions[alcohol_avoid] | Drug Diazepam: avoid alcohol. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "quote only says the combination must be avoided; the potentiation is stated in the next, uncited sentence",
+  "sites": [
+   "drug:diazepam/food_interactions[alcohol_potentiates]"
+  ]
+ },
+ {
+  "qid": "q_63f7701f0de8",
+  "corpus": "dailymed",
+  "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+  "heading": null,
+  "present": true,
+  "supports": true,
+  "quote": "Coadministration of lasmiditan with a high-fat meal increased the mean lasmiditan C max and AUC values by 22% and 19%, respectively, and delayed the median t max by 1 hour.",
+  "claims": [
+   "drug:lasmiditan/food_interactions[meal_increases] | Drug Lasmiditan: food increases its absorption.",
+   "drug:lasmiditan/food_interactions[meal_delays] | Drug Lasmiditan: food delays its absorption."
+  ],
+  "note": "label states the 19-22% increase is not expected to be clinically significant",
+  "sites": [
+   "drug:lasmiditan/food_interactions[meal_increases]"
+  ]
+ },
+ {
+  "qid": "q_7b45e1cc56ce",
+  "corpus": "wikipedia_pharm",
+  "page": "sodium_oxybate",
+  "heading": null,
+  "present": true,
+  "supports": true,
+  "quote": "Sodium oxybate should not be used with other drugs that are CNS depressants like alcohol or sedatives.",
+  "claims": [
+   "drug:sodium_oxybate/food_interactions[alcohol_potentiates] | Drug Sodium Oxybate: alcohol adds to its effects. [cited here alongside 5 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]",
+   "drug:sodium_oxybate/food_interactions[alcohol_avoid] | Drug Sodium Oxybate: avoid alcohol. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "quote only says not to use it with CNS depressants like alcohol; no additive effect stated",
+  "sites": [
+   "drug:sodium_oxybate/food_interactions[alcohol_potentiates]"
+  ]
+ },
+ {
+  "qid": "q_a4ccbf4cd255",
+  "corpus": "bdpm_rcp",
+  "page": "63358402",
+  "heading": null,
+  "present": true,
+  "supports": true,
+  "quote": "La nourriture n'a pas d'effets significatifs sur l'ASC des gélules à libération prolongée. La Cmax est augmentée d'environ 12 % et le Tmax allongé d'environ 30 minutes lorsque la gélule est administrée après le repas. Cependant ces modifications ne semblent pas avoir de conséquences cliniquement significatives.",
+  "claims": [
+   "drug:galantamine/food_interactions[meal_increases] | Drug Galantamine: food increases its absorption.",
+   "drug:galantamine/food_interactions[meal_delays] | Drug Galantamine: food delays its absorption. [cited here alongside 3 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]",
+   "drug:galantamine/food_interactions[meal_no_effect] | Drug Galantamine: food does not change its absorption. [cited here alongside 3 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "only Cmax +12% with no AUC change, label calls it not clinically significant",
+  "sites": [
+   "drug:galantamine/food_interactions[meal_increases]"
+  ]
+ },
+ {
+  "qid": "q_c9c74a883bce",
+  "corpus": "stahl",
+  "page": 781,
+  "heading": null,
+  "present": true,
+  "supports": true,
+  "quote": "Sodium oxybate should not be used with alcohol or other CNS depressants, including opiates",
+  "claims": [
+   "drug:sodium_oxybate/food_interactions[alcohol_potentiates] | Drug Sodium Oxybate: alcohol adds to its effects. [cited here alongside 5 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]",
+   "drug:sodium_oxybate/food_interactions[alcohol_avoid] | Drug Sodium Oxybate: avoid alcohol. [cited here alongside 1 other quote(s): judge whether THIS one carries its share of the claim, not whether it carries the whole claim alone]"
+  ],
+  "note": "quote only forbids combining with alcohol; no additive effect stated",
+  "sites": [
+   "drug:sodium_oxybate/food_interactions[alcohol_potentiates]"
+  ]
+ }
+]
