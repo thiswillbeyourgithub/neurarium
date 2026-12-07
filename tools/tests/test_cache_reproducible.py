@@ -45,6 +45,7 @@ SLOW = {
     "fetch_prodrug_worklist": "prodrug_worklist.json",
     "fetch_classification_worklist": "classification_worklist.json",
     "fetch_binding_direction_tables": "binding_directions_tables.json",
+    "fetch_food_interactions": "food_interactions_worklist.json",
     "fetch_tmax": "tmax_worklist.json",
     "fetch_receptor_effects": "receptor_effects_worklist.json",
     # --no-fetch: without it the fetcher would download a page it has not stored.

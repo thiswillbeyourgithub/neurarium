@@ -61,6 +61,7 @@ STRICT = [
     ("apply_occupancy", []),
     ("apply_seizure_threshold", []),
     ("apply_sleep", []),
+    ("apply_food_interactions", []),
     ("apply_expression_density", []),
     ("apply_gtopdb_ki", []),
     ("apply_ki_prose", []),

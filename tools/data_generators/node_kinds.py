@@ -21,7 +21,7 @@ NODE_KINDS = ("addons", "drug_bindings", "drug_binding_action", "drug_nbn", "dru
               "drug_prodrug", "drug_constituents", "drug_therapeutic_range", "drug_alert_level",
               "drug_lipophilicity", "drug_polar_surface", "drug_bbb", "drug_workup",
               "drug_excretion", "drug_bioavailability", "drug_occupancy", "drug_dose_units",
-              "drug_sleep", "drug_seizure_threshold",
+              "drug_food_interactions", "drug_sleep", "drug_seizure_threshold",
               "drug_enzymes", "drug_enzyme_strength",
               "enzyme_variability", "drug_pgx",
               "drug_metabolites",

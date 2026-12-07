@@ -8,7 +8,10 @@ A kind is a :class:`DrugEffectKind`: its emitted field, its cache, and its vocab
 ``exclusive`` lists effect pairs a drug may not carry together (the stronger and the
 hedged form of one claim). ``section`` names its drug panel section: the tour anchor, the
 section icon and the ``drug.<section>*`` i18n keys (heading, ``Sub``, ``Hint``,
-``Caveat``, ``Short``). Every consumer (generator, meta, tally, check walk, citation
+``Caveat``, ``Short``). ``groups`` (optional, ``{id: {en, fr}}``) clusters the effects
+under a named heading: each effect then names its ``group`` (``drug_food_interactions``
+groups ``grapefruit_raises`` and ``grapefruit_avoid`` under "Grapefruit juice"), and the
+viewer opens a group's own view listing every drug carrying one of its effects. Every consumer (generator, meta, tally, check walk, citation
 sites, claim walk, viewer panel, node browser, /api pages) loops over the registry
 ``data_generators.drug_effect_kinds.KINDS``, so a new kind is a vocabulary plus a
 fetcher and a registry line, never a copy of this logic.
@@ -36,17 +39,31 @@ class DrugEffectKind:
     effects: dict[str, dict[str, Any]]
     exclusive: tuple[tuple[str, str], ...] = ()
     section: str = ""               # panel section id, e.g. "sleep" (keys drug.sleep*)
+    groups: dict[str, dict[str, str]] = field(default_factory=dict)  # id -> {en, fr}
+    # Struck out of a text before ``says`` reads it: phrases sharing a vocabulary word
+    # that never state the effect ("alcool benzylique", an excipient, is no drink).
+    noise: re.Pattern | None = None
     _data: dict | None = field(default=None, repr=False)
+
+    def __post_init__(self):
+        for k, v in self.effects.items():
+            g = v.get("group")
+            if (g is None) != (not self.groups) or (g is not None and g not in self.groups):
+                raise ValueError(f"{self.kind} effect {k!r}: group {g!r} not in its groups")
 
     def says(self, effect: str, *texts: str | None) -> bool:
         """Whether one of ``texts`` matches every pattern ``effect`` requires."""
         pats = (self.effects.get(effect) or {}).get("requires") or ()
+        if self.noise is not None:
+            texts = tuple(self.noise.sub(" ", t) if t else t for t in texts)
         return bool(pats) and any(
             t and all(re.search(p, t, re.IGNORECASE) for p in pats) for t in texts)
 
     def meta_labels(self) -> dict[str, dict[str, str]]:
-        """effect -> ``{en, fr}`` (patterns stay author-side)."""
-        return {k: {"en": v["en"], "fr": v["fr"]} for k, v in self.effects.items()}
+        """effect -> ``{en, fr}`` (+ ``group``; patterns stay author-side)."""
+        return {k: {"en": v["en"], "fr": v["fr"],
+                    **({"group": v["group"]} if v.get("group") else {})}
+                for k, v in self.effects.items()}
 
     @property
     def cache_files(self) -> tuple[str, ...]:
@@ -57,7 +74,8 @@ class DrugEffectKind:
     def meta_entry(self) -> dict[str, Any]:
         """What the viewer needs to render the kind (meta ``drug_effect_kinds``)."""
         return {"kind": self.kind, "field": self.field, "section": self.section,
-                "effects": self.meta_labels()}
+                "effects": self.meta_labels(),
+                **({"groups": self.groups} if self.groups else {})}
 
     def data(self) -> dict:
         if self._data is None:

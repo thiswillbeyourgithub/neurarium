@@ -143,6 +143,7 @@ KIND_LABELS = {
     "drug_occupancy": "Drug PET target occupancy: ED50, EC50, occupancy at a dose (BETA)",
     "drug_dose_units": "Drug dose units sold in France: tablet, capsule, drop, scoring (BETA)",
     "drug_sleep":"Drug sleep effects: total sleep, onset, stages, sedation (BETA)",
+    "drug_food_interactions": "Drug food interactions: meals, grapefruit, alcohol, St John's wort, tyramine (BETA)",
     "drug_seizure_threshold": "Drug seizure threshold: lowers, raises, withdrawal (BETA)",
     "drug_enzymes": "Drug metabolising enzymes",
     "drug_enzyme_strength": "Drug metabolism strength tier",

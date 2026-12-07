@@ -7,7 +7,7 @@ Built with the help of Claude Code.
 """
 from __future__ import annotations
 
-from . import seizure_threshold, sleep
+from . import food_interactions, seizure_threshold, sleep
 
-KINDS = (sleep.KIND, seizure_threshold.KIND)
+KINDS = (food_interactions.KIND, sleep.KIND, seizure_threshold.KIND)
 BY_FIELD = {k.field: k for k in KINDS}

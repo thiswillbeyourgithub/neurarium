@@ -31,7 +31,7 @@ class VocabularyTest(unittest.TestCase):
         self.assertFalse(S.KIND.says("nightmares", "may induce restless legs syndrome"))
 
     def test_registry_order_puts_sleep_before_seizure(self):
-        self.assertEqual([k.field for k in KINDS], ["sleep", "seizure_threshold"])
+        self.assertEqual([k.field for k in KINDS], ["food_interactions", "sleep", "seizure_threshold"])
 
 
 class FetcherTest(unittest.TestCase):

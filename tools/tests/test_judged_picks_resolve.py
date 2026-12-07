@@ -40,6 +40,7 @@ FAST = {
     "fetch_sleep": "sleep_judged.json",
 }
 SLOW = {
+    "fetch_food_interactions": "food_interactions_judged.json",
     "fetch_excretion": "excretion_judged.json",
     "fetch_bioavailability": "bioavailability_judged.json",
 }
