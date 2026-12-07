@@ -3955,17 +3955,6 @@
     ]
    },
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "EMEA-H-C-005332",
-      "provenance": "verified",
-      "quote": "Le lasmiditan peut être pris avec ou sans nourriture."
-     }
-    ]
-   },
-   {
     "effect": "alcohol_potentiates",
     "sources": [
      {

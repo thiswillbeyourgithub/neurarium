@@ -5113,11 +5113,6 @@
    "effect": "meal_delays"
   },
   {
-   "index": 4,
-   "qid": "bd4b9052",
-   "effect": "meal_no_effect"
-  },
-  {
    "index": 5,
    "qid": "307d05bd",
    "effect": "alcohol_potentiates"
