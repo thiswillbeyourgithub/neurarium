@@ -1,6 +1,42 @@
 {
   "versions": [
     {
+      "version": "3.200.0",
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "category": "added",
+          "text": "The taper planner has its own guide, in English and French, with pictures of a worked citalopram plan: how the occupancy steps are chosen, how tablets and drops are combined, and where each figure comes from",
+          "commits": [
+            "317fe443",
+            "4f846126"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "AI assistants that open the taper planner now read that guide as text, as they already did for the drug map",
+          "commits": [
+            "d82ec57e"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The text version read by AI assistants now names its author and asks them to cite neurarium with a link when they pass a claim on, so their reader can check the source behind it",
+          "commits": [
+            "257de607",
+            "1f66cbc0"
+          ]
+        },
+        {
+          "category": "docs",
+          "text": "neurarium now presents itself as an effort to turn neuroscience knowledge into structured data with an intuitive viewer, on the loading screen, in the page description and in the README",
+          "commits": [
+            "5f8b9f72"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.199.7",
       "date": "2026-12-07",
       "entries": [
