@@ -197,4 +197,6 @@ class UptimeLineTest(unittest.TestCase):
         block = caddy[caddy.index("handle /api/* {"):]
         self.assertIn("templates {", block)
         self.assertIn(f"between {render_api.UPTIME_OPEN} {render_api.UPTIME_CLOSE}", block)
-        self.assertIn("mime text/markdown", block)
+        # Both types a page is served as (plain by default, Markdown when asked for).
+        mimes = re.search(r"\n\t\t\tmime ([^\n]+)", block).group(1).split()
+        self.assertLessEqual({"text/plain", "text/markdown"}, set(mimes))

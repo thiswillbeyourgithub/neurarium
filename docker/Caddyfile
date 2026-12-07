@@ -94,10 +94,10 @@
 		root * /opt/neurarium
 		# Each page carries a template line (tools/render_api.py UPTIME) saying, on a DEV
 		# instance only, roughly how long ago the server restarted. Custom delimiters, so
-		# nothing else in a page is ever read as a template; the mime matches the
-		# Content-Type pinned for .md below.
+		# nothing else in a page is ever read as a template; the mimes match the
+		# Content-Types pinned for .md below (plain by default, Markdown when asked).
 		templates {
-			mime text/markdown
+			mime text/plain text/markdown
 			between {{% %}}
 		}
 		# The viewer's `#tabs=target:<id>` names receptors and other targets alike, while the
@@ -288,11 +288,27 @@
 	# keeps the French strings from being decoded as latin-1. There is no registered
 	# JSONL type a browser renders any better: one JSON object per line is not valid
 	# JSON, so `application/json` would only make a JSON viewer report a parse error.
-	# Everything under /api is Markdown (a page, an index, or the 404 page), typed as such,
-	# and so is any other .md (the drugs map's READMEs under /drugs-map/), which Go's
-	# mime table would otherwise type without a charset, garbling the French one.
-	@md path /api/* *.md
-	header @md Content-Type "text/markdown; charset=utf-8"
+	# Everything under /api is Markdown (a page, an index, or the 404 page), and so is any
+	# other .md (the drugs map's READMEs under /drugs-map/). Typed text/plain, because
+	# Google indexes plain text but not text/markdown (absent from its indexable file
+	# types), and Gemini answers from that index; browsers also show plain text inline.
+	# A client asking for Markdown in its Accept header is typed text/markdown. The charset
+	# is explicit either way: Go's mime table would type .md without one, garbling French.
+	# /api/sitemap.xml (tools/render_api.py, listed in robots.txt) keeps its XML type.
+	@md_plain {
+		path /api/* *.md
+		not path /api/sitemap.xml
+		not header_regexp Accept (?i)text/(x-)?markdown
+	}
+	header @md_plain Content-Type "text/plain; charset=utf-8"
+	@md_asked {
+		path /api/* *.md
+		not path /api/sitemap.xml
+		header_regexp Accept (?i)text/(x-)?markdown
+	}
+	header @md_asked Content-Type "text/markdown; charset=utf-8"
+	@api path /api/*
+	header @api Vary Accept
 
 	@jsonl path *.jsonl
 	header @jsonl Content-Type "text/plain; charset=utf-8"

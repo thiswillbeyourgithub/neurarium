@@ -134,6 +134,13 @@ class CaddyNegotiationTest(unittest.TestCase):
     def setUp(self):
         self.caddy = (ROOT / "docker" / "Caddyfile").read_text(encoding="utf-8")
 
+    def test_api_pages_are_plain_text_unless_markdown_is_asked_for(self):
+        # Google indexes text/plain but not text/markdown, and Gemini answers from its index.
+        plain = re.search(r"@md_plain \{.*?\n\t\}", self.caddy, re.S).group(0)
+        self.assertIn("not header_regexp Accept", plain)
+        self.assertIn('header @md_plain Content-Type "text/plain; charset=utf-8"', self.caddy)
+        self.assertIn('header @md_asked Content-Type "text/markdown; charset=utf-8"', self.caddy)
+
     def test_link_header_and_aliases(self):
         self.assertRegex(self.caddy, r'header @viewer_shell Link `</llms.txt>; rel="alternate"; type="text/markdown"')
         for alias in ("/.well-known/llms.txt", "/llms-full.txt", "/index.html.md"):
