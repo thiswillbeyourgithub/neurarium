@@ -167,6 +167,25 @@ class IdentityAliasNoWarningTest(unittest.TestCase):
         self.assertEqual(src["measured_as"], "x")
 
 
+class ZuclopenthixolAliasTest(unittest.TestCase):
+    """Zuclopenthixol had no PDSP Ki at all: PDSP files it as "cis-Clopenthixol" only,
+    next to its inactive geometric isomer "trans-Clopenthixol", which must not join."""
+
+    def setUp(self):
+        row = IdentityAliasPoolingTest._row
+        self._saved = fetch_ki._ALL_ROWS
+        fetch_ki._ALL_ROWS = [row(1, "cis-Clopenthixol", "DRD2", "3.1"),
+                              row(2, "trans-Clopenthixol", "DRD2", "88")]
+
+    def tearDown(self):
+        fetch_ki._ALL_ROWS = self._saved
+
+    def test_cis_joins_trans_does_not(self):
+        rows, mapping = fetch_ki.resolve_rows("Zuclopenthixol", "zuclopenthixol")
+        self.assertEqual([r["Number"] for r in rows], ["1"])
+        self.assertEqual(mapping["relation"], "identity")
+
+
 class DownloadContextTest(unittest.TestCase):
     """The PDSP download trusts the system store PLUS one pinned cert, and never
     relaxes verification: CERT_REQUIRED + hostname checking, the pinned cert loaded."""

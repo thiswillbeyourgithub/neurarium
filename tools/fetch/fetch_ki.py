@@ -302,6 +302,9 @@ ALIAS = {
     "l_amphetamine": (["Amphetamine,(-)", "(-)-Amphetamine"], "identity",
                       "(-)-amphetamine"),
     "l_methamphetamine": (["METHAMPHETAMINE (-)"], "identity", "(-)-methamphetamine"),
+    # Zuclopenthixol IS cis(Z)-clopenthixol; PDSP files it only under that name. The
+    # exact-name join keeps "trans-Clopenthixol" (88 nM at D2, not our drug) out.
+    "zuclopenthixol": (["cis-Clopenthixol"], "identity", "cis-clopenthixol"),
 }
 
 _ALL_ROWS = None

@@ -13371,7 +13371,7 @@
     },
     "ki_coverage": {
       "bindings_total": 2056,
-      "bindings_with_ki": 1707,
+      "bindings_with_ki": 1709,
       "pct_bindings_with_ki": 83,
       "drugs_total": 326,
       "drugs_without_ki": 100,

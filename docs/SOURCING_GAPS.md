@@ -36,7 +36,7 @@ Facts no stored source states yet (absent, so outside the tally), over the 362 r
 - 91 carry no first approval (`first_approval`).
 - 64 of 83 drug -> active-metabolite links name no forming enzyme.
 - 19 of 24 modeled enzymes carry no metabolizer-phenotype profile.
-- 100 of 326 drugs with bindings carry no measured Ki; 1707 of 2056 bindings (83%) carry one.
+- 100 of 326 drugs with bindings carry no measured Ki; 1709 of 2056 bindings (83%) carry one.
 <!-- SOURCING_GAPS:END -->
 
 ## Receptors
