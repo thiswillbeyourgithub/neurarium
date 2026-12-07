@@ -232,7 +232,7 @@ regions the owner already claims, never adding one.
 
 ## Addon nodes (panel annotations)
 
-Every other node kind has an implied home: a binding belongs in **Pharmacodynamics: binding profile**, an enzyme row in
+Every other node kind has an implied home: a binding belongs in **Pharmacodynamics**, an enzyme row in
 **Metabolism**, so the collection decides where it draws. An **addon** is the kind for a claim
 with no such home (a caveat over a whole section, a flag on one drug), and it earns its keep by
 **carrying its own insertion point**: adding one is a data edit, never a viewer edit. It is a

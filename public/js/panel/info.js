@@ -244,7 +244,7 @@ export function createInfoPanel(data, sourcingModal) {
     /**
      * Populate the panel for a *drug* (clicking a drug legend/list row or a drug
      * search result): its name, primary category, a Wikipedia link, a one-line
-     * description, its class(es) + nomenclature, then the "Pharmacodynamics: binding profile" list of
+     * description, its class(es) + nomenclature, then the "Pharmacodynamics" list of
      * molecular targets (each binding's effect swatch + target name + action,
      * with a note / "speculative" marker when present, and a source pill: its own
      * quote-level source or the drug-level Stahl citation as a fallback).

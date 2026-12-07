@@ -996,7 +996,7 @@ window.__I18N_MESSAGES__.en = {
     + "atlas publishes the frequencies.",
   "enzymes.title": "Enzymes",
   "enzymes.hint": "The drug-metabolising enzymes (mostly liver cytochrome P450). Not part of the brain: this is pharmacokinetics, so selecting one changes nothing in the 3D view.",
-  "drug.actsOn": "Pharmacodynamics: binding profile",
+  "drug.actsOn": "Pharmacodynamics",
   "drug.actsOnSub": "Receptors and transporters it binds, by affinity",
   "drug.activeMetabMixed": "Be careful: several compounds contribute to what is shown here, this drug and its active metabolites ({names}). Each row names the compound it comes from.",
   "drug.activeMetabSee": "See them",

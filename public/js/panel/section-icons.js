@@ -41,7 +41,7 @@ const GLYPHS = {
 export const SECTION_ICONS = {
   identity: "id-card", // Identification (drug)
   pk: "clock", // Pharmacokinetics (drug)
-  bindings: "crosshair", // Pharmacodynamics: binding profile (drug)
+  bindings: "crosshair", // Pharmacodynamics (drug)
   metabolism: "flask-conical", // Metabolism (drug)
   pharmacogenomics: "dna", // Pharmacogenomics (drug)
   variants: "dna", // Pharmacogenomics (receptor / target)

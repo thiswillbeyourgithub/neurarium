@@ -118,7 +118,7 @@ export function resolveDrugs({ drugs, receptors, byId, allIds, metaRecord, v },
     // a prodrug, which already took them as its own), resolved the same way and
     // flagged `fromMetabolite`. They stay out of the lit regions (those are the parent
     // molecule's), but every panel readout of bindings reads `allBindings`: the
-    // "Pharmacodynamics: binding profile" rows, the tone and its flow overlay below, the inferred
+    // "Pharmacodynamics" rows, the tone and its flow overlay below, the inferred
     // effects and the release changes, each row naming the compound (`viaMetabolite`).
     const scratch = new Set();
     d.metaboliteBindings = (d.metabolite_bindings || [])

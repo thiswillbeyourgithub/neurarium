@@ -995,7 +995,7 @@ window.__I18N_MESSAGES__.fr = {
     + "fréquences.",
   "enzymes.title": "Enzymes",
   "enzymes.hint": "Les enzymes qui métabolisent les substances (surtout les cytochromes P450 du foie). Elles ne font pas partie du cerveau : c'est de la pharmacocinétique, donc en sélectionner une ne change rien à la vue 3D.",
-  "drug.actsOn": "Pharmacodynamie : profil de liaison",
+  "drug.actsOn": "Pharmacodynamie",
   "drug.actsOnSub": "Récepteurs et transporteurs auxquels il se lie, par affinité",
   "drug.activeMetabMixed": "Prudence : plusieurs composés contribuent à ce qui est affiché ici, cette substance et ses métabolites actifs ({names}). Chaque ligne indique le composé dont elle provient.",
   "drug.activeMetabSee": "Les voir",
