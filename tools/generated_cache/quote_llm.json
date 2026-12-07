@@ -5980,6 +5980,9 @@
 "drug:paliperidone/excretion[route:fecal]": "opus",
 "drug:paliperidone/excretion[route:renal]": "opus"
 },
+"q_50ba087d5e43": {
+"drug:cyamemazine/alert_level": "opus"
+},
 "q_50c5ba4adfe3": {
 "drug:tiagabine/half_life": "sonnet"
 },
@@ -13692,6 +13695,9 @@
 "q_b64c60fb07a6": {
 "drug:zuclopenthixol/bindings[h1:antagonist]": "sonnet"
 },
+"q_b652ebc07a5a": {
+"drug:cyamemazine/therapeutic_range": "opus"
+},
 "q_b6589bb3f49b": {
 "functional_area:ba46": "opus",
 "functional_area:ba9": "opus"
@@ -13724,6 +13730,9 @@
 },
 "q_b6a39291c9b8": {
 "drug:cariprazine/first_approval": "opus"
+},
+"q_b6aa7d68180c": {
+"drug:cyamemazine/therapeutic_range": "opus"
 },
 "q_b6b55a4991de": {
 "receptor:5ht1a/locations[hippocampus]": "opus",

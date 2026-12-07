@@ -1,4 +1,5 @@
-"""Therapeutic drug monitoring facts from the AGNP consensus guideline (corpus #19).
+"""Therapeutic drug monitoring facts from the AGNP consensus guideline (corpus #19),
+plus :data:`PAPER_RANGES` for a drug the guideline gives no range.
 
 Read from the committed ``tools/generated_cache/agnp_tdm.json`` that
 ``tools/fetch/fetch_agnp_tdm.py`` writes off the guideline's Table 5 and Table 1 (code
@@ -36,6 +37,36 @@ TDM_LEVELS = (1, 2, 3, 4)
 
 _DATA = caches.load(CACHE.name, required=False)
 
+# Ranges for drugs AGNP Table 5 gives none, hand-placed from a paper (corpus #25,
+# quotes judged by opus in quote_llm.json), in the same row shape as the cache. An
+# AGNP row always wins. µg/L is ng/mL, so the closed unit vocabulary holds. An
+# `alert` may carry its own `sources` when another sentence states it.
+PAPER_RANGES: dict[str, dict[str, Any]] = {
+    # Alarcan 2022, the French review of cyamemazine TDM: its "Cibles d'exposition"
+    # box gives 20-400 µg/L used alone as an antipsychotic (>= 5 µg/L for anxiolysis
+    # added to another antipsychotic, which is no range), and says 400 µg/L should not
+    # be exceeded.
+    "cyamemazine": {
+        "low": 20, "high": 400, "unit": "ng/mL",
+        "sources": [
+            {"corpus": "papers", "page": "alarcan2022", "provenance": "verified",
+             "quote": "Cibles d’exposition En association avec un autre antipsychotique "
+                      "pour l’anxiolyse : ≥ 5 µg/L. Seul et comme antipsychotique : de 20 "
+                      "à 400 µg/L."},
+            {"corpus": "papers", "page": "alarcan2022", "provenance": "verified",
+             "quote": "The anxiolysis occurs at steady-state serum trough concentrations "
+                      "of 4 to 5 µg/L; the antipsychotic effect from 18—20 µg/L. "
+                      "Cyamemazine is not a drug with a narrow therapeutic window and "
+                      "concentrations up to 400 µg/L may be sought in cases of partial "
+                      "efficacy"},
+        ],
+        "alert": {"value": 400, "unit": "ng/mL", "sources": [
+            {"corpus": "papers", "page": "alarcan2022", "provenance": "verified",
+             "quote": "Des concentrations plus faibles peuvent être toxiques et le seuil "
+                      "de 400 µg/L ne devrait pas être dépassé"}]},
+    },
+}
+
 
 def _value(v: Any, what: str) -> float:
     if not isinstance(v, (int, float)) or isinstance(v, bool) or v <= 0:
@@ -56,7 +87,7 @@ def drug_tdm(drug_id: str, quote_sources: Callable[..., list]) -> dict[str, Any]
     ``quote_sources`` is ``provenance._quote_sources``, passed in so this module does
     not import the generator's validators.
     """
-    row = (_DATA.get("ranges") or {}).get(drug_id)
+    row = (_DATA.get("ranges") or {}).get(drug_id) or PAPER_RANGES.get(drug_id)
     if not row:
         return {}
     what = f"Drug {drug_id!r} therapeutic range"
@@ -81,8 +112,8 @@ def drug_tdm(drug_id: str, quote_sources: Callable[..., list]) -> dict[str, Any]
         if alert.get("analyte"):
             a["analyte"] = alert["analyte"]
         out["alert_level"] = a
-        # The same table row backs both claims: one quote, two citation sites.
-        out["alert_level_sources"] = quote_sources(row.get("sources"), wa)
+        # An AGNP table row backs both claims: one quote, two citation sites.
+        out["alert_level_sources"] = quote_sources(alert.get("sources") or row.get("sources"), wa)
     return out
 
 

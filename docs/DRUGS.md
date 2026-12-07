@@ -127,7 +127,7 @@ fixed Stahl list.
   (`{low, high, unit, analyte?, tdm_level?}`, kind `drug_therapeutic_range`) and `alert_level` (`{value, unit,
   analyte?}`, kind `drug_alert_level`), each with its own `*_sources`, emitted by `tools/data_generators/tdm.py` from
   the committed `tools/generated_cache/agnp_tdm.json` (`tools/fetch/fetch_agnp_tdm.py`, code-read Table 5 rows, no
-  judge). Shown as chips closing the Pharmacokinetics block (`js/tdm.js`, numbers in the reading language's
+  judge). A drug Table 5 gives no range may take one hand-placed from a held paper in `tdm.PAPER_RANGES` (corpus #25, quotes judged by opus; an AGNP row always wins): cyamemazine's 20-400 ng/mL used alone as an antipsychotic and its 400 ng/mL ceiling come from Alarcan 2022. Shown as chips closing the Pharmacokinetics block (`js/tdm.js`, numbers in the reading language's
   format); the TDM recommendation level rides in the range chip's tooltip. `analyte` names what is measured when it
   is not the drug alone (amitriptyline + nortriptyline). The same cache's Table 1 rows are the last-ranked
   metabolism source (`tdm.merge_enzymes`, in `_load_drug_enzymes` before the generic-UGT pass): a confirming quote on a

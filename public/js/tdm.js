@@ -2,7 +2,7 @@
 // half-life, a metabolite's half-life) and the therapeutic drug monitoring ones (the
 // therapeutic reference range and laboratory alert level, node kinds
 // drug_therapeutic_range / drug_alert_level, from the AGNP consensus guideline, corpus
-// #19; mapped in js/data.js). Every number goes through `formatNumber`, so all chips
+// #19, or a paper where it gives none, see tdm.PAPER_RANGES; mapped in js/data.js). Every number goes through `formatNumber`, so all chips
 // read in the same locale ("0,3–3 h" and "0,4–0,8 mmol/L" in French). The wording
 // helpers are shared with the node browser so a value reads the same in both places.
 //

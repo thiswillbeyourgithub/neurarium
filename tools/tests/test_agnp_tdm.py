@@ -167,6 +167,27 @@ class GeneratorTest(unittest.TestCase):
                                      "sources": self.SRC}}})
         self.assertNotIn("alert_level", T.drug_tdm("x", _quote_sources))
 
+    def test_paper_range_fills_only_where_agnp_has_none(self):
+        paper = {"low": 20, "high": 400, "unit": "ng/mL", "sources": self.SRC,
+                 "alert": {"value": 400, "unit": "ng/mL", "sources": [
+                     dict(self.SRC[0], page=99)]}}
+        old = T.PAPER_RANGES
+        T.PAPER_RANGES = {"x": paper, "y": paper}
+        self.addCleanup(setattr, T, "PAPER_RANGES", old)
+        self._with({"ranges": {"x": {"low": 1, "high": 2, "unit": "ng/mL",
+                                     "sources": self.SRC}}})
+        self.assertEqual(T.drug_tdm("x", _quote_sources)["therapeutic_range"]["low"], 1)
+        out = T.drug_tdm("y", _quote_sources)
+        self.assertEqual(out["therapeutic_range"], {"low": 20, "high": 400, "unit": "ng/mL"})
+        # The alert's own sentence backs it, not the range's.
+        self.assertEqual(out["alert_level_sources"][0]["page"], 99)
+        self.assertEqual(out["therapeutic_range_sources"][0]["page"], 28)
+
+    def test_paper_ranges_are_valid(self):
+        for drug_id in T.PAPER_RANGES:
+            out = T.drug_tdm(drug_id, _quote_sources)
+            self.assertTrue(out["therapeutic_range_sources"], drug_id)
+
     def test_bad_unit_raises(self):
         self._with({"ranges": {"x": {"low": 1, "high": 2, "unit": "mg/dL",
                                      "sources": self.SRC}}})
