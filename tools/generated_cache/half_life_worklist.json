@@ -1656,6 +1656,18 @@
      }
     ],
     "qid": "cdd20d1b"
+   },
+   {
+    "corpus": "papers",
+    "page": "humpel1982",
+    "line": "The rate of decline of unknown material had a half-life of 2.7 days, which was used to correct the values determined by RIA of immunoreactive material.",
+    "durations": [
+     {
+      "hours": 64.8
+     }
+    ],
+    "pdf_page": 2,
+    "qid": "abc88f67"
    }
   ]
  },

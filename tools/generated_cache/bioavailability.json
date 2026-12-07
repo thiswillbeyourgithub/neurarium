@@ -455,6 +455,20 @@
     ]
    }
   ],
+  "cyamemazine": [
+   {
+    "percent": 50,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "alarcan2022",
+      "provenance": "verified",
+      "quote": "Par voie orale, la biodisponibilité de la cyamémazine est proche de 50 % et la concentration maximale est atteinte"
+     }
+    ]
+   }
+  ],
   "cyclobenzaprine": [
    {
     "percent": 33,
@@ -2336,6 +2350,20 @@
       "page": "tiagabine",
       "provenance": "verified",
       "quote": "Tiagabine is nearly completely absorbed (>95%) and has an oral bioavailability of 90%."
+     }
+    ]
+   }
+  ],
+  "tianeptine": [
+   {
+    "percent": 99,
+    "route": "oral",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "zheng2014",
+      "provenance": "verified",
+      "quote": "The mean bioavailability and elimination half-life for oral tianeptine 12.5 mg tablet was reported to be 99% and 2.5 hours in healthy volunteers [17, 18]."
      }
     ]
    }

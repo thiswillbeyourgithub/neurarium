@@ -1338,6 +1338,12 @@
    "index": 3,
    "qid": "cb3aa808",
    "value": "renal"
+  },
+  {
+   "aspect": "route",
+   "index": 5,
+   "qid": "d0765801",
+   "value": "renal"
   }
  ],
  "cyclobarbital": [
@@ -5192,6 +5198,13 @@
    "index": 0,
    "qid": "67c986b5",
    "value": "fecal"
+  },
+  {
+   "amount": "< 3%",
+   "aspect": "unchanged",
+   "index": 6,
+   "qid": "b6c1dad2",
+   "value": "urine"
   }
  ],
  "tiapride": [

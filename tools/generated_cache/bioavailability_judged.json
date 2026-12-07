@@ -1458,5 +1458,25 @@
    "qid": "b3dc452d",
    "route": "oral"
   }
- ]
+ ],
+ "tianeptine": [
+  {
+   "index": 0,
+   "percent": 99,
+   "qid": "ea44250e",
+   "route": "oral"
+  }
+ ],
+ "clotiazepam": [],
+ "cyamemazine": [
+  {
+   "index": 1,
+   "percent": 50,
+   "qid": "bc9b761a",
+   "route": "oral"
+  }
+ ],
+ "pipamperone": [],
+ "prazepam": [],
+ "rimonabant": []
 }

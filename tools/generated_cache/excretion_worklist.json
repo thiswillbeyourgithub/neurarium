@@ -3514,6 +3514,37 @@
     ],
     "pdf_page": 6,
     "qid": "d0765801"
+   },
+   {
+    "corpus": "papers",
+    "page": "alarcan2022",
+    "line": "ND Non Détecté pH potentiel Hydrogène",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "f9750374"
+   },
+   {
+    "corpus": "papers",
+    "page": "alarcan2022",
+    "line": "La cyamémazine peut entraîner, à cause de son effet anticholinergique, sécheresse buccale, rétention urinaire, mydriase et trouble de l’accommodation, tachycardie, cons tipation pouvant aller jusqu’à l’entérocolite nécrosante",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "db7c5547"
+   },
+   {
+    "corpus": "papers",
+    "page": "alarcan2022",
+    "line": "La biologie révélait une forte acidose lactique (pH = 7,2,",
+    "named": [
+     "urine_ph:dependent",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 4,
+    "qid": "dabef2c8"
    }
   ]
  },
@@ -7628,6 +7659,16 @@
      "route:renal"
     ],
     "qid": "38c8eee6"
+   },
+   {
+    "corpus": "papers",
+    "page": "humpel1982",
+    "line": "Radioimmunologic determinations in plasma and urine of young and elderly subjects: first-pass-effect.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "87b6f2fd"
    }
   ]
  },
@@ -13113,6 +13154,27 @@
      "route:renal"
     ],
     "qid": "789b8e09"
+   },
+   {
+    "corpus": "papers",
+    "page": "zheng2014",
+    "line": "A small amount of the unchanged drug is excreted into the urine, in which the unchanged molecule was < 3% of the administered [ 14 C] tianeptine",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 2,
+    "qid": "b6c1dad2"
+   },
+   {
+    "corpus": "papers",
+    "page": "zheng2014",
+    "line": "Laboratory tests, including hematology, blood biochemistry, hepatic function, and urinalysis, were performed at baseline and after completion of the study.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "a9b8a4ca"
    }
   ]
  },

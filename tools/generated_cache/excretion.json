@@ -2253,6 +2253,12 @@
       "page": "60271248",
       "provenance": "verified",
       "quote": "L'élimination de la cyamémazine et de ses deux principaux métabolites (dérivés déméthylé et surtout sulfoxyde) se fait par voie urinaire pendant 72 heures."
+     },
+     {
+      "corpus": "papers",
+      "page": "bourin2004",
+      "provenance": "verified",
+      "quote": "CMZ and its two main metabolites (monodesmethyl CMZ and sulfoxide CMZ) are eliminated by urinary excretion over 72 h."
      }
     ],
     "value": "renal"
@@ -9074,6 +9080,19 @@
      }
     ],
     "value": "fecal"
+   },
+   {
+    "amount": "< 3%",
+    "aspect": "unchanged",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "zheng2014",
+      "provenance": "verified",
+      "quote": "A small amount of the unchanged drug is excreted into the urine, in which the unchanged molecule was < 3% of the administered [ 14 C] tianeptine"
+     }
+    ],
+    "value": "urine"
    }
   ],
   "tiapride": [

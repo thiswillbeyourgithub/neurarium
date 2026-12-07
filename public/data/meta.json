@@ -12987,8 +12987,8 @@
         "unknown": 0
       },
       "drug_excretion": {
-        "total": 608,
-        "verified": 608,
+        "total": 609,
+        "verified": 609,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12997,8 +12997,8 @@
         "unknown": 0
       },
       "drug_bioavailability": {
-        "total": 185,
-        "verified": 185,
+        "total": 187,
+        "verified": 187,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13358,15 +13358,15 @@
       }
     },
     "nodes": {
-      "total": 13625,
-      "verified": 12757,
+      "total": 13628,
+      "verified": 12760,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 13206,
+      "backed": 13209,
       "pct_backed": 97
     },
     "ki_coverage": {

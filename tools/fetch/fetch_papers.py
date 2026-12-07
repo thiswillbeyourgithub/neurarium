@@ -154,6 +154,21 @@ PAPERS: dict[str, dict] = {
         "journal": "Thérapie 77(5):603-609, 2022",
         "doi": "10.1016/j.therap.2022.01.018", "pmid": "35221129",
         "drugs": ("cyamemazine",)},
+    "humpel1982": {
+        "title": "Pharmacokinetics and biotransformation of the new benzodiazepine, lormetazepam, "
+                 "in man. III. Repeated administration and transfer to neonates via breast milk",
+        "authors": "Hümpel M, Stoppelli I, Milia S, Rainer E.",
+        "journal": "European Journal of Clinical Pharmacology 21(5):421-425, 1982",
+        "doi": "10.1007/bf00542330",
+        "drugs": ("lormetazepam",)},
+    "zheng2014": {
+        "title": "Pharmacokinetic and bioequivalence assessment of two formulations of tianeptine "
+                 "sodium in healthy male volunteers",
+        "authors": "Zheng R, Kim BH.",
+        "journal": "International Journal of Clinical Pharmacology and Therapeutics 52(9):817-823, 2014",
+        "doi": "10.5414/CP202128",
+        "pmid": "25109511",
+        "drugs": ("tianeptine",)},
 }
 
 

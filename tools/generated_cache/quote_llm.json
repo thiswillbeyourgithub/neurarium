@@ -10049,6 +10049,9 @@
 "q_88315dd86803": {
 "drug:rufinamide/half_life": "opus"
 },
+"q_88478fd01cb1": {
+"drug:tianeptine/bioavailability[oral]": "opus"
+},
 "q_886073ea133a": {
 "drug:clozapine/metabolites[norclozapine]": "opus"
 },
@@ -10811,6 +10814,9 @@
 "q_90fe35a56066": {
 "drug:melperone/bioavailability[intramuscular]": "opus",
 "drug:melperone/bioavailability[oral]": "opus"
+},
+"q_910984c900ec": {
+"drug:tianeptine/excretion[unchanged:urine]": "opus"
 },
 "q_9132241f3bae": {
 "drug:diphenhydramine/categories": "sonnet"
@@ -12001,6 +12007,9 @@
 "q_9f08b708d209": {
 "drug:levetiracetam/bindings[cav:blocker]": "sonnet"
 },
+"q_9f0e465829d1": {
+"drug:cyamemazine/excretion[route:renal]": "opus"
+},
 "q_9f151ec765b8": {
 "drug:valproate/excretion[route:renal]": "opus"
 },
@@ -12566,6 +12575,9 @@
 },
 "q_a64abad190d7": {
 "drug:tianeptine/brands[Tatinol]": "sonnet"
+},
+"q_a650cfac2d03": {
+"drug:cyamemazine/bioavailability[oral]": "opus"
 },
 "q_a65b111a4b94": {
 "drug:pitolisant/brands[Wakix]": "sonnet"

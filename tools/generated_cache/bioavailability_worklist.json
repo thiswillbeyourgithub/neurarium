@@ -464,6 +464,16 @@
     ],
     "pdf_page": 6,
     "qid": "dbef0415"
+   },
+   {
+    "corpus": "papers",
+    "page": "alarcan2022",
+    "line": "Par voie orale, la biodisponibilité de la cyamémazine est proche de 50 % et la concentration maximale est atteinte",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 3,
+    "qid": "bc9b761a"
    }
   ]
  },
@@ -1808,6 +1818,21 @@
      "oral"
     ],
     "qid": "6d816315"
+   }
+  ]
+ },
+ "tianeptine": {
+  "name": "Tianeptine",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "zheng2014",
+    "line": "The mean bioavailability and elimination half-life for oral tianeptine 12.5 mg tablet was reported to be 99% and 2.5 hours in healthy volunteers [17, 18].",
+    "named": [
+     "oral"
+    ],
+    "pdf_page": 2,
+    "qid": "ea44250e"
    }
   ]
  },
