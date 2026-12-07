@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- The viewer, its Markdown overview for LLM agents (llms.txt), the drugs map (drugs-map.html, whose canonical is its
      own host, drugsmap.olicorne.org) and the taper planner (taper.html). Deep links are hash fragments (#focusDrug=...),
-     which crawlers fold into the page URL, so there is nothing more to list. No
+     which crawlers fold into the page URL; the per-item pages are in /api/sitemap.xml (written with them at image build
+     time, listed in robots.txt). No
      <lastmod> on purpose: a hardcoded date would go stale. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>

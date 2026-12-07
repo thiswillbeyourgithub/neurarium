@@ -11,6 +11,8 @@ verbatim quotes listed once at the end of the page. A grades legend heads every 
 ``llm`` grade is spelled out as UNSOURCED, so a reader never takes LLM memory for a citation.
 Each section is also its own page, at its stored field name (``/api/drug/sertraline/bindings``, listed at
 ``/api/drug/sertraline/``), carrying only the sources it cites.
+Served as ``text/plain`` (``text/markdown`` when asked for, see ``docker/Caddyfile``) so search
+engines index them, with ``/api/sitemap.xml`` listing every listing and item page.
 
 **Stored fields only**, with one exception: the BETA ``/api/effect/<id>`` pages (an effect
 -> the receptors whose stored nodes carry it -> the drugs whose bindings could reach it),
@@ -43,6 +45,7 @@ import sys
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
+from xml.sax.saxutils import escape
 
 # Both explicit: the Docker stage runs `python -I`, which never adds the script dir.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -699,7 +702,27 @@ def render(data_dir: Path, out: Path, version: str) -> int:
     # Served (status 404) for any /api address with no page, so a mistyped or guessed
     # id still leads somewhere: the full list, ids shown, is the way out.
     (out / "not_found.md").write_text(stamped(r.index(version, lead=NOT_FOUND)), encoding="utf-8")
+    (out / SITEMAP).write_text(sitemap(r.pages), encoding="utf-8")
     return n
+
+
+# Listed in public/robots.txt. The pages are served as text/plain (docker/Caddyfile),
+# which Google indexes but whose links it does not follow, so this is how a search engine
+# (and the assistants answering from its index, like Gemini) finds them at all.
+SITEMAP = "sitemap.xml"
+
+
+def sitemap(pages: dict[str, dict[str, Any]]) -> str:
+    """Every listing and item page, not the per-section pages: each repeats a slice of its
+    item page, so listing them would only spend the crawl on duplicates."""
+    paths = [f"{API}/"]
+    for kind, records in pages.items():
+        paths.append(f"{API}/{kind}/")
+        paths += [f"{API}/{kind}/{quote(ident, safe=URI_SAFE)}" for ident in sorted(records)]
+    urls = "".join(f"  <url><loc>{escape(llms_txt.SITE_URL + p)}</loc></url>\n" for p in paths)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f"{urls}</urlset>\n")
 
 
 def write_effects(data_dir: Path, path: Path) -> int:
@@ -731,7 +754,7 @@ def main() -> None:
         parser.error("give --out, --effects-out or both")
     if args.out:
         n = render(args.public / "data", args.out, llms_txt.app_version(args.public))
-        print(f"wrote {n} pages + index.md to {args.out}")
+        print(f"wrote {n} pages + index.md + {SITEMAP} to {args.out}")
     if args.effects_out:
         n = write_effects(args.public / "data", args.effects_out)
         print(f"wrote {n} effects to {args.effects_out}")

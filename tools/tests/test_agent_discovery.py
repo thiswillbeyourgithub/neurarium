@@ -114,6 +114,11 @@ class CrawlerFilesTest(unittest.TestCase):
     def test_sitemap_lists_llms_txt(self):
         self.assertIn(f"<loc>{SITE}/llms.txt</loc>", (PUBLIC / "sitemap.xml").read_text(encoding="utf-8"))
 
+    def test_robots_lists_the_api_sitemap(self):
+        # The /api/ pages are only discoverable by a search engine through it (text/plain
+        # links are not followed); tools/render_api.py writes it into the image.
+        self.assertIn(f"Sitemap: {SITE}/api/sitemap.xml", (PUBLIC / "robots.txt").read_text(encoding="utf-8"))
+
     def test_robots_names_llms_txt_and_lets_user_agents_read_data(self):
         robots = (PUBLIC / "robots.txt").read_text(encoding="utf-8")
         self.assertIn(f"{SITE}/llms.txt", robots)

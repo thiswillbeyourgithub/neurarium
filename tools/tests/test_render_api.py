@@ -46,6 +46,17 @@ class RenderApiTest(unittest.TestCase):
         self.assertIn("drug/sertraline.md", self.pages)
         self.assertIn("receptor/d2.md", self.pages)
 
+    def test_sitemap_lists_every_item_page_and_no_section_page(self):
+        """A text/plain page's links are not followed, so the sitemap is how a search engine
+        finds each page: every listing and item page, absolute and served, but no section page."""
+        site = render_api.llms_txt.SITE_URL
+        locs = re.findall(r"<loc>([^<]+)</loc>", (self.out / render_api.SITEMAP).read_text(encoding="utf-8"))
+        self.assertEqual(len(locs), len(set(locs)))
+        served = {site + "/api/" + (n[:-len("index.md")] if n.endswith("index.md") else n[:-3])
+                  for n in self.top() if n != "not_found.md"}
+        self.assertEqual(set(locs), served)
+        self.assertIn(f"{site}/api/drug/sertraline", locs)
+
     def test_stereo_forms_link_the_other_form(self):
         """A stereo form's page links its counterpart, as the viewer's empty sections do."""
         self.assertIn("[Methylphenidate (D,L)](/api/drug/methylphenidate_dl)",

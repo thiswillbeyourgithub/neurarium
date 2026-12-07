@@ -23,3 +23,5 @@ Allow: /
 Disallow: /vendor/
 
 Sitemap: https://neurarium.olicorne.org/sitemap.xml
+# One entry per /api/ item page, written with the pages when the image is built.
+Sitemap: https://neurarium.olicorne.org/api/sitemap.xml
