@@ -75,7 +75,7 @@
  "brivaracetam": [
   {
    "index": 0,
-   "qid": "11624095",
+   "qid": "9277d170",
    "effect": "raises"
   }
  ],
@@ -830,7 +830,7 @@
  "varenicline": [
   {
    "index": 0,
-   "qid": "9fdd3a6a",
+   "qid": "25246117",
    "effect": "possibly_lowers"
   }
  ],
@@ -876,13 +876,13 @@
  ],
  "zonisamide": [
   {
-   "index": 6,
-   "qid": "c934341c",
+   "index": 5,
+   "qid": "b9fad9fa",
    "effect": "withdrawal"
   },
   {
    "index": 1,
-   "qid": "47fd6f4f",
+   "qid": "1d3d3908",
    "effect": "raises"
   }
  ],

@@ -941,48 +941,58 @@
   ]
  },
  "brivaracetam": {
-  "page": "60579228",
-  "denomination": "BRIVIACT 10 mg/ml, solution injectable/pour perfusion",
+  "page": "60632830",
+  "denomination": "BRIVARACETAM ZENTIVA 75 mg, comprimé pelliculé",
   "candidates": [
    {
     "index": 0,
     "section": "4.2",
     "under": "Posologie",
-    "quote": "Le médecin doit prescrire la forme et le dosage les plus adaptés en fonction du poids et de la dose.",
+    "quote": "Le médecin doit prescrire la formulation et le dosage les plus adaptés en fonction du poids et de la dose.",
     "tests": [
      "weight"
     ],
-    "qid": "5129154a"
+    "qid": "aceb801e"
    },
    {
     "index": 1,
     "section": "4.2",
     "under": "Oubli de doses",
-    "quote": "En cas d’oubli d’une ou plusieurs doses, le patient doit prendre une seule dose dès que possible et prendre la dose suivante à l’heure habituelle le matin ou le soir. Cela peut empêcher la concentration plasmatique de brivaracétam de diminuer en dessous de la concentration efficace et prévenir la réapparition de crises convulsives.",
+    "quote": "En cas d’oubli d’une ou plusieurs doses, le patient doit prendre une seule dose dès que possible et prendre la dose suivante à l’heure habituelle le matin ou le soir. Cela peut empêcher la concentration plasmatique de brivaracétam de diminuer à un niveau inférieur à la concentration efficace et prévenir la réapparition de crises convulsives.",
     "tests": [
      "drug_level"
     ],
-    "qid": "b35a6204"
+    "qid": "248af2aa"
    },
    {
     "index": 2,
     "section": "4.2",
     "under": "Arrêt du traitement",
-    "quote": "Pour les patients âgés de 16 ans et plus, si le traitement par brivaracétam doit être arrêté, il est recommandé de diminuer progressivement la dose par paliers de 50 mg par jour chaque semaine. Pour les patients de moins de 16 ans, si le traitement par brivaracétam doit être arrêté, il est recommandé de diminuer la dose de moitié au maximum chaque semaine, jusqu’à ce que la dose de 1 mg/kg/jour (pour les patients dont le poids corporel est inférieur à 50 kg) ou 50 mg/jour (pour les patients dont le poids corporel est de 50 kg ou plus) soit atteinte.",
+    "quote": "Pour les patients âgés de moins de 16 ans, si le traitement par brivaracétam doit être arrêté, il est recommandé de diminuer la dose de moitié au maximum chaque semaine, jusqu’à ce que la dose de 1 mg/kg/jour (pour les patients dont le poids corporel est inférieur à 50 kg) ou 50 mg/jour (pour les patients dont le poids corporel est de 50 kg ou plus) soit atteinte.",
     "tests": [
      "weight"
     ],
-    "qid": "a3112e18"
+    "qid": "8790d012"
    },
    {
     "index": 3,
     "section": "4.2",
-    "under": "Insuffisance hépatique",
-    "quote": "Âge et poids corporelDose initiale recommandéeDose quotidienne maximale recommandée",
+    "under": "Insuffisance rénale",
+    "quote": "Aucun ajustement de la posologie n'est nécessaire chez les patients présentant une altération de la fonction rénale (voir rubrique 5.2). En raison du manque de données, le brivaracétam n’est pas recommandé chez les patients présentant une insuffisance rénale terminale sous dialyse.",
     "tests": [
-     "weight"
+     "renal_function"
     ],
-    "qid": "4de4a875"
+    "qid": "86bea57a"
+   },
+   {
+    "index": 4,
+    "section": "4.2",
+    "under": "Insuffisance rénale",
+    "quote": "D’après les données disponibles chez les adultes, aucun ajustement posologique n’est nécessaire chez les patients pédiatriques présentant une altération de la fonction rénale. Aucune donnée clinique n’est disponible chez les patients pédiatriques présentant une insuffisance rénale.",
+    "tests": [
+     "renal_function"
+    ],
+    "qid": "069f456d"
    }
   ]
  },
@@ -3493,11 +3503,11 @@
     "index": 5,
     "section": "4.4",
     "under": "Insuffisance rénale",
-    "quote": "Une attention particulière sera recommandée chez l’insuffisant rénal et un ajustement posologique sera effectué en fonction de la clairance de la créatinine (voir rubrique 4.2). Chez les patients présentant une CLCR Insuffisance hépatique",
+    "quote": "Une attention particulière sera recommandée chez l’insuffisant rénal et un ajustement posologique sera effectué en fonction de la clairance de la créatinine (voir rubrique 4.2). Chez les patients présentant une CLCR <30 ml/min, l’utilisation n’est pas recommandée compte tenu d’une insuffisance de données.",
     "tests": [
      "renal_function"
     ],
-    "qid": "d64b3bb0"
+    "qid": "fd0e203e"
    }
   ]
  },
@@ -7499,48 +7509,48 @@
   ]
  },
  "paliperidone": {
-  "page": "64582563",
-  "denomination": "PALIPERIDONE TEVA 75 mg, suspension injectable à libération prolongée",
+  "page": "60587424",
+  "denomination": "PALIPERIDONE ZENTIVA 150 mg,  suspension injectable à libération prolongée en seringue préremplie",
   "candidates": [
    {
     "index": 0,
     "section": "4.2",
     "under": "Personnes âgées",
-    "quote": "En général, la posologie de PALIPERIDONE TEVA recommandée pour les patients âgés présentant une fonction rénale normale est la même que celle des patients adultes plus jeunes dont la fonction rénale est normale. Toutefois, certains patients âgés pouvant avoir une fonction rénale diminuée, un ajustement posologique peut être nécessaire (voir Insuffisance rénale ci-dessous pour les recommandations posologiques chez les patients présentant une insuffisance rénale).",
+    "quote": "En général, la posologie de PALIPERIDONE ZENTIVA recommandée pour les patients âgés présentant une fonction rénale normale est la même que celle des patients adultes plus jeunes dont la fonction rénale est normale. Toutefois, certains patients âgés pouvant avoir une fonction rénale diminuée, un ajustement posologique peut être nécessaire (voir Insuffisance rénale ci-dessous pour les recommandations posologiques chez les patients présentant une insuffisance rénale).",
     "tests": [
      "renal_function"
     ],
-    "qid": "0b70710b"
+    "qid": "6c996234"
    },
    {
     "index": 1,
     "section": "4.2",
     "under": "Insuffisance rénale",
-    "quote": "La palipéridone n’a pas été étudiée de manière systématique chez les patients présentant une insuffisance rénale (voir rubrique 5.2). Chez les patients présentant une insuffisance rénale légère (clairance de la créatinine ≥ 50 à < 80 mL/min), les doses initiales de PALIPERIDONE TEVA recommandées sont de 100 mg au jour 1 du traitement et de 75 mg une semaine plus tard, les deux doses étant administrées dans le muscle deltoïde. La dose d’entretien mensuelle recommandée est de 50 mg dans un intervalle allant de 25 à 100 mg en fonction de la tolérance individuelle du patient et/ou l’efficacité.",
+    "quote": "PALIPERIDONE ZENTIVA n’a pas été étudié de manière systématique chez les patients présentant une insuffisance rénale (voir rubrique 5.2). Chez les patients présentant une insuffisance rénale légère (clairance de la créatinine ≥ 50 à < 80 mL/min), les doses initiales de PALIPERIDONE ZENTIVA recommandées sont de 100 mg au Jour 1 du traitement et de 75 mg une semaine plus tard, les deux doses étant administrées dans le muscle deltoïde. La dose d’entretien mensuelle recommandée est de 50 mg dans un intervalle allant de 25 à 100 mg en fonction de la tolérance individuelle du patient et/ou l’efficacité.",
     "tests": [
      "renal_function"
     ],
-    "qid": "97661839"
+    "qid": "63111941"
    },
    {
     "index": 2,
     "section": "4.2",
     "under": "Insuffisance rénale",
-    "quote": "PALIPERIDONE TEVA n’est pas recommandé chez les patients présentant une insuffisance rénale modérée ou sévère (clairance de la créatinine < 50 mL/min) (voir rubrique 4.4).",
+    "quote": "PALIPERIDONE ZENTIVA n’est pas recommandé chez les patients présentant une insuffisance rénale modérée ou sévère (clairance de la créatinine < 50 mL/min) (voir rubrique 4.4).",
     "tests": [
      "renal_function"
     ],
-    "qid": "7f626749"
+    "qid": "12810120"
    },
    {
     "index": 3,
     "section": "4.2",
     "under": "Administration dans le muscle deltoïde",
-    "quote": "La taille d’aiguille recommandée pour les administrations initiales et d’entretien de PALIPERIDONE TEVA dans le muscle deltoïde est déterminée par le poids du patient. Pour les patients dont le poids est ≥ 90 kg, l’aiguille de 11/2 pouce 22 Gauge (38,1 mm × 0,72 mm) est recommandée. Pour ceux dont le poids est < 90 kg, l’aiguille de 1 pouce 23 Gauge (25,4 mm × 0,64 mm) est recommandée. Les injections dans le muscle deltoïde doivent être alternées entre les deux muscles deltoïdes.",
+    "quote": "La taille d’aiguille recommandée pour les administrations initiales et d’entretien de PALIPERIDONE ZENTIVA dans le muscle deltoïde est déterminée par le poids du patient. Pour les patients dont le poids est ≥ 90 kg, l’aiguille de 11/2 pouce 22 Gauge (38,1 mm × 0,72 mm) est recommandée. Pour ceux dont le poids est < 90 kg, l’aiguille de 1 pouce 23 Gauge (25,4 mm × 0,64 mm) est recommandée. Les injections dans le muscle deltoïde doivent être alternées entre les deux muscles deltoïdes.",
     "tests": [
      "weight"
     ],
-    "qid": "b61bae41"
+    "qid": "30e49aa7"
    },
    {
     "index": 4,
@@ -7566,21 +7576,21 @@
     "index": 6,
     "section": "4.4",
     "under": "Leucopénie, neutropénie et agranulocytose",
-    "quote": "Une agranulocytose a été très rarement rapportée (< 1/10 000 patients) lors de la surveillance après commercialisation. Les patients présentant des antécédents cliniquement significatifs de faible numération des globules blancs (NGB) ou de leucopénie/neutropénie d’origine médicamenteuse doivent être surveillés pendant les tout premiers mois de traitement et l’arrêt de PALIPERIDONE TEVA doit être envisagé au premier signe d’une baisse cliniquement significative de la NGB en l’absence d’autres facteurs causaux. Les patients présentant une neutropénie cliniquement significative doivent être attentivement surveillés en vue de détecter une fièvre ou d’autres symptômes ou signes d’infection et doivent être traités rapidement si de tels symptômes ou signes apparaissent. Les patients présentant une neutropénie sévère (numération absolue de neutrophiles < 1 × 109/L) doivent arrêter PALIPERIDONE TEVA et leur NGB doit être suivie jusqu’au rétablissement.",
+    "quote": "Des cas de leucopénie, neutropénie et agranulocytose ont été rapportés avec la palipéridone. Une agranulocytose a été très rarement rapportée (< 1/10 000 patients) lors de la surveillance après commercialisation. Les patients présentant des antécédents cliniquement significatifs de faible numération des globules blancs (NGB) ou de leucopénie/neutropénie d’origine médicamenteuse doivent être surveillés pendant les tout premiers mois de traitement et l’arrêt de PALIPERIDONE ZENTIVA doit être envisagé au premier signe d’une baisse cliniquement significative de la NGB en l’absence d’autres facteurs causaux. Les patients présentant une neutropénie cliniquement significative doivent être attentivement surveillés en vue de détecter une fièvre ou d’autres symptômes ou signes d’infection et doivent être traités rapidement si de tels symptômes ou signes apparaissent. Les patients présentant une neutropénie sévère (numération absolue de neutrophiles < 1 × 109/L) doivent arrêter PALIPERIDONE ZENTIVA et leur NGB doit être suivie jusqu’au rétablissement.",
     "tests": [
      "blood_count"
     ],
-    "qid": "2a2facc3"
+    "qid": "06fb3c66"
    },
    {
     "index": 7,
     "section": "4.4",
     "under": "Hyperglycémie et diabète",
-    "quote": "Hyperglycémie, diabète et exacerbation d’un diabète préexistant, dont coma diabétique et acidocétose, ont été rapportés au cours du traitement par palipéridone. Une surveillance clinique adéquate est recommandée conformément aux recommandations relatives aux antipsychotiques. Les symptômes d’hyperglycémie (tels que polydipsie, polyurie, polyphagie et faiblesse) doivent être recherchés chez les patients traités par palipéridone. Une surveillance régulière doit être effectuée chez les patients diabétiques afin de détecter une aggravation de la glycémie.",
+    "quote": "Hyperglycémie, diabète et exacerbation d’un diabète préexistant, dont coma diabétique et acidocétose, ont été rapportés au cours du traitement par palipéridone. Une surveillance clinique adéquate est recommandée conformément aux recommandations relatives aux antipsychotiques. Les symptômes d’hyperglycémie (tels que polydipsie, polyurie, polyphagie et faiblesse) doivent être recherchés chez les patients traités par PALIPERIDONE ZENTIVA. Une surveillance régulière doit être effectuée chez les patients diabétiques afin de détecter une aggravation de la glycémie.",
     "tests": [
      "glycaemia"
     ],
-    "qid": "a6e5ea5a"
+    "qid": "39677067"
    },
    {
     "index": 8,
@@ -7596,22 +7606,22 @@
     "index": 9,
     "section": "4.4",
     "under": "Utilisation chez des patients présentant des tumeurs prolactine-dépendantes",
-    "quote": "Des études sur des cultures de tissus suggèrent que la croissance cellulaire des tumeurs du sein chez l’Homme peut être stimulée par la prolactine. Bien qu’aucune association claire avec l’administration d’antipsychotiques n’ait été démontrée jusqu’à présent dans les études cliniques et épidémiologiques, la prudence est recommandée chez les patients présentant des antécédents médicaux significatifs. La palipéridone doit être utilisée avec prudence chez les patients présentant une tumeur préexistante potentiellement prolactine-dépendante.",
+    "quote": "Des études sur des cultures de tissus suggèrent que la croissance cellulaire des tumeurs du sein chez l’être humain peut être stimulée par la prolactine. Bien qu’aucune association claire avec l’administration d’antipsychotiques n’ait été démontrée jusqu’à présent dans les études cliniques et épidémiologiques, la prudence est recommandée chez les patients présentant des antécédents médicaux significatifs. La palipéridone doit être utilisée avec prudence chez les patients présentant une tumeur préexistante potentiellement prolactine-dépendante.",
     "tests": [
      "prolactin"
     ],
-    "qid": "bc1d5193"
+    "qid": "2bc7e732"
    },
    {
     "index": 10,
     "section": "4.4",
     "under": "Insuffisance rénale",
-    "quote": "Les concentrations plasmatiques de palipéridone sont augmentées chez les patients présentant une insuffisance rénale et de ce fait, un ajustement posologique est recommandé chez les patients présentant une insuffisance rénale légère. La palipéridone n’est pas recommandée chez les patients présentant une insuffisance rénale modérée ou sévère (clairance de la créatinine < 50 mL/min) (voir rubriques 4.2 et 5.2).",
+    "quote": "Les concentrations plasmatiques de palipéridone sont augmentées chez les patients présentant une insuffisance rénale et de ce fait, un ajustement posologique est recommandé chez les patients présentant une insuffisance rénale légère. PALIPERIDONE ZENTIVA n’est pas recommandé chez les patients présentant une insuffisance rénale modérée ou sévère (clairance de la créatinine < 50 mL/min) (voir rubriques 4.2 et 5.2).",
     "tests": [
      "renal_function",
      "drug_level"
     ],
-    "qid": "31cc3c18"
+    "qid": "a64cf63a"
    },
    {
     "index": 11,
@@ -11015,48 +11025,48 @@
   ]
  },
  "varenicline": {
-  "page": "60442838",
-  "denomination": "CHAMPIX 1 mg, comprimé pelliculé",
+  "page": "62500507",
+  "denomination": "VARENICLINE TEVA 1 mg, comprimé pelliculé",
   "candidates": [
    {
     "index": 0,
     "section": "4.2",
-    "under": "Sujet âgé",
-    "quote": "Aucun ajustement posologique n'est nécessaire chez le sujet âgé (voir rubrique 5.2). Comme le patient âgé a plus de risques de présenter une fonction rénale diminuée, les prescripteurs devront tenir compte de l'état de la fonction rénale du patient âgé.",
+    "under": "Personnes âgées",
+    "quote": "Aucun ajustement posologique n'est nécessaire chez les patients âgés (voir rubrique 5.2). Etant donné que les patients âgés sont plus susceptibles de présenter une fonction rénale diminuée, les prescripteurs doivent tenir compte de l'état de la fonction rénale du patient âgé.",
     "tests": [
      "renal_function"
     ],
-    "qid": "9e8338bc"
+    "qid": "5c4ac1b9"
    },
    {
     "index": 1,
     "section": "4.2",
-    "under": "Insuffisant rénal",
-    "quote": "Aucun ajustement posologique n'est nécessaire chez l'insuffisant rénal léger (clairance de la créatinine estimée > 50 ml/min et ≤ 80 ml/min) à modéré (clairance de la créatinine estimée ≥ 30 ml/min et ≤ 50 ml/min).",
+    "under": "Insuffisance rénale",
+    "quote": "Aucun ajustement posologique n'est nécessaire chez les patients présentant une insuffisance rénale légère (clairance de la créatinine estimée > 50 mL/min et ≤ 80 mL/min) à modérée (clairance de la créatinine estimée ≥ 30 mL/min et ≤ 50 mL/min).",
     "tests": [
      "renal_function"
     ],
-    "qid": "81625c5c"
+    "qid": "e2f0f0dd"
    },
    {
     "index": 2,
     "section": "4.2",
-    "under": "Insuffisant rénal",
-    "quote": "Chez l'insuffisant rénal sévère (clairance de la créatinine estimée < 30 ml/min), la dose recommandée de CHAMPIX est de 1 mg une fois par jour. L'administration doit débuter par 0,5 mg une fois par jour durant les 3 premiers jours, puis être augmentée à 1 mg une fois par jour. En raison de l’expérience clinique limitée de CHAMPIX chez les patients en stade d’insuffisance rénale terminale, le traitement n’est pas recommandé chez cette population de patients (voir rubrique 5.2).",
+    "under": "Insuffisance rénale",
+    "quote": "Chez les patients présentant une insuffisance rénale sévère (clairance de la créatinine estimée < 30 mL/min), la dose recommandée de varénicline est de 1 mg une fois par jour. L'administration doit débuter par 0,5 mg une fois par jour pendant les 3 premiers jours, puis être augmentée à 1 mg une fois par jour. En raison de l’expérience clinique limitée avec la varénicline chez les patients présentant une insuffisance rénale terminale, le traitement n’est pas recommandé dans cette population de patients (voir rubrique 5.2).",
     "tests": [
      "renal_function"
     ],
-    "qid": "bb1646bf"
+    "qid": "96e75e56"
    },
    {
     "index": 3,
     "section": "4.4",
     "under": "Effet du sevrage tabagique",
-    "quote": "Les modifications physiologiques résultant du sevrage tabagique, avec ou sans traitement par CHAMPIX, peuvent modifier les paramètres pharmacocinétiques ou pharmacodynamiques de certains médicaments ; un ajustement posologique de ces médicaments pourrait être nécessaire (exemples : théophylline, warfarine et insuline). Comme le tabagisme a un effet inducteur sur le CYP1A2, le sevrage tabagique peut entraîner une augmentation des taux plasmatiques des substrats du CYP1A2.",
+    "quote": "Les modifications physiologiques résultant du sevrage tabagique, avec ou sans traitement par varénicline, peuvent modifier les paramètres pharmacocinétiques ou pharmacodynamiques de certains médicaments ; un ajustement posologique de ces médicaments pourrait être nécessaire (exemples : théophylline, warfarine et insuline). Etant donné que le tabagisme a un effet inducteur sur le CYP1A2, le sevrage tabagique peut entraîner une augmentation des taux plasmatiques des substrats du CYP1A2.",
     "tests": [
      "drug_level"
     ],
-    "qid": "9ab7ffdc"
+    "qid": "9d9eb0a0"
    }
   ]
  },
@@ -11421,43 +11431,43 @@
   ]
  },
  "zonisamide": {
-  "page": "62741554",
-  "denomination": "ZONISAMIDE SANDOZ 100 mg, gélule",
+  "page": "61207572",
+  "denomination": "ZONISAMIDE NEURAXPHARM 300 mg, comprimé sécable",
   "candidates": [
    {
     "index": 0,
     "section": "4.2",
     "under": "Population pédiatrique (à partir de 6 ans)",
-    "quote": "a. Pour garantir le maintien d’une dose thérapeutique, le poids de l’enfant doit être surveillé et la posologie ajustée en cas de modification du poids jusqu’à 55 kg. Le schéma posologique est de 6 à 8 mg/kg/jour jusqu’à une dose maximale de 500 mg/jour.",
+    "quote": "a Pour garantir le maintien d’une dose thérapeutique, le poids de l’enfant doit être surveillé et la posologie ajustée en cas de modification du poids jusqu’à 55 kg. Le schéma posologique est de 6 à 8 mg/kg/jour jusqu’à une dose maximale de 500 mg/jour.",
     "tests": [
      "weight"
     ],
-    "qid": "8d40df5b"
+    "qid": "52fb3748"
    },
    {
     "index": 1,
     "section": "4.2",
-    "under": "Population pédiatrique (à partir de 6 ans)",
-    "quote": "La prudence est recommandée chez les patients présentant une insuffisance rénale car il existe peu de données sur l’utilisation du zonisamide chez ces patients et il peut être nécessaire d’augmenter plus lentement la posologie. Étant donné que le zonisamide et ses métabolites sont excrétés par voie rénale, le traitement doit être arrêté chez les patients qui développent une insuffisance rénale aiguë ou qui présentent une élévation persistante cliniquement significative de la créatinémie.",
+    "under": "Insuffisance rénale",
+    "quote": "La prudence est recommandée chez les patients présentant une insuffisance rénale car il existe peu de données sur l’utilisation de ZONISAMIDE NEURAXPHARM chez ces patients et il peut être nécessaire d’augmenter plus lentement la posologie. Étant donné que le zonisamide et ses métabolites sont excrétés par voie rénale, le traitement doit être arrêté chez les patients qui développent une insuffisance rénale aiguë ou qui présentent une élévation persistante cliniquement significative de la créatinémie.",
     "tests": [
      "renal_function"
     ],
-    "qid": "c44d2698"
+    "qid": "0d862f33"
    },
    {
     "index": 2,
     "section": "4.2",
-    "under": "Population pédiatrique (à partir de 6 ans)",
-    "quote": "Il n’existe pas de données sur l'utilisation du zonisamide chez les patients présentant une altération des fonctions hépatiques. Par conséquent, l’administration aux patients présentant une insuffisance hépatique sévère n’est pas recommandée. La prudence est recommandée chez les patients ayant une insuffisance hépatique légère à modérée, et il peut être nécessaire d'augmenter plus lentement la posologie.",
+    "under": "Insuffisance hépatique",
+    "quote": "Il n’existe pas de données sur l'utilisation de zonisamide chez les patients présentant une altération des fonctions hépatiques. Par conséquent, l’administration aux patients présentant une insuffisance hépatique sévère n’est pas recommandée. La prudence est recommandée chez les patients ayant une insuffisance hépatique légère à modérée, et il peut être nécessaire d'augmenter plus lentement la posologie de ZONISAMIDE NEURAXPHARM.",
     "tests": [
      "liver_function"
     ],
-    "qid": "2880d635"
+    "qid": "191676bd"
    },
    {
     "index": 3,
     "section": "4.4",
-    "under": "",
+    "under": "Réactions aux sulfamides",
     "quote": "Des cas d’agranulocytose, de thrombopénie, de leucopénie, d’anémie aplasique, de pancytopénie et de leucocytose ont été signalés. Les données permettant d'évaluer la relation, le cas échéant, entre la dose et la durée du traitement et ces événements sont insuffisantes.",
     "tests": [
      "blood_count"
@@ -11467,27 +11477,27 @@
    {
     "index": 4,
     "section": "4.4",
-    "under": "",
-    "quote": "Un syndrome consistant en une myopie aiguë associée à un glaucome secondaire par fermeture de l’angle a été rapporté chez des patients adultes et pédiatriques recevant le zonisamide. Les symptômes comprennent l’apparition subite d’une baisse d’acuité visuelle et/ou une douleur oculaire. L’examen ophtalmologique peut montrer une myopie, une chambre antérieure peu profonde, une hyperémie (rougeur) oculaire et une augmentation de la pression intra-oculaire. Ce syndrome peut être associé à un épanchement supraciliaire entraînant le déplacement vers l’avant du cristallin et de l’iris, avec glaucome secondaire par fermeture de l’angle. Les symptômes peuvent survenir dans les quelques heures à quelques semaines suivant l’instauration du traitement. La conduite à tenir inclut l’arrêt du traitement par le zonisamide le plus rapidement possible selon le jugement du médecin traitant et des mesures appropriées pour diminuer la pression intra-oculaire. Si elle n’est pas traitée, l’hypertonie oculaire, quelle que soit l’étiologie, peut entraîner des séquelles graves, y compris une perte de vision permanente. La prudence s’impose lors du traitement par le zonisamide chez des patients ayant des antécédents d’affections oculaires.",
+    "under": "Myopie aiguë et glaucome secondaire par fermeture de l’angle",
+    "quote": "Un syndrome consistant en myopie aiguë associée à un glaucome secondaire par fermeture de l’angle a été rapporté chez des patients adultes et pédiatriques recevant le zonisamide. Les symptômes comprennent l’apparition subite d’une baisse d’acuité visuelle et/ou une douleur oculaire. L’examen ophtalmologique peut montrer une myopie, une chambre antérieure peu profonde, une hyperémie (rougeur) oculaire et une augmentation de la pression intra-oculaire. Ce syndrome peut être associé à un épanchement supraciliaire entraînant le déplacement vers l’avant du cristallin et de l’iris, avec glaucome secondaire par fermeture de l’angle. Les symptômes peuvent survenir dans les quelques heures à quelques semaines suivant l’instauration du traitement. La conduite à tenir inclut l’arrêt du traitement par le zonisamide le plus rapidement possible selon le jugement du médecin traitant et des mesures appropriées pour diminuer la pression intra-oculaire. Si elle n’est pas traitée, l’hypertonie oculaire, quelle que soit l’étiologie, peut entraîner des séquelles graves, y compris une perte de vision permanente. La prudence s’impose lors du traitement par le zonisamide chez des patients ayant des antécédents d’affections oculaires.",
     "tests": [
      "eye_exam"
     ],
-    "qid": "0e62d5fe"
+    "qid": "27ec025b"
    },
    {
     "index": 5,
     "section": "4.4",
-    "under": "",
-    "quote": "Une acidose métabolique hyperchlorémique sans trou anionique (diminution du taux de bicarbonate sérique en dessous des valeurs de référence normales en l’absence d’une alcalose respiratoire chronique) peut survenir lors du traitement par le zonisamide. Cette acidose métabolique est causée par la perte rénale de bicarbonate due à l’effet inhibiteur du zonisamide sur l’anhydrase carbonique. Ce déséquilibre électrolytique a été observé lors de l’administration du zonisamide dans les études cliniques contrôlées versus placebo et après la mise sur le marché. En général, l’acidose métabolique induite par le zonisamide survient en début de traitement, bien qu’elle puisse se développer à tout moment au cours du traitement. Les diminutions du bicarbonate sont généralement légères à modérées (diminution moyenne d’environ 3,5 mEq/l à des doses quotidiennes de 300 mg chez l’adulte) ; dans de rares cas, les patients peuvent présenter des baisses plus sévères. Les pathologies ou traitements qui prédisposent à l’acidose (tels que néphropathie, affections respiratoires sévères, état de mal épileptique, diarrhées, chirurgie, régime cétogène ou médicaments) peuvent avoir des effets additifs à ceux du zonisamide sur la diminution du bicarbonate.",
+    "under": "Acidose métabolique",
+    "quote": "Une acidose métabolique hyperchlorémique sans trou anionique (diminution du taux de bicarbonate sérique en dessous des valeurs de référence normales en l’absence d’une alcalose respiratoire chronique) peut survenir lors du traitement par ZONISAMIDE NEURAXPHARM. Cette acidose métabolique est causée par la perte rénale de bicarbonate due à l’effet inhibiteur du zonisamide sur l’anhydrase carbonique. Ce déséquilibre électrolytique a été observé lors de l’administration de ZONISAMIDE NEURAXPHARM dans les études cliniques contrôlées et après la mise sur le marché. En général, l’acidose métabolique induite par le zonisamide survient en début de traitement, bien qu’elle puisse se développer à tout moment au cours du traitement. Les diminutions du bicarbonate sont généralement légères à modérées (diminution moyenne d’environ 3,5 mEq/l à des doses quotidiennes de 300 mg chez l’adulte) ; dans de rares cas, les patients peuvent présenter des baisses plus sévères. Les pathologies ou traitements qui prédisposent à l’acidose (tels que néphropathie, affections respiratoires sévères, état de mal épileptique, diarrhées, chirurgie, régime cétogène ou médicaments) peuvent avoir des effets additifs à ceux du zonisamide sur la diminution du bicarbonate.",
     "tests": [
      "electrolytes"
     ],
-    "qid": "0c5221a0"
+    "qid": "0976c937"
    },
    {
     "index": 6,
     "section": "4.4",
-    "under": "",
+    "under": "Acidose métabolique",
     "quote": "L’acidose métabolique peut entraîner une hyperammoniémie, qui a été rapportée avec ou sans encéphalopathie pendant le traitement par le zonisamide. Le risque d’hyperammoniémie peut être augmenté chez les patients qui prennent de façon concomitante d’autres médicaments pouvant provoquer une hyperammoniémie (par exemple le valproate), ou qui présentent un trouble du cycle de l’urée sous-jacent ou une diminution de l’activité mitochondriale hépatique. Chez les patients qui développent une léthargie inexpliquée ou des altérations de l’état mental pendant le traitement par le zonisamide, il est recommandé d’envisager une encéphalopathie hyperammoniémique et de mesurer les taux d’ammoniac.",
     "tests": [
      "renal_function",
@@ -11498,67 +11508,67 @@
    {
     "index": 7,
     "section": "4.4",
-    "under": "",
-    "quote": "Chez les patients sous zonisamide qui présentent des myalgies et/ou une faiblesse musculaire sévères avec ou sans fièvre, il est recommandé de contrôler les marqueurs de l’atteinte musculaires, notamment les taux sériques de créatine phosphokinase et d’aldolase. Si ces taux sont élevés en l’absence d’une autre cause évidente telle que traumatisme ou crises tonico-cloniques, le traitement par le zonisamide doit être arrêté et un traitement approprié doit être instauré.",
+    "under": "Rhabdomyolyse",
+    "quote": "Chez les patients sous ZONISAMIDE NEURAXPHARM qui présentent des myalgies et/ou une faiblesse musculaire sévères avec ou sans fièvre, il est recommandé de contrôler les marqueurs de l’atteinte musculaire, notamment les taux sériques de créatine kinase et d’aldolase. Si ces taux sont élevés en l’absence d’une autre cause évidente telle que traumatisme ou crises tonico-cloniques, le traitement par ZONISAMIDE NEURAXPHARM doit être arrêté et un traitement approprié doit être instauré.",
     "tests": [
      "drug_level"
     ],
-    "qid": "ae6d4037"
+    "qid": "8e07a7b5"
    },
    {
     "index": 8,
     "section": "4.4",
-    "under": "",
-    "quote": "Les femmes en âge de procréer doivent utiliser une contraception efficace pendant le traitement par le zonisamide et pendant un mois après l’arrêt du traitement (voir rubrique 4.6). Le zonisamide ne doit pas être utilisé chez la femme en âge de procréer qui n’utilise pas de contraception efficace à moins d’une nécessité absolue et uniquement si le bénéfice potentiel est considéré comme justifiant le risque pour le fœtus. Les femmes en âge de procréer traitées par zonisamide doivent avoir l’avis médical d’un spécialiste. La femme doit être pleinement informée et comprendre les effets possibles du zonisamide sur le fœtus et les risques doivent être discutés avec la patiente au regard du bénéfice avant l’instauration du traitement. Avant l'initiation du traitement par le zonisamide chez une femme en âge de procréer, un test de grossesse doit être considéré.",
+    "under": "Femmes en âge de procréer",
+    "quote": "Les femmes en âge de procréer doivent utiliser une contraception efficace pendant le traitement par ZONISAMIDE NEURAXPHARM et pendant un mois après l’arrêt du traitement (voir rubrique 4.6). ZONISAMIDE NEURAXPHARM ne doit pas être utilisé chez la femme en âge de procréer qui n’utilise pas de contraception efficace, à moins d’une nécessité absolue et uniquement si le bénéfice potentiel est considéré comme justifiant le risque pour le fœtus. Les femmes en âge de procréer traitées par zonisamide doivent avoir l’avis médical d’un spécialiste. La femme doit être pleinement informée et comprendre les effets possibles de ZONISAMIDE NEURAXPHARM sur le fœtus et les risques doivent être discutés avec la patiente au regard du bénéfice avant l’instauration du traitement. Avant l'initiation du traitement par ZONISAMIDE NEURAXPHARM chez une femme en âge de procréer, un test de grossesse doit être considéré.",
     "tests": [
      "pregnancy_test"
     ],
-    "qid": "fcae734d"
+    "qid": "c96cfaaf"
    },
    {
     "index": 9,
     "section": "4.4",
-    "under": "",
-    "quote": "Les femmes qui envisagent une grossesse doivent consulter leur spécialiste pour réévaluer le traitement par le zonisamide et envisager d’autres options thérapeutiques avant la conception et avant l'arrêt de la contraception. Il convient de conseiller aux femmes en âge de procréer de contacter immédiatement leur médecin si elles sont enceintes ou pensent être enceintes et qu’elles prennent du zonisamide.",
+    "under": "Femmes en âge de procréer",
+    "quote": "Les femmes qui envisagent une grossesse doivent consulter leur spécialiste pour réévaluer le traitement par ZONISAMIDE NEURAXPHARM et envisager d’autres options thérapeutiques avant la conception et avant l'arrêt de la contraception. Il convient de conseiller aux femmes en âge de procréer de contacter immédiatement leur médecin si elles sont enceintes ou pensent être enceintes et qu’elles prennent du ZONISAMIDE NEURAXPHARM. En cas de traitement par ZONISAMIDE NEURAXPHARM, le médecin doit vérifier que sa patiente est bien informée de la nécessité d’utiliser une méthode contraceptive efficace appropriée et déterminer si les contraceptifs oraux, ou les doses de leurs composants, sont suffisants en fonction de chaque patiente.",
     "tests": [
      "pregnancy_test"
     ],
-    "qid": "3d4f3ef0"
+    "qid": "4fd1cfcf"
    },
    {
     "index": 10,
     "section": "4.4",
-    "under": "",
-    "quote": "Le zonisamide peut provoquer une perte de poids. Des suppléments nutritionnels ou une augmentation de l’apport calorique peuvent être recommandés si le patient perd du poids ou présente une insuffisance pondérale pendant le traitement. En cas de perte de poids importante non souhaitable, l’arrêt du traitement par le zonisamide doit être envisagé. Une perte de poids est potentiellement plus grave chez les enfants (voir rubrique 4.4, Population pédiatrique).",
+    "under": "Poids corporel",
+    "quote": "ZONISAMIDE NEURAXPHARM peut provoquer une perte de poids. Des suppléments nutritionnels ou une augmentation de l’apport calorique peuvent être recommandés si le patient perd du poids ou présente une insuffisance pondérale pendant le traitement. En cas de perte de poids importante non souhaitable, l’arrêt du traitement par ZONISAMIDE NEURAXPHARM doit être envisagé. Une perte de poids est potentiellement plus grave chez les enfants (voir rubrique 4.4, Population pédiatrique).",
     "tests": [
      "weight"
     ],
-    "qid": "75955bc0"
+    "qid": "0eaf60d9"
    },
    {
     "index": 11,
     "section": "4.4",
-    "under": "Population pédiatrique",
-    "quote": "Une perte de poids entraînant une dégradation de l’état général et la non-observance du traitement antiépileptique a été associée à une issue fatale (voir rubrique 4.8). Le zonisamide n’est pas recommandé chez les patients pédiatriques présentant un poids faible (définition selon les catégories d’IMC ajusté en fonction de l'âge de l’OMS) ou une diminution de l’appétit.",
+    "under": "Poids corporel",
+    "quote": "Une perte de poids entraînant une dégradation de l’état général et la non-observance du traitement antiépileptique a été associée à une issue fatale (voir rubrique 4.8). ZONISAMIDE NEURAXPHARM n’est pas recommandé chez les patients pédiatriques présentant un poids faible (définition selon les catégories d’IMC ajusté en fonction de l'âge de l’OMS) ou une diminution de l’appétit.",
     "tests": [
      "weight"
     ],
-    "qid": "971a61f4"
+    "qid": "69afe5b6"
    },
    {
     "index": 12,
     "section": "4.4",
-    "under": "Population pédiatrique",
-    "quote": "L’incidence de la diminution du poids est uniforme entre les tranches d’âge (voir rubrique 4.8) ; cependant, compte tenu de la gravité potentielle d’une perte de poids chez l’enfant, le poids doit être surveillé dans cette population. Des suppléments nutritionnels ou une augmentation de l’apport alimentaire doivent être envisagés si le gain pondéral du patient n’est pas conforme aux courbes de croissance ; sinon, l’arrêt du traitement par le zonisamide doit être envisagé.",
+    "under": "Poids corporel",
+    "quote": "L’incidence de diminution du poids est uniforme entre les tranches d’âge (voir rubrique 4.8) ; cependant, compte tenu de la gravité potentielle d’une perte de poids chez l’enfant, le poids doit être surveillé dans cette population. Des suppléments nutritionnels ou une augmentation de l’apport alimentaire doivent être envisagés si le gain pondéral du patient n’est pas conforme aux courbes de croissance ; sinon, l’arrêt du traitement par ZONISAMIDE NEURAXPHARM doit être envisagé.",
     "tests": [
      "weight"
     ],
-    "qid": "b44c698a"
+    "qid": "2e2ac572"
    },
    {
     "index": 13,
     "section": "4.4",
-    "under": "Population pédiatrique",
+    "under": "Poids corporel",
     "quote": "Les données des études cliniques chez des patients dont le poids est inférieur à 20 kg sont limitées. La prudence est donc recommandée pour le traitement des enfants âgés de 6 ans et plus pesant moins de 20 kg. L’effet à long terme d’une perte de poids sur la croissance et le développement chez les patients pédiatriques n’est pas connu.",
     "tests": [
      "weight"
@@ -11568,12 +11578,12 @@
    {
     "index": 14,
     "section": "4.4",
-    "under": "Population pédiatrique",
-    "quote": "Des augmentations des paramètres fonctionnels hépatobiliaires tels que l’ALanine AminoTransférase (ALAT), l’ASpartate AminoTransférase (ASAT), les Gamma-GlutamylTransférases (GGT) et la bilirubine ont été observées chez des enfants et adolescents, sans profil uniforme dans l’observation de valeurs au-dessus de la limite supérieure de la normale. Néanmoins, en cas de suspicion d’un trouble hépatique, il convient d’effectuer un bilan hépatique et d’envisager l’arrêt du traitement par le zonisamide.",
+    "under": "Anomalies de la fonction hépatique",
+    "quote": "Des augmentations des paramètres fonctionnels hépatobiliaires tels que l’alanine aminotransférase (ALAT), l’aspartate aminotransférase (ASAT), les gamma-glutamyltransférases (GGT) et la bilirubine ont été observées chez des enfants et adolescents, sans profil uniforme dans l’observation de valeurs au-dessus de la limite supérieure de la normale. Néanmoins, en cas de suspicion d’un trouble hépatique, il convient d’effectuer un bilan hépatique et d’envisager l’arrêt du traitement par ZONISAMIDE NEURAXPHARM.",
     "tests": [
      "liver_function"
     ],
-    "qid": "ddc2a579"
+    "qid": "32964899"
    }
   ]
  },

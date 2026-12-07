@@ -1,6 +1,17 @@
 {
   "versions": [
     {
+      "version": "3.200.1",
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "Brivaracetam, varenicline, zonisamide and paliperidone keep their seizure-threshold and monitoring rows after their French labels were re-read from a newer copy: each row now quotes the newer wording of the same sentence",
+          "commits": []
+        }
+      ]
+    },
+    {
       "version": "3.200.0",
       "date": "2026-12-07",
       "entries": [

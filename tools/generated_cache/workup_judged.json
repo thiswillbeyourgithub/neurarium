@@ -1476,14 +1476,14 @@
    "test": "blood_count",
    "timing": "during",
    "condition": "Les patients présentant des antécédents cliniquement significatifs de faible numération des globules blancs (NGB) ou de leucopénie/neutropénie d’origine médicamenteuse",
-   "qid": "2a2facc3"
+   "qid": "06fb3c66"
   },
   {
    "index": 7,
    "test": "glycaemia",
    "timing": "during",
    "condition": "chez les patients diabétiques",
-   "qid": "a6e5ea5a"
+   "qid": "39677067"
   },
   {
    "index": 8,
@@ -2034,7 +2034,7 @@
    "test": "weight",
    "timing": "during",
    "condition": "chez l’enfant",
-   "qid": "b44c698a"
+   "qid": "2e2ac572"
   }
  ],
  "zuclopenthixol": [

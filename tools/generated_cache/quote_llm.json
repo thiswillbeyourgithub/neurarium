@@ -1102,6 +1102,9 @@
 "q_114da3b4c6c9": {
 "drug:clonidine/brands[Catapres]": "sonnet"
 },
+"q_11512b7cb8e6": {
+"drug:zonisamide/seizure_threshold[raises]": "opus"
+},
 "q_11573219beaa": {
 "drug:nefazodone/bindings[alpha1a:antagonist]": "sonnet",
 "drug:nefazodone/bindings[alpha1b:antagonist]": "sonnet",
@@ -2857,6 +2860,9 @@
 },
 "q_2a7f359fe1be": {
 "structure:area_postrema": "opus"
+},
+"q_2a849c31c6bc": {
+"drug:paliperidone/workup[glycaemia:during]": "opus"
 },
 "q_2a8a40e3df45": {
 "projection:periaqueductal_gray->raphe": "opus"
@@ -8003,6 +8009,9 @@
 "q_7e07bdbcef8f": {
 "drug:amphetamine_dl/brands[Evekeo]": "sonnet"
 },
+"q_7e12fd4cf96b": {
+"drug:paliperidone/workup[blood_count:during]": "opus"
+},
 "q_7e1628d670f3": {
 "drug:nitrazepam/bindings[gaba_a:pam]": "sonnet"
 },
@@ -9139,6 +9148,9 @@
 },
 "q_8ea4b27f632a": {
 "drug:ketanserin/excretion[route:renal]": "opus"
+},
+"q_8ea94cb92c64": {
+"drug:paliperidone/workup[weight:during]": "opus"
 },
 "q_8eb82d2cf40c": {
 "drug:ramelteon/brands[Rozerem]": "sonnet"
@@ -10309,6 +10321,9 @@
 },
 "q_9ead945c21cd": {
 "drug:rimonabant/originator_country": "opus"
+},
+"q_9ec4065b8410": {
+"drug:varenicline/seizure_threshold[possibly_lowers]": "opus"
 },
 "q_9eee33b6181a": {
 "drug:agomelatine/categories": "sonnet"
@@ -12250,6 +12265,9 @@
 },
 "q_bd0af5cdfef9": {
 "drug:armodafinil/first_approval": "opus"
+},
+"q_bd1286f6fc8e": {
+"drug:brivaracetam/seizure_threshold[raises]": "opus"
 },
 "q_bd1ce8dfb57b": {
 "drug:chloral_hydrate/metabolites[trichloroethanol]/formed_by[adh]": "sonnet"
@@ -14978,6 +14996,9 @@
 "q_e75f6b52ee5d": {
 "drug:diphenhydramine/brands[Benadryl]": "sonnet"
 },
+"q_e76712e35bd2": {
+"drug:zonisamide/workup[weight:during]": "opus"
+},
 "q_e76737f07616": {
 "drug:topiramate/seizure_threshold[raises]": "opus"
 },
@@ -15093,6 +15114,9 @@
 "q_e96707fb671a": {
 "drug:sertraline/excretion[route:fecal]": "opus",
 "drug:sertraline/excretion[route:renal]": "opus"
+},
+"q_e96f0d38724e": {
+"drug:zonisamide/seizure_threshold[withdrawal]": "opus"
 },
 "q_e96fdf1d9906": {
 "drug:cabergoline/workup[echocardiography:during]": "opus"

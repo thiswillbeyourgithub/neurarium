@@ -2927,9 +2927,9 @@
     "sources": [
      {
       "corpus": "bdpm_rcp",
-      "page": "64582563",
+      "page": "60587424",
       "provenance": "verified",
-      "quote": "Une agranulocytose a été très rarement rapportée (< 1/10 000 patients) lors de la surveillance après commercialisation. Les patients présentant des antécédents cliniquement significatifs de faible numération des globules blancs (NGB) ou de leucopénie/neutropénie d’origine médicamenteuse doivent être surveillés pendant les tout premiers mois de traitement et l’arrêt de PALIPERIDONE TEVA doit être envisagé au premier signe d’une baisse cliniquement significative de la NGB en l’absence d’autres facteurs causaux. Les patients présentant une neutropénie cliniquement significative doivent être attentivement surveillés en vue de détecter une fièvre ou d’autres symptômes ou signes d’infection et doivent être traités rapidement si de tels symptômes ou signes apparaissent. Les patients présentant une neutropénie sévère (numération absolue de neutrophiles < 1 × 109/L) doivent arrêter PALIPERIDONE TEVA et leur NGB doit être suivie jusqu’au rétablissement."
+      "quote": "Des cas de leucopénie, neutropénie et agranulocytose ont été rapportés avec la palipéridone. Une agranulocytose a été très rarement rapportée (< 1/10 000 patients) lors de la surveillance après commercialisation. Les patients présentant des antécédents cliniquement significatifs de faible numération des globules blancs (NGB) ou de leucopénie/neutropénie d’origine médicamenteuse doivent être surveillés pendant les tout premiers mois de traitement et l’arrêt de PALIPERIDONE ZENTIVA doit être envisagé au premier signe d’une baisse cliniquement significative de la NGB en l’absence d’autres facteurs causaux. Les patients présentant une neutropénie cliniquement significative doivent être attentivement surveillés en vue de détecter une fièvre ou d’autres symptômes ou signes d’infection et doivent être traités rapidement si de tels symptômes ou signes apparaissent. Les patients présentant une neutropénie sévère (numération absolue de neutrophiles < 1 × 109/L) doivent arrêter PALIPERIDONE ZENTIVA et leur NGB doit être suivie jusqu’au rétablissement."
      }
     ],
     "test": "blood_count",
@@ -2942,9 +2942,9 @@
     "sources": [
      {
       "corpus": "bdpm_rcp",
-      "page": "64582563",
+      "page": "60587424",
       "provenance": "verified",
-      "quote": "Hyperglycémie, diabète et exacerbation d’un diabète préexistant, dont coma diabétique et acidocétose, ont été rapportés au cours du traitement par palipéridone. Une surveillance clinique adéquate est recommandée conformément aux recommandations relatives aux antipsychotiques. Les symptômes d’hyperglycémie (tels que polydipsie, polyurie, polyphagie et faiblesse) doivent être recherchés chez les patients traités par palipéridone. Une surveillance régulière doit être effectuée chez les patients diabétiques afin de détecter une aggravation de la glycémie."
+      "quote": "Hyperglycémie, diabète et exacerbation d’un diabète préexistant, dont coma diabétique et acidocétose, ont été rapportés au cours du traitement par palipéridone. Une surveillance clinique adéquate est recommandée conformément aux recommandations relatives aux antipsychotiques. Les symptômes d’hyperglycémie (tels que polydipsie, polyurie, polyphagie et faiblesse) doivent être recherchés chez les patients traités par PALIPERIDONE ZENTIVA. Une surveillance régulière doit être effectuée chez les patients diabétiques afin de détecter une aggravation de la glycémie."
      }
     ],
     "test": "glycaemia",
@@ -2954,7 +2954,7 @@
     "sources": [
      {
       "corpus": "bdpm_rcp",
-      "page": "64582563",
+      "page": "60587424",
       "provenance": "verified",
       "quote": "Une prise de poids significative a été rapportée avec l’utilisation de la palipéridone. Le poids doit être contrôlé régulièrement."
      }
@@ -4057,9 +4057,9 @@
     "sources": [
      {
       "corpus": "bdpm_rcp",
-      "page": "62741554",
+      "page": "61207572",
       "provenance": "verified",
-      "quote": "L’incidence de la diminution du poids est uniforme entre les tranches d’âge (voir rubrique 4.8) ; cependant, compte tenu de la gravité potentielle d’une perte de poids chez l’enfant, le poids doit être surveillé dans cette population. Des suppléments nutritionnels ou une augmentation de l’apport alimentaire doivent être envisagés si le gain pondéral du patient n’est pas conforme aux courbes de croissance ; sinon, l’arrêt du traitement par le zonisamide doit être envisagé."
+      "quote": "L’incidence de diminution du poids est uniforme entre les tranches d’âge (voir rubrique 4.8) ; cependant, compte tenu de la gravité potentielle d’une perte de poids chez l’enfant, le poids doit être surveillé dans cette population. Des suppléments nutritionnels ou une augmentation de l’apport alimentaire doivent être envisagés si le gain pondéral du patient n’est pas conforme aux courbes de croissance ; sinon, l’arrêt du traitement par ZONISAMIDE NEURAXPHARM doit être envisagé."
      }
     ],
     "test": "weight",
