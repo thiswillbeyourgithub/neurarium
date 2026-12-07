@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.203.0",
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Cyamemazine now has a therapeutic range (20 to 400 ng/mL when used alone as an antipsychotic) and an alert level of 400 ng/mL, taken from the same 2022 review on its drug monitoring, since the AGNP guideline gives it neither",
+          "commits": [
+            "37981b32"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.202.0",
       "date": "2026-12-07",
       "entries": [
