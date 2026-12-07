@@ -1,6 +1,33 @@
 {
   "versions": [
     {
+      "version": "3.204.0",
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Tianeptine now lists an oral bioavailability of 99% and less than 3% of a dose leaving unchanged in the urine, both from a 2014 bioequivalence study",
+          "commits": [
+            "d57bb751"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Cyamemazine now lists an oral bioavailability close to 50%, from the 2022 review on its drug monitoring, and a second source for its urinary elimination",
+          "commits": [
+            "d57bb751"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "Lasmiditan no longer claims that food has no effect on it: the only backing sentence was a \"take with or without food\" dosing instruction, which says nothing about absorption",
+          "commits": [
+            "b75266bc"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.203.0",
       "date": "2026-12-07",
       "entries": [
