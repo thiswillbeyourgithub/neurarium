@@ -9,7 +9,7 @@ import { stripSide } from "../util.js";
 import { MAP_PAGE } from "../drug-map/site.js";
 
 export function wireUrlBindings({
-  aboutModal, arrows, changelog, data, focusArea, focusCircuit, focusNetwork, focusCollective, focusDrug, focusEffect,
+  aboutModal, arrows, changelog, data, focusArea, focusCircuit, focusNetwork, focusCollective, focusDrug, focusEffect, focusFood,
   focusEnzyme, focusProjectionGroup, focusTarget, legendModal, meshes,
   selectConnection, selectStructure, shortcutsHelp, showNodeBrowser, showSimulation,
   simulation, sourcingModal, tabs, urlState,
@@ -47,6 +47,7 @@ export function wireUrlBindings({
     group: (v) => { const g = findByIdOrName(data.projectionGroups, v); if (g) focusProjectionGroup(g, { frame: true }); return !!g; },
     enzyme: (v) => { const e = findByIdOrName(data.enzymes || [], v); if (e) focusEnzyme(e); return !!e; },
     effect: (v) => { const e = findByIdOrName(data.effects || [], v); if (e) focusEffect(e); return !!e; },
+    food: (v) => { const f = findByIdOrName(data.foods || [], v); if (f) focusFood(f); return !!f; },
     structure: (v) => {
       // The exact (sided) id first, so a link round-trips the very mesh the tab named;
       // then the base, which is what a hand-written `#tabs=structure:hippocampus` says.

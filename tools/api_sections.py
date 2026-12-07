@@ -111,6 +111,7 @@ FIELDS: dict[str, dict[str, Label]] = {
         "bioavailability": Label("drug.bioavailability", "drug.bioavailabilitySub"),
         "occupancy": Label("drug.occupancy", "drug.occupancySub"),
         "dose_units": Label("drug.doseUnits", "drug.doseUnitsSub"),
+        "food_interactions": Label("drug.food", "drug.foodSub"),
         "sleep": Label("drug.sleep", "drug.sleepSub"),
         "seizure_threshold": Label("drug.seizure", "drug.seizureSub"),
         "wikipedia": _REFERENCE,
@@ -255,6 +256,8 @@ VIEWER_ONLY: dict[str, str] = {
     "relmod.drugHeading": f"a drug's presynaptic modulation, {DERIVED}",
     "variant.drugHeading": "a reverse join of the receptor pages' variants (ClinPGx), which "
                            "the receptor and target pages render",
+    "food.drugs": "a reverse join of drug food_interactions nodes (js/data/foods.js); each drug page states its own",
+    "food.drugsSub": "the subtitle of that reverse join",
     "targets.interactingDrugs": "a reverse join of drug bindings; each drug page states its own",
     "targets.bySubtype": "the same reverse join, grouped by subtype",
     "structure.expressed": "a reverse join of receptor/target regions; each receptor page "
@@ -332,6 +335,7 @@ ALWAYS: dict[str, dict[str, Section]] = {
         "bioavailability": Section("drug.bioavailability"),
         "occupancy": Section("drug.occupancy"),
         "dose_units": Section("drug.doseUnits"),
+        "food_interactions": Section("drug.food"),
         "sleep": Section("drug.sleep"),
         "seizure_threshold": Section("drug.seizure"),
     },

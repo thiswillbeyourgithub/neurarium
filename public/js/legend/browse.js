@@ -1,4 +1,4 @@
-// The Enzymes and Effects browse sections: panel-only lists (no 3D state), each a
+// The Enzymes, Effects and Foods browse sections: panel-only lists (no 3D state), each a
 // buildBrowseList over its dataset slice.
 
 import { buildBrowseList } from "./item.js";
@@ -53,6 +53,23 @@ export function buildEffectLegend(data, onPick) {
     apply(loadEffectSite());
   }
   return reflect;
+}
+
+/**
+ * Build the Foods section (#foods-body, BETA): one row per food or drink some drug carries
+ * a sourced drug_food_interactions node for (js/data/foods.js), in vocabulary order, its
+ * tag the number of drugs it touches. Panel-only like Effects: a pick opens the food's
+ * panel. The section hides when no drug has a food node.
+ * @param {import("./data.js").BrainData} data
+ * @param {(food: object) => void} onPick
+ * @returns {(activeId: string|null) => void} reflect: lights the active row
+ */
+export function buildFoodLegend(data, onPick) {
+  const items = data.foods || [];
+  const section = document.getElementById("foods");
+  if (section) section.hidden = !items.length;
+  return buildBrowseList({ section: "foods", captionKey: "foods.legendHint", kind: "food",
+    items, count: (food) => food.drugCount, tagTitle: t("foods.legendTag"), onPick });
 }
 
 /**

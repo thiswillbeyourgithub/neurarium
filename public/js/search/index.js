@@ -31,7 +31,7 @@ function connectionSideTag(proj) {
  * @returns {Array<{type:string, label:string, names?:string[], keywords?:string,
  *   fields?:object, select:Function, preview?:Function}>}
  */
-export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, selectConnection, focusTarget, focusDrug, focusEnzyme, focusEffect, focusCircuit, focusProjectionGroup, focusArea, focusNetwork,
+export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, selectConnection, focusTarget, focusDrug, focusEnzyme, focusEffect, focusFood, focusCircuit, focusProjectionGroup, focusArea, focusNetwork,
   focusCollective }) {
   // One searchable index over structures + connections + receptors, each carrying
   // the action to run when it is picked. Built once. Mirrored L/R twins are
@@ -235,6 +235,15 @@ export function buildSearchItems({ meshes, arrows, data, tabs, selectStructure, 
       names: [effect.label],
       keywords: effect.keywords || "",
       select: () => focusEffect(effect),
+    })),
+    // Foods and drinks (the Foods section, BETA): a pick opens the food's panel, no
+    // scene state, so no preview.
+    ...(data.foods || []).map((food) => ({
+      type: "food",
+      label: `${food.label} · ${t("search.tagFood")}`,
+      names: [food.label],
+      keywords: food.keywords,
+      select: () => focusFood(food),
     })),
     // Structure collectives ("striatum", "basal ganglia"): a pick lights every member,
     // like a network, and spreads them; aliases ("neostriatum") are search-only, like a structure's.

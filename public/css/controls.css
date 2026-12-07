@@ -186,7 +186,7 @@ body.no-3d #controls:has(#controls-body:not([hidden])) {
 #structures-body,
 #projections-body,
 #legend-body,
-#receptors-body, #enzymes-body, #effects-body,
+#receptors-body, #enzymes-body, #effects-body, #foods-body,
 #search-results {
   scrollbar-width: none;
 }
@@ -197,6 +197,7 @@ body.no-3d #controls:has(#controls-body:not([hidden])) {
 #receptors-body::-webkit-scrollbar,
 #enzymes-body::-webkit-scrollbar,
 #effects-body::-webkit-scrollbar,
+#foods-body::-webkit-scrollbar,
 #search-results::-webkit-scrollbar {
   width: 0;
   height: 0;

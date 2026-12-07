@@ -4,6 +4,7 @@
 import { closeOpenTip } from "./tooltip.js";
 import { el, btn, foldSections, keepSelectionOnSummaries, revealSection, withSubtitle } from "./dom.js";
 import { showEffect } from "./views/effect.js";
+import { showFood } from "./views/food.js";
 import { showCircuit } from "./views/circuit.js";
 import { showArea } from "./views/area.js";
 import { showNetwork } from "./views/network.js";
@@ -99,6 +100,9 @@ export function createInfoPanel(data, sourcingModal) {
   // Set by the caller (onEffect): open an effect's panel (the Effects section, BETA),
   // from a receptor panel's Effects row or a drug panel's derived "could cause" row.
   const onEffectPick = delegate("onEffectPick");
+  // Set by the caller (onFood): open a food's panel (the Foods section, BETA), from a
+  // drug panel's food-interaction group heading.
+  const onFoodPick = delegate("onFoodPick");
   // Set by the caller (onProjectionGroup): what to do when a projection-group row in
   // a drug panel's "Pharmacodynamics: net neurotransmission" list is clicked. The panel hands back the
   // group record; the caller focuses it exactly like its Projections legend row.
@@ -120,6 +124,7 @@ export function createInfoPanel(data, sourcingModal) {
   const drugById = new Map((data.drugs || []).map((d) => [d.id, d]));
   const enzymeById = new Map((data.enzymes || []).map((e) => [e.id, e]));
   const effectById = new Map((data.effects || []).map((e) => [e.id, e]));
+  const foodById = new Map((data.foods || []).map((f) => [f.id, f]));
 
   // True when a structure *base* id maps to a modeled structure (the base itself
   // for a midline form, or its _R / _L hemispheres), i.e. it is reachable in the
@@ -203,8 +208,8 @@ export function createInfoPanel(data, sourcingModal) {
   // provides (keep the call order below dependency-first).
   const P = {
     addFactRow, appendSourcedHeading, baseNameOf, baseResolves, body, clearBody, data,
-    drugById, effectById, el, enzymeById, finishBody, groupOfBase, nameOf,
-    onConnectionPick, onDrugPick, onEffectPick, onEnzymePick, onImagePick,
+    drugById, effectById, el, enzymeById, finishBody, foodById, groupOfBase, nameOf,
+    onConnectionPick, onDrugPick, onEffectPick, onEnzymePick, onFoodPick, onImagePick,
     onAreaPick, onProjectionGroupPick, onStructurePick, onTargetPick, resolveBase, sourcingModal,
     targetById,
   };
@@ -234,6 +239,7 @@ export function createInfoPanel(data, sourcingModal) {
     showEnzyme: (...args) => showEnzyme(P, ...args),
 
     showEffect: (...args) => showEffect(P, ...args),
+    showFood: (...args) => showFood(P, ...args),
 
     /**
      * Populate the panel for a *drug* (clicking a drug legend/list row or a drug
@@ -302,6 +308,10 @@ export function createInfoPanel(data, sourcingModal) {
     /** Register the handler run when an effect row is clicked (see onEffectPick). */
     onEffect(fn) {
       pickHandlers.onEffectPick = fn;
+    },
+    /** Register the handler run when a food heading is clicked (see onFoodPick). */
+    onFood(fn) {
+      pickHandlers.onFoodPick = fn;
     },
 
     /**

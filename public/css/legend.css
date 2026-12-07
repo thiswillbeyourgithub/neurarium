@@ -5,7 +5,7 @@
 /* Receptor rows reuse the .legend-item styling; the family headings reuse
    the legend h2 look (added to those rules below). A "stub" receptor (no
    CNS role) renders muted + non-clickable. */
-#receptors-body, #enzymes-body, #effects-body { padding: 4px 0 8px; }
+#receptors-body, #enzymes-body, #effects-body, #foods-body { padding: 4px 0 8px; }
 .legend-item.muted { opacity: 0.4; cursor: default; }
 .legend-item.muted:hover { color: inherit; }
 

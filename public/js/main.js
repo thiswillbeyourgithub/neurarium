@@ -169,7 +169,7 @@ async function main() {
   // its owner, wireControls, registers URL keys that must follow the Drugs list's.
   const {
     circuitAnim, drugAnim, receptorMarkers,
-    focusArea, focusCircuit, focusNetwork, focusCollective, focusDrug, focusEffect, focusEnzyme, focusProjectionGroup,
+    focusArea, focusCircuit, focusNetwork, focusCollective, focusDrug, focusEffect, focusEnzyme, focusFood, focusProjectionGroup,
     focusTarget, selectConnection, selectStructure,
   } = wireFocus({
     arrows, autoSpreadIfDeep: (...a) => autoSpreadIfDeep(...a), data, focus, info,
@@ -213,7 +213,7 @@ async function main() {
   // Hold arrows a constant apparent width as the camera zooms (advanced by its
   // tick() in the render loop, like arrowRetrim).
   const arrowWidth = createArrowWidth({ arrows, camera, controls, focus });
-  const toolbar = wireToolbar({ focus, meshes, arrows, data, selection, tabs, urlState, expandPanel, selectStructure, selectConnection, focusTarget, focusDrug, focusEnzyme, focusEffect, focusCircuit, focusProjectionGroup, focusArea, focusNetwork, focusCollective });
+  const toolbar = wireToolbar({ focus, meshes, arrows, data, selection, tabs, urlState, expandPanel, selectStructure, selectConnection, focusTarget, focusDrug, focusEnzyme, focusEffect, focusFood, focusCircuit, focusProjectionGroup, focusArea, focusNetwork, focusCollective });
   // A drug panel's clickable Class / Nomenclature opens search with a structured
   // filter (class:"..." / nbn:"...") so you can pivot to the whole class.
   info.onSearch(toolbar.openSearchWithQuery);
@@ -257,7 +257,7 @@ async function main() {
 
   wireUrlBindings({
     aboutModal, arrows, changelog, data, focusArea, focusCircuit, focusNetwork, focusCollective, focusDrug,
-    focusEffect, focusEnzyme, focusProjectionGroup, focusTarget, legendModal, meshes,
+    focusEffect, focusEnzyme, focusFood, focusProjectionGroup, focusTarget, legendModal, meshes,
     selectConnection, selectStructure, shortcutsHelp,
     showNodeBrowser, showSimulation,
     simulation, sourcingModal, tabs, urlState,

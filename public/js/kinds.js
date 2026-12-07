@@ -69,6 +69,7 @@ export const KINDS = [
   { kind: "drug_dose_units", label: "about.kindDrugDoseUnits", example: "cyamemazine" },
   { kind: "drug_sleep", label: "about.kindDrugSleep", example: "mirtazapine" },
   { kind: "drug_seizure_threshold", label: "about.kindDrugSeizure", example: "bupropion" },
+  { kind: "drug_food_interactions", label: "about.kindDrugFood", example: "lithium" },
   { kind: "drug_enzymes", label: "about.kindDrugEnzymes", example: "olanzapine" },
   { kind: "drug_enzyme_strength", label: "about.kindDrugEnzymeStrength", example: "olanzapine" },
   { kind: "enzyme_variability", label: "about.kindEnzymeVariability" },

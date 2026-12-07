@@ -25,6 +25,7 @@ import { indexDrugsByTarget } from "./drug-index.js";
 import { indexEnzymes } from "./pk.js";
 import { buildTargets, indexTargetsByStructure } from "./targets.js";
 import { resolveTargetAnnotations } from "./effects.js";
+import { indexFoods } from "./foods.js";
 import { resolveAddons } from "./addons.js";
 
 /**
@@ -121,6 +122,7 @@ export async function loadBrainData(dataDir = "data", onProgress = null, { shape
 
   const { enzymes, drugsByEnzyme, pkInteractionsOf } = indexEnzymes(ds);
   const targets = ds.targets = buildTargets(ds);
+  const foods = indexFoods(drugs, v.drugEffectKinds);
   const { effectModes, effectsByTarget, effects, possibleEffectsByDrug, modulationByTarget } =
     resolveTargetAnnotations(ds, effectIndex);
   const targetsByStructure = indexTargetsByStructure(ds);
@@ -151,6 +153,7 @@ export async function loadBrainData(dataDir = "data", onProgress = null, { shape
     enzymes,
     drugsByEnzyme,
     pkInteractionsOf,
+    foods,
     addons,
     addonsBySlot,
     effectsByTarget,

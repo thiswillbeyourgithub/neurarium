@@ -79,6 +79,9 @@ export {
  *   keywords}` where `rows` are its `{drug, enzyme}` role pairs and `metabolites` its
  *   `{drug, metabolite, formedBy}` triples (the active metabolites it forms).
  *   Pharmacokinetics, so an entry has no anatomy and never lights the scene.
+ * @property {object[]} foods  The Foods browse list (BETA): one entry per food some
+ *   drug's food-interaction node names, `{id, label, effects, drugCount}`
+ *   (js/data/foods.js `indexFoods`), derived from the drugs, never stored.
  * @property {object[]} effects  The Effects browse list (BETA): one entry per
  *   receptor_effect some target carries, `{id, label, name, owners, drugs, keywords}`,
  *   read from the build-time `derived/effects.json` (`readEffectIndex`,

@@ -60,10 +60,9 @@ class DrugEffectKind:
             t and all(re.search(p, t, re.IGNORECASE) for p in pats) for t in texts)
 
     def meta_labels(self) -> dict[str, dict[str, str]]:
-        """effect -> ``{en, fr}`` (+ ``group``; patterns stay author-side)."""
-        return {k: {"en": v["en"], "fr": v["fr"],
-                    **({"group": v["group"]} if v.get("group") else {})}
-                for k, v in self.effects.items()}
+        """effect -> ``{en, fr}`` (patterns stay author-side). The group rides its own
+        map (``meta_entry``), since a dict with a third key escapes ``externalize``."""
+        return {k: {"en": v["en"], "fr": v["fr"]} for k, v in self.effects.items()}
 
     @property
     def cache_files(self) -> tuple[str, ...]:
@@ -75,7 +74,9 @@ class DrugEffectKind:
         """What the viewer needs to render the kind (meta ``drug_effect_kinds``)."""
         return {"kind": self.kind, "field": self.field, "section": self.section,
                 "effects": self.meta_labels(),
-                **({"groups": self.groups} if self.groups else {})}
+                **({"groups": self.groups,
+                    "effect_groups": {k: v["group"] for k, v in self.effects.items()}}
+                   if self.groups else {})}
 
     def data(self) -> dict:
         if self._data is None:

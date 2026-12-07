@@ -61,10 +61,12 @@ export function readVocab(metaRecord) {
   const occupancyRegimens = localizeMap(metaRecord.occupancy_regimens);
   // Dose-unit kinds (BETA, BDPM #27): tablet / capsule / drop ... -> label.
   const doseUnitPers = localizeMap(metaRecord.dose_unit_pers);
-  // Drug-level effect kinds (BETA: sleep, seizure threshold), in panel order:
-  // [{kind, field, section, labels: effect -> label}].
+  // Drug-level effect kinds (BETA: food interactions, sleep, seizure threshold), in
+  // panel order: [{kind, field, section, labels: effect -> label, groups: group ->
+  // label, effectGroups: effect -> group}]; only food groups its effects (by food).
   const drugEffectKinds = (metaRecord.drug_effect_kinds || []).map((k) => ({
     kind: k.kind, field: k.field, section: k.section, labels: localizeMap(k.effects),
+    groups: localizeMap(k.groups), effectGroups: k.effect_groups || {},
   }));
   // Formulation release types (closed vocabulary, display order): id -> label.
   const releaseLabels = localizeMap(metaRecord.drug_releases);

@@ -143,11 +143,13 @@ export function resolveDrugFacts(d, v) {
   d.bbb = d.bbb ? physNode(d.bbb_sources, {
     label: d.bbb.label, logbb: d.bbb.logbb ?? null, logbbMax: d.bbb.logbb_max ?? null,
   }) : null;
-  // Drug-level effect kinds (BETA, meta drug_effect_kinds: sleep, seizure threshold):
-  // field -> one node per effect, rendered by panel/sections.js appendDrugEffects.
+  // Drug-level effect kinds (BETA, meta drug_effect_kinds: food interactions, sleep,
+  // seizure threshold): field -> one node per effect (+ its `group`, the food, when the
+  // kind groups), rendered by panel/sections.js appendDrugEffects.
   d.effectNodes = Object.fromEntries((drugEffectKinds || []).map((k) => [k.field,
     (d[k.field] || []).map((x) => ({
       effect: x.effect, label: k.labels[x.effect] || x.effect,
+      group: k.effectGroups[x.effect] || null,
       sources: mapSources(x.sources), provenance: strongestGrade(x.sources),
       uncertainty: mapUncertainty(x.uncertainty),
     }))]));

@@ -8,7 +8,7 @@ import { createCircuitAnimation } from "../circuit-anim.js";
 import { createReceptorMarkers } from "../receptor-markers.js";
 import { createDrugAnimation } from "../drug-anim.js";
 import { createAreaOverlay } from "../scene/area-overlay.js";
-import { buildAreaLegend, buildEffectLegend, buildEnzymeLegend, buildNetworkLegend } from "../legend/browse.js";
+import { buildAreaLegend, buildEffectLegend, buildEnzymeLegend, buildFoodLegend, buildNetworkLegend } from "../legend/browse.js";
 import { buildTargetLegend } from "../legend/targets.js";
 import { buildCollectiveLegend } from "../legend/anatomy.js";
 import { buildDrugLegend } from "../legend/drugs.js";
@@ -177,6 +177,11 @@ export function wireFocus({
     show: (effect) => info.showEffect(effect),
     buildLegend: (onPick) => buildEffectLegend(data, onPick) });
   info.onEffect(focusEffect);
+  // The Foods section (BETA): the same shape, a food listing every drug it touches.
+  const focusFood = createPanelOnlyFocus({ kind: "food",
+    show: (food) => info.showFood(food),
+    buildLegend: (onPick) => buildFoodLegend(data, onPick) });
+  info.onFood(focusFood);
 
   // Per-drug animation + focus (js/drug-anim.js), the same shape as the receptor
   // focus above. Clicking a drug row dims the brain to the union of regions its
@@ -463,7 +468,7 @@ export function wireFocus({
 
   return {
     circuitAnim, drugAnim, receptorMarkers,
-    focusArea, focusCircuit, focusDrug, focusEffect, focusEnzyme, focusNetwork, focusProjectionGroup,
+    focusArea, focusCircuit, focusDrug, focusEffect, focusEnzyme, focusFood, focusNetwork, focusProjectionGroup,
     focusCollective, focusTarget, selectConnection, selectDrug, selectStructure, selectTarget,
   };
 }

@@ -24,8 +24,8 @@ const DRUG_EFFECT_SLOTS = { sleep: "drug.sleep" };
 
 export function makeSections(P) {
   const {
-    appendAddons, body, data, derivedActiveMetabolites, effectById, el, fmtKi, metaboliteContributors,
-    nodePill, onEffectPick, onTargetPick, resolveBase, sourceBackedPill, targetById,
+    appendAddons, body, data, derivedActiveMetabolites, effectById, el, fmtKi, foodById, metaboliteContributors,
+    nodePill, onEffectPick, onFoodPick, onTargetPick, resolveBase, sourceBackedPill, targetById,
     withOtherForms,
   } = P;
   // A drug section's `empty` line plus, when `has(form)` holds for another stereo form
@@ -458,10 +458,22 @@ export function makeSections(P) {
     name: (n) => formatDoseUnit(n, t("drug.doseUnitsSplit")), note: formatProducts,
   });
   // One drug-level effect kind (meta drug_effect_kinds, e.g. "Seizure threshold"),
-  // keyed by its `section`.
+  // keyed by its `section`. A kind with `groups` (food interactions) lists its rows
+  // under one heading per group in vocabulary order, the heading opening that group's
+  // panel (the Foods section) when it has one: "Grapefruit juice" -> its drugs.
+  const effectGroupHead = (k, id) => {
+    const food = foodById.get(id);
+    const head = el("h4", "loc-group-label");
+    head.appendChild(linkName(k.groups[id], food ? () => onFoodPick(food) : null));
+    return head;
+  };
+  const groupEffects = (k) => (nodes) => Object.keys(k.groups)
+    .map((id) => ({ label: effectGroupHead(k, id), rows: nodes.filter((n) => n.group === id) }))
+    .filter((g) => g.rows.length);
   const appendDrugEffects = (drug, k) => drugNodeSection(drug, {
     section: k.section, nodesOf: (d) => (d.effectNodes || {})[k.field] || [], caveat: true,
     slot: DRUG_EFFECT_SLOTS[k.section] || null, name: (n) => n.label,
+    groups: Object.keys(k.groups || {}).length ? groupEffects(k) : null,
   });
 
   return {
