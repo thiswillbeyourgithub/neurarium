@@ -36,8 +36,8 @@ rules, so you can find the code, not re-read it in prose.
 
 ## What this is
 
-A browser-based [three.js](https://threejs.org/) 3D brain visualizer, built with the help
-of Claude Code (see [README.md](README.md) for the feature tour): brain regions as
+An effort to turn neuroscience knowledge into structured data with an intuitive viewer: a browser-based
+[three.js](https://threejs.org/) 3D brain visualizer, built with the help of Claude Code (see [README.md](README.md) for the feature tour): brain regions as
 procedural meshes, projection arrows between them, and datasets of neurotransmitter
 **receptors**, psychiatric **drugs** (Stahl's Prescriber's Guide), named **circuits**, and
 **projection groups** layered on top. Focusing a receptor/drug dims the brain and lights the

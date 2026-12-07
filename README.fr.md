@@ -11,10 +11,7 @@
 > l'idée reste la même. Le document de référence, relu et vérifié, est le
 > [README en anglais](README.md).
 
-neurarium est ma modeste tentative d'**encyclopédie du cerveau en 3D** où chaque fait
-est étayé par une source fiable (un manuel médical de référence, une base de données
-pharmacologique en ligne, un article de recherche), réorganisée en un cerveau 3D
-intuitif que l'on peut faire pivoter, éclater, fouiller et explorer au clic.
+neurarium est mon modeste effort pour **transformer les connaissances en neurosciences en données structurées, avec une visionneuse intuitive**. Chaque fait est étayé par une source fiable (un manuel médical de référence, une base de données pharmacologique en ligne, un article de recherche), et l'ensemble du jeu de données est posé sur un cerveau 3D que l'on peut faire pivoter, éclater, fouiller et explorer au clic.
 
 Le savoir sur le cerveau est d'ordinaire éparpillé entre atlas, schémas de voies,
 tableaux de récepteurs et monographies de médicaments. neurarium le pose sur un seul

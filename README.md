@@ -6,10 +6,7 @@
 
 *Read this in [French / en français](README.fr.md).*
 
-neurarium is my modest attempt at a **3D brain encyclopedia** where every fact is
-backed by a reputable source (a reference medical textbook, an online pharmacology
-database, a research paper), reorganized into an intuitive 3D brain you can rotate,
-pull apart, search, and click through.
+neurarium is my modest effort to **turn neuroscience knowledge into structured data with an intuitive viewer**. Every fact is backed by a reputable source (a reference medical textbook, an online pharmacology database, a research paper), and the whole dataset is laid onto a 3D brain you can rotate, pull apart, search, and click through.
 
 Brain knowledge normally lives scattered across atlases, pathway diagrams, receptor
 tables, and drug monographs. neurarium lays it onto a single 3D model so the

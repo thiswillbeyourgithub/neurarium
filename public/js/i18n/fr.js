@@ -1046,7 +1046,7 @@ window.__I18N_MESSAGES__.fr = {
   "loading.building": "Assemblage du cerveau…",
   "loading.reducedQuality":
     "Cet appareil construit les maillages lentement : les structures restantes ont donc été générées avec moins de détail pour garder un temps de chargement raisonnable. Les données ne sont pas affectées, seules les formes 3D sont un peu plus lisses.",
-  "loading.tagline": "un atlas (en grande partie) sourcé des neurosciences psychiatriques",
+  "loading.tagline": "les connaissances en neurosciences en données structurées (en grande partie) sourcées",
   "panel.feedback": "Une idée d'information utile à ajouter ici ? Je l'ajouterai volontiers :",
   "panel.feedbackIssue": "ouvrez une issue GitHub",
   "panel.feedbackOr": "ou",

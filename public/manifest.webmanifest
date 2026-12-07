@@ -1,7 +1,7 @@
 {
   "name": "Neurarium",
   "short_name": "Neurarium",
-  "description": "A browser-based 3D brain visualizer: regions, projection pathways, receptors and drugs.",
+  "description": "Neuroscience knowledge as structured data with an intuitive 3D viewer: regions, pathways, receptors and drugs.",
   "id": "/",
   "start_url": ".",
   "scope": ".",

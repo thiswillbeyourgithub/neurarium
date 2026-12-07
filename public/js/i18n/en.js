@@ -1047,7 +1047,7 @@ window.__I18N_MESSAGES__.en = {
   "loading.building": "Assembling the brain…",
   "loading.reducedQuality":
     "This device is meshing slowly, so the remaining structures were built at reduced detail to keep the load time reasonable. The data is unaffected: only the 3D shapes are a little softer.",
-  "loading.tagline": "a (mostly) sourced atlas of psychiatric neuroscience",
+  "loading.tagline": "neuroscience knowledge as (mostly) sourced structured data",
   "panel.feedback": "Have an idea of useful info to add here? I'd happily build it:",
   "panel.feedbackIssue": "open a GitHub issue",
   "panel.feedbackOr": "or",

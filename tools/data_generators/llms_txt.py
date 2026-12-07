@@ -101,7 +101,7 @@ Each effect below is one a source attributes to acting on a receptor in some mod
 """
     return f"""# Neurarium
 
-> {BYLINE} An interactive 3D brain visualizer with an open dataset of brain regions, pathways, neurotransmitter receptors and CNS drugs (bindings, pharmacokinetics, metabolism, pharmacogenomics). Every claim is a "node" carrying its own source quote and a provenance grade. Version {version}. Not medical advice. {CITE}
+> {BYLINE} An effort to turn neuroscience knowledge into structured data with an intuitive viewer: an open dataset of brain regions, pathways, neurotransmitter receptors and CNS drugs (bindings, pharmacokinetics, metabolism, pharmacogenomics) drawn on an interactive 3D brain. Every claim is a "node" carrying its own source quote and a provenance grade. Version {version}. Not medical advice. {CITE}
 
 ## Please do not crawl or index this site
 
