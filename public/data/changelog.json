@@ -1,6 +1,26 @@
 {
   "versions": [
     {
+      "version": "3.204.1",
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Zuclopenthixol now has measured affinities: a Ki of 3.1 nM at D2 and 480 nM at D1. The PDSP database files it under its chemical name cis-clopenthixol, which the join had missed",
+          "commits": [
+            "ae990a17"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "28 drugs (among them fluoxetine, paroxetine, cariprazine, morphine and methylphenidate) no longer claim that a meal has no effect on them. Each was backed only by an instruction such as \"may be taken with or without food\", which says how to take the drug, not what food does to its absorption. Drugs with a measured finding keep it, for example pramipexole (\"AUC unaltered\") and tapentadol (\"differences not clinically significant\")",
+          "commits": [
+            "87edaa46"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.204.0",
       "date": "2026-12-07",
       "entries": [
