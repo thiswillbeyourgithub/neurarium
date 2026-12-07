@@ -57,15 +57,6 @@
     "qid": "69ba4aba"
    },
    {
-    "corpus": "wikipedia_pharm",
-    "page": "acamprosate",
-    "line": "Regardless of the underlying mechanism, ethanol-induced decreases in GABAA receptor sensitivity are believed to contribute to ethanol tolerance, and also may mediate some aspects of physical dependence on ethanol.",
-    "named": [
-     "alcohol_no_effect"
-    ],
-    "qid": "4bb609b2"
-   },
-   {
     "corpus": "stahl",
     "page": 15,
     "line": "Increases abstinence from alcohol",
@@ -173,16 +164,6 @@
      "meal_increases"
     ],
     "qid": "43579845"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62525777",
-    "section": "4.2",
-    "line": "Les comprimés pelliculés de AGOMELATINE ZENTIVA peuvent être pris pendant ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "b7f39822"
    },
    {
     "corpus": "bdpm_rcp",
@@ -648,15 +629,6 @@
    {
     "corpus": "stahl",
     "page": 64,
-    "line": "extended-release capsule and Dyanavel XR formulations can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "12139153"
-   },
-   {
-    "corpus": "stahl",
-    "page": 64,
     "line": "Gastrointestinal acidifying agents (guanethidine, reserpine, glutamic acid, ascorbic acid, fruit juices, etc.) and urinary acidifying agents (ammonium chloride, sodium phosphate, etc.) lower amphetamine plasma levels, so such agents can be useful to administer after an overdose but may also lower therapeutic efficacy of amphetamines",
     "named": [
      "acidic_lowers"
@@ -681,20 +653,9 @@
     "corpus": "bdpm_rcp",
     "page": "60031071",
     "section": "4.2",
-    "line": "Schizophrénie : la posologie initiale recommandée d’ARIPIPRAZOLE SANDOZ est de 10 mg/jour ou 15 mg/jour avec une posologie d’entretien de 15 mg/jour, en une seule prise, pendant ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "15ecfc73"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60031071",
-    "section": "4.2",
     "line": "Episodes maniaques dans les troubles bipolaires de type I : la posologie initiale recommandée pour ARIPIPRAZOLE SANDOZ est de 15 mg une fois par jour pendant ou en dehors des repas, en monothérapie ou en association (voir rubrique 5.1). Certains patients peuvent recevoir une dose plus élevée. La dose quotidienne maximale ne doit pas dépasser 30 mg.",
     "named": [
-     "meal_increases",
-     "meal_no_effect"
+     "meal_increases"
     ],
     "qid": "2deda0eb"
    },
@@ -943,31 +904,12 @@
   "candidates": [
    {
     "corpus": "stahl",
-    "page": 122,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
-   {
-    "corpus": "stahl",
     "page": 123,
     "line": "Food does not affect absorption",
     "named": [
      "meal_no_effect"
     ],
     "qid": "f8f70170"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-003841",
-    "section": "4.2",
-    "line": "Voie orale. Les comprimés pelliculés peuvent être administrés avec ou sans aliments.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "837a354b"
    }
   ]
  },
@@ -1109,16 +1051,6 @@
    {
     "corpus": "bdpm_rcp",
     "page": "64556383",
-    "section": "4.2",
-    "line": "ZYBAN L.P. peut être pris au cours ou en dehors des repas (voir rubriques 4.5 et 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "3dbf561c"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64556383",
     "section": "4.5",
     "line": "Bien que les données cliniques n'aient pas mis en évidence d'interaction pharmacocinétique entre le bupropion et l'alcool, de rares cas d'effets indésirables neuropsychiatriques ou de tolérance diminuée à l'alcool ont été rapportés chez des patients ayant ingéré de l'alcool durant le traitement. La consommation d'alcool durant le traitement par ZYBAN L.P. devra être limitée voire évitée.",
     "named": [
@@ -1173,22 +1105,12 @@
     "qid": "3f74b709"
    },
    {
-    "corpus": "stahl",
-    "page": 140,
-    "line": "Absorption is affected by food, so administration with or without food should be consistent",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "296f52c3"
-   },
-   {
     "corpus": "bdpm_rcp",
     "page": "61964472",
     "section": "4.2",
     "line": "L’alimentation augmente la biodisponibilité de la buspirone. La buspirone devrait être prise chaque jour au même moment et dans les mêmes conditions, c’est-à-dire avec ou sans nourriture.",
     "named": [
-     "meal_increases",
-     "meal_no_effect"
+     "meal_increases"
     ],
     "qid": "c2f120f1"
    },
@@ -1408,25 +1330,6 @@
   "name": "Cariprazine",
   "candidates": [
    {
-    "corpus": "stahl",
-    "page": 156,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-002770",
-    "section": "4.2",
-    "line": "Reagila est à prendre par voie orale, une fois par jour, à la même heure de la journée, avec ou sans nourriture.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "1f87aa72"
-   },
-   {
     "corpus": "bdpm_rcp",
     "page": "EMEA-H-C-002770",
     "section": "4.2",
@@ -1445,16 +1348,6 @@
      "grapefruit_avoid"
     ],
     "qid": "622f0cf7"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-002770",
-    "section": "5.2",
-    "line": "La cariprazine peut être administrée avec ou sans nourriture.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "23df176d"
    }
   ]
  },
@@ -1484,15 +1377,6 @@
  "chlorpromazine": {
   "name": "Chlorpromazine",
   "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 169,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
    {
     "corpus": "stahl",
     "page": 170,
@@ -1549,15 +1433,6 @@
      "alcohol_potentiates"
     ],
     "qid": "19756183"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "citalopram",
-    "line": "It can be taken with or without food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "347992bb"
    },
    {
     "corpus": "wikipedia_pharm",
@@ -1684,26 +1559,6 @@
      "alcohol_potentiates"
     ],
     "qid": "84259bfe"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62905911",
-    "section": "4.2",
-    "line": "La posologie habituelle chez l'adulte est de 5 à 30 mg par jour, soit .½ à 3 comprimés par jour. Les comprimés peuvent être pris entiers ou écrasés dans une compote de pommes. Les comprimés à 10 mg peuvent être coupés en 2 moitiés égales de 5 mg. Le traitement peut être pris pendant ou en dehors des repas (voir rubrique 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "29528e7c"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62905911",
-    "section": "4.2",
-    "line": "Les comprimés peuvent être pris entiers ou écrasés dans une compote de pommes. Les comprimés à 10 mg peuvent être coupés en 2 moitiés égales de 5 mg. Le traitement peut être pris pendant ou en dehors des repas (voir rubrique 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "6978a54c"
    },
    {
     "corpus": "bdpm_rcp",
@@ -2349,16 +2204,6 @@
    {
     "corpus": "bdpm_rcp",
     "page": "67801165",
-    "section": "4.2",
-    "line": "QUVIVIQ peut être pris avec ou sans nourriture. Cependant, la prise de QUVIVIQ peu après un repas copieux peut réduire l'effet sur l'endormissement (voir rubrique 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "c57d5789"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67801165",
     "section": "4.5",
     "line": "Chez des sujets sains, la prise concomitante d'alcool a entraîné une absorption prolongée du daridorexant (tmax augmentée de 1,25 h). L'exposition au daridorexant (Cmax et ASC) et la t1Ú2 n'ont pas été modifiées.",
     "named": [
@@ -2444,15 +2289,6 @@
    },
    {
     "corpus": "stahl",
-    "page": 240,
-    "line": "Extended-release formulation can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "7970b45b"
-   },
-   {
-    "corpus": "stahl",
     "page": 241,
     "line": "May be additive sedative effects if deutetrabenazine is given concomitantly with alcohol or other sedating drugs",
     "named": [
@@ -2485,8 +2321,7 @@
     "section": "4.2",
     "line": "Les comprimés à libération prolongée peuvent être pris avec ou sans nourriture. Pour préserver les propriétés de libération prolongée, les comprimés doivent être avalés entiers avec de l’eau, sans être mâchés, écrasés ou coupés.",
     "named": [
-     "meal_delays",
-     "meal_no_effect"
+     "meal_delays"
     ],
     "qid": "b547193e"
    },
@@ -2531,15 +2366,6 @@
      "caffeine_changes"
     ],
     "qid": "a034b571"
-   },
-   {
-    "corpus": "stahl",
-    "page": 248,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
    },
    {
     "corpus": "stahl",
@@ -3115,15 +2941,6 @@
     "qid": "163990b5"
    },
    {
-    "corpus": "stahl",
-    "page": 272,
-    "line": "Namzaric can be taken with or without food, whole, or sprinkled on applesauce;",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "75045269"
-   },
-   {
     "corpus": "dailymed",
     "page": "de96349a-5fee-4de9-921c-e453d44b3203",
     "line": "The rate and extent of absorption of donepezil hydrochloride tablets are not influenced by food.",
@@ -3266,8 +3083,7 @@
     "section": "4.2",
     "line": "La posologie initiale recommandée chez les patients présentant un trouble anxiété généralisée est de 30 mg une fois par jour, à prendre au cours ou en dehors des repas. Chez les patients ayant une réponse insuffisante, la dose devra être augmentée à 60 mg, qui est la dose d’entretien habituelle chez la plupart des patients.",
     "named": [
-     "meal_increases",
-     "meal_no_effect"
+     "meal_increases"
     ],
     "qid": "b39e8513"
    }
@@ -3654,21 +3470,12 @@
    {
     "corpus": "bdpm_rcp",
     "page": "60338857",
-    "section": "4.2",
-    "line": "La fluoxétine peut être administrée en une seule ou plusieurs prises journalières, pendant ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "72f343c2"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60338857",
     "section": "4.5",
     "line": "Au cours de tests spécifiques, la fluoxétine n’a pas entraîné d’élévation de l’alcoolémie ou d’augmentation des effets de l’alcool. Toutefois, l’alcool est déconseillé lors d’un traitement par ISRS.",
     "named": [
      "alcohol_potentiates",
-     "alcohol_avoid"
+     "alcohol_avoid",
+     "alcohol_no_effect"
     ],
     "qid": "9145178f"
    },
@@ -3816,6 +3623,16 @@
      "caffeine_changes"
     ],
     "qid": "0a853392"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60439525",
+    "section": "5.2",
+    "line": "La prise concomitante de nourriture n’influence pas la pharmacocinétique de la fluvoxamine.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "5286c17b"
    }
   ]
  },
@@ -4002,8 +3819,7 @@
     "section": "4.2",
     "line": "La guanfacine peut être prise au cours ou en dehors des repas, mais ne doit pas être administrée avec des repas à haute teneur en graisses en raison de l’augmentation de l’exposition (voir rubriques 4.5 et 5.2).",
     "named": [
-     "meal_increases",
-     "meal_no_effect"
+     "meal_increases"
     ],
     "qid": "be47e07b"
    },
@@ -4308,15 +4124,6 @@
    {
     "corpus": "stahl",
     "page": 418,
-    "line": "the tablet will disintegrate rapidly and can be swallowed with or without food or water",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "60ab58e7"
-   },
-   {
-    "corpus": "stahl",
-    "page": 418,
     "line": "bioavailability not affected by food",
     "named": [
      "meal_no_effect"
@@ -4408,6 +4215,16 @@
      "meal_no_effect"
     ],
     "qid": "345dc1a9"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60591091",
+    "section": "4.5",
+    "line": "L’importance de l’absorption du lévétiracétam n’a pas été modifiée par la consommation d’aliments, mais le taux d’absorption a été légèrement réduit.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "7705f814"
    }
   ]
  },
@@ -4459,15 +4276,6 @@
  "levomilnacipran": {
   "name": "Levomilnacipran",
   "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 432,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
    {
     "corpus": "stahl",
     "page": 433,
@@ -4551,30 +4359,11 @@
    {
     "corpus": "stahl",
     "page": 439,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
-   {
-    "corpus": "stahl",
-    "page": 439,
     "line": "Gastrointestinal acidifying agents (guanethidine, reserpine, glutamic acid, ascorbic acid, fruit juices, etc.) and urinary acidifying agents (ammonium chloride, sodium phosphate, etc.) lower amphetamine plasma levels, so such agents can be useful to administer after an overdose but may also lower therapeutic efficacy of amphetamines",
     "named": [
      "acidic_lowers"
     ],
     "qid": "78c27254"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64274416",
-    "section": "4.2",
-    "line": "XURTA peut être pris au cours ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "3e2b986e"
    }
   ]
  },
@@ -4713,15 +4502,6 @@
  "lofexidine": {
   "name": "Lofexidine",
   "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 456,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
    {
     "corpus": "stahl",
     "page": 456,
@@ -4893,6 +4673,16 @@
   "name": "Lormetazepam",
   "candidates": [
    {
+    "corpus": "papers",
+    "page": "humpel1982",
+    "line": "The milk specimens were stabilized by the addition of ethanol to a final concentration of 10% (v/v).",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "pdf_page": 1,
+    "qid": "6d2b35b0"
+   },
+   {
     "corpus": "bdpm_rcp",
     "page": "60186584",
     "section": "4.5",
@@ -4966,15 +4756,6 @@
  "lumateperone": {
   "name": "Lumateperone",
   "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 481,
-    "line": "Initial dose 42 mg once daily with or without food;",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "c8c489ff"
-   },
    {
     "corpus": "stahl",
     "page": 482,
@@ -5101,7 +4882,8 @@
     "line": "L’administration concomitante de lurasidone et de jus de pamplemousse n’a pas été étudiée. Le jus de pamplemousse a un effet inhibiteur sur le CYP3A4 et peut entraîner une augmentation des concentrations sériques de lurasidone. La consommation de jus de pamplemousse doit être évitée pendant le traitement par lurasidone.",
     "named": [
      "grapefruit_raises",
-     "grapefruit_avoid"
+     "grapefruit_avoid",
+     "grapefruit_no_effect"
     ],
     "qid": "0776adeb"
    },
@@ -5243,7 +5025,8 @@
     "section": "4.5",
     "line": "Les agonistes/antagonistes adrénergiques, les agonistes/antagonistes aux opiacés, les antidépresseurs, les inhibiteurs de la prostaglandine, le tryptophane et l’alcool affectent la sécrétion endogène de mélatonine par l’épiphyse, mais n’affectent pas le métabolisme de la mélatonine. On ignore si ces interactions sont cliniquement significatives.",
     "named": [
-     "alcohol_potentiates"
+     "alcohol_potentiates",
+     "alcohol_no_effect"
     ],
     "qid": "9b9d17e7"
    },
@@ -5279,25 +5062,6 @@
      "meal_no_effect"
     ],
     "qid": "42bc94db"
-   },
-   {
-    "corpus": "stahl",
-    "page": 504,
-    "line": "Namzaric can be taken with or without food, whole or sprinkled on applesauce;",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "a05eb49d"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60151124",
-    "section": "4.2",
-    "line": "Les comprimés peuvent être pris pendant ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "b9b3ff3e"
    },
    {
     "corpus": "bdpm_rcp",
@@ -5426,20 +5190,6 @@
    }
   ]
  },
- "methylfolate_l": {
-  "name": "Methylfolate L",
-  "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 508,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   }
-  ]
- },
  "methylphenidate_d": {
   "name": "Methylphenidate (D)",
   "candidates": [
@@ -5478,15 +5228,6 @@
      "alcohol_potentiates"
     ],
     "qid": "df5a9423"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "dexmethylphenidate",
-    "line": "d-MPH has a similar side-effect profile to MPH and can be administered without regard to food intake.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "14809e69"
    },
    {
     "corpus": "wikipedia_pharm",
@@ -5569,38 +5310,11 @@
    {
     "corpus": "stahl",
     "page": 519,
-    "line": "should be taken consistently either with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "672fe426"
-   },
-   {
-    "corpus": "stahl",
-    "page": 519,
     "line": "Taking oral formulations with food may delay peak actions for 2–3 hours",
     "named": [
      "meal_delays"
     ],
     "qid": "6d69cc7d"
-   },
-   {
-    "corpus": "stahl",
-    "page": 520,
-    "line": "QuilliChew ER is a chewable tablet and can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "86bb3434"
-   },
-   {
-    "corpus": "stahl",
-    "page": 520,
-    "line": "Jornay PM can be taken with or without food, but should be consistent;",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "c050c1f8"
    },
    {
     "corpus": "stahl",
@@ -5610,16 +5324,6 @@
      "meal_delays"
     ],
     "qid": "45f79752"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60047182",
-    "section": "4.2",
-    "line": "CONCERTA LP peut être administré pendant ou en dehors des repas (voir rubrique 5.2)",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "a1660f9d"
    },
    {
     "corpus": "bdpm_rcp",
@@ -5835,6 +5539,24 @@
    {
     "corpus": "dailymed",
     "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
+    "line": "The presence of food in the stomach has a minimal effect on both the rate and extent of absorption.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "3de3544b"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
+    "line": "Concomitant administration of alcohol (equivalent to 60 g) had a minimal effect on plasma levels of mirtazapine (15 mg) in 6 healthy male subjects.",
+    "named": [
+     "alcohol_no_effect"
+    ],
+    "qid": "a24c495f"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
     "line": "However, the impairment of cognitive and motor skills produced by mirtazapine were shown to be additive with those produced by alcohol.",
     "named": [
      "alcohol_potentiates"
@@ -5851,6 +5573,16 @@
      "alcohol_avoid"
     ],
     "qid": "c59b702a"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "65124914",
+    "section": "5.2",
+    "line": "Après administration orale de NORSET, la mirtazapine, substance active, est rapidement et bien absorbée (biodisponibilité ≈ 50 %), le pic de concentration plasmatique étant atteint en deux heures environ. La prise de nourriture n’a pas d’influence sur la pharmacocinétique de la mirtazapine.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "b673189e"
    }
   ]
  },
@@ -6044,31 +5776,12 @@
   "candidates": [
    {
     "corpus": "stahl",
-    "page": 564,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
-   {
-    "corpus": "stahl",
     "page": 565,
     "line": "Individuals who are not ready to abstain completely from alcohol",
     "named": [
      "alcohol_avoid"
     ],
     "qid": "251866a0"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63957761",
-    "section": "4.2",
-    "line": "La dose maximale de Selincro est d’un comprimé par jour. Selincro peut être pris pendant ou en dehors des repas (voir rubrique 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "518a7f0c"
    },
    {
     "corpus": "bdpm_rcp",
@@ -6270,15 +5983,6 @@
     "qid": "1efa5c33"
    },
    {
-    "corpus": "wikipedia_pharm",
-    "page": "nitrazepam",
-    "line": "Therefore, nitrazepam can be taken with or without food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "07f6ecfe"
-   },
-   {
     "corpus": "bdpm_rcp",
     "page": "66205536",
     "section": "4.5",
@@ -6374,6 +6078,16 @@
      "alcohol_potentiates"
     ],
     "qid": "880d38ee"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60126594",
+    "section": "5.2",
+    "line": "L’olanzapine est bien absorbée après administration orale, les concentrations plasmatiques maximales étant atteintes dans un délai de 5 à 8 heures. L’absorption n’est pas influencée par la présence d’aliments. La biodisponibilité orale absolue par rapport à l’administration intraveineuse n’a pas été déterminée.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "95381cbc"
    }
   ]
  },
@@ -6513,16 +6227,6 @@
    {
     "corpus": "bdpm_rcp",
     "page": "61556061",
-    "section": "4.2",
-    "line": "TRILEPTAL peut être pris avec ou sans aliments.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "e95a02d1"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61556061",
     "section": "4.4",
     "line": "La prudence est recommandée en cas de consommation d’alcool lors d'un traitement par TRILEPTAL car il y a risque de potentialisation des effets sédatifs.",
     "named": [
@@ -6584,19 +6288,9 @@
    {
     "corpus": "dailymed",
     "page": "71985eb4-07df-41c9-8b9a-85f39e92b7d0",
-    "line": "Clinical trials establishing the safety and efficacy of paliperidone were carried out in subjects without regard to the timing of meals.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "49dd6bf1"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "71985eb4-07df-41c9-8b9a-85f39e92b7d0",
     "line": "While paliperidone can be taken without regard to food, the presence of food at the time of paliperidone administration may increase exposure to paliperidone [see Dosage and Administration ( 2.3 )] .",
     "named": [
-     "meal_increases",
-     "meal_no_effect"
+     "meal_increases"
     ],
     "qid": "0374e60f"
    }
@@ -6655,15 +6349,6 @@
  "paroxetine": {
   "name": "Paroxetine",
   "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 635,
-    "line": "should be administered as a single dose in the morning, with or without food;",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "c5184fa3"
-   },
    {
     "corpus": "stahl",
     "page": 636,
@@ -6742,16 +6427,6 @@
    {
     "corpus": "bdpm_rcp",
     "page": "61849146",
-    "section": "4.2",
-    "line": "Fycompa doit être pris par voie orale une fois par jour au coucher. Il peut être pris avec ou sans aliments (voir rubrique 5.2). Le comprimé doit être avalé entier à l’aide d’un verre d’eau. Il ne doit pas être croqué, écrasé ou divisé. En l’absence de barre de cassure, les comprimés ne peuvent pas être divisés de façon précise.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "21532883"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61849146",
     "section": "4.5",
     "line": "Les inducteurs puissants du cytochrome P450, tels que la rifampicine et le millepertuis sont susceptibles de diminuer les concentrations du pérampanel et la possibilité d’augmentation des concentrations plasmatiques des métabolites réactifs en leur présence n’a pas été exclue. Le felbamate a diminué les concentrations de certains médicaments et pourrait également diminuer celles du pérampanel.",
     "named": [
@@ -6766,7 +6441,8 @@
     "line": "Après administration orale, le pérampanel est facilement absorbé, sans signe d’effet de premier passage hépatique important. L’administration de comprimés de pérampanel avec un repas riche en graisses n’a pas eu d’effet sur l’exposition plasmatique maximale (Cmax) ou sur l’exposition totale (ASC0-inf) au pérampanel. Le tmax a été prolongé d’environ 1 heure par rapport à l’administration à jeun.",
     "named": [
      "meal_increases",
-     "meal_delays"
+     "meal_delays",
+     "meal_no_effect"
     ],
     "qid": "b92de726"
    }
@@ -6954,20 +6630,6 @@
    }
   ]
  },
- "phenterminetopiramate": {
-  "name": "Phentermine–Topiramate",
-  "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 660,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   }
-  ]
- },
  "phenytoin": {
   "name": "Phenytoin",
   "candidates": [
@@ -6986,15 +6648,6 @@
  "pimavanserin": {
   "name": "Pimavanserin",
   "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 666,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
    {
     "corpus": "stahl",
     "page": 667,
@@ -7198,16 +6851,6 @@
    {
     "corpus": "bdpm_rcp",
     "page": "61129497",
-    "section": "4.2",
-    "line": "Les comprimés sont à prendre par voie orale avec de l’eau au cours ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "11b37f3d"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61129497",
     "section": "4.5",
     "line": "En raison de possibles effets additifs, il est recommandé d’utiliser le pramipexole avec prudence en association avec d’autres médicaments sédatifs ou l’alcool (voir rubriques 4.4, 4.7 et 4.8).",
     "named": [
@@ -7323,15 +6966,6 @@
    {
     "corpus": "stahl",
     "page": 691,
-    "line": "May be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "b81858c2"
-   },
-   {
-    "corpus": "stahl",
-    "page": 691,
     "line": "May add to or potentiate the sedative effects of oxycodone, lorazepam, and alcohol",
     "named": [
      "alcohol_potentiates"
@@ -7438,15 +7072,6 @@
      "caffeine_changes"
     ],
     "qid": "49b5eae9"
-   },
-   {
-    "corpus": "stahl",
-    "page": 696,
-    "line": "For extended-release capsules, give once daily at bedtime consistently, with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "e19cf736"
    }
   ]
  },
@@ -7597,15 +7222,6 @@
     "qid": "a7c102d7"
    },
    {
-    "corpus": "dailymed",
-    "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
-    "line": "Thus, risperidone can be given with or without meals.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "5ee7cc57"
-   },
-   {
     "corpus": "bdpm_rcp",
     "page": "60260497",
     "section": "4.2",
@@ -7624,6 +7240,16 @@
      "alcohol_potentiates"
     ],
     "qid": "8b25009b"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60260497",
+    "section": "4.5",
+    "line": "La nourriture n’a pas d’incidence sur l'absorption de RISPERDAL.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "ac0fe134"
    }
   ]
  },
@@ -7918,20 +7544,6 @@
    }
   ]
  },
- "serdexmethylphenidate": {
-  "name": "Serdexmethylphenidate",
-  "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 757,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   }
-  ]
- },
  "sertraline": {
   "name": "Sertraline",
   "candidates": [
@@ -8029,7 +7641,8 @@
     "line": "La prise de trois verres de jus de pamplemousse par jour a augmenté les taux plasmatiques de sertraline d’environ 100 % dans une étude croisée sur huit sujets sains japonais. L’interaction avec les autres inhibiteurs du CYP 3A4 n’a pas été établie. Par conséquent, la consommation de jus de pamplemousse doit être évitée pendant le traitement par la sertraline (voir rubrique 4.4).",
     "named": [
      "grapefruit_raises",
-     "grapefruit_avoid"
+     "grapefruit_avoid",
+     "grapefruit_no_effect"
     ],
     "qid": "35da22d8"
    },
@@ -8074,15 +7687,6 @@
      "meal_delays"
     ],
     "qid": "20378943"
-   },
-   {
-    "corpus": "stahl",
-    "page": 776,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
    },
    {
     "corpus": "dailymed",
@@ -8260,16 +7864,6 @@
    {
     "corpus": "bdpm_rcp",
     "page": "64617815",
-    "section": "4.2",
-    "line": "Sunosi peut être pris avec ou sans nourriture.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "149173b4"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64617815",
     "section": "5.2",
     "line": "La biodisponibilité orale du solriamfetol est d’environ 95 %, avec un pic plasmatique atteint après un temps médian (Tmax) de 2 heures (1,25 à 3 heures) après administration à jeun.",
     "named": [
@@ -8361,7 +7955,8 @@
     "page": "suvorexant",
     "line": "Taking suvorexant with food does not modify suvorexant peak levels or area-under-the-curve levels (overall exposure) but does delay the time to peak concentrations by about 1.5 hours.",
     "named": [
-     "meal_delays"
+     "meal_delays",
+     "meal_no_effect"
     ],
     "qid": "4dd825ed"
    },
@@ -8479,15 +8074,6 @@
    {
     "corpus": "wikipedia_pharm",
     "page": "temazepam",
-    "line": "A 1993 British study found temazepam to have the highest number of deaths per million prescriptions among medications commonly prescribed in the 1980s (11.9, versus 5.9 for benzodiazepines overall, taken with or without alcohol).",
-    "named": [
-     "alcohol_no_effect"
-    ],
-    "qid": "04a34815"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "temazepam",
     "line": "The increase in use of heroin, often mixed with other drugs, which most often included temazepam, diazepam, and alcohol, was a major factor in the increase in drug-related deaths in Glasgow and Edinburgh in 1990–1992.",
     "named": [
      "alcohol_potentiates"
@@ -8525,15 +8111,6 @@
      "meal_no_effect"
     ],
     "qid": "c97508b8"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "62463044",
-    "line": "La tétrabénazine peut donc être administrée pendant ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "a77fb0ce"
    },
    {
     "corpus": "bdpm_rcp",
@@ -8691,6 +8268,16 @@
     "qid": "d0769c46"
    },
    {
+    "corpus": "papers",
+    "page": "zheng2014",
+    "line": "pharmacokinetics of the antidepressant tianeptine and its main metabolite in healthy humans – influence of alcohol co-administration.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "pdf_page": 7,
+    "qid": "d018ad01"
+   },
+   {
     "corpus": "bdpm_rcp",
     "page": "65411280",
     "section": "4.4",
@@ -8787,16 +8374,6 @@
    {
     "corpus": "bdpm_rcp",
     "page": "61913385",
-    "section": "4.2",
-    "line": "EPITOMAX peut être administré sans tenir compte des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "10a73673"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61913385",
     "section": "4.4",
     "line": "Une hydratation adéquate au cours du traitement par topiramate est très importante. L’hydratation peut diminuer le risque de néphrolithiase (voir ci-dessous). Une hydratation adéquate avant et pendant des activités telles que l’exercice physique ou l’exposition à des températures élevées peut diminuer le risque d’effets indésirables liés à la chaleur (voir rubrique 4.8).",
     "named": [
@@ -8810,7 +8387,8 @@
     "section": "4.5",
     "line": "L’administration concomitante d’EPITOMAX et d’alcool ou d’autres agents dépresseurs du système nerveux central (SNC) n’a pas été étudiée au cours d’essais cliniques. Il est recommandé de ne pas administrer EPITOMAX concomitamment à de l’alcool ou à d’autres agents dépresseurs du SNC.",
     "named": [
-     "alcohol_potentiates"
+     "alcohol_potentiates",
+     "alcohol_no_effect"
     ],
     "qid": "22e289e5"
    },
@@ -8830,10 +8408,19 @@
     "section": "5.2",
     "line": "Le topiramate n’est pas un inducteur enzymatique puissant, il peut être administré indépendamment des repas, et un contrôle des concentrations plasmatiques n’est pas nécessaire.",
     "named": [
-     "meal_decreases",
-     "meal_no_effect"
+     "meal_decreases"
     ],
     "qid": "80c795e7"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61913385",
+    "section": "5.2",
+    "line": "Sur la base de la mesure de la radioactivité retrouvée dans l’urine, le taux moyen d’absorption d’une dose orale de 100 ml de 14C-topiramate était d’au moins 81 %. La nourriture n’a pas d’effet cliniquement significatif sur la biodisponibilité du topiramate.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "950a76c6"
    }
   ]
  },
@@ -9062,20 +8649,6 @@
    }
   ]
  },
- "valbenazine": {
-  "name": "Valbenazine",
-  "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 872,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   }
-  ]
- },
  "valproate": {
   "name": "Valproate",
   "candidates": [
@@ -9143,20 +8716,11 @@
    {
     "corpus": "bdpm_rcp",
     "page": "62500507",
-    "section": "4.2",
-    "line": "La varénicline doit être administrée par voie orale et les comprimés doivent être avalés entiers avec de l’eau. La varénicline peut être prise au cours ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "ffa91de8"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62500507",
     "section": "4.5",
     "line": "Les données cliniques sur une interaction potentielle entre l’alcool et la varénicline sont limitées. Depuis la commercialisation, des cas d’augmentation des effets toxiques de l’alcool ont été rapportés chez des patients traités par varénicline. Une relation de cause à effet entre ces événements et l’utilisation de la varénicline n’a pas été établie.",
     "named": [
-     "alcohol_potentiates"
+     "alcohol_potentiates",
+     "alcohol_no_effect"
     ],
     "qid": "ff6c6580"
    }
@@ -9182,6 +8746,15 @@
      "meal_no_effect"
     ],
     "qid": "f8f70170"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "68880233",
+    "line": "Les aliments n’affectent pas la biodisponibilité de la venlafaxine et de l’ODV.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "61a94d2f"
    },
    {
     "corpus": "bdpm_rcp",
@@ -9306,15 +8879,6 @@
      "meal_delays"
     ],
     "qid": "e97856ff"
-   },
-   {
-    "corpus": "stahl",
-    "page": 901,
-    "line": "Can be given with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "d08f0dd1"
    }
   ]
  },
@@ -9340,25 +8904,6 @@
     "qid": "28faaec3"
    },
    {
-    "corpus": "stahl",
-    "page": 907,
-    "line": "Can be taken with or without food",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "abb5d330"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60316362",
-    "section": "4.2",
-    "line": "Brintellix doit être administré par voie orale. Les comprimés pelliculés peuvent être pris avec ou sans aliments.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "3edc7e11"
-   },
-   {
     "corpus": "bdpm_rcp",
     "page": "60316362",
     "section": "4.5",
@@ -9377,20 +8922,6 @@
      "caffeine_changes"
     ],
     "qid": "c3ae9b7b"
-   }
-  ]
- },
- "xanomeline": {
-  "name": "Xanomeline",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "8f0e73bf-6025-44f6-ab64-0983322de0df",
-    "line": "The steady-state pharmacokinetics of metformin were comparable when administered with or without 60 mg extended-release trospium chloride once daily under fasted conditions.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "02e49f07"
    }
   ]
  },
@@ -9591,16 +9122,6 @@
      "caffeine_changes"
     ],
     "qid": "921ee3b7"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61207572",
-    "section": "4.2",
-    "line": "ZONISAMIDE NEURAXPHARM peut être pris au cours ou en dehors des repas (voir rubrique 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "10aac2a0"
    }
   ]
  },
@@ -9973,16 +9494,6 @@
      "meal_no_effect"
     ],
     "qid": "518cef82"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60203418",
-    "section": "4.2",
-    "line": "RASAGILINE ARROW peut être pris pendant ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "a147d752"
    }
   ]
  },
@@ -10073,8 +9584,7 @@
     "section": "4.2",
     "line": "L’alimentation peut augmenter les niveaux de cannabidiol ; par conséquent, il doit être pris dans les mêmes conditions, avec ou sans aliments, y compris en cas de régime cétogène. En cas de prise avec des aliments, une composition alimentaire similaire doit être envisagée, si possible (voir rubrique 5.2).",
     "named": [
-     "meal_increases",
-     "meal_no_effect"
+     "meal_increases"
     ],
     "qid": "fbbceb0a"
    },
@@ -10124,16 +9634,6 @@
      "salt_changes"
     ],
     "qid": "d231ff7a"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60328261",
-    "section": "4.2",
-    "line": "ACTISKENAN peut être pris au cours ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "ce784a8e"
    },
    {
     "corpus": "bdpm_rcp",
@@ -10391,15 +9891,6 @@
      "meal_increases"
     ],
     "qid": "0cecb7c2"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "5b769a76-5ca5-b2e9-e063-6394a90a1b1b",
-    "line": "Tapentadol may be given with or without food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "36301a60"
    }
   ]
  },
@@ -10653,14 +10144,13 @@
     "qid": "dee0dff7"
    },
    {
-    "corpus": "bdpm_rcp",
+    "corpus": "bdpm",
     "page": "60575525",
-    "section": "4.2",
-    "line": "Le lacosamide sous forme de comprimé pelliculé est à usage oral. Il peut être pris avec ou sans nourriture.",
+    "line": "Les aliments n’affectent pas le taux et l’importance de l’absorption.",
     "named": [
      "meal_no_effect"
     ],
-    "qid": "5622f7dd"
+    "qid": "8cf0f924"
    },
    {
     "corpus": "bdpm_rcp",
@@ -10678,7 +10168,8 @@
     "section": "5.2",
     "line": "Après administration orale, la concentration plasmatique du lacosamide sous forme inchangée augmente rapidement et la Cmax est atteinte environ 0,5 à 4 heures après l’administration. Les aliments n’affectent pas le taux et l’importance de l’absorption.",
     "named": [
-     "meal_increases"
+     "meal_increases",
+     "meal_no_effect"
     ],
     "qid": "7e8fd600"
    }
@@ -10732,16 +10223,6 @@
      "meal_delays"
     ],
     "qid": "1a60fab0"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60632830",
-    "section": "4.2",
-    "line": "Les comprimés pelliculés de brivaracétam doivent être avalés entiers avec du liquide, et peuvent être pris au cours ou en dehors des repas (voir rubrique 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "2d18bd3a"
    },
    {
     "corpus": "bdpm_rcp",
@@ -10834,15 +10315,6 @@
    {
     "corpus": "wikipedia_pharm",
     "page": "entacapone",
-    "line": "Entacapone is an orally active drug that can be taken with or without food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "7073119a"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "entacapone",
     "line": "Use of entacapone in the presence of diarrhea can also be associated with weight loss , low potassium levels, and dehydration .",
     "named": [
      "salt_changes"
@@ -10870,14 +10342,13 @@
     "qid": "eb329d12"
    },
    {
-    "corpus": "bdpm_rcp",
+    "corpus": "bdpm",
     "page": "65562898",
-    "section": "4.2",
-    "line": "L’entacapone peut être pris avec ou sans aliments (voir rubrique 5.2).",
+    "line": "La nourriture n’a pas d’influence significative sur l’absorption de l’entacapone.",
     "named": [
      "meal_no_effect"
     ],
-    "qid": "46757745"
+    "qid": "cc33a51c"
    }
   ]
  },
@@ -10892,26 +10363,6 @@
      "meal_decreases"
     ],
     "qid": "ae8b32db"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67077388",
-    "section": "4.2",
-    "line": "Tasmar est administré par voie orale en trois prises quotidiennes. Tasmar peut être pris pendant ou en dehors des repas (voir rubrique 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "ff0cfa12"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67077388",
-    "section": "4.2",
-    "line": "La première prise de Tasmar de la journée doit être associée à la première prise quotidienne de la lévodopa ; les prises suivantes doivent être administrées environ 6 et 12 heures après. Tasmar peut être pris pendant ou en dehors des repas (voir rubrique 5.2).",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "0a641441"
    }
   ]
  },
@@ -10956,15 +10407,6 @@
      "meal_no_effect"
     ],
     "qid": "6e6e72df"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
-    "line": "In clinical trials, rizatriptan benzoate tablets were administered without regard to food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "afd58d86"
    },
    {
     "corpus": "bdpm_rcp",
@@ -11027,21 +10469,6 @@
    }
   ]
  },
- "rimegepant": {
-  "name": "Rimegepant",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "65899221",
-    "section": "4.2",
-    "line": "VYDURA peut être pris au cours ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "4f8b3ba6"
-   }
-  ]
- },
  "phentermine": {
   "name": "Phentermine",
   "candidates": [
@@ -11059,16 +10486,6 @@
  "fenfluramine": {
   "name": "Fenfluramine",
   "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62154820",
-    "section": "4.2",
-    "line": "Fintepla doit être administré par voie orale. Fintepla peut être pris avec ou sans nourriture. Fintepla est compatible avec les sondes gastriques et nasogastriques disponibles dans le commerce (voir rubrique 6.6). Fintepla contient une quantité très limitée de glucides digestibles et est compatible avec un régime cétogène.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "e230dc32"
-   },
    {
     "corpus": "bdpm_rcp",
     "page": "62154820",
@@ -11426,11 +10843,11 @@
     "corpus": "bdpm_rcp",
     "page": "63927729",
     "section": "4.2",
-    "line": "L’acétate d’eslicarbazépine peut être pris au cours ou en dehors des repas.",
+    "line": "Les patients qui n’arrivent pas à avaler les comprimés entiers peuvent les écraser et les mélanger à de l’eau ou à des aliments semi-liquides, tels que de la compote de pommes, juste avant leur administration par voie orale.",
     "named": [
      "meal_no_effect"
     ],
-    "qid": "5a155b1f"
+    "qid": "a69f53d7"
    }
   ]
  },
@@ -11786,15 +11203,6 @@
      "meal_delays"
     ],
     "qid": "2acfb967"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "a511a531-112e-43f8-a43f-5334b0efe979",
-    "line": "In Study 1, ONGENTYS was administered without regard to food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "66deafc6"
    }
   ]
  },
@@ -11847,6 +11255,15 @@
      "meal_no_effect"
     ],
     "qid": "3808aff6"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60223278",
+    "line": "La prise d’aliments n’affecte pas la vitesse et le degré d’absorption du felbamate.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "ab119fd5"
    },
    {
     "corpus": "bdpm_rcp",
@@ -11979,16 +11396,6 @@
    {
     "corpus": "bdpm_rcp",
     "page": "66046596",
-    "section": "4.2",
-    "line": "ATANTO peut être pris avec ou sans aliments.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "1ea43a0f"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "66046596",
     "section": "5.2",
     "line": "La pharmacocinétique de l’aprépitant est non linéaire sur l’éventail des doses cliniques. Chez le jeune adulte sain, l’augmentation de l’ASC0-∞ a été de 26 % supérieure à la proportionnalité de la dose, pour des doses uniques de 80 et de 125 mg administrées non à jeun.",
     "named": [
@@ -12050,15 +11457,6 @@
     "qid": "f3b3f8e9"
    },
    {
-    "corpus": "dailymed",
-    "page": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
-    "line": "Eletriptan Hydrobromide Tablets can be taken with or without food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "19346720"
-   },
-   {
     "corpus": "bdpm",
     "page": "63476564",
     "line": "L'ASC et la Cmax de l'élétriptan ont augmenté d'environ 20 à 30 % lors d'une administration orale au cours d'un repas riche en graisses.",
@@ -12106,16 +11504,6 @@
      "meal_no_effect"
     ],
     "qid": "827622c2"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64165648",
-    "section": "4.2",
-    "line": "Les comprimés peuvent être pris avec ou sans nourriture.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "e828b00d"
    }
   ]
  },
@@ -12169,30 +11557,11 @@
    {
     "corpus": "dailymed",
     "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
-    "line": "Lasmiditan was administered without regard to food in clinical efficacy studies.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "15153b0d"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
     "line": "Daily dosing of lasmiditan did not alter the PK of midazolam, caffeine, or tolbutamide, which are substrates of CYP3A, CYP1A2, and CYP2C9, respectively.",
     "named": [
      "caffeine_changes"
     ],
     "qid": "adfc2fe6"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005332",
-    "section": "4.2",
-    "line": "Le lasmiditan peut être pris avec ou sans nourriture.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "bd4b9052"
    },
    {
     "corpus": "bdpm_rcp",
@@ -12218,15 +11587,6 @@
      "meal_delays"
     ],
     "qid": "8d47e0a6"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "36106b14-d410-4faf-a361-2871de8198c3",
-    "line": "UBRELVY was administered without regard to food in clinical efficacy studies",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "232dca6f"
    }
   ]
  },
@@ -12236,21 +11596,10 @@
    {
     "corpus": "bdpm_rcp",
     "page": "67880725",
-    "section": "4.2",
-    "line": "Les comprimés peuvent être pris au cours ou en dehors des repas.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "7ac6a844"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67880725",
     "section": "5.2",
     "line": "Après administration d’atogépant avec un repas à haute teneur en lipides, l’ASC et la Cmax étaient diminuées d’environ 18 % et 22 % respectivement, sans effet observé sur le temps médian jusqu’à la concentration plasmatique maximale de l’atogépant. Dans les études d’efficacité clinique, l’atogépant était pris au cours ou en dehors des repas.",
     "named": [
-     "meal_decreases",
-     "meal_no_effect"
+     "meal_decreases"
     ],
     "qid": "fe103e2f"
    }

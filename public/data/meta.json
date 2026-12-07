@@ -12156,9 +12156,7 @@
         "62154820": "https://www.ema.europa.eu/fr/documents/product-information/fintepla-epar-product-information_fr.pdf",
         "62205873": "https://www.ema.europa.eu/fr/documents/product-information/inovelon-epar-product-information_fr.pdf",
         "62847721": "https://www.ema.europa.eu/fr/documents/product-information/ongentys-epar-product-information_fr.pdf",
-        "63957761": "https://www.ema.europa.eu/fr/documents/product-information/selincro-epar-product-information_fr.pdf",
         "64617815": "https://www.ema.europa.eu/fr/documents/product-information/sunosi-epar-product-information_fr.pdf",
-        "65899221": "https://www.ema.europa.eu/fr/documents/product-information/vydura-epar-product-information_fr.pdf",
         "67077388": "https://www.ema.europa.eu/fr/documents/product-information/tasmar-epar-product-information_fr.pdf",
         "67801165": "https://www.ema.europa.eu/fr/documents/product-information/quviviq-epar-product-information_fr.pdf",
         "67880725": "https://www.ema.europa.eu/fr/documents/product-information/aquipta-epar-product-information_fr.pdf",
@@ -12171,7 +12169,6 @@
         "EMEA-H-C-003841": "https://www.ema.europa.eu/fr/documents/product-information/rxulti-epar-product-information_fr.pdf",
         "EMEA-H-C-005332": "https://www.ema.europa.eu/fr/documents/product-information/rayvow-epar-product-information_fr.pdf",
         "EMEA-H-C-005825": "https://www.ema.europa.eu/fr/documents/product-information/ztalmy-epar-product-information_fr.pdf",
-        "EMEA-H-C-006371": "https://www.ema.europa.eu/fr/documents/product-information/austedo-epar-product-information_fr.pdf",
         "EMEA-H-C-006488": "https://www.ema.europa.eu/fr/documents/product-information/zurzuvae-epar-product-information_fr.pdf"
       }
     },
@@ -13027,8 +13024,8 @@
         "unknown": 0
       },
       "drug_food_interactions": {
-        "total": 567,
-        "verified": 567,
+        "total": 539,
+        "verified": 539,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13358,15 +13355,15 @@
       }
     },
     "nodes": {
-      "total": 13628,
-      "verified": 12760,
+      "total": 13600,
+      "verified": 12732,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 13209,
+      "backed": 13181,
       "pct_backed": 97
     },
     "ki_coverage": {

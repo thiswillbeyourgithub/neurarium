@@ -72,12 +72,6 @@
       "corpus": "bdpm_rcp",
       "page": "62525777",
       "provenance": "verified",
-      "quote": "Les comprimés pelliculés de AGOMELATINE ZENTIVA peuvent être pris pendant ou en dehors des repas."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "62525777",
-      "provenance": "verified",
       "quote": "La prise alimentaire (repas standard ou riche en graisses) ne modifie pas la biodisponibilité ni le taux d'absorption. La variabilité de l’exposition est augmentée avec une alimentation riche en graisses."
      }
     ]
@@ -175,12 +169,6 @@
       "page": "6fa380c4-c885-4743-85bf-88819ae68645",
       "provenance": "verified",
       "quote": "food does not affect pharmacokinetics."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "64165648",
-      "provenance": "verified",
-      "quote": "Les comprimés peuvent être pris avec ou sans nourriture."
      }
     ]
    }
@@ -453,12 +441,6 @@
       "page": "amphetamine",
       "provenance": "verified",
       "quote": "In general, there is no significant interaction when consuming amphetamine with food, but the pH of gastrointestinal content and urine affects the absorption and excretion of amphetamine, respectively."
-     },
-     {
-      "corpus": "stahl",
-      "page": 64,
-      "provenance": "verified",
-      "quote": "extended-release capsule and Dyanavel XR formulations can be taken with or without food"
      }
     ]
    },
@@ -518,12 +500,6 @@
       "page": "696f9e80-9cae-403b-de9e-078343ce4713",
       "provenance": "verified",
       "quote": "Oral administration of the capsule with a standard high-fat breakfast had no clinically meaningful effect on the bioavailability of aprepitant."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "66046596",
-      "provenance": "verified",
-      "quote": "ATANTO peut être pris avec ou sans aliments."
      }
     ]
    }
@@ -537,18 +513,6 @@
       "page": 73,
       "provenance": "verified",
       "quote": "Food does not affect absorption"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60031071",
-      "provenance": "verified",
-      "quote": "Schizophrénie : la posologie initiale recommandée d’ARIPIPRAZOLE SANDOZ est de 10 mg/jour ou 15 mg/jour avec une posologie d’entretien de 15 mg/jour, en une seule prise, pendant ou en dehors des repas."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60031071",
-      "provenance": "verified",
-      "quote": "Episodes maniaques dans les troubles bipolaires de type I : la posologie initiale recommandée pour ARIPIPRAZOLE SANDOZ est de 15 mg une fois par jour pendant ou en dehors des repas, en monothérapie ou en association (voir rubrique 5.1). Certains patients peuvent recevoir une dose plus élevée. La dose quotidienne maximale ne doit pas dépasser 30 mg."
      },
      {
       "corpus": "bdpm_rcp",
@@ -631,17 +595,6 @@
    }
   ],
   "atogepant": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "67880725",
-      "provenance": "verified",
-      "quote": "Les comprimés peuvent être pris au cours ou en dehors des repas."
-     }
-    ]
-   },
    {
     "effect": "meal_decreases",
     "sources": [
@@ -811,21 +764,9 @@
     "sources": [
      {
       "corpus": "stahl",
-      "page": 122,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     },
-     {
-      "corpus": "stahl",
       "page": 123,
       "provenance": "verified",
       "quote": "Food does not affect absorption"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "EMEA-H-C-003841",
-      "provenance": "verified",
-      "quote": "Voie orale. Les comprimés pelliculés peuvent être administrés avec ou sans aliments."
      }
     ]
    }
@@ -890,17 +831,6 @@
       "page": "60632830",
       "provenance": "verified",
       "quote": "La co-administration au cours d’un repas riche en graisses a ralenti la vitesse d’absorption du brivaracétam (tmax médian : 3 heures) et diminué sa concentration plasmatique maximale (de 37 %), tandis que l’ampleur de l’absorption n’était pas modifiée."
-     }
-    ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60632830",
-      "provenance": "verified",
-      "quote": "Les comprimés pelliculés de brivaracétam doivent être avalés entiers avec du liquide, et peuvent être pris au cours ou en dehors des repas (voir rubrique 5.2)."
      }
     ]
    },
@@ -1028,12 +958,6 @@
       "page": 136,
       "provenance": "verified",
       "quote": "Food does not affect absorption"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "64556383",
-      "provenance": "verified",
-      "quote": "ZYBAN L.P. peut être pris au cours ou en dehors des repas (voir rubriques 4.5 et 5.2)."
      }
     ]
    },
@@ -1304,29 +1228,6 @@
   ],
   "cariprazine": [
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 156,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "EMEA-H-C-002770",
-      "provenance": "verified",
-      "quote": "Reagila est à prendre par voie orale, une fois par jour, à la même heure de la journée, avec ou sans nourriture."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "EMEA-H-C-002770",
-      "provenance": "verified",
-      "quote": "La cariprazine peut être administrée avec ou sans nourriture."
-     }
-    ]
-   },
-   {
     "effect": "alcohol_avoid",
     "sources": [
      {
@@ -1383,17 +1284,6 @@
   ],
   "chlorpromazine": [
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 169,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     }
-    ]
-   },
-   {
     "effect": "alcohol_potentiates",
     "sources": [
      {
@@ -1424,23 +1314,6 @@
   ],
   "citalopram": [
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "wikipedia_pharm",
-      "page": "citalopram",
-      "provenance": "verified",
-      "quote": "It can be taken with or without food."
-     },
-     {
-      "corpus": "dailymed",
-      "page": "0109f365-bebd-4810-a56f-4451e10245db",
-      "provenance": "verified",
-      "quote": "The absolute bioavailability of citalopram was about 80% relative to an intravenous dose, and absorption is not affected by food."
-     }
-    ]
-   },
-   {
     "effect": "st_johns_wort_serotonin",
     "sources": [
      {
@@ -1448,6 +1321,17 @@
       "page": "citalopram",
       "provenance": "verified",
       "quote": "Citalopram should not be taken with St John's wort , tryptophan or 5-HTP as the resulting drug interaction could lead to serotonin syndrome ."
+     }
+    ]
+   },
+   {
+    "effect": "meal_no_effect",
+    "sources": [
+     {
+      "corpus": "dailymed",
+      "page": "0109f365-bebd-4810-a56f-4451e10245db",
+      "provenance": "verified",
+      "quote": "The absolute bioavailability of citalopram was about 80% relative to an intravenous dose, and absorption is not affected by food."
      }
     ]
    },
@@ -1512,18 +1396,6 @@
       "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
       "provenance": "verified",
       "quote": "The administration of clobazam tablets with food or when crushed in applesauce does not affect absorption."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "62905911",
-      "provenance": "verified",
-      "quote": "La posologie habituelle chez l'adulte est de 5 à 30 mg par jour, soit .½ à 3 comprimés par jour. Les comprimés peuvent être pris entiers ou écrasés dans une compote de pommes. Les comprimés à 10 mg peuvent être coupés en 2 moitiés égales de 5 mg. Le traitement peut être pris pendant ou en dehors des repas (voir rubrique 5.2)."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "62905911",
-      "provenance": "verified",
-      "quote": "Les comprimés peuvent être pris entiers ou écrasés dans une compote de pommes. Les comprimés à 10 mg peuvent être coupés en 2 moitiés égales de 5 mg. Le traitement peut être pris pendant ou en dehors des repas (voir rubrique 5.2)."
      },
      {
       "corpus": "bdpm_rcp",
@@ -2049,12 +1921,6 @@
       "corpus": "bdpm_rcp",
       "page": "67801165",
       "provenance": "verified",
-      "quote": "QUVIVIQ peut être pris avec ou sans nourriture. Cependant, la prise de QUVIVIQ peu après un repas copieux peut réduire l'effet sur l'endormissement (voir rubrique 5.2)."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "67801165",
-      "provenance": "verified",
       "quote": "Chez les sujets sains, l'alimentation n'a pas affecté l'exposition totale. Le tmax a été retardé de 1,3 heures et la Cmax a diminué de 16 % après l'administration de 50 mg de daridorexant à la suite d’un repas riche en graisses et en calories."
      }
     ]
@@ -2147,12 +2013,6 @@
       "quote": "however, food has no effect on the AUC of deutetrabenazine’s active metabolites, but increased Cmax by 50%"
      },
      {
-      "corpus": "stahl",
-      "page": 240,
-      "provenance": "verified",
-      "quote": "Extended-release formulation can be taken with or without food"
-     },
-     {
       "corpus": "dailymed",
       "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
       "provenance": "verified",
@@ -2163,12 +2023,6 @@
       "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
       "provenance": "verified",
       "quote": "Food had no effect on AUC of α-HTBZ or β-HTBZ, although C max was increased by approximately 50% in the presence of food [see Dosage and Administration ( 2.1 )] ."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "EMEA-H-C-006371",
-      "provenance": "verified",
-      "quote": "Les comprimés à libération prolongée peuvent être pris avec ou sans nourriture. Pour préserver les propriétés de libération prolongée, les comprimés doivent être avalés entiers avec de l’eau, sans être mâchés, écrasés ou coupés."
      }
     ]
    },
@@ -2188,12 +2042,6 @@
    {
     "effect": "meal_no_effect",
     "sources": [
-     {
-      "corpus": "stahl",
-      "page": 248,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     },
      {
       "corpus": "stahl",
       "page": 249,
@@ -2708,12 +2556,6 @@
       "page": 294,
       "provenance": "verified",
       "quote": "Food does not affect absorption"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60299831",
-      "provenance": "verified",
-      "quote": "La posologie initiale recommandée chez les patients présentant un trouble anxiété généralisée est de 30 mg une fois par jour, à prendre au cours ou en dehors des repas. Chez les patients ayant une réponse insuffisante, la dose devra être augmentée à 60 mg, qui est la dose d’entretien habituelle chez la plupart des patients."
      }
     ]
    },
@@ -2761,36 +2603,6 @@
       "page": "63476564",
       "provenance": "verified",
       "quote": "L'ASC et la Cmax de l'élétriptan ont augmenté d'environ 20 à 30 % lors d'une administration orale au cours d'un repas riche en graisses. Après une administration orale pendant une crise de migraine, une réduction d'environ 30 % de l'ASC a été observée, et le Tmax a été prolongé jusqu'à 2,8 heures."
-     }
-    ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "dailymed",
-      "page": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
-      "provenance": "verified",
-      "quote": "Eletriptan Hydrobromide Tablets can be taken with or without food."
-     }
-    ]
-   }
-  ],
-  "entacapone": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "wikipedia_pharm",
-      "page": "entacapone",
-      "provenance": "verified",
-      "quote": "Entacapone is an orally active drug that can be taken with or without food."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "65562898",
-      "provenance": "verified",
-      "quote": "L’entacapone peut être pris avec ou sans aliments (voir rubrique 5.2)."
      }
     ]
    }
@@ -2862,19 +2674,6 @@
       "page": "60811559",
       "provenance": "verified",
       "quote": "Le patient doit être accompagné à la maison et ne doit pas consommer d'alcool dans les 24 heures qui suivent l’utilisation de l’eskétamine."
-     }
-    ]
-   }
-  ],
-  "eslicarbazepine_acetate": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "63927729",
-      "provenance": "verified",
-      "quote": "L’acétate d’eslicarbazépine peut être pris au cours ou en dehors des repas."
      }
     ]
    }
@@ -3026,23 +2825,6 @@
   ],
   "fenfluramine": [
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "62154820",
-      "provenance": "verified",
-      "quote": "Fintepla doit être administré par voie orale. Fintepla peut être pris avec ou sans nourriture. Fintepla est compatible avec les sondes gastriques et nasogastriques disponibles dans le commerce (voir rubrique 6.6). Fintepla contient une quantité très limitée de glucides digestibles et est compatible avec un régime cétogène."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "62154820",
-      "provenance": "verified",
-      "quote": "Le délai jusqu’à la concentration plasmatique maximale (Tmax) de la fenfluramine est de l’ordre de 3 à 5 heures à l’état d’équilibre. La biodisponibilité absolue de la fenfluramine est d’environ 68 % à 83 %. La nourriture n’a eu aucun effet sur la pharmacocinétique de la fenfluramine ou de la norfenfluramine."
-     }
-    ]
-   },
-   {
     "effect": "alcohol_potentiates",
     "sources": [
      {
@@ -3050,6 +2832,17 @@
       "page": "62154820",
       "provenance": "verified",
       "quote": "D’autres dépresseurs du système nerveux central, dont l’alcool, pourraient potentialiser l’effet de somnolence induit par la fenfluramine (voir les rubriques 4.5 et 4.7)."
+     }
+    ]
+   },
+   {
+    "effect": "meal_no_effect",
+    "sources": [
+     {
+      "corpus": "bdpm_rcp",
+      "page": "62154820",
+      "provenance": "verified",
+      "quote": "Le délai jusqu’à la concentration plasmatique maximale (Tmax) de la fenfluramine est de l’ordre de 3 à 5 heures à l’état d’équilibre. La biodisponibilité absolue de la fenfluramine est d’environ 68 % à 83 %. La nourriture n’a eu aucun effet sur la pharmacocinétique de la fenfluramine ou de la norfenfluramine."
      }
     ]
    }
@@ -3156,17 +2949,6 @@
       "page": 331,
       "provenance": "verified",
       "quote": "respiratory depression especially with alcohol, ataxia, sedation, possible seizures"
-     }
-    ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60338857",
-      "provenance": "verified",
-      "quote": "La fluoxétine peut être administrée en une seule ou plusieurs prises journalières, pendant ou en dehors des repas."
      }
     ]
    },
@@ -3572,17 +3354,6 @@
     ]
    },
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "EMEA-H-C-003759",
-      "provenance": "verified",
-      "quote": "La guanfacine peut être prise au cours ou en dehors des repas, mais ne doit pas être administrée avec des repas à haute teneur en graisses en raison de l’augmentation de l’exposition (voir rubriques 4.5 et 5.2)."
-     }
-    ]
-   },
-   {
     "effect": "grapefruit_avoid",
     "sources": [
      {
@@ -3874,12 +3645,6 @@
       "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
       "provenance": "verified",
       "quote": "Food does not affect the rate and extent of absorption."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60575525",
-      "provenance": "verified",
-      "quote": "Le lacosamide sous forme de comprimé pelliculé est à usage oral. Il peut être pris avec ou sans nourriture."
      }
     ]
    },
@@ -3904,12 +3669,6 @@
       "page": "lamotrigine",
       "provenance": "verified",
       "quote": "Available data indicate that its bioavailability is not affected by food."
-     },
-     {
-      "corpus": "stahl",
-      "page": 418,
-      "provenance": "verified",
-      "quote": "the tablet will disintegrate rapidly and can be swallowed with or without food or water"
      },
      {
       "corpus": "stahl",
@@ -4122,17 +3881,6 @@
   ],
   "levomilnacipran": [
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 432,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     }
-    ]
-   },
-   {
     "effect": "alcohol_avoid",
     "sources": [
      {
@@ -4159,23 +3907,6 @@
       "page": 439,
       "provenance": "verified",
       "quote": "Gastrointestinal acidifying agents (guanethidine, reserpine, glutamic acid, ascorbic acid, fruit juices, etc.) and urinary acidifying agents (ammonium chloride, sodium phosphate, etc.) lower amphetamine plasma levels, so such agents can be useful to administer after an overdose but may also lower therapeutic efficacy of amphetamines"
-     }
-    ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 439,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "64274416",
-      "provenance": "verified",
-      "quote": "XURTA peut être pris au cours ou en dehors des repas."
      }
     ]
    }
@@ -4255,12 +3986,6 @@
    {
     "effect": "meal_no_effect",
     "sources": [
-     {
-      "corpus": "stahl",
-      "page": 456,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     },
      {
       "corpus": "stahl",
       "page": 456,
@@ -4445,17 +4170,6 @@
    }
   ],
   "lumateperone": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 481,
-      "provenance": "verified",
-      "quote": "Initial dose 42 mg once daily with or without food;"
-     }
-    ]
-   },
    {
     "effect": "meal_delays",
     "sources": [
@@ -4752,12 +4466,6 @@
       "page": 504,
       "provenance": "verified",
       "quote": "Absorption not affected by food"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60151124",
-      "provenance": "verified",
-      "quote": "Les comprimés peuvent être pris pendant ou en dehors des repas."
      }
     ]
    }
@@ -4815,19 +4523,6 @@
     ]
    }
   ],
-  "methylfolate_l": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 508,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     }
-    ]
-   }
-  ],
   "methylphenidate_d": [
    {
     "effect": "alcohol_potentiates",
@@ -4849,17 +4544,6 @@
       "page": "dexmethylphenidate",
       "provenance": "verified",
       "quote": "Coingestion of alcohol also increases the blood plasma levels of d-methylphenidate by up to 40%."
-     }
-    ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "wikipedia_pharm",
-      "page": "dexmethylphenidate",
-      "provenance": "verified",
-      "quote": "d-MPH has a similar side-effect profile to MPH and can be administered without regard to food intake."
      }
     ]
    },
@@ -4918,35 +4602,6 @@
       "page": "methylphenidate",
       "provenance": "verified",
       "quote": "The effects of a high fat meal on the observed C max differ between some extended-release formulations, with combined IR/ER and OROS formulations showing reduced C max levels while liquid-based extended-release formulations showed increased C max levels when administered with a high-fat meal, according to some researchers."
-     }
-    ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 519,
-      "provenance": "verified",
-      "quote": "should be taken consistently either with or without food"
-     },
-     {
-      "corpus": "stahl",
-      "page": 520,
-      "provenance": "verified",
-      "quote": "QuilliChew ER is a chewable tablet and can be taken with or without food"
-     },
-     {
-      "corpus": "stahl",
-      "page": 520,
-      "provenance": "verified",
-      "quote": "Jornay PM can be taken with or without food, but should be consistent;"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60047182",
-      "provenance": "verified",
-      "quote": "CONCERTA LP peut être administré pendant ou en dehors des repas (voir rubrique 5.2)"
      }
     ]
    },
@@ -5370,17 +5025,6 @@
   ],
   "morphine": [
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60328261",
-      "provenance": "verified",
-      "quote": "ACTISKENAN peut être pris au cours ou en dehors des repas."
-     }
-    ]
-   },
-   {
     "effect": "alcohol_potentiates",
     "sources": [
      {
@@ -5442,25 +5086,6 @@
       "page": "61214830",
       "provenance": "verified",
       "quote": "Majoration par l'alcool de l'effet sédatif de la nalbuphine. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool."
-     }
-    ]
-   }
-  ],
-  "nalmefene": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 564,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "63957761",
-      "provenance": "verified",
-      "quote": "La dose maximale de Selincro est d’un comprimé par jour. Selincro peut être pris pendant ou en dehors des repas (voir rubrique 5.2)."
      }
     ]
    }
@@ -5547,12 +5172,6 @@
       "page": "nitrazepam",
       "provenance": "verified",
       "quote": "Concomitant food intake has no influence on the rate of absorption of nitrazepam nor on its bioavailability."
-     },
-     {
-      "corpus": "wikipedia_pharm",
-      "page": "nitrazepam",
-      "provenance": "verified",
-      "quote": "Therefore, nitrazepam can be taken with or without food."
      }
     ]
    },
@@ -5739,12 +5358,6 @@
       "page": "61556061",
       "provenance": "verified",
       "quote": "Comme les aliments n’affectent ni la vitesse ni le taux d'absorption de l’oxcarbazépine, TRILEPTAL peut être pris avec ou sans aliments."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "61556061",
-      "provenance": "verified",
-      "quote": "TRILEPTAL peut être pris avec ou sans aliments."
      }
     ]
    },
@@ -5900,17 +5513,6 @@
       "quote": "Risperidone and its metabolite paliperidone are reduced in efficacy by P-glycoprotein inducers such as St John's wort"
      }
     ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "dailymed",
-      "page": "71985eb4-07df-41c9-8b9a-85f39e92b7d0",
-      "provenance": "verified",
-      "quote": "While paliperidone can be taken without regard to food, the presence of food at the time of paliperidone administration may increase exposure to paliperidone [see Dosage and Administration ( 2.3 )] ."
-     }
-    ]
    }
   ],
   "pargyline": [
@@ -5956,17 +5558,6 @@
    }
   ],
   "paroxetine": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 635,
-      "provenance": "verified",
-      "quote": "should be administered as a single dose in the morning, with or without food;"
-     }
-    ]
-   },
    {
     "effect": "alcohol_avoid",
     "sources": [
@@ -6023,12 +5614,6 @@
       "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
       "provenance": "verified",
       "quote": "Coadministration of perampanel tablet with a high fat meal had no impact on the total exposure (AUC 0-inf ) of perampanel and reduced the peak plasma concentration (C max ) of perampanel by 11% to 40%."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "61849146",
-      "provenance": "verified",
-      "quote": "Fycompa doit être pris par voie orale une fois par jour au coucher. Il peut être pris avec ou sans aliments (voir rubrique 5.2). Le comprimé doit être avalé entier à l’aide d’un verre d’eau. Il ne doit pas être croqué, écrasé ou divisé. En l’absence de barre de cassure, les comprimés ne peuvent pas être divisés de façon précise."
      }
     ]
    },
@@ -6199,32 +5784,6 @@
       "page": "phentermine",
       "provenance": "verified",
       "quote": "The oral bioavailability of phentermine is not affected by intake of a high-fat meal."
-     }
-    ]
-   }
-  ],
-  "phenterminetopiramate": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 660,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     }
-    ]
-   }
-  ],
-  "pimavanserin": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 666,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
      }
     ]
    }
@@ -6412,12 +5971,6 @@
       "page": "pramipexole",
       "provenance": "verified",
       "quote": "The AUC of pramipexole remains unaltered regardless of food presence."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "61129497",
-      "provenance": "verified",
-      "quote": "Les comprimés sont à prendre par voie orale avec de l’eau au cours ou en dehors des repas."
      }
     ]
    },
@@ -6501,12 +6054,6 @@
       "page": "pregabalin",
       "provenance": "verified",
       "quote": "Food does not significantly influence the oral bioavailability of pregabalin."
-     },
-     {
-      "corpus": "stahl",
-      "page": 691,
-      "provenance": "verified",
-      "quote": "May be taken with or without food"
      }
     ]
    },
@@ -6614,17 +6161,6 @@
       "page": "propranolol",
       "provenance": "verified",
       "quote": "Alcohol may increase propranolol levels."
-     }
-    ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 696,
-      "provenance": "verified",
-      "quote": "For extended-release capsules, give once daily at bedtime consistently, with or without food"
      }
     ]
    }
@@ -6764,12 +6300,6 @@
       "page": "rasagiline",
       "provenance": "verified",
       "quote": "Because exposure to rasagiline is not substantially modified, rasagiline can be taken with or without food."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60203418",
-      "provenance": "verified",
-      "quote": "RASAGILINE ARROW peut être pris pendant ou en dehors des repas."
      }
     ]
    }
@@ -6824,19 +6354,6 @@
     ]
    }
   ],
-  "rimegepant": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "65899221",
-      "provenance": "verified",
-      "quote": "VYDURA peut être pris au cours ou en dehors des repas."
-     }
-    ]
-   }
-  ],
   "risperidone": [
    {
     "effect": "st_johns_wort_lowers",
@@ -6863,12 +6380,6 @@
       "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
       "provenance": "verified",
       "quote": "Food does not affect either the rate or extent of absorption of risperidone."
-     },
-     {
-      "corpus": "dailymed",
-      "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
-      "provenance": "verified",
-      "quote": "Thus, risperidone can be given with or without meals."
      },
      {
       "corpus": "bdpm_rcp",
@@ -7152,19 +6663,6 @@
     ]
    }
   ],
-  "serdexmethylphenidate": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 757,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     }
-    ]
-   }
-  ],
   "sertraline": [
    {
     "effect": "grapefruit_avoid",
@@ -7294,17 +6792,6 @@
     ]
    },
    {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 776,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     }
-    ]
-   },
-   {
     "effect": "grapefruit_raises",
     "sources": [
      {
@@ -7418,12 +6905,6 @@
       "page": 784,
       "provenance": "verified",
       "quote": "Food does not affect absorption"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "64617815",
-      "provenance": "verified",
-      "quote": "Sunosi peut être pris avec ou sans nourriture."
      },
      {
       "corpus": "bdpm_rcp",
@@ -7592,12 +7073,6 @@
       "page": "tapentadol",
       "provenance": "verified",
       "quote": "These differences are not clinically significant, and tapentadol may be taken with or without food."
-     },
-     {
-      "corpus": "dailymed",
-      "page": "5b769a76-5ca5-b2e9-e063-6394a90a1b1b",
-      "provenance": "verified",
-      "quote": "Tapentadol may be given with or without food."
      }
     ]
    },
@@ -7693,12 +7168,6 @@
       "page": "62463044",
       "provenance": "verified",
       "quote": "La prise de nourriture n'a pas d’effet significatif sur les concentrations plasmatiques moyennes, la Cmax, ou l'aire sous la courbe (AUC) de α-HTBZ ou β-HTBZ."
-     },
-     {
-      "corpus": "bdpm",
-      "page": "62463044",
-      "provenance": "verified",
-      "quote": "La tétrabénazine peut donc être administrée pendant ou en dehors des repas."
      },
      {
       "corpus": "bdpm_rcp",
@@ -7956,23 +7425,6 @@
       "quote": "It has an absolute bioavailability of 65%, which is only slightly decreased when taken with food."
      }
     ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "bdpm_rcp",
-      "page": "67077388",
-      "provenance": "verified",
-      "quote": "Tasmar est administré par voie orale en trois prises quotidiennes. Tasmar peut être pris pendant ou en dehors des repas (voir rubrique 5.2)."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "67077388",
-      "provenance": "verified",
-      "quote": "La première prise de Tasmar de la journée doit être associée à la première prise quotidienne de la lévodopa ; les prises suivantes doivent être administrées environ 6 et 12 heures après. Tasmar peut être pris pendant ou en dehors des repas (voir rubrique 5.2)."
-     }
-    ]
    }
   ],
   "topiramate": [
@@ -8007,18 +7459,6 @@
       "page": "3f99b26b-79b9-4efb-aa2c-2868e1e126c8",
       "provenance": "verified",
       "quote": "The bioavailability of topiramate is not affected by food."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "61913385",
-      "provenance": "verified",
-      "quote": "EPITOMAX peut être administré sans tenir compte des repas."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "61913385",
-      "provenance": "verified",
-      "quote": "Le topiramate n’est pas un inducteur enzymatique puissant, il peut être administré indépendamment des repas, et un contrôle des concentrations plasmatiques n’est pas nécessaire."
      }
     ]
    },
@@ -8280,19 +7720,6 @@
     ]
    }
   ],
-  "valbenazine": [
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 872,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     }
-    ]
-   }
-  ],
   "valproate": [
    {
     "effect": "alcohol_potentiates",
@@ -8378,12 +7805,6 @@
       "page": "59e125e3-5204-122b-e063-6394a90a0092",
       "provenance": "verified",
       "quote": "Oral bioavailability of varenicline is unaffected by food or time-of-day dosing."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "62500507",
-      "provenance": "verified",
-      "quote": "La varénicline doit être administrée par voie orale et les comprimés doivent être avalés entiers avec de l’eau. La varénicline peut être prise au cours ou en dehors des repas."
      }
     ]
    }
@@ -8515,17 +7936,6 @@
       "quote": "A high-fat meal modestly decreases levels of viloxazine and delays the time to peak by about 2 hours."
      }
     ]
-   },
-   {
-    "effect": "meal_no_effect",
-    "sources": [
-     {
-      "corpus": "stahl",
-      "page": 901,
-      "provenance": "verified",
-      "quote": "Can be given with or without food"
-     }
-    ]
    }
   ],
   "vortioxetine": [
@@ -8554,18 +7964,6 @@
       "page": "vortioxetine",
       "provenance": "verified",
       "quote": "Food has no influence on the pharmacokinetics of vortioxetine."
-     },
-     {
-      "corpus": "stahl",
-      "page": 907,
-      "provenance": "verified",
-      "quote": "Can be taken with or without food"
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "60316362",
-      "provenance": "verified",
-      "quote": "Brintellix doit être administré par voie orale. Les comprimés pelliculés peuvent être pris avec ou sans aliments."
      }
     ]
    }
@@ -8711,12 +8109,6 @@
       "page": "zonisamide",
       "provenance": "verified",
       "quote": "Bioavailability is close to 100% and food has no effect on the bioavailability of zonisamide, but may affect the rate of absorption."
-     },
-     {
-      "corpus": "bdpm_rcp",
-      "page": "61207572",
-      "provenance": "verified",
-      "quote": "ZONISAMIDE NEURAXPHARM peut être pris au cours ou en dehors des repas (voir rubrique 5.2)."
      }
     ]
    },

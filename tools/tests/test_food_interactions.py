@@ -48,6 +48,30 @@ class VocabularyTest(unittest.TestCase):
         self.assertEqual(set(F.FOODS), set(F.FOOD_PATTERNS))
 
 
+class NoEffectIsAFindingTest(unittest.TestCase):
+    """A "no effect" node needs a measured finding: 28 drugs carried meal_no_effect backed
+    only by "may be taken with or without food", which is a dosing instruction (lasmiditan's
+    label says it and measures a 19-22% rise)."""
+
+    def test_a_dosing_instruction_is_not_a_finding(self):
+        for line in ("Les comprimés peuvent être pris au cours ou en dehors des repas.",
+                     "La fluoxétine peut être administrée pendant ou en dehors des repas.",
+                     "Can be taken with or without food",
+                     "Paliperidone can be taken without regard to food.",
+                     "Take regardless of meals; food intake is irrelevant to timing."):
+            for effect in ("meal_no_effect", "grapefruit_no_effect", "alcohol_no_effect"):
+                self.assertFalse(F.says(effect, line), (effect, line))
+
+    def test_a_measured_finding_still_counts(self):
+        for line in ("Food does not affect absorption",
+                     "The AUC pramipexole remains unaltered regardless food presence.",
+                     "Because exposure rasagiline not substantially modified, it can be taken with food.",
+                     "La nourriture ne modifie pas l’absorption de RISPERDAL.",
+                     "Le clobazam avec la nourriture n’a pas d’influence sur l’absorption globale.",
+                     "These differences not clinically significant, tapentadol may be taken with food."):
+            self.assertTrue(F.says("meal_no_effect", line), line)
+
+
 class GroupsAndNoiseTest(unittest.TestCase):
     """The two ``DrugEffectKind`` fields this kind brought: validated groups, noise."""
 

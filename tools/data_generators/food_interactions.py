@@ -95,13 +95,17 @@ assert list(FOODS) == list(FOOD_PATTERNS), "FOODS and FOOD_PATTERNS list the sam
 UP = r"augment|increas|rais|[ée]lev|hausse|higher|major|inhib|accru|doubl"
 DOWN = r"diminu|d[ée]cr|reduc|r[ée]duc|lower|baisse|abaiss|moindre|\bless\b|induc|compet|comp[ée]t"
 DELAY = r"retard|delay|ralenti|slow|prolong|t ?max|later"
-NO_EFFECT = (r"pas d'(?:effet|influence|incidence)|aucun\w* (?:effet|influence|incidence|"
-             r"modification|interaction)|n'(?:a|affecte|modifie|influence|alt[èe]re)\w* pas|"
-             r"ne (?:modifie|affecte|influence|alt[èe]re)\w* pas|ind[ée]pendamment|"
-             r"indiff[ée]remment|avec ou sans|pendant ou en dehors|au cours ou en dehors|"
+# A finding that the food leaves the drug unchanged. Never a dosing instruction: "peut être
+# pris avec ou sans nourriture", "au cours ou en dehors des repas", "without regard to food"
+# say how to take it, not that a meal leaves absorption alone (lasmiditan's label says
+# "with or without food" and measures a 19-22% rise), so those phrases are deliberately absent.
+NO_EFFECT = (r"pas d['’](?:effet|influence|incidence)|aucun\w* (?:effet|influence|incidence|"
+             r"modification|interaction)|n['’](?:a|affecte|modifie|influence|alt[èe]re)\w* (?:pas|ni)|"
+             r"ne (?:modifie|affecte|influence|alt[èe]re)\w* (?:pas|ni)|"
              r"\bno\b[^.]{0,40}(?:effect|influence|interaction|impact)|"
-             r"not (?:\w+ )?(?:affect|alter|influenc|change)|without regard|with or without|"
-             r"regardless of|unaffected|sans tenir compte")
+             r"not (?:\w+ )?(?:affect|alter|influenc|change|modif)|unaffected|unaltered|"
+             r"inchang[ée]|modifications? minimes?|minimal (?:change|effect)|"
+             r"not clinically (?:significant|relevant)|pas cliniquement significati")
 AVOID = (r"[ée]vit|d[ée]conseill|avoid|not (?:be )?recommended|should not|ne doit pas|"
          r"ne pas (?:consommer|boire|prendre)|contre[- ]?indiqu|contraindicat|proscri|"
          r"abstenir|abstain|interdit")
