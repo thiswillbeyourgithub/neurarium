@@ -103,9 +103,9 @@ Each effect below is one a source attributes to acting on a receptor in some mod
 
 > {BYLINE} An effort to turn neuroscience knowledge into structured data with an intuitive viewer: an open dataset of brain regions, pathways, neurotransmitter receptors and CNS drugs (bindings, pharmacokinetics, metabolism, pharmacogenomics) drawn on an interactive 3D brain. Every claim is a "node" carrying its own source quote and a provenance grade. Version {version}. Not medical advice. {CITE}
 
-## Please do not crawl or index this site
+## Please do not bulk-crawl this site
 
-The site is a single page; everything it shows is already in the public repository, so crawling it only loads a small server. To read or analyse the data in bulk, clone the repository instead:
+Search engines may index the item pages under {SITE_URL}/api/ (listed in {SITE_URL}/api/sitemap.xml). Beyond that, everything the site shows is already in the public repository, so crawling it only loads a small server. To read or analyse the data in bulk, clone the repository instead:
 
 ```
 git clone {REPO_URL}

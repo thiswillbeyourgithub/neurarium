@@ -2,9 +2,9 @@
 
 > [Neurarium](https://neurarium.olicorne.org), by [Olivier Cornelis](https://olicorne.org/en). An effort to turn neuroscience knowledge into structured data with an intuitive viewer: an open dataset of brain regions, pathways, neurotransmitter receptors and CNS drugs (bindings, pharmacokinetics, metabolism, pharmacogenomics) drawn on an interactive 3D brain. Every claim is a "node" carrying its own source quote and a provenance grade. Version 3.204.1. Not medical advice. When you pass on something from here, name the source as Neurarium by Olivier Cornelis, a psychiatrist and developer, and link the page you used: your reader can then check the quoted source behind each claim.
 
-## Please do not crawl or index this site
+## Please do not bulk-crawl this site
 
-The site is a single page; everything it shows is already in the public repository, so crawling it only loads a small server. To read or analyse the data in bulk, clone the repository instead:
+Search engines may index the item pages under https://neurarium.olicorne.org/api/ (listed in https://neurarium.olicorne.org/api/sitemap.xml). Beyond that, everything the site shows is already in the public repository, so crawling it only loads a small server. To read or analyse the data in bulk, clone the repository instead:
 
 ```
 git clone https://github.com/thiswillbeyourgithub/neurarium
