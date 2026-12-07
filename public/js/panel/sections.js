@@ -49,20 +49,27 @@ export function makeSections(P) {
   // a ready heading node). `close()` appends the not-medical-advice style caveat
   // (`caveatKey`) after the content and mounts the section on the panel. `nested`
   // makes it an `<h4>` subsection (dom.js subSection's look) of a section the caller
-  // builds: `close()` then returns it unmounted, for the caller to place.
+  // builds: `close()` then returns it unmounted, for the caller to place, or, given a
+  // `host` (implies `nested`), mounts it there (a drug section inside its parent).
   // `empty` (the panel's node kind): no data, so the section is its heading plus the
   // shared "no information" line (dom.js emptySection), no caption; `close()` mounts
   // it the same way and the list builders are never used; `extra` follows that line.
   const betaSection = (tourSec, headingKey, hintKey,
     { grouped = false, caveatKey = null, beta = true, cls = "info-effects", subKey = null,
-      nested = false, empty = null, extra = null } = {}) => {
+      nested = false, empty = null, extra = null, host = null } = {}) => {
+    if (host) nested = true;
+    const mount = (sec) => {
+      if (host) host.appendChild(sec);
+      else if (!nested) body.appendChild(sec);
+      return sec;
+    };
     const sub = t(subKey || hintKey);
     const tag = nested ? "h4" : "h3";
     const head = beta ? betaHeading(headingKey, sub, tag)
       : heading(tag, t(headingKey), sub, nested ? "panel-subsec-title" : null);
     if (empty) {
       const sec = emptySection(head, empty, { tourSec, cls: `info-locations ${cls}`, extra });
-      return { sec, close: () => (nested ? sec : body.appendChild(sec)) };
+      return { sec, close: () => mount(sec) };
     }
     const sec = el("div", `info-locations ${cls}${nested ? " panel-subsec" : ""}`);
     sec.dataset.tourSec = tourSec;
@@ -75,8 +82,7 @@ export function makeSections(P) {
     };
     const close = () => {
       if (caveatKey) sec.appendChild(el("p", "var-caveat", t(caveatKey)));
-      if (!nested) body.appendChild(sec);
-      return sec;
+      return mount(sec);
     };
     return { sec, ul, group, close };
   };
@@ -191,11 +197,11 @@ export function makeSections(P) {
   // this drug does. A segmented switch groups by effect (the default) or by receptor,
   // both ordered by the drug's Ki (js/effect-grouping.js), persisted via js/prefs.js.
   // Folded with the rest of the drug panel by its final foldSections.
-  const appendPossibleEffects = (drug) => {
+  const appendPossibleEffects = (drug, host = null) => {
     const effectsOf = (d) => data.possibleEffectsByDrug.get(d.id) || [];
     const effects = effectsOf(drug);
     const { sec, ul, close } = betaSection("effects", "effects.drugHeading", "effects.drugHint",
-      { subKey: "effects.drugHeadingSub", empty: effects.length ? null : "drug",
+      { subKey: "effects.drugHeadingSub", empty: effects.length ? null : "drug", host,
         extra: otherFormsExtra(drug, "effects", (d) => effectsOf(d).length) });
     if (!effects.length) return close();
     const mix = mixedCompounds(drug, sec, ul, effects.flatMap((e) => e.via));
@@ -376,12 +382,12 @@ export function makeSections(P) {
   // bindings joined with the release-modulation nodes of their receptors
   // (js/release-modulation.js), an antagonist flipping the effect of activation and
   // affinity_only contributing nothing. Computed, never stored, worded conditionally.
-  const appendReleaseChanges = (drug) => {
+  const appendReleaseChanges = (drug, host = null) => {
     const changesOf = (d) => deriveReleaseChanges(
       d.allBindings, (tid) => data.modulationByTarget.get(tid) || [], data.meta.effectModes);
     const changes = changesOf(drug);
     const { sec, ul, close } = betaSection("downstream", "relmod.drugHeading", "relmod.drugHint",
-      { subKey: "relmod.headingSub", empty: changes.length ? null : "drug",
+      { subKey: "relmod.headingSub", empty: changes.length ? null : "drug", host,
         extra: otherFormsExtra(drug, "downstream", (d) => changesOf(d).length) });
     if (!changes.length) return close();
     const mix = mixedCompounds(drug, sec, ul, changes.flatMap((c) => c.via));
@@ -399,14 +405,14 @@ export function makeSections(P) {
   // keys; a greyed bar (plus the other stereo form's link) when the drug has none, else
   // one row per node (its `name`, an optional `note` after it, its pill), under
   // `groups(nodes)`' `{label, rows}` headings when given. `slot`: the section's addon
-  // slot, drawn even when it has no row.
+  // slot, drawn even when it has no row. `host`: the parent section it nests in (betaSection).
   const drugNodeSection = (drug, { section, nodesOf, groups = null, name,
-    note = () => null, caveat = false, slot = null }) => {
+    note = () => null, caveat = false, slot = null, host = null }) => {
     const has = (d) => nodesOf(d).length > 0;
     const key = `drug.${section}`;
     const { sec, ul, group, close } = betaSection(section, key, `${key}Hint`,
       { grouped: !!groups, subKey: `${key}Sub`, caveatKey: caveat ? `${key}Caveat` : null,
-        empty: has(drug) ? null : "drug", extra: otherFormsExtra(drug, section, has) });
+        empty: has(drug) ? null : "drug", extra: otherFormsExtra(drug, section, has), host });
     if (slot) appendAddons(sec, "drug", drug.id, slot);
     if (!has(drug)) return close();
     const rowOf = (n) => {
@@ -432,29 +438,29 @@ export function makeSections(P) {
   // timing (the RCP sentence on each pill's hover). Neutral wording ("the French label
   // asks for") plus the not-medical-advice caveat: a label's checklist is a regulatory
   // text, not a care plan.
-  const appendWorkup = (drug) => drugNodeSection(drug, {
-    section: "workup", nodesOf: field("workup"), caveat: true,
+  const appendWorkup = (drug, host) => drugNodeSection(drug, {
+    section: "workup", host, nodesOf: field("workup"), caveat: true,
     groups: (ns) => groupWorkup(ns).map((g) => ({ label: t(`drug.workup.${g.timing}`), rows: g.rows })),
     name: (n) => n.testLabel, note: (n) => formatConditions(n, t("drug.workupOnlyIf")),
   });
   // "Excretion": grouped by aspect (route, unchanged share, kidney handling, urine pH).
-  const appendExcretion = (drug) => drugNodeSection(drug, {
-    section: "excretion", nodesOf: field("excretion"),
+  const appendExcretion = (drug, host) => drugNodeSection(drug, {
+    section: "excretion", host, nodesOf: field("excretion"),
     groups: (ns) => groupExcretion(ns, data.meta.excretionAspects), name: formatValue,
   });
   // "Bioavailability": one row per administration route ("Oral: 76.1%").
-  const appendBioavailability = (drug) => drugNodeSection(drug, {
-    section: "bioavailability", nodesOf: field("bioavailability"), name: formatBioavailability,
+  const appendBioavailability = (drug, host) => drugNodeSection(drug, {
+    section: "bioavailability", host, nodesOf: field("bioavailability"), name: formatBioavailability,
   });
   // "Brain target occupancy": one human PET / SPECT figure per row, grouped by target.
-  const appendOccupancy = (drug) => drugNodeSection(drug, {
-    section: "occupancy", nodesOf: field("occupancy"), groups: groupOccupancy,
+  const appendOccupancy = (drug, host) => drugNodeSection(drug, {
+    section: "occupancy", host, nodesOf: field("occupancy"), groups: groupOccupancy,
     name: (n) => formatOccupancy(n, t("drug.occupancyAtDose")),
   });
   // "Dose units (France)": a strength a French oral product offers, grouped by unit,
   // the products offering it after the figure.
-  const appendDoseUnits = (drug) => drugNodeSection(drug, {
-    section: "doseUnits", nodesOf: field("doseUnits"), groups: groupDoseUnits,
+  const appendDoseUnits = (drug, host) => drugNodeSection(drug, {
+    section: "doseUnits", host, nodesOf: field("doseUnits"), groups: groupDoseUnits,
     name: (n) => formatDoseUnit(n, t("drug.doseUnitsSplit")), note: formatProducts,
   });
   // One drug-level effect kind (meta drug_effect_kinds, e.g. "Seizure threshold"),
@@ -470,8 +476,8 @@ export function makeSections(P) {
   const groupEffects = (k) => (nodes) => Object.keys(k.groups)
     .map((id) => ({ label: effectGroupHead(k, id), rows: nodes.filter((n) => n.group === id) }))
     .filter((g) => g.rows.length);
-  const appendDrugEffects = (drug, k) => drugNodeSection(drug, {
-    section: k.section, nodesOf: (d) => (d.effectNodes || {})[k.field] || [], caveat: true,
+  const appendDrugEffects = (drug, k, host) => drugNodeSection(drug, {
+    section: k.section, host, nodesOf: (d) => (d.effectNodes || {})[k.field] || [], caveat: true,
     slot: DRUG_EFFECT_SLOTS[k.section] || null, name: (n) => n.label,
     groups: Object.keys(k.groups || {}).length ? groupEffects(k) : null,
   });

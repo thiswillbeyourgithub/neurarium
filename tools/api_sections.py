@@ -51,12 +51,13 @@ _DESCRIPTION = Label(None, why="the panel's lead paragraph, under the title")
 _GENE = Label(None, why="only feeds the panel's external lookup links (UniProt, ClinPGx)")
 _ALIASES = Label(None, why="search-only aliases: the panel never shows them")
 _ADMIN, _PK, _PHYSCHEM = "drug.admin", "drug.pkTiming", "drug.pkTiming > drug.physchem"
-_METAB, _FOUND = "drug.metabolism", "receptor.foundIn"
+_METAB, _FOUND, _PD, _RX = "drug.metabolism", "receptor.foundIn", "drug.actsOn", "drug.prescribing"
 # The panel sections that only group other fields' rows: heading key -> subtitle key.
 PARENTS: dict[str, str | None] = {
     "drug.admin": "drug.adminSub", "drug.pkTiming": "drug.pkTimingSub",
     "drug.physchem": "drug.physchemSub", "drug.metabolism": "drug.metabolismSub",
     "drug.pharmacogenomics": "drug.pharmacogenomicsSub", "drug.actsOn": "drug.actsOnSub",
+    "drug.prescribing": "drug.prescribingSub",
     "receptor.foundIn": "receptor.foundInSub", "effects.heading": "effects.headingSub",
 }
 
@@ -94,7 +95,7 @@ FIELDS: dict[str, dict[str, Label]] = {
         "holders": Label("drug.holders", parent=_ADMIN),
         "brands": Label("drug.brands", "drug.brandsSub", parent=_ADMIN),
         "constituents": Label("drug.combo"),
-        "prodrug": Label("drug.prodrug", parent="drug.actsOn"),
+        "prodrug": Label("drug.prodrug", parent=_PD),
         **_DRUG_PK,
         "therapeutic_range": Label("drug.therapeuticRange", parent=_PK),
         "alert_level": Label("drug.alertLevel", parent=_PK),
@@ -102,18 +103,18 @@ FIELDS: dict[str, dict[str, Label]] = {
         "xlogp": Label("drug.xlogp", parent=_PHYSCHEM),
         "tpsa": Label("drug.tpsa", parent=_PHYSCHEM),
         "bbb": Label("drug.bbb", parent=_PHYSCHEM),
+        "bioavailability": Label("drug.bioavailability", "drug.bioavailabilitySub", parent=_PK),
+        "food_interactions": Label("drug.food", "drug.foodSub", parent=_PK),
+        "excretion": Label("drug.excretion", "drug.excretionSub", parent=_PK),
         "bindings": Label("drug.actsOn", "drug.actsOnSub"),
+        "occupancy": Label("drug.occupancy", "drug.occupancySub", parent=_PD),
         "metabolites": Label("drug.metabolites", "drug.metabolitesSub", parent=_METAB),
         "enzymes": Label("drug.metabEnzymes", "drug.metabEnzymesSub", parent=_METAB),
         "pgx": Label("drug.pgx", "drug.pgxSub", parent="drug.pharmacogenomics"),
-        "workup": Label("drug.workup", "drug.workupSub"),
-        "excretion": Label("drug.excretion", "drug.excretionSub"),
-        "bioavailability": Label("drug.bioavailability", "drug.bioavailabilitySub"),
-        "occupancy": Label("drug.occupancy", "drug.occupancySub"),
-        "dose_units": Label("drug.doseUnits", "drug.doseUnitsSub"),
-        "food_interactions": Label("drug.food", "drug.foodSub"),
-        "sleep": Label("drug.sleep", "drug.sleepSub"),
-        "seizure_threshold": Label("drug.seizure", "drug.seizureSub"),
+        "dose_units": Label("drug.doseUnits", "drug.doseUnitsSub", parent=_RX),
+        "workup": Label("drug.workup", "drug.workupSub", parent=_RX),
+        "seizure_threshold": Label("drug.seizure", "drug.seizureSub", parent=_RX),
+        "sleep": Label("drug.sleep", "drug.sleepSub", parent=_RX),
         "wikipedia": _REFERENCE,
         "aliases": _ALIASES,
         "name_qualifier": Label(None, why="folded into the panel title"),

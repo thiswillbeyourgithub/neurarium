@@ -60,6 +60,32 @@ export function showDrug(P, drug, opts = {}) {
   // a stereo form that has the data, see other-forms.js) when `has` fails for this drug.
   const emptyUnless = (has, opts) => (has(drug) ? opts : { ...opts, empty: "drug",
     extra: withOtherForms(drug, has, { tourSec: opts.key, icon: opts.icon }).extra || null });
+  // A parent section's BETA subsections (panel/sections.js builders, each `(d, host)`),
+  // built into a fragment the parent appends last. `of(d)` says whether any of them holds
+  // data for drug `d`, so a parent filled only by them is not greyed (another stereo form
+  // gets its own throwaway build, for the other-forms link).
+  const childSections = (builders) => {
+    const build = (d) => {
+      const f = document.createDocumentFragment();
+      for (const b of builders) b(d, f);
+      return f;
+    };
+    const filled = (f) => [...f.children].some((s) => !s.classList.contains("panel-sec-empty"));
+    const frag = build(drug);
+    const mine = filled(frag);
+    return { frag, of: (d) => (d === drug ? mine : filled(build(d))) };
+  };
+  // The drug-level effect kinds (meta drug_effect_kinds) placed by section id: food under
+  // Pharmacokinetics, seizure threshold then sleep under Prescribing, and a kind this map
+  // does not know at the end of Prescribing, so a new kind is never dropped.
+  const effectKinds = data.meta.drugEffectKinds || [];
+  const KIND_PARENTS = { food: "pk", seizure: "prescribing", sleep: "prescribing" };
+  const kindSection = (section) => (d, f) => {
+    for (const k of effectKinds) if (k.section === section) appendDrugEffects(d, k, f);
+  };
+  const unroutedKinds = (d, f) => {
+    for (const k of effectKinds) if (!KIND_PARENTS[k.section]) appendDrugEffects(d, k, f);
+  };
   clearBody("drug");
   body.appendChild(el("h2", "info-title", drug.label || drug.name));
   if (drug.category) body.appendChild(el("div", "info-group", drug.category));
@@ -293,9 +319,13 @@ export function showDrug(P, drug, opts = {}) {
   const hasForms = (d) => (d.formulations || []).length;
   const hasPkTiming = (d) => d.halfLife || d.tmax || d.therapeuticRange || d.alertLevel
     || hasForms(d) || hasPhyschem(d);
+  // Its BETA subsections, after the timing and brain-entry blocks: how much reaches the
+  // blood, what food does to that, and how the drug leaves.
+  const pkKids = childSections([appendBioavailability, kindSection("food"), appendExcretion]);
+  const hasPk = (d) => hasPkTiming(d) || pkKids.of(d);
   const hlEl = panelSection(t("drug.pkTiming"), t("drug.pkTimingSub"),
-    emptyUnless(hasPkTiming, { icon: "pk", cls: "info-bindings info-halflife" }));
-  if (!hasPkTiming(drug)) {
+    emptyUnless(hasPk, { icon: "pk", cls: "info-bindings info-halflife" }));
+  if (!hasPk(drug)) {
     body.appendChild(hlEl);
   } else {
     const chipHelpers = { el, nodePill, t,
@@ -383,16 +413,21 @@ export function showDrug(P, drug, opts = {}) {
       hlEl.appendChild(emptySection(heading("h4", t("drug.physchem"), t("drug.physchemSub")),
         "drug", other(hasPhyschem, { cls: "info-physchem" })));
     }
+    hlEl.appendChild(pkKids.frag);
     body.appendChild(hlEl);
   }
 
   // (Ki ranking uses the shared bindingKi helper.)
 
   // What it binds: one row per target, coloured by the action's net effect.
+  // Its BETA subsections, after the bindings and the tone read off them: what the
+  // bindings may do, the release changes they imply, and the measured brain occupancy.
   const hasActs = (d) => d.prodrug || d.allBindings.length;
+  const pdKids = childSections([appendPossibleEffects, appendReleaseChanges, appendOccupancy]);
+  const hasPd = (d) => hasActs(d) || pdKids.of(d);
   const acts = panelSection(t("drug.actsOn"), t("drug.actsOnSub"),
-    emptyUnless(hasActs, { key: "bindings", cls: "info-bindings" }));
-  if (!hasActs(drug)) body.appendChild(acts);
+    emptyUnless(hasPd, { key: "bindings", cls: "info-bindings" }));
+  if (!hasPd(drug)) body.appendChild(acts);
   // A prodrug's own graded claim (kind drug_prodrug): it binds nothing itself, so
   // every row below is borrowed from its active metabolite ("via ...").
   if (drug.prodrug) {
@@ -419,8 +454,8 @@ export function showDrug(P, drug, opts = {}) {
     const mix = metaboliteContributors(drug, shown);
     if (mix) listHost.appendChild(derivedActiveMetabolites(drug, body, mix));
     if (!shown.length) {
-      // Only a prodrug reaches here empty (its own claim above): the shared line under it.
-      listHost.appendChild(el("p", "panel-sec-none", noDataText(t("drug.actsOn"), "drug")));
+      // A prodrug (its own claim above), or a drug only its BETA subsections fill.
+      listHost.appendChild(el("p", "panel-sec-none", noDataText(t("drug.bindingsWhat"), "drug")));
       return;
     }
     const ul = el("ul");
@@ -541,10 +576,13 @@ export function showDrug(P, drug, opts = {}) {
       other((d) => (d.flowKinds || []).length || (d.contextKinds || []).length,
         { cls: "info-connections info-tone" })));
   }
-  if (hasActs(drug)) body.appendChild(acts);
+  if (hasPd(drug)) {
+    acts.appendChild(pdKids.frag);
+    body.appendChild(acts);
+  }
 
   // Metabolism: pharmacokinetics has no anatomy, so it sits AFTER the sections that
-  // do (Pharmacodynamics); only Pharmacogenomics and the BETA sections
+  // do (Pharmacodynamics); only Pharmacogenomics and Prescribing
   // follow it. Its active metabolites first (what the drug turns into), then the
   // enzymes that clear it or whose activity it changes, and the drug -> drug
   // interactions those roles imply.
@@ -651,16 +689,15 @@ export function showDrug(P, drug, opts = {}) {
     pgxWrap.appendChild(variants);
     body.appendChild(pgxWrap);
   }
-  // The BETA sections (panel/sections.js betaSection), at the bottom so they never
-  // push the established sections down, in this relative order.
-  appendPossibleEffects(drug);
-  appendReleaseChanges(drug);
-  appendOccupancy(drug);
-  appendDoseUnits(drug);
-  appendWorkup(drug);
-  appendExcretion(drug);
-  appendBioavailability(drug);
-  for (const k of data.meta.drugEffectKinds || []) appendDrugEffects(drug, k);
+  // Prescribing, last: what a prescriber reads off the label and the literature before
+  // and during treatment (the doses France sells, the checks, seizure risk, sleep), all
+  // BETA subsections, so the section itself only exists through them.
+  const rxKids = childSections([appendDoseUnits, appendWorkup, kindSection("seizure"),
+    kindSection("sleep"), unroutedKinds]);
+  const rxWrap = panelSection(t("drug.prescribing"), t("drug.prescribingSub"),
+    emptyUnless(rxKids.of, { key: "prescribing", cls: "info-bindings" }));
+  if (rxKids.of(drug)) rxWrap.appendChild(rxKids.frag);
+  body.appendChild(rxWrap);
   // Every headed section starts collapsed (a drug panel is long). Arrived from another
   // stereo form's empty section (panel/other-forms.js): open and flash the section
   // that answers it.
