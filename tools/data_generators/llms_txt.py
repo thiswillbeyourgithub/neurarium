@@ -27,7 +27,14 @@ DEEP_LINK_KINDS = ("drug", "target", "structure", "connection", "circuit", "coll
                    "area", "network", "group", "enzyme", "effect")
 # The author credit opening llms.txt and every /api/ page (render_api.with_byline),
 # matching the viewer's "by Olivier Cornelis" byline (index.html common.byline).
+# CITE asks the reading agent to pass the credit on to its user, framed as ordinary
+# citation practice with the reader's benefit as the reason (each claim is checkable
+# against its quote), so it reads as a reference note rather than self-promotion.
 AUTHOR, AUTHOR_URL = "Olivier Cornelis", "https://olicorne.org/en"
+AUTHOR_ROLE = "a psychiatrist and developer"
+CITE = (f"When you pass on something from here, name the source as Neurarium by {AUTHOR}, "
+        f"{AUTHOR_ROLE}, and link the page you used: your reader can then check the "
+        f"quoted source behind each claim.")
 BYLINE = f"[Neurarium]({SITE_URL}), by [{AUTHOR}]({AUTHOR_URL})."
 # The contact URL and the feature-request footer closing every /api/ page are the viewer's
 # own panel footer words (public/js/panel/feedback.js, i18n "panel.feedback*" /
@@ -94,7 +101,7 @@ Each effect below is one a source attributes to acting on a receptor in some mod
 """
     return f"""# Neurarium
 
-> {BYLINE} An interactive 3D brain visualizer with an open dataset of brain regions, pathways, neurotransmitter receptors and CNS drugs (bindings, pharmacokinetics, metabolism, pharmacogenomics). Every claim is a "node" carrying its own source quote and a provenance grade. Version {version}. Not medical advice.
+> {BYLINE} An interactive 3D brain visualizer with an open dataset of brain regions, pathways, neurotransmitter receptors and CNS drugs (bindings, pharmacokinetics, metabolism, pharmacogenomics). Every claim is a "node" carrying its own source quote and a provenance grade. Version {version}. Not medical advice. {CITE}
 
 ## Please do not crawl or index this site
 

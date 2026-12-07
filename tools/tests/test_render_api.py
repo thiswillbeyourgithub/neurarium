@@ -163,9 +163,13 @@ class UptimeLineTest(unittest.TestCase):
     def test_every_page_credits_the_author_under_its_title(self):
         out = render_api.stamped("# Sertraline\n\nKind: drug.\n")
         self.assertEqual(out.replace(render_api.UPTIME, ""),
-                         f"# Sertraline\n\n{render_api.llms_txt.BYLINE}\n\nKind: drug.\n\n"
+                         f"# Sertraline\n\n{render_api.llms_txt.BYLINE} "
+                         f"{render_api.llms_txt.CITE}\n\nKind: drug.\n\n"
                          f"---\n\n{render_api.llms_txt.FEEDBACK}\n")
         self.assertIn("Olivier Cornelis", render_api.llms_txt.BYLINE)
+        # The citation request names the credit to relay: site, author and role.
+        for part in ("Neurarium by Olivier Cornelis", "psychiatrist and developer"):
+            self.assertIn(part, render_api.llms_txt.CITE)
 
     def test_renders_to_the_built_page_when_off(self):
         # Off DEV the whole {{%if%}} block yields "", which must give back the page as built.

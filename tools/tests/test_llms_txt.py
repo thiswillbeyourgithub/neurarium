@@ -24,6 +24,9 @@ class RenderTest(unittest.TestCase):
         self.assertIn("7 source quotes", text)
         self.assertIn(llms_txt.CONTACT_URL, text)
         self.assertIn(llms_txt.REPO_URL, text)
+        # Credit and the request to relay it, in the summary an agent reads first.
+        self.assertIn(llms_txt.BYLINE, text)
+        self.assertIn(llms_txt.CITE, text)
 
     def test_deep_link_kinds_match_the_viewer(self):
         """Every `#tabs=` kind the viewer opens is listed, and only those: an `area:` link

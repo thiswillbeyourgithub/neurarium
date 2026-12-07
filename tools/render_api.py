@@ -122,10 +122,11 @@ def with_uptime(text: str) -> str:
 
 
 def with_byline(text: str) -> str:
-    """``text`` with the author credit (llms_txt.BYLINE) as its own paragraph under the
-    title line, so every page an LLM reads names the site and its author."""
+    """``text`` with the author credit (llms_txt.BYLINE) and the citation request
+    (llms_txt.CITE) as their own paragraph under the title line, so every page an LLM
+    reads names the site and its author, and asks it to pass the credit on."""
     head, _, tail = text.partition("\n")
-    return f"{head}\n\n{llms_txt.BYLINE}\n{tail}"
+    return f"{head}\n\n{llms_txt.BYLINE} {llms_txt.CITE}\n{tail}"
 
 
 def stamped(text: str) -> str:
