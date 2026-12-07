@@ -1,6 +1,40 @@
 {
   "versions": [
     {
+      "version": "3.201.0",
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "category": "added",
+          "text": "Food interactions (beta): each drug panel gains a \"Food interactions\" section after Bioavailability, listing what a meal, grapefruit juice, alcohol, St John's wort, tyramine-rich foods and a few others do to the drug, each row quoted from the French label or the pharmacokinetics prose",
+          "commits": [
+            "8fcbce55"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "A new Foods section in the browse list: click a food such as grapefruit juice to see every drug it affects, grouped by effect",
+          "commits": [
+            "8fcbce55"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "568 food interaction rows over 252 drugs, every quote checked by a second model; 25 of the first 830 picks were dropped, for instance an \"avoid alcohol\" warning is not taken as proof that alcohol strengthens the drug",
+          "commits": [
+            "36ec69be"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "A sentence already checked for one claim and newly cited for another no longer stops the data build",
+          "commits": [
+            "311849c5"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.200.1",
       "date": "2026-12-07",
       "entries": [
