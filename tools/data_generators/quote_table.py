@@ -133,6 +133,10 @@ def heading_of(source: dict[str, Any]) -> list[str]:
     return _HEADERS.get(quote_id(source), [])
 
 
+def _sans_llm(entry: dict[str, Any]) -> dict[str, Any]:
+    return {k: v for k, v in entry.items() if k != "llm"}
+
+
 def externalize_quotes(obj):
     """Recursively replace every quote-bearing source with a ``{quote_id, ...}`` ref.
 
@@ -160,6 +164,12 @@ def externalize_quotes(obj):
         if fetched:
             entry["fetched"] = fetched
         existing = QUOTES.get(qid)
+        if existing is not None and existing != entry and _sans_llm(existing) == _sans_llm(entry):
+            # The same excerpt cited at two sites, one carrying an inline judge stamp the
+            # other lacks (a CYP site judged by opus, a food site not yet): the node keeps
+            # the strongest, as the override above does.
+            llm = strongest_llm(existing.get("llm"), entry.get("llm"))
+            entry = existing = _sans_llm(entry) | ({"llm": llm} if llm else {})
         if existing is not None and existing != entry:
             raise ValueError(
                 f"quote id collision: {qid} maps to both {existing!r} and {entry!r}"

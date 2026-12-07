@@ -273,6 +273,44 @@ class ApplyMergeTest(unittest.TestCase):
                 (cache / "quote_recheck_flagged.json").read_text(encoding="utf-8"))}
             self.assertEqual(flagged, {open_})
 
+class InlineStampCollisionTest(unittest.TestCase):
+    """One excerpt cited at two sites, one carrying an inline ``llm`` judge stamp and one
+    not (scopolamine's grapefruit sentence: judged at its CYP site, new at its food site),
+    is the same quote node keeping the strongest stamp, not a quote id collision."""
+
+    QUOTE = "Grapefruit juice decreases metabolism of the drug (test fixture)."
+
+    def setUp(self):
+        from data_generators import quote_table as QT
+        self.QT = QT
+        self.saved = dict(QT.QUOTES)
+
+    def tearDown(self):
+        self.QT.QUOTES.clear()
+        self.QT.QUOTES.update(self.saved)
+
+    def _src(self, **extra):
+        return {"corpus": "wikipedia_pharm", "page": "x", "quote": self.QUOTE,
+                "provenance": "verified", **extra}
+
+    def test_stamped_then_unstamped_merges(self):
+        a = self.QT.externalize_quotes(self._src(llm="opus"))
+        b = self.QT.externalize_quotes(self._src())
+        self.assertEqual(a["quote_id"], b["quote_id"])
+        self.assertEqual(self.QT.QUOTES[a["quote_id"]].get("llm"), "opus")
+
+    def test_unstamped_then_stamped_merges(self):
+        a = self.QT.externalize_quotes(self._src())
+        self.QT.externalize_quotes(self._src(llm="opus"))
+        self.assertEqual(self.QT.QUOTES[a["quote_id"]].get("llm"), "opus")
+
+    def test_a_real_difference_still_raises(self):
+        a = self.QT.externalize_quotes(self._src(species="Rat"))
+        self.QT.QUOTES[a["quote_id"]] = {**self.QT.QUOTES[a["quote_id"]], "page": "other"}
+        with self.assertRaises(ValueError):
+            self.QT.externalize_quotes(self._src(species="Rat"))
+
+
 class SiteKeyedJudgeTest(unittest.TestCase):
     """A judge verdict covers the claim(s) it was shown, never a claim added later.
 
