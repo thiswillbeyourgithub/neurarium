@@ -14,6 +14,24 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "data_generators
 import llms_txt  # noqa: E402
 
 
+# The hand-written READMEs Caddy serves agents in place of a tool page: llms.txt cannot
+# carry their credit, so each states it itself (EN with the role, FR with the link).
+PUBLIC = Path(__file__).resolve().parents[2] / "public"
+AGENT_READMES = ("drugs-map", "taper")
+
+
+class ToolReadmeCreditTest(unittest.TestCase):
+    def test_every_tool_readme_credits_the_author(self):
+        credit = f"[{llms_txt.AUTHOR}]({llms_txt.AUTHOR_URL})"
+        for tool in AGENT_READMES:
+            for name in ("README.md", "README.fr.md"):
+                text = (PUBLIC / tool / name).read_text(encoding="utf-8")
+                with self.subTest(readme=f"{tool}/{name}"):
+                    self.assertIn(credit, text)
+            en = (PUBLIC / tool / "README.md").read_text(encoding="utf-8")
+            self.assertIn(llms_txt.AUTHOR_ROLE, en, tool)
+
+
 class RenderTest(unittest.TestCase):
     def test_lists_every_collection_with_count_and_fields(self):
         text = llms_txt.render("1.2.3", {"drugs": [{"id": "a"}, {"id": "b", "tmax": 1}]},

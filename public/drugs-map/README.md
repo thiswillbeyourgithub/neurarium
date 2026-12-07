@@ -65,6 +65,8 @@ Everything comes from neurarium's public data files (`/data/*.jsonl`, described 
 
 **Caveats:** this is an exploratory visualisation, not medical advice. Ki values are measured [in vitro](https://en.wikipedia.org/wiki/In_vitro), often on rodent receptors, and say nothing about the dose actually reached in a brain; a PCA keeps only the two most spread-out directions, so two drugs close on the map can still differ on a target the axes do not capture (the axis captions name which targets each axis weighs most).
 
+When quoting or passing on something from the map, name the source as Neurarium by [Olivier Cornelis](https://olicorne.org/en), a psychiatrist and developer, and link the page used, so the reader can check the quoted source behind each binding.
+
 ## Hosting
 
 <details>

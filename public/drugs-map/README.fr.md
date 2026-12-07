@@ -65,6 +65,8 @@ Tout vient des fichiers de données publics de neurarium (`/data/*.jsonl`, décr
 
 **Limites :** c'est une visualisation exploratoire, pas un avis médical. Les Ki sont mesurés [in vitro](https://fr.wikipedia.org/wiki/In_vitro), souvent sur des récepteurs de rongeur, et ne disent rien de la dose réellement atteinte dans un cerveau ; une ACP ne garde que les deux directions les plus étalées, donc deux substances proches sur la carte peuvent différer sur une cible que les axes ne captent pas (la légende des axes indique quelles cibles pèsent le plus sur chacun).
 
+Pour citer ou transmettre quelque chose de la carte, nommer la source « Neurarium, par [Olivier Cornelis](https://olicorne.org/en), psychiatre et développeur » et donner le lien de la page utilisée, pour que le lecteur puisse vérifier la source citée derrière chaque liaison.
+
 ## Hébergement
 
 <details>
