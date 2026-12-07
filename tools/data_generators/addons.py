@@ -190,6 +190,57 @@ ADDONS: list[dict[str, Any]] = [
         ],
     },
     {
+        # The chips above carry the French label's rounded figures (Tmax "about 1 hour",
+        # half-life 4 h). Benvenuti 1989 measured three routes in one crossover, but its
+        # Table 1 keeps the unit "(h)" on the line below each row, so the duration scan
+        # never offers it: hand-placed here, the rows quoted as the page has them (the
+        # OCR reads "t1/2" as "tl/akz"), the prose sentence naming the route ranking.
+        "id": "clotiazepam_route_kinetics",
+        "owner_kind": "drug",
+        "owner": "clotiazepam",
+        "slot": "drug.timing",
+        "display": "admonition",
+        "tone": "info",
+        "title": {
+            "en": "Peak and half-life by route",
+            "fr": "Pic et demi-vie selon la voie",
+        },
+        "text": {
+            "en": "In a crossover study of a single 5 mg dose in six healthy volunteers, the "
+                  "plasma peak came at a mean 0.54 h with the tablet, 0.58 h with drops "
+                  "and 1.17 h sublingually, and the half-life was 4.62 h, 5.24 h and "
+                  "5.20 h respectively; the three routes gave a similar overall exposure.",
+            "fr": "Dans une étude croisée d'une dose unique de 5 mg chez six volontaires "
+                  "sains, le pic plasmatique survenait en moyenne à 0,54 h avec le "
+                  "comprimé, 0,58 h avec les gouttes et 1,17 h par voie sublinguale, et la "
+                  "demi-vie était de 4,62 h, 5,24 h et 5,20 h respectivement ; les trois "
+                  "voies donnaient une exposition globale comparable.",
+        },
+        "sources": [
+            {
+                "corpus": "papers",
+                "page": "benvenuti1989",
+                "quote": "tmax 0.54 1.17 0.58 NS (h) (0.08; 0.3-0.8) (0.40; 0.5-3) "
+                         "(0.19; 0.3-1.5)",
+                "provenance": "verified",
+            },
+            {
+                "corpus": "papers",
+                "page": "benvenuti1989",
+                "quote": "tl/akz 4.62 5.20 5.24 NS (h) (0.2; 4 5) (0.4; 3.7-6.8) "
+                         "(0.6; 3.7-7.7)",
+                "provenance": "verified",
+            },
+            {
+                "corpus": "papers",
+                "page": "benvenuti1989",
+                "quote": "The systemic availability of clotiazepam was similar for the "
+                         "formulations studied.",
+                "provenance": "verified",
+            },
+        ],
+    },
+    {
         # Same shape as lithium's: the chip above is haloperidol's PLASMA half-life
         # (Stahl, 12-38 h). Post-mortem tissue from 11 treated patients, so the text says
         # it is one small study and an estimate.

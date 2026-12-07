@@ -6478,6 +6478,9 @@
 "q_64da37974a32": {
 "drug:loflazepate/brands[Meilax]": "sonnet"
 },
+"q_64e6a80e93a4": {
+"addon:drug:clotiazepam": "opus"
+},
 "q_64f23156af19": {
 "drug:brexanolone/bindings[gaba_a_rho:pam]": "opus"
 },
@@ -14387,6 +14390,9 @@
 "q_def18828f926": {
 "drug:heroin/half_life": "sonnet"
 },
+"q_defea037e379": {
+"addon:drug:clotiazepam": "opus"
+},
 "q_df0066d1bde0": {
 "drug:tianeptine/categories": "sonnet"
 },
@@ -16383,6 +16389,9 @@
 },
 "q_fd407c6a6ff0": {
 "drug:lurasidone/first_approval": "opus"
+},
+"q_fd53dcda56cb": {
+"addon:drug:clotiazepam": "opus"
 },
 "q_fd7911e6f2fb": {
 "drug:oxcarbazepine/workup[electrolytes:before]": "opus"
