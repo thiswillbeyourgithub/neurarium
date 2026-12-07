@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.205.1",
+      "date": "2026-12-08",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "Bing and the other IndexNow search engines are now told directly when Neurarium's pages change, so the text pages under /api/ reach their results (and the assistants built on them, such as Copilot and ChatGPT search) without waiting for a recrawl",
+          "commits": [
+            "07820762"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.205.0",
       "date": "2026-12-07",
       "entries": [
