@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.199.7",
+      "date": "2026-12-07",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Clotiazepam now shows its measured peak and half-life for each way of taking it, from a crossover study of six volunteers: the peak comes after about half an hour with the tablet or drops and about 1.2 hours under the tongue, with a half-life of 4.6 to 5.2 hours",
+          "commits": [
+            "037bc254"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.199.6",
       "date": "2026-12-05",
       "entries": [
