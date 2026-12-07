@@ -12339,6 +12339,7 @@
       "editable": false,
       "page_urls": {
         "agranoff1957": "https://doi.org/10.3181/00379727-96-23449",
+        "alarcan2022": "https://doi.org/10.1016/j.therap.2022.01.018",
         "bates2026": "https://doi.org/10.2458/001c.161875",
         "benvenuti1989": "https://doi.org/10.1007/bf00562556",
         "bourin2004": "https://doi.org/10.1111/j.1527-3458.2004.tb00023.x",
@@ -13086,8 +13087,8 @@
         "unknown": 0
       },
       "drug_metabolites": {
-        "total": 81,
-        "verified": 78,
+        "total": 83,
+        "verified": 80,
         "uncertain": 2,
         "sourced": 1,
         "llm": 0,
@@ -13096,8 +13097,8 @@
         "unknown": 0
       },
       "drug_metabolite_enzyme": {
-        "total": 23,
-        "verified": 23,
+        "total": 29,
+        "verified": 29,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13357,15 +13358,15 @@
       }
     },
     "nodes": {
-      "total": 13616,
-      "verified": 12748,
+      "total": 13624,
+      "verified": 12756,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 13197,
+      "backed": 13205,
       "pct_backed": 97
     },
     "ki_coverage": {

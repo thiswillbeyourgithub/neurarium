@@ -12,6 +12,7 @@
 {"id": "carbamazepine_10_11_epoxide", "name": "Carbamazepine-10,11-epoxide", "half_life": {"hours": 34.0}, "half_life_sources": [{"quote_id": "q_0ad987cb6515", "pipeline": "page_llm_judged", "provenance": "verified"}]}
 {"id": "carbon_disulfide", "name": "Carbon disulfide", "half_life": {"hours": 8.9}, "half_life_sources": [{"quote_id": "q_cd146cacb780", "pipeline": "page_llm_judged", "provenance": "verified"}]}
 {"id": "cotinine", "name": "Cotinine", "half_life": {"hours": 18.0, "hours_max": 20.0}, "half_life_sources": [{"quote_id": "q_e681e4bedb2a", "pipeline": "page_llm_judged", "provenance": "verified"}]}
+{"id": "cyamemazine_sulfoxide", "name": "Cyamemazine sulfoxide"}
 {"id": "dehydroaripiprazole", "name": "Dehydroaripiprazole", "half_life": {"hours": 94.0}, "half_life_sources": [{"quote_id": "q_ebf47ca116db", "pipeline": "page_llm_judged", "provenance": "verified"}]}
 {"id": "demoxepam", "name": "Demoxepam", "half_life": {"hours": 35.0, "hours_max": 40.0}, "half_life_sources": [{"quote_id": "q_f8b867582def", "pipeline": "page_llm_judged", "provenance": "verified"}]}
 {"id": "desipramine", "name": "Desipramine", "drug_id": "desipramine"}
@@ -42,6 +43,7 @@
 {"id": "n_dealkylated_samidorphan", "name": "N-dealkylated samidorphan"}
 {"id": "n_desalkylflurazepam", "name": "N-desalkylflurazepam (descarboxyloflazepate)", "half_life": {"hours": 47.0, "hours_max": 100.0}, "half_life_sources": [{"quote_id": "q_fc4f661b6cf9", "pipeline": "page_llm_judged", "provenance": "verified"}]}
 {"id": "n_desmethylclobazam", "name": "N-desmethylclobazam", "half_life": {"hours": 71.0, "hours_max": 82.0}}
+{"id": "n_desmethylcyamemazine", "name": "N-desmethylcyamemazine"}
 {"id": "n_desmethylpimavanserin", "name": "N-Desmethylpimavanserin", "half_life": {"hours": 200.0}, "half_life_sources": [{"quote_id": "q_1bf982ddb011", "pipeline": "page_llm_judged", "provenance": "verified"}]}
 {"id": "n_desmethylzolmitriptan", "name": "N-desmethylzolmitriptan", "half_life": {"hours": 3.5}, "half_life_sources": [{"quote_id": "q_76375dbebd4d", "pipeline": "page_llm_judged", "provenance": "verified"}]}
 {"id": "nitrazepam", "name": "Nitrazepam", "drug_id": "nitrazepam"}

@@ -392,7 +392,20 @@
    "page": 218,
    "quote": "Half-life 10 hours"
   },
-  "metabolites": []
+  "metabolites": [
+   {
+    "name": "N-desmethylcyamemazine",
+    "corpus": "papers",
+    "page": "alarcan2022",
+    "quote": "La N-desméthyl-cyamémazine est un métabolite actif"
+   },
+   {
+    "name": "Cyamemazine sulfoxide",
+    "corpus": "papers",
+    "page": "alarcan2022",
+    "quote": "la cyamémazine sulfoxyde aurait une action séda tive par antagonisme histaminergique H1"
+   }
+  ]
  },
  "daridorexant": {
   "half_life": {

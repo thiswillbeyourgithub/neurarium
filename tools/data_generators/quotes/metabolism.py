@@ -39,22 +39,34 @@ from __future__ import annotations
 from typing import Any
 
 
-def _stahl(page: int, quote: str, enzyme: str, reaction: str | None = None
-           ) -> dict[str, Any]:
-    row: dict[str, Any] = {"enzyme": enzyme, "corpus": "stahl", "page": page,
-                           "quote": quote}
+def _row(corpus: str, page: Any, quote: str, enzyme: str, reaction: str | None
+         ) -> dict[str, Any]:
+    row: dict[str, Any] = {"enzyme": enzyme, "corpus": corpus, "page": page, "quote": quote}
     if reaction:
         row["reaction"] = reaction
     return row
+
+
+def _stahl(page: int, quote: str, enzyme: str, reaction: str | None = None
+           ) -> dict[str, Any]:
+    return _row("stahl", page, quote, enzyme, reaction)
 
 
 def _wiki(slug: str, quote: str, enzyme: str, reaction: str | None = None
           ) -> dict[str, Any]:
-    row: dict[str, Any] = {"enzyme": enzyme, "corpus": "wikipedia_pharm", "page": slug,
-                           "quote": quote}
-    if reaction:
-        row["reaction"] = reaction
-    return row
+    return _row("wikipedia_pharm", slug, quote, enzyme, reaction)
+
+
+def _paper(key: str, quote: str, enzyme: str, reaction: str | None = None
+           ) -> dict[str, Any]:
+    """A row read off a held paper (corpus #25, ``page`` = the paper key)."""
+    return _row("papers", key, quote, enzyme, reaction)
+
+
+_CYAM_N = ("les CYP1A2, CYP2C8, CYP2C19 et CYP3A4 permettraient la formation de la "
+           "N-desméthyl cyamémazine")
+_CYAM_SO = ("CYP3A4 permettraient la formation de la N-desméthyl cyamémazine ; les CYP1A2 "
+            "et CYP2C9 celle de la cyamémazine sulfoxide")
 
 
 METABOLITE_ENZYME_QUOTES: dict[tuple[str, str], list[dict[str, Any]]] = {
@@ -172,4 +184,10 @@ METABOLITE_ENZYME_QUOTES: dict[tuple[str, str], list[dict[str, Any]]] = {
         _wiki('trazodone', "Its active metabolite meta -chlorophenylpiperazine (mCPP) is known to be formed by CYP3A4 and metabolized by CYP2D6.",
               'cyp3a4'),
     ],
+    # Alarcan 2022 states both formations in one sentence (a review, citing ref 15).
+    ("cyamemazine", "N-desmethylcyamemazine"): [
+        _paper("alarcan2022", _CYAM_N, enzyme, "demethylation")
+        for enzyme in ("cyp1a2", "cyp2c8", "cyp2c19", "cyp3a4")],
+    ("cyamemazine", "Cyamemazine sulfoxide"): [
+        _paper("alarcan2022", _CYAM_SO, enzyme) for enzyme in ("cyp1a2", "cyp2c9")],
 }

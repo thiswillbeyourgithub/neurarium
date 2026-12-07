@@ -12,6 +12,7 @@
 {"id": "carbamazepine_10_11_epoxide", "name": "Carbamazepine-10,11-epoxide", "half_life": {"hours": 34.0}, "half_life_sources": [{"corpus": "stahl", "page": 149, "quote": "Half-life of active metabolite is approximately 34 hours", "provenance": "verified"}]}
 {"id": "carbon_disulfide", "name": "Carbon disulfide", "half_life": {"hours": 8.9}, "half_life_sources": [{"corpus": "stahl", "page": 268, "quote": "Half-life of metabolites is 13.9 hours (diethyldithiocarbamate) and 8.9 hours (carbon disulfide)", "provenance": "verified"}]}
 {"id": "cotinine", "name": "Cotinine", "half_life": {"hours": 18.0, "hours_max": 20.0}, "half_life_sources": [{"corpus": "wikipedia_pharm", "page": "nicotine", "quote": "Cotinine is an active metabolite of nicotine that remains in the blood with a half-life of 18–20 hours, making it easier to analyze due to longer half-life than that of nicotine itself.", "provenance": "verified"}]}
+{"id": "cyamemazine_sulfoxide", "name": "Cyamemazine sulfoxide"}
 {"id": "dehydroaripiprazole", "name": "Dehydroaripiprazole", "half_life": {"hours": 94.0}, "half_life_sources": [{"corpus": "stahl", "page": 73, "quote": "Mean elimination half-life 75 hours (aripiprazole) and 94 hours (major metabolite dehydroaripiprazole)", "provenance": "verified"}]}
 {"id": "demoxepam", "name": "Demoxepam", "half_life": {"hours": 35.0, "hours_max": 40.0}, "half_life_sources": [{"corpus": "wikipedia_pharm", "page": "demoxepam", "quote": "Elimination half-life | 35–40 hours", "provenance": "verified"}]}
 {"id": "desipramine", "name": "Desipramine", "drug_id": "desipramine"}
@@ -42,6 +43,7 @@
 {"id": "n_dealkylated_samidorphan", "name": "N-dealkylated samidorphan"}
 {"id": "n_desalkylflurazepam", "name": "N-desalkylflurazepam (descarboxyloflazepate)", "half_life": {"hours": 47.0, "hours_max": 100.0}, "half_life_sources": [{"corpus": "wikipedia_pharm", "page": "flurazepam", "quote": "Elimination half-life | 2.3 hours N -desalkylflurazepam: 47–100 hours", "provenance": "verified"}]}
 {"id": "n_desmethylclobazam", "name": "N-desmethylclobazam", "half_life": {"hours": 71.0, "hours_max": 82.0}}
+{"id": "n_desmethylcyamemazine", "name": "N-desmethylcyamemazine"}
 {"id": "n_desmethylpimavanserin", "name": "N-Desmethylpimavanserin", "half_life": {"hours": 200.0}, "half_life_sources": [{"corpus": "stahl", "page": 666, "quote": "Mean half-life 57 hours (pimavanserin) and 200 hours (active metabolite N-desmethylated metabolite)", "provenance": "verified"}]}
 {"id": "n_desmethylzolmitriptan", "name": "N-desmethylzolmitriptan", "half_life": {"hours": 3.5}, "half_life_sources": [{"corpus": "wikipedia_pharm", "page": "zolmitriptan", "quote": "Elimination half-life | Zolmitriptan: 3 hours N -Desmethylzolmitriptan: 3.5 hours", "provenance": "verified"}]}
 {"id": "nitrazepam", "name": "Nitrazepam", "drug_id": "nitrazepam"}

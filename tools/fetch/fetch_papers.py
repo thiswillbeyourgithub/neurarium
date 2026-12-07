@@ -147,6 +147,13 @@ PAPERS: dict[str, dict] = {
         "journal": "European Journal of Clinical Pharmacology 37(6):617-619, 1989",
         "doi": "10.1007/bf00562556", "pmid": "2575522",
         "drugs": ("clotiazepam",)},
+    "alarcan2022": {
+        "title": "Suivi thérapeutique pharmacologique de la cyamémazine : comment interpréter une "
+                 "concentration ? Une revue de la littérature",
+        "authors": "Alarcan H, Schnell D, Rouleau S, Chachia A, Saint-Marcoux F, Mathieu O, Couderc S.",
+        "journal": "Thérapie 77(5):603-609, 2022",
+        "doi": "10.1016/j.therap.2022.01.018", "pmid": "35221129",
+        "drugs": ("cyamemazine",)},
 }
 
 

@@ -6016,6 +6016,9 @@
 "q_5121530fbd0b": {
 "drug:zolpidem/brands[Ambien CR]": "sonnet"
 },
+"q_5129f694bef3": {
+"drug:cyamemazine/metabolites[n_desmethylcyamemazine]": "opus"
+},
 "q_512b4843f642": {
 "drug:triazolam/bindings[gaba_a:pam]": "sonnet"
 },
@@ -10551,6 +10554,9 @@
 "q_8e1d9758ee45": {
 "drug:temazepam/brands[Restoril]": "sonnet"
 },
+"q_8e3550880289": {
+"drug:cyamemazine/metabolites[cyamemazine_sulfoxide]": "opus"
+},
 "q_8e4d234389a9": {
 "drug:dextromethorphanbupropion/metabolites[dextrorphan]": "opus"
 },
@@ -14470,6 +14476,10 @@
 "q_c06caaf80d3a": {
 "drug:oxazepam/food_interactions[alcohol_avoid]": "opus"
 },
+"q_c07a857f031c": {
+"drug:cyamemazine/metabolites[cyamemazine_sulfoxide]/formed_by[cyp1a2]": "opus",
+"drug:cyamemazine/metabolites[cyamemazine_sulfoxide]/formed_by[cyp2c9]": "opus"
+},
 "q_c07db89596db": {
 "drug:aripiprazole/workup[glycaemia:during]": "opus"
 },
@@ -15765,6 +15775,12 @@
 },
 "q_d258806361f8": {
 "drug:nortriptyline/bindings[h1:antagonist]": "sonnet"
+},
+"q_d26068fb39cc": {
+"drug:cyamemazine/metabolites[n_desmethylcyamemazine]/formed_by[cyp1a2]": "opus",
+"drug:cyamemazine/metabolites[n_desmethylcyamemazine]/formed_by[cyp2c19]": "opus",
+"drug:cyamemazine/metabolites[n_desmethylcyamemazine]/formed_by[cyp2c8]": "opus",
+"drug:cyamemazine/metabolites[n_desmethylcyamemazine]/formed_by[cyp3a4]": "opus"
 },
 "q_d262176ba8ca": {
 "drug:escitalopram/excretion[route:renal]": "opus"
