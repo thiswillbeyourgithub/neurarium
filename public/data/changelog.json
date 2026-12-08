@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.205.2",
+      "date": "2026-12-08",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "The 3D controls button at the top right now shows its icon centered instead of pushed against its left edge",
+          "commits": [
+            "dc8d87f9"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.205.1",
       "date": "2026-12-08",
       "entries": [
