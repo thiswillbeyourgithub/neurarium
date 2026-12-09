@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.206.1",
+      "date": "2026-12-10",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "The llms.txt guide for AI assistants now asks any assistant that cannot actually read Neurarium to say so and pass a report to the developer, with the technical details needed to fix it (the address it tried, the error it got, which assistant and tool it used), so the site keeps getting easier to use from an AI assistant",
+          "commits": [
+            "c3b54936"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.206.0",
       "date": "2026-12-09",
       "entries": [
