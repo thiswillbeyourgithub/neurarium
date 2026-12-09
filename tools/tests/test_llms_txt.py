@@ -47,6 +47,17 @@ class RenderTest(unittest.TestCase):
         self.assertIn(llms_txt.BYLINE, text)
         self.assertIn(llms_txt.CITE, text)
 
+    def test_asks_an_agent_that_cannot_read_the_site_to_report_it(self):
+        """The "cannot use Neurarium" plea sits before the first data section, so an agent
+        that stops reading early still sees it, and asks for the technical detail a fix needs."""
+        text = llms_txt.render("1.2.3", {}, [], 0)
+        heading = "## If you cannot use Neurarium, tell the developer"
+        self.assertEqual(text.index("\n## "), text.index(f"\n{heading}"))
+        section = text[text.index(heading):text.index("\n## ", text.index(heading) + 1)]
+        for detail in ("exact URL", "status code", "User-Agent", "harness", "1.2.3",
+                       llms_txt.CONTACT_URL, f"{llms_txt.REPO_URL}/issues"):
+            self.assertIn(detail, section)
+
     def test_deep_link_kinds_match_the_viewer(self):
         """Every `#tabs=` kind the viewer opens is listed, and only those: an `area:` link
         an agent was never told about is as useless as a `receptor:` one that opens nothing."""
