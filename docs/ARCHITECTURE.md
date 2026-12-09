@@ -429,7 +429,7 @@ Viewer (`public/`):
 - `js/surface-wash.js`: shared `buildWashShell` + `washStrength` "wash of light"
   primitive (used by circuit echo + drug glow).
 - `js/anim-settings.js`: `animSettings`, the single source of truth for decorative-animation
-  state (read by every animated module): `enabled` (the **Animations** toggle) + `quality` (0..1
+  state (read by every animated module): `enabled` (the **Animations** toggle, off on every load, never persisted) + `quality` (0..1
   adaptive) + `speed` (persisted 0.25..4 speed multiplier, the **Animation speed** slider). See
   Settings & toggles + Rendering (adaptive quality).
 - `js/web-url.js`: `isWebUrl(url)`, the one http(s) scheme guard every data-derived `href` goes through (DOM-free, so pure modules can import it).

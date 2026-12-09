@@ -86,7 +86,7 @@ Both directions run through the `key -> {read, write}` registry in
 - a view **at its default writes nothing**, so a plain link carries only what actually
   differs;
 - a key **missing** from the fragment is never written, so a link that says nothing
-  about (say) animations leaves that visitor's own persisted preference alone.
+  about (say) the animation speed leaves that visitor's own persisted preference alone.
 
 Each control registers its own pair as it is wired (`urlState.register` in
 the `js/boot/*.js` wirings), and a value seen before its owner is wired is parked and applied the
@@ -105,7 +105,7 @@ moment it registers.
 | `#cam=<az>,<polar>,<dist>[,<tx>,<ty>,<tz>]` | the orbit: degrees around the pivot, distance from it, and the pivot when a focus moved it off centre |
 | `#explode=0..1` / `#transparency=0.1..1` | the two sliders |
 | `#names=1` / `#arrows=1` / `#inside=1` | Show all names / Show projections / See inside |
-| `#rotate=0` / `#anim=0\|1` / `#speed=<multiplier>` | Auto-rotate, Animations, the animation-speed multiplier (1 = the reference pace). Applied from a link but never written: a still view always writes `cam=` (which stops the spin), and the animation pair are persisted personal preferences a shared link should not impose |
+| `#rotate=0` / `#anim=0\|1` / `#speed=<multiplier>` | Auto-rotate, Animations, the animation-speed multiplier (1 = the reference pace). Applied from a link but never written: a still view always writes `cam=` (which stops the spin), and the animation pair are personal choices (Animations: session-only, off on load; speed: persisted) a shared link should not impose |
 | `#colors=sign` | colour arrows by excitatory/inhibitory instead of by transmitter |
 | `#collapsed=1` / `#settings=1` | the panel body collapsed / the floating 3D controls open |
 | `#section=drugs\|receptors\|enzymes\|structures\|projections` | the open browse section (empty = all closed) |

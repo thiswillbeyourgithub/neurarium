@@ -6,9 +6,8 @@
 //     dots stop twinkling and hold a static frame, the drug surface wash and the
 //     circuit traveling pulse don't run) while the *content* still shows: focusing
 //     a receptor/drug/circuit still lights its regions/arrows, just without motion.
-//     Default ON for a fine pointer (desktop), OFF for a coarse pointer (phone) or
-//     when the OS asks for reduced motion. The choice is persisted to localStorage,
-//     so an explicit pick always wins over the heuristic default.
+//     Every page load starts OFF, whatever was ticked last visit: the choice lasts
+//     for the session only and is never persisted (an `anim=1` URL key turns it on).
 //
 //   - quality: 0..1, the adaptive-rendering level (see createAdaptiveQuality in
 //     js/main.js). The render loop drives it DOWN when it measures dropped frames
@@ -22,15 +21,14 @@
 //     only while an animation is showing). 1 = the reference (baked) pace; the slider's
 //     midpoint maps to 1 and its ends to [0.25x, 4x]. Every animated module multiplies
 //     its per-frame time delta by this, so a live change re-paces without a phase jump.
-//     Persisted to localStorage like `enabled` (an explicit preference, not a measurement).
+//     Persisted to localStorage (an explicit preference, not a measurement).
 //
 // No dependency: a tiny observable holding two numbers. Modules import the shared
-// `animSettings` singleton; nothing here touches three.js or the DOM beyond
-// matchMedia for the default, prefs.js for the persistence.
+// `animSettings` singleton; nothing here touches three.js or the DOM, prefs.js holds
+// the speed's persistence.
 
-import { loadFlag, loadString, saveFlag, saveString } from "./prefs.js";
+import { loadString, saveString } from "./prefs.js";
 
-const STORE_KEY = "neurarium.animations";
 const SPEED_KEY = "neurarium.animspeed";
 
 /** Speed multiplier bounds. 1 = the reference (baked) pace; the Settings slider maps its
@@ -44,22 +42,10 @@ function loadSpeed() {
   return Number.isFinite(v) ? Math.max(SPEED_MIN, Math.min(SPEED_MAX, v)) : 1;
 }
 
-/** The heuristic default when the user has made no explicit choice: on for a fine
- *  pointer (desktop/laptop), off for a coarse pointer (phone/tablet) or when the OS
- *  requests reduced motion. Recomputed live so the shipped checkbox reflects it. */
-function detectDefault() {
-  const mm = typeof window !== "undefined" && window.matchMedia;
-  if (!mm) return true;
-  const coarse = mm("(pointer: coarse)").matches;
-  const reduced = mm("(prefers-reduced-motion: reduce)").matches;
-  return !(coarse || reduced);
-}
+/** Animations start off on every load (see the header). */
+const DEFAULT_ENABLED = false;
 
-function loadEnabled() {
-  return loadFlag(STORE_KEY, detectDefault());
-}
-
-let enabled = loadEnabled();
+let enabled = DEFAULT_ENABLED;
 let quality = 1;
 let speed = loadSpeed();
 const subs = new Set();
@@ -73,17 +59,16 @@ export const animSettings = {
   get enabled() {
     return enabled;
   },
-  /** Flip the toggle. Persists the choice and notifies subscribers on a change. */
+  /** Flip the toggle for this session (never persisted) and notify subscribers on a change. */
   setEnabled(v) {
     v = !!v;
     if (v === enabled) return;
     enabled = v;
-    saveFlag(STORE_KEY, v);
     notify();
   },
-  /** The heuristic default (no stored override), for the checkbox's initial state. */
+  /** The load-time state, for the URL key's default. */
   get defaultEnabled() {
-    return detectDefault();
+    return DEFAULT_ENABLED;
   },
 
   /** The adaptive quality level, 0..1 (1 = full detail). */
@@ -101,8 +86,7 @@ export const animSettings = {
   get speed() {
     return speed;
   },
-  /** Set the speed multiplier (clamped to [SPEED_MIN, SPEED_MAX]) and persist it, like
-   *  `enabled`. Silent: the modules read `speed` live, so no subscriber needs waking. */
+  /** Set the speed multiplier (clamped to [SPEED_MIN, SPEED_MAX]) and persist it. Silent: the modules read `speed` live, so no subscriber needs waking. */
   setSpeed(v) {
     speed = Math.max(SPEED_MIN, Math.min(SPEED_MAX, Number(v) || 1));
     saveString(SPEED_KEY, speed);

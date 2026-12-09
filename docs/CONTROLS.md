@@ -44,8 +44,8 @@ is pinned and exactly one inner region scrolls (`#controls-main`, or `#details-p
   so a circuit / drug / structure focus still draws its own pathways and only those.
 - **See inside** (`#see-inside`, off): `createSeeInside` recomputes each frame which **outer-shell** structures (`group == "lobe"` + the cerebellum, `isShellMesh`) sit on the camera-facing side (centre > `NEAR_CULL_BIAS` past the orbit-centre plane) and eases them to glass (`SEE_INSIDE_OPACITY`) instead of hiding them, so the near cortex turns see-through over the deep nuclei with no pop as you orbit; the nuclei themselves never fade, or the mode would hide what it is for. The fade composes with focus dimming through `writeMeshOpacity` (the lower of the two wins), and a faded shell is skipped by picking (`isPickableMesh` + `hoverMesh`, `js/scene/pick-filter.js`), so a click selects and a hover names the nucleus behind it. Its `tick()` runs after `controls.update()` and keeps the loop rendering while a fade moves.
 - **Animations** (`#toggle-animations`, `animSettings.enabled`): the decorative motion (intro,
-  gem-dot twinkle, drug wash, circuit pulse). Default on for a fine pointer, off for coarse /
-  reduced-motion; persisted. Off is *content-preserving*: focus still lights regions/arrows + shows
+  gem-dot twinkle, drug wash, circuit pulse). Off on every load, never persisted (a tick lasts the
+  session; `anim=1` in the URL turns it on). Off is *content-preserving*: focus still lights regions/arrows + shows
   a static gem field, just frozen (intro skipped, `tick()`s to a still frame, `play` no-ops).
 - **Animation speed** (`#anim-speed`, `animSettings.speed`, persisted): a multiplier every animated
   module applies live to its per-frame time delta (no phase jump). The linear 0..1 input maps

@@ -198,8 +198,8 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   seeThrough.setEnabled(seeInside.checked);
   seeInside.addEventListener("change", () => seeThrough.setEnabled(seeInside.checked));
 
-  // "Animations": the checkbox reflects the persisted animSettings state (default
-  // on for desktop, off for a phone / reduced-motion). Flipping it flows through
+  // "Animations": the checkbox reflects animSettings (off on every load, never
+  // persisted). Flipping it flows through
   // animSettings, whose subscribers (in main()) stop/allow the decorative motion.
   toggleAnimations.checked = animSettings.enabled;
   toggleAnimations.addEventListener("change", () =>
@@ -379,8 +379,8 @@ export function wireControls({ camera, controls, meshes, arrows, labels, focus, 
   registerControl("names", toggleNames, checkboxView(toggleNames, false));
   registerControl("arrows", toggleProjections, checkboxView(toggleProjections, false));
   registerControl("inside", seeInside, checkboxView(seeInside, false));
-  // Animations are a persisted personal preference (js/prefs.js), not part of what is
-  // on screen, so a shared link does not impose the sender's choice: apply-only too.
+  // Animations are a session choice, not part of what is on screen, so a shared link
+  // does not impose the sender's choice: apply-only too (`anim=1` still turns them on).
   registerControl("anim", toggleAnimations,
     writeOnlyView(checkboxView(toggleAnimations, animSettings.defaultEnabled)));
 
