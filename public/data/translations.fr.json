@@ -183,6 +183,7 @@
   "Anesthetic": "Anesthésique",
   "Anesthetics": "Anesthésiques",
   "Angular gyrus": "Gyrus angulaire",
+  "Animations now start switched off on every visit, even if you turned them on last time; tick Animations in the 3D controls to play them for the current visit": "Les animations démarrent désormais désactivées à chaque visite, même si vous les aviez activées la fois précédente ; cochez Animations dans les contrôles 3D pour les lancer pendant la visite en cours",
   "Antagonism": "Antagonisme",
   "Antagonist": "Antagoniste",
   "Anterior cingulate cortex (pregenual)": "Cortex cingulaire antérieur (prégénual)",

@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.206.0",
+      "date": "2026-12-09",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "Animations now start switched off on every visit, even if you turned them on last time; tick Animations in the 3D controls to play them for the current visit",
+          "commits": [
+            "edcc33b2"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.205.2",
       "date": "2026-12-08",
       "entries": [
