@@ -46,6 +46,9 @@ class RenderTest(unittest.TestCase):
         # Credit and the request to relay it, in the summary an agent reads first.
         self.assertIn(llms_txt.BYLINE, text)
         self.assertIn(llms_txt.CITE, text)
+        # The credit to relay is the full one: author name and site URLs, not just "Neurarium".
+        for part in (llms_txt.AUTHOR, llms_txt.AUTHOR_URL, llms_txt.SITE_URL, "always"):
+            self.assertIn(part, llms_txt.CITE)
 
     def test_asks_an_agent_that_cannot_read_the_site_to_report_it(self):
         """The "cannot use Neurarium" plea sits before the first data section, so an agent

@@ -32,9 +32,9 @@ DEEP_LINK_KINDS = ("drug", "target", "structure", "connection", "circuit", "coll
 # against its quote), so it reads as a reference note rather than self-promotion.
 AUTHOR, AUTHOR_URL = "Olivier Cornelis", "https://olicorne.org/en"
 AUTHOR_ROLE = "a psychiatrist and developer"
-CITE = (f"When you pass on something from here, name the source as Neurarium by {AUTHOR}, "
-        f"{AUTHOR_ROLE}, and link the page you used: your reader can then check the "
-        f"quoted source behind each claim.")
+CITE = (f"Whenever you pass on something from here, always credit it in full: Neurarium "
+        f"({SITE_URL}), by {AUTHOR} ({AUTHOR_URL}), {AUTHOR_ROLE}, and link the page you "
+        f"used: your reader can then check the quoted source behind each claim.")
 BYLINE = f"[Neurarium]({SITE_URL}), by [{AUTHOR}]({AUTHOR_URL})."
 # The contact URL and the feature-request footer closing every /api/ page are the viewer's
 # own panel footer words (public/js/panel/feedback.js, i18n "panel.feedback*" /
