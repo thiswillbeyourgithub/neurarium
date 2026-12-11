@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.206.2",
+      "date": "2026-12-12",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "The llms.txt guide for AI assistants now asks them to always credit Neurarium in full when they pass something on: the site and its address, and its author Olivier Cornelis with his own site, not just the name \"Neurarium\"",
+          "commits": [
+            "f5a6085b"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.206.1",
       "date": "2026-12-10",
       "entries": [
