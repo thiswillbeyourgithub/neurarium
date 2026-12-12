@@ -83,9 +83,10 @@
 }
 /* The day theme: the same purple chrome over white instead of near-black. Only the
    tokens above are redefined, never a rule, so a component added later is themed on
-   the day it lands (as long as it reads the tokens). The accents darken rather than
-   lighten: --accent-bright means "more prominent than --accent", which on
-   white is deeper, not paler, or a link would vanish.
+   the day it lands (as long as it reads the tokens). Both accents are the house
+   purple #8a5cf0 here (the light accent shared by the user's other sites): the
+   paler #b48bff of the dark theme would vanish on white, and #8a5cf0 is also the
+   ground white text sits on in both themes.
    Set by js/theme.js on <html>, and only ever by a visitor's click on the sun/moon
    button in the panel header (persisted). Never by a media query: dark is the
    fallback whenever nothing was chosen, so an unknown client gets the design the
@@ -96,9 +97,9 @@
   --dm-plot-bg: #e4e5ea;
   --dm-grid: rgba(0, 0, 0, 0.08);
   --panel-bg: rgba(255, 255, 255, 0.88);
-  --sec-bg: rgba(124, 77, 219, 0.07);
-  --sec-bg-hover: rgba(124, 77, 219, 0.16);
-  --sec-bg-open: rgba(124, 77, 219, 0.11);
+  --sec-bg: rgba(138, 92, 240, 0.07);
+  --sec-bg-hover: rgba(138, 92, 240, 0.16);
+  --sec-bg-open: rgba(138, 92, 240, 0.11);
   --sec-ground: #fcfbff;
   --text: #1b1f27;
   --muted: #5d6673;
@@ -107,9 +108,9 @@
   --label-ink: #14181f;
   --label-halo: 255, 255, 255;
   --mol-filter: none;
-  --accent: #7c4ddb;
-  --accent-bright: #5f2fc4;
-  --accent-soft: rgba(124, 77, 219, 0.22);
+  --accent: #8a5cf0;
+  --accent-bright: #8a5cf0;
+  --accent-soft: rgba(138, 92, 240, 0.22);
   /* The same roles, darkened: each clears 5:1 over its own tint on white. */
   --sem-missing: #c1121f;
   --sem-llm: #4c5561;
