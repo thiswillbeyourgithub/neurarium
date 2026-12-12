@@ -56,6 +56,14 @@ services:
           pids: 128
     # Keep this container's pages out of swap.
     mem_swappiness: 0
+    # A container can be "running" while Caddy answers nothing (a bad Caddyfile
+    # edit, a missing /srv mount), so ask it for a real file. caddy:2-alpine ships
+    # busybox wget; version.js is a few bytes and always present.
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8359/version.js"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
     # Rotate the container logs so a noisy or attacked container can't fill the
     # host disk with log output.
     logging:

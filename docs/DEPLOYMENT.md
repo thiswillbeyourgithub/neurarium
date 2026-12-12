@@ -8,7 +8,7 @@ A hardened Caddy container (`docker/docker-compose.yml`): non-root UID 1000,
 `cap_drop: ALL`, `no-new-privileges`, read-only rootfs (writable paths via
 `size=`-capped tmpfs), CPU + memory + `pids` limits (all under
 `deploy.resources.limits` so `pids` isn't double-defined, which compose rejects),
-`mem_swappiness: 0`, rotated `json-file` logging. Listens `:8359`, published
+`mem_swappiness: 0`, rotated `json-file` logging, and a `healthcheck` that fetches `/version.js` with busybox `wget` (so `docker ps` shows `unhealthy` when Caddy runs but serves nothing). Listens `:8359`, published
 `127.0.0.1:8359` so a host reverse proxy terminates TLS in front. The image
 (`docker/Dockerfile`, built from the repo root as context, allowlisted by `.dockerignore`) is a three-stage build: a `python:3.13-alpine` `api` stage renders the `/api/` Markdown pages from `public/data` (`tools/render_api.py`, baked into the image at `/opt/neurarium/api`, so they refresh only on a rebuild) plus the viewer's effect index (`--effects-out`, at `/opt/neurarium/derived/effects.json`, served as `/derived/effects.json`); a `caddy:2-builder-alpine` stage
 `xcaddy build`s a custom binary with the `github.com/mholt/caddy-ratelimit` module
