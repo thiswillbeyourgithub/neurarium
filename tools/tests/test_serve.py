@@ -122,5 +122,54 @@ class CleanPagesTest(unittest.TestCase):
                     self.assertEqual(r.read().decode(), f"<p>{page}</p>")
 
 
+
+class ProdHeadersTest(unittest.TestCase):
+    """The dev server sends the prod Caddyfile's security headers, so a resource the CSP
+    blocks in prod is blocked in dev too."""
+
+    def test_reads_bare_quoted_placeholder_and_skips_removals_and_comments(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        caddy = Path(tmp.name) / "Caddyfile"
+        caddy.write_text(
+            ":8359 {\n"
+            "\t# header { Fake \"from a comment\" }\n"
+            "\theader {\n"
+            "\t\tX-Frame-Options DENY\n"
+            "\t\t-Server\n"
+            "\t\t# X-Commented out\n"
+            "\t\tContent-Security-Policy \"script-src 'self' {$ANALYTICS_ORIGIN:}; img-src 'self'\"\n"
+            "\t}\n"
+            "\theader Cache-Control \"no-cache\"\n"
+            "}\n", encoding="utf-8")
+        self.assertEqual(serve.read_headers(caddy), {
+            "X-Frame-Options": "DENY",
+            "Content-Security-Policy": "script-src 'self' ; img-src 'self'",
+        })
+
+    def test_missing_file_gives_no_headers(self):
+        self.assertEqual(serve.read_headers(Path("/nonexistent/Caddyfile")), {})
+
+    def test_the_real_caddyfile_headers_are_served(self):
+        headers = serve.read_headers(serve.CADDYFILE)
+        self.assertIn("default-src 'self'", headers.get("Content-Security-Policy", ""))
+        self.assertEqual(headers.get("X-Frame-Options"), "DENY")
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        (Path(tmp.name) / "index.html").write_text("<p>x</p>", encoding="utf-8")
+        serve.NoCacheHandler.prod_headers = headers
+        self.addCleanup(setattr, serve.NoCacheHandler, "prod_headers", {})
+        serve.NoCacheHandler.log_message = lambda *a, **k: None
+        self.addCleanup(delattr, serve.NoCacheHandler, "log_message")
+        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(serve.NoCacheHandler, directory=tmp.name))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        with urllib.request.urlopen(f"http://127.0.0.1:{server.server_address[1]}/index.html") as r:
+            for name, value in headers.items():
+                with self.subTest(name):
+                    self.assertEqual(r.headers.get(name), value)
+
+
 if __name__ == "__main__":
     unittest.main()

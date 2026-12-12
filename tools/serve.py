@@ -25,6 +25,12 @@ whenever a file under ``<root>/data`` changed since the last build, so a fresh
 place, so a concurrent request never reads a half-written one. Any other ``/derived/``
 path answers 404.
 
+It also sends the security headers of the prod Caddyfile's top-level ``header { }``
+block (the CSP above all), read from ``docker/Caddyfile`` at startup, so a script or
+style the CSP would block in prod is blocked here too instead of surfacing after a
+deploy. ``{$VAR:default}`` placeholders take their default (no analytics origin
+locally) and removals such as ``-Server`` are skipped.
+
 Stdlib-only on purpose (like ``generate_data.py``): it must run with a bare
 ``python`` interpreter and no third-party packages.
 
@@ -38,6 +44,7 @@ Usage
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 import tempfile
 import threading
@@ -53,6 +60,30 @@ EFFECTS = "effects.json"
 # The pages served at a short address without their `.html`, as the prod Caddyfile's
 # `rewrite /<page> /<page>.html` lines do (tools/tests/test_serve.py holds the two in step).
 CLEAN_PAGES = ("drugs-map", "taper")
+CADDYFILE = Path(__file__).resolve().parent.parent / "docker" / "Caddyfile"
+# The site block's own `header { ... }` (one tab deep), its `Name value` or
+# `Name "value"` lines, and the `{$VAR:default}` env placeholders inside a value.
+HEADER_BLOCK = re.compile(r"^\theader\s*\{\n(.*?)^\t\}", re.M | re.S)
+HEADER_LINE = re.compile(r'^\s*([A-Za-z][A-Za-z-]*)\s+(?:"([^"]*)"|(\S+))\s*$', re.M)
+PLACEHOLDER = re.compile(r"\{\$[A-Z_]+:([^}]*)\}")
+
+
+def read_headers(caddyfile: Path) -> dict[str, str]:
+    """The headers Caddy sets on every response, for dev parity.
+
+    Returns ``{name: value}`` with placeholders resolved to their defaults and runs of
+    whitespace collapsed (an empty default leaves a double space), or ``{}`` when the
+    file is unreadable or has no such block, in which case ``main`` says so.
+    """
+    try:
+        text = re.sub(r"(?m)^\s*#.*$", "", caddyfile.read_text(encoding="utf-8"))
+    except OSError:
+        return {}
+    block = HEADER_BLOCK.search(text)
+    if not block:
+        return {}
+    return {name: re.sub(r"\s+", " ", PLACEHOLDER.sub(r"\1", quoted or bare)).strip()
+            for name, quoted, bare in HEADER_LINE.findall(block.group(1))}
 
 
 class NoCacheHandler(SimpleHTTPRequestHandler):
@@ -87,6 +118,8 @@ class NoCacheHandler(SimpleHTTPRequestHandler):
         ".jsonl": "text/plain; charset=utf-8",
     }
 
+    # Set per server (see main): the prod headers (read_headers) sent on every answer.
+    prod_headers: dict[str, str] = {}
     # Set per server (see main): the scratch dir /derived/effects.json is served from.
     derived_dir: Path | None = None
     _derive_lock = threading.Lock()
@@ -129,6 +162,8 @@ class NoCacheHandler(SimpleHTTPRequestHandler):
         return super().translate_path(path)
 
     def end_headers(self) -> None:
+        for name, value in self.prod_headers.items():
+            self.send_header(name, value)
         if self.path.startswith("/data/"):
             # no-cache: cache but revalidate (304 when unchanged, see class doc).
             self.send_header("Cache-Control", "no-cache")
@@ -157,6 +192,9 @@ def main() -> None:
 
     # `directory` is bound per-handler so the server can serve any root without
     # chdir'ing the whole process.
+    NoCacheHandler.prod_headers = read_headers(CADDYFILE)
+    if not NoCacheHandler.prod_headers:
+        print(f"warning: no header block read from {CADDYFILE}; serving without the prod CSP.")
     derived = tempfile.TemporaryDirectory(prefix="neurarium-derived-")
     NoCacheHandler.derived_dir = Path(derived.name)
     handler = partial(NoCacheHandler, directory=str(args.root))

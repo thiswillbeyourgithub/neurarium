@@ -19,7 +19,7 @@ Relaxations:
   region's illustration. (`img-src` also allows `data:`.)
 
 `script-src`/`style-src` include `'unsafe-inline'` (no-build site: inline importmap,
-eruda gate, inline `<style>`). CSP is emitted only by Caddy, not `serve.py`.
+eruda gate, inline `<style>`). `tools/serve.py` sends the same headers in dev: it reads the Caddyfile's top-level `header { }` block at startup (analytics placeholders resolve to empty), so a resource the CSP blocks in prod is blocked locally too.
 
 > [!IMPORTANT]
 > A new external resource (CDN script, remote font, iframe, image host, cross-origin
