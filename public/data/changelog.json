@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.206.3",
+      "date": "2026-12-12",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "The light theme now uses the same purple as the dark one's buttons and as the author's other sites, a little brighter than before",
+          "commits": [
+            "38a7d749"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.206.2",
       "date": "2026-12-12",
       "entries": [
