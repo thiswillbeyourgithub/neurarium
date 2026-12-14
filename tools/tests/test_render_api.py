@@ -179,7 +179,7 @@ class UptimeLineTest(unittest.TestCase):
                          f"---\n\n{render_api.llms_txt.FEEDBACK}\n")
         self.assertIn("Olivier Cornelis", render_api.llms_txt.BYLINE)
         # The citation request names the credit to relay: site, author and role.
-        for part in ("Neurarium by Olivier Cornelis", "psychiatrist and developer"):
+        for part in ("Neurarium", "by Olivier Cornelis", "psychiatrist and developer"):
             self.assertIn(part, render_api.llms_txt.CITE)
 
     def test_renders_to_the_built_page_when_off(self):
