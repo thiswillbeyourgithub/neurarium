@@ -7187,6 +7187,9 @@
 "q_61d861fdb708": {
 "drug:2cb/excretion[route:renal]": "opus"
 },
+"q_61da1e60d578": {
+"drug:prazepam/metabolites[oxazepam]": "opus"
+},
 "q_61e45a5e82a5": {
 "drug:clomipramine/bindings[m1:antagonist]": "sonnet",
 "drug:clomipramine/bindings[m2:antagonist]": "sonnet",
@@ -15510,6 +15513,9 @@
 },
 "q_ceabc0e44939": {
 "receptor:d5/classification[synaptic]": "opus"
+},
+"q_ceaccedc5074": {
+"drug:prazepam/metabolites[oxazepam]": "opus"
 },
 "q_ceb434f3b936": {
 "drug:pregabalin/food_interactions[meal_decreases]": "opus",

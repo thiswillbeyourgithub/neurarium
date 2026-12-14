@@ -12344,6 +12344,7 @@
         "koechlin1962": "https://doi.org/10.1016/S0022-3565(25)26381-9",
         "monti2011": "https://doi.org/10.1016/j.smrv.2010.11.003",
         "nandi2011": "https://doi.org/10.1055/s-0031-1296171",
+        "viau1973": "https://doi.org/10.3109/00498257309151546",
         "watson2010": "https://doi.org/10.1016/j.jsmc.2010.08.003",
         "wichniak2017": "https://doi.org/10.1007/s11920-017-0816-4",
         "zheng2014": "https://doi.org/10.5414/CP202128",
@@ -13086,8 +13087,8 @@
         "unknown": 0
       },
       "drug_metabolites": {
-        "total": 83,
-        "verified": 80,
+        "total": 84,
+        "verified": 81,
         "uncertain": 2,
         "sourced": 1,
         "llm": 0,
@@ -13357,15 +13358,15 @@
       }
     },
     "nodes": {
-      "total": 13603,
-      "verified": 12735,
+      "total": 13604,
+      "verified": 12736,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 13184,
+      "backed": 13185,
       "pct_backed": 97
     },
     "ki_coverage": {
