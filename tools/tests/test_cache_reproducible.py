@@ -52,6 +52,15 @@ SLOW = {
     "fetch_metabolite_bindings": ("metabolite_bindings_worklist.json", ["--no-fetch"]),
 }
 
+# A fetcher that needs a third-party module (every other one is stdlib-only, and these
+# ship their deps inline for `uv run`) -> that module. Consulted by every loop below, so
+# a plain `python` run of the suite skips exactly the scripts it cannot import instead of
+# erroring on them; one line here covers a new such fetcher in all of them.
+NEEDS_MODULE = {
+    "fetch_metabolite_bindings": "bs4",
+    "fetch_binding_direction_tables": "bs4",
+}
+
 # Every fetcher whose --only run merges into its committed worklist (``worklist_io.merge_scoped*``)
 # -> (cache, where its keyed entries live: None = the top level, a field name, or
 # ``("list", field)`` for a list of records keyed on ``field``, extra args). Its scoped
@@ -103,12 +112,19 @@ def rebuilt(script: str, out_dir: Path, extra: list[str] = ()) -> bytes:
 @unittest.skipUnless((ROOT / "data_sources").is_dir(), "author-side: needs data_sources/")
 class CacheReproducibleTest(unittest.TestCase):
 
+    def skip_without_dep(self, script: str) -> None:
+        """Skip this subTest when ``script`` needs a module this interpreter lacks."""
+        need = NEEDS_MODULE.get(script)
+        if need and not importlib.util.find_spec(need):
+            self.skipTest(f"{script} needs {need}")
+
     def check(self, table: dict[str, str]) -> None:
         # Inside the repo: some fetchers print their --out relative to it.
         with tempfile.TemporaryDirectory(dir=ROOT, prefix=".repro_") as tmp:
             for script, cache in table.items():
                 cache, extra = cache if isinstance(cache, tuple) else (cache, [])
                 with self.subTest(script=script):
+                    self.skip_without_dep(script)
                     self.assertEqual(rebuilt(script, Path(tmp), extra), (CACHE / cache).read_bytes(),
                                      f"{script} no longer reproduces {cache}")
 
@@ -117,7 +133,6 @@ class CacheReproducibleTest(unittest.TestCase):
 
     @unittest.skipUnless(os.environ.get("NEURARIUM_SLOW_TESTS") == "1",
                          "slow: set NEURARIUM_SLOW_TESTS=1")
-    @unittest.skipUnless(importlib.util.find_spec("bs4"), "the table fetcher needs bs4")
     def test_slow_fetchers_reproduce_their_cache(self):
         self.check(SLOW)
 
@@ -128,6 +143,7 @@ class CacheReproducibleTest(unittest.TestCase):
         with tempfile.TemporaryDirectory(dir=ROOT, prefix=".repro_") as tmp:
             for script, (cache, where, extra) in SCOPED.items():
                 with self.subTest(script=script):
+                    self.skip_without_dep(script)
                     committed = (CACHE / cache).read_bytes()
                     doc, mid = without_middle(json.loads(committed), where)
                     (Path(tmp) / f"{script}.json").write_text(json.dumps(doc), "utf-8")
