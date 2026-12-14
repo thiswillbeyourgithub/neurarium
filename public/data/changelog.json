@@ -1,6 +1,35 @@
 {
   "versions": [
     {
+      "version": "3.206.4",
+      "date": "2026-12-14",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Prazepam now has a time to peak (4 to 6 hours) and a second active metabolite, oxazepam, read off Viau's 1973 labelled-dose study in five volunteers",
+          "commits": [
+            "4dd591b8",
+            "ec3e5b15"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Iproniazid and isocarboxazid gain their elimination from Koechlin's 1962 labelled-dose study: isocarboxazid leaves mostly by the kidneys (70% of the dose in the urine after eight days), iproniazid mostly through the lungs as exhaled carbon dioxide (70 to 80% of the dose), which has no excretion row of its own and is noted on the drug instead",
+          "commits": [
+            "4dd591b8",
+            "3cae60fe"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "The test suite's author-credit check follows the reworded citation line instead of failing on a sentence that still says exactly what it checks for",
+          "commits": [
+            "28eb2f31"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.206.3",
       "date": "2026-12-12",
       "entries": [
