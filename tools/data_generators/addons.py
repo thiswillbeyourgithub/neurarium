@@ -458,6 +458,58 @@ ADDONS: list[dict[str, Any]] = [
                   "n'a nommée ne donne donc aucune ligne d'interaction.",
         },
     },
+    {
+        # Iproniazid's elimination headline is not expressible as an excretion node:
+        # the closed `excretion.ASPECTS` vocabulary knows renal and fecal routes only,
+        # and here most of the dose leaves through the lungs as carbon dioxide (the
+        # hydrazine side chain is cleaved to acetone, then burned). Addon material in
+        # the metabolism slot instead, with the same paper's statement that no
+        # half-life could be read for the intact drug, which is why the panel shows
+        # none. Two patients, so the figure is an order of magnitude, not a constant.
+        "id": "iproniazid_exhaled_elimination",
+        "owner_kind": "drug",
+        "owner": "iproniazid",
+        "slot": "drug.metabolism",
+        "display": "admonition",
+        "tone": "info",
+        "title": {
+            "en": "Mostly breathed out",
+            "fr": "Éliminé surtout par la respiration",
+        },
+        "text": {
+            "en": "Iproniazid is cleaved at its hydrazine side chain, and most of the "
+                  "molecule leaves through the lungs rather than the kidneys: in two "
+                  "patients given a labelled dose, an estimated 70 to 80% of it came "
+                  "back as exhaled carbon dioxide, only a small fraction appearing in "
+                  "the urine. The same study could read no reliable half-life for the "
+                  "intact drug from its blood curves, which is why no half-life is "
+                  "published here.",
+            "fr": "L'iproniazide est clivée au niveau de sa chaîne hydrazine, et "
+                  "l'essentiel de la molécule ressort par les poumons plutôt que par "
+                  "les reins : chez deux patients ayant reçu une dose marquée, environ "
+                  "70 à 80 % de celle-ci revenait sous forme de gaz carbonique expiré, "
+                  "une petite fraction seulement se retrouvant dans les urines. La même "
+                  "étude n'a pu lire aucune demi-vie fiable de la substance intacte sur "
+                  "ses courbes sanguines : c'est pourquoi aucune demi-vie n'est publiée "
+                  "ici.",
+        },
+        "sources": [
+            {
+                "corpus": "papers",
+                "page": "koechlin1962",
+                "quote": "In both subjects the respiratory carbon dioxide accounted "
+                         "for an estimated 70 to 80% of the dose.",
+                "provenance": "verified",
+            },
+            {
+                "corpus": "papers",
+                "page": "koechlin1962",
+                "quote": "The blood and plasma radioactivity curves failed to provide "
+                         "a reliable clue to the half-lives of iproniazid",
+                "provenance": "verified",
+            },
+        ],
+    },
 ]
 
 

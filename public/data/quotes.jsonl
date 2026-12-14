@@ -2138,6 +2138,7 @@
 {"id": "q_2d3cc9f428bb", "corpus": "agnp_tdm", "page": 8, "quote": "Drugs: Flunitrazepam | Enzymes and transporters: CYP2C19, CYP3A4"}
 {"id": "q_2d3d96e95a7f", "corpus": "pubchem", "page": "5734", "quote": "Topological polar surface area: 94.6 Å²", "fetched": "2026-10-15"}
 {"id": "q_2d4000a97a2c", "corpus": "pubchem", "page": "4946", "quote": "Topological polar surface area: 41.5 Å²", "fetched": "2026-10-15"}
+{"id": "q_2d4430247831", "corpus": "papers", "page": "koechlin1962", "quote": "In both subjects the respiratory carbon dioxide accounted for an estimated 70 to 80% of the dose.", "llm": "opus"}
 {"id": "q_2d4a2edb25f1", "corpus": "bdpm_compo", "page": "68627995", "quote": "Forme pharmaceutique: comprimé pelliculé sécable", "fetched": "2026-10-10"}
 {"id": "q_2d4ef558c7fc", "corpus": "bdpm_compo", "page": "64810878", "quote": "Composition: comprimé | PRAMIPEXOLE | 2,1 mg | un comprimé | FT", "fetched": "2026-07-25"}
 {"id": "q_2d511deb4d5e", "corpus": "wikipedia_pharm", "page": "methamphetamine", "quote": "Metabolism | CYP2D6 and FMO3", "llm": "opus", "fetched": "2026-10-11"}
@@ -10238,6 +10239,7 @@
 {"id": "q_d554071abfff", "corpus": "stahl_essential", "page": 460, "quote": "**Pitolisant, H3 Presynaptic Antagonist** Pitolisant (Figure 10-65) is a drug with a novel mechanism for improving wakefulness in narcolepsy by blocking the normal action of presynaptic H3 autoreceptors (Figure 10-66A,B) to inhibit histamine release.", "llm": "opus", "heading": ["10 Disorders of Sleep and Wakefulness and Their Treatment: Neurotransmitter Networks for Histamine and Orexin"]}
 {"id": "q_d557ea26f085", "corpus": "bdpm", "page": "63670722", "quote": "Les métabolites sont inactifs et 70 à 80 % de ces métabolites sont éliminés dans les urines.", "llm": "opus", "fetched": "2026-11-27"}
 {"id": "q_d55dd31447b5", "corpus": "gtopdb_ki", "page": "risperidone", "quote": "risperidone at α1D-adrenoceptor (ADRA1D, Human): Antagonist / Antagonist, pKi 7.4 [PMID 11459121]", "species": "Human", "fetched": "2026-10-12"}
+{"id": "q_d56af762849b", "corpus": "papers", "page": "koechlin1962", "quote": "The blood and plasma radioactivity curves failed to provide a reliable clue to the half-lives of iproniazid", "llm": "opus"}
 {"id": "q_d56d45034206", "corpus": "drugsfda", "page": "NDA021829", "quote": "Drugs@FDA application NDA021829 (UCB INC)", "fetched": "2026-10-12"}
 {"id": "q_d5712e846cc4", "corpus": "gtopdb_class", "page": 24, "quote": "α1D-adrenoceptor (ADRA1D), GtoPdb target 24 | type: gpcr | family: Adrenoceptors", "fetched": "2026-10-12"}
 {"id": "q_d57757aafd0d", "corpus": "clinpgx", "page": "1449003995", "quote": "Patients with the CC genotype may have increased binding affinity of salbutamol to ADRB2 based on computational modeling studies as compared to the CT or TT genotypes. Other genetic or clinical factors may also influence the binding affinity of salbutamol to ADRB2 in patients.", "fetched": "2026-10-13"}

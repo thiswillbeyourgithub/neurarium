@@ -3404,6 +3404,9 @@
 "q_2d2dc9256527": {
 "receptor:d2/demographics[age:decrease:-]": "opus"
 },
+"q_2d4430247831": {
+"addon:drug:iproniazid": "opus"
+},
 "q_2d5f547776b4": {
 "receptor:5ht2c/effects[antagonism:weight_gain]": "opus"
 },
@@ -16010,6 +16013,9 @@
 },
 "q_d557ea26f085": {
 "drug:alfentanil/excretion[route:renal]": "opus"
+},
+"q_d56af762849b": {
+"addon:drug:iproniazid": "opus"
 },
 "q_d5807d49aea7": {
 "drug:quazepam/bindings[gaba_a:pam]": "sonnet"
