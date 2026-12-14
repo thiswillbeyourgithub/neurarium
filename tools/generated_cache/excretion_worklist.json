@@ -6242,6 +6242,530 @@
      "route:renal"
     ],
     "qid": "cbc1af48"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "miation exceeded that of acetone plus CO: How only detectable labeled urinary metabolite.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "7119ba09"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "expired air was fastest in mice and slowest in the rabbit, While part of the isonicotinyl moiety of iproniazid was excreted by the rat as N2-acetyl isonieotinic acid hydrazide the major portion was recovered in the form of free isonicotinic acid.",
+    "named": [
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 1,
+    "qid": "a535455d"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "intermediate was surmised from the finding that after high doses the rate of isonicotinic acid for ever, its direct demonstration in urines or tissues wis not possible.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 1,
+    "qid": "ffb16b63"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Two other labeled metabolites were distinguished in the urines of all three species after iproniazid treatment and could be partly characterized.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "6773d7cc"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "C“isocarboxazid was shown to be metabolized extremely rapidly in the rat by fn analogous hydrolysis and oxidation with for mation of C™ benzoic acid, which was excreted in the urine as C'-hippuric acid.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 1,
+    "qid": "4d8a7d86"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Determination of the radioactivity and its falloff in blood, urine, feces and respiratory COs, and characterization of the radioactive urinary metabolites yielded information on the fate of these drugs in man which could be correlated with similar data obtained in the other species.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "pdf_page": 1,
+    "qid": "181ee995"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The urine samples were collected in portions as voided.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "2086cd4b"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The radioactive urinary metabolites of C'iproniazid were separated and characterized by paper chromatography and paper electrophoresis using conditions previously employed (Koechlin and Iliev, 1959).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "2e0c3a4b"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The electropherograms were run at pH 3.7 (maintained by a 0.2 M Mcllvain buffer) under a potential of 6.1 volts/em for a 4to 6-hour period in a Reco Model E-800-2 instrument.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "5103115c"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The paper chromatographic systems employed were: 1) n-butanol saturated with water, run on paper buffered at pH 3.7 (0.2 M Mcllvain buffer) and 2) ethyl acetate-formic acid-water (65:5:30) run on untreated Whatman no.",
+    "named": [
+     "urine_ph:dependent",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 2,
+    "qid": "62fa97ab"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "A two-dimensional technique leading to a more complete separation of the metabolites consisted of an electrophoretic separation at pH 3.7 followed by a chromato graphic development in the second dimension at the same pH with n-butanol saturated with water.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "692c2ca6"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "While the urine specimens obtained in the present experiments did not meet these requirements it was possible to prepare suitable concentrates by selective extraction of the major metabolites.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "19925ea5"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The concentrated urines were saturated with sodium sulfate and extracted 2 times with 2 volumes of ethyl acetate, first at pH 8 and then at pH 3.",
+    "named": [
+     "route:renal",
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "6605c575"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Under these conditions iproniazid and certain basic and acidic metabolites present in rat urines have been found to be extracted quantitatively (> 95%).",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster",
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 2,
+    "qid": "db500a77"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "[PH-2: top curve and right ordinate scale.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 3,
+    "qid": "270df8fb"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Rates of urinary excretion of radio activity after C!iproniazid (50-mg oral dose) in 2 humans.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "3863a6e8"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Two-dimensional paper chromato graphic and electrophoretic separation of the ex tractable metabolites of C™-iproniazid from urines of human subject (IPH-1).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "16d85753"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Two-dimensional paper chromatographic and electrophoretic separation of the extractable metabolites of C!4-iproniazid from urines of human subject (IPH-2).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "f6091f0d"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The rates of urinary excretion of radioactivity are presented in figure 3.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "9f9904f4"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Urinary excretion accounted for only a small portion of the administered radioactivity: 138% (IPH-1) and 10% (IPH-2) in 72 hours.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "8711806d"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The urines collected during the first 24 hours in experiment IPH-1 were analyzed individually by paper chromatography of total urine aliquots.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "408c5f85"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The patterns all showed a distinct basic peak corresponding to iproniazid, the percentage of which decreased with the excretion time.",
+    "named": [
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 4,
+    "qid": "308fd1b6"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "``` Extraction with ethyl acetate of a 0- to 12-hour pooled urine sample as described in Murnops",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "8d189bd7"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "azid, a cationic component of slower mobility. to 12-hour urinary counts.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "2f69821c"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "the presence of “Base D,” a metabolite previously isolated from urines of iproniazid-treated rats (Koechlin and Iliev, 1959).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "32db7588"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "was completely separated from the other metabo accurately; it represented 50% of the extractable urinary counts or 2 to 3% of the C“iproniazid",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "f92e09ad"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "``` Analysis by the same procedures of the urines",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "f958bd9f"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "diffuse spot was present in both patterns while other spots seen in JPH-2 urine did not correspond to any of those present in the IPH-1 urine.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "08f888ff"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "urines and its ethyl acetate extracts did not",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "896e0bbf"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Solvent extraction yielded only 27% of the 0- to 12-hour urinary radioactivity in the basic and 18% in the acidic fraction.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster",
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 5,
+    "qid": "1fd777f0"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Rates of urinary excretion of radioactivity after Cl jsocarboxazid (30-mg oral dose) in & human subject.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "55010dd1"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "``` TABLE 2 Percentage of the dose excreted in the urine as AMENtSt: C'-hippurate on the first day following",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "1293bf2a"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Total cpm | % of (a) Dose* | cpm in C¥-Hippurate Sampl | oof Dose as | =a C1-Hippurate Urine Sample | | (b)",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "f3813995"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The rates of urinary excretion of radioactivity are presented in figure 6.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "0bae5e02"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Sixty-four per cent of the dose was found in the urine in the first day.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "1f62ee48"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The percentage of the dose recovered in the urine after 8 days rose to 70%.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "c01b9745"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "From previous experiments in rats (Schwartz, 1960) hippurate was expected as the chief labeled urinary metabolite.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "8fca414d"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "1 paper pretreated with Sorensen phosphate buffer pH 6.9 in a solvent system of n-butanol saturated with water, almost all of the urinary radioactivity moved with authentic sodium hippurate (R¢ of 0.33).",
+    "named": [
+     "route:renal",
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 6,
+    "qid": "61c832fc"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The contribution of C¥% hippurate to the total urinary radioactivity de ```",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "90bb11f9"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "``` creased from 98% in the 2- to 4-hour sample to 80% in the 6- to 12-hour sample; within 24 hours, 56% of the dose of C!-isocarboxazid dose was re covered as urinary C'-hippurate.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "81fd4df3"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Following oral administration of C*.iproniazid rapid absorption occurred in both subjects as indicated by a rapid rise of plasma radioactivity and an early appearance of C¥ in the urines.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "251ba718"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "In contrast, the excretion halflives of the urinary C™ portions were shorter in both individuals.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "6a3d5bb8"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Together with the rates of excretion of pulmonary C40, the patterns of the urinary metabo lites differed markedly in the two subjects.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "90969299"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "IPH-1, the slower oxidizing individual, excreted a much larger amount of intact iproniazid.",
+    "named": [
+     "unchanged:urine"
+    ],
+    "pdf_page": 7,
+    "qid": "5289fd54"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Here also a second basic exeretion product was detected which from its behavior appeared to be identical with “Base D.” This metabolite previously iso lated from urines of iproniazid-treated rats (Koechlin and Iliev, 1959) retains MAO inhibi tory activity.",
+    "named": [
+     "route:renal",
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 7,
+    "qid": "ad713322"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The second subject excreted only traces of intact iproniazid together with a variety of minor labeled metabolites which could not be identified and which differed from those seen in the other urines.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 7,
+    "qid": "ce27e3c5"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The labeled isocarboxazid was also very rapidly absorbed orally as evidenced by the sharp rise of the blood C¥ levels and an early onset of urinary excretion of radioactivity.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "007d106e"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The blood level and urinary excretion curves both indicated the presence of two components.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "9983dd6c"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Close to 90% of this urinary activity Was present in the form of C¥-hippuric acid.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 7,
+    "qid": "df5db37f"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The oxidation rates differed markedly between individuals as did the patterns of the radioactive urinary excretion products.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 9,
+    "qid": "10b78abc"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "C\".jsocarboxazid was metabolized analogously by oxidation of the labeled benzyl moiety to Cbenzoic acid which was excreted as urinary C“hippurate and accounted for 56% of the dose in 24 hours.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 9,
+    "qid": "e87319b8"
    }
   ]
  },
@@ -10195,6 +10719,46 @@
     ],
     "pdf_page": 6,
     "qid": "1beca8d4"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Percentages of the prazepam metabolites, 3-hydroxyprazepam glucuronide and oxazepam glucuronide found in the pooled urine collections of the five subjects, C.B., D.P., D.R., H.O. and W.B.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "d3990fc7"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "cH, cHOR ———— Glucuronide ak Ac cl C=N Desalkylprazepam Oxazepam There was little difference in the proportions of non-conjugated metabolites, glucuronides and sulphates in the urine of men treated with the 10 mg an 25 mg doses.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "b29c8ac8"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The urine collected for two days showed 3-hydroxyprazepam glucuronide to oxazepam glucuronide ratios of 1:32 for the higher dose and 0-68: for the lower dose. — ©.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "234b8823"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "These decreases were more pronounced in the 10 mg study in which, for example after administering the first dose of “C-prazepam the 3-hydroxyprazepam glucuronide to oxazepam glucuronide ratio in the urine was 0-82 on day 1 and 0-11 on day 7.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "4d875b8b"
    }
   ]
  },
@@ -11054,6 +11618,237 @@
     ],
     "pdf_page": 7,
     "qid": "35f61fdc"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Urine collections The subjects were requested; to collect all of their urine for the 24 h periods representing days 1 to 7 and 19 to 25.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "6653c3a4"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Classification of prazepam metabolites in urine The fractionation procedure outlined below was followed with aliquots of each pooled urine collection.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "9bef240d"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The ethyl acetate dissolved in the aqueous phase was evaporated by aeration and the pH was adjusted to 5-0-5-°5 with 6 m HCl.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "ceb446eb"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Then the mixture was incubated for 18h at 37° with sulphatase-free B-glucuronidase (Ketodase, Warner-Chilcott, Morris Plains, N.J., 1000 units/ml of urine).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "07823c0b"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The incubation was repeated for 6 h with fresh enzyme before the pH was brought to 7:0 with 1 m-NaOH and the samples were extracted thoroughly with ethyl! acetate to collect aglycones.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "5f14b357"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "After the dissolved ethyl acetate was removed, the aqueous phase was adjusted to pH 68 with 1m NaOH, and treated twice (10h and 6h) at 37° with 1000 units of aryl sulphatase.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "b7cf797f"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "``` Results Excretion of radioactivity All of the urine collections were complete except for those by DR, HO and WB on days 19 and 20.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "f855e2d8"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The quantity excreted during the third day was much less ; subsequently, there were more gradual decreases in *C excretion.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "5b3a4076"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The two subjects (CB and DP) who collected all of their urine after the second dose of 14C-prazepam excreted 61-6% and 52-4% of the label over the same interval.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "3d8451c6"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "``` As shown in Table 3, the radioactive compounds in the various urine collec ```",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "093db819"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "``` tions were classified as non-conjugated metabolites (3-6-29:5% of the urinary 14C), glucuronides (52:5-79-6%), sulphates (3-7-11-3%) and unknown polar",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 3,
+    "qid": "1c70a5be"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Urinary excretion of radioactivity by men after “C-prazepam administration M4C-Prazepam (10 mg) was administered orally on days 1 and 19.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "0873d468"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Unchanged prazepam was not detected in any of the urine specimens.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 5,
+    "qid": "22119c79"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The only non-conjugated metabolite which could be identified was desalkylprazepam and this compound accounted for only 0-16-0-79°% of the radioactivity in the urine collected at various times after drug treatment.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "0af5d0f5"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "On the first day after the administration of each “C-prazepam dose, approximately equal quantities of these glucuronides were excreted in the urine.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "9ff6a846"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Percentages of the prazepam metabolites, 3-hydroxyprazepam glucuronide and oxazepam glucuronide found in the pooled urine collections of the five subjects, C.B., D.P., D.R., H.O. and W.B.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "d3990fc7"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The data are expressed in terms of % of urinary “C.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "d43c0396"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Urine was collected for only two days in the first (25 mg dose) study ; the mean urinary excretion was 91-3 425% of the dose (Di Carlo, e al., 1971).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "4007c09c"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "Relatively more of the 10 mg dose (38:34 3-4°/,) was excreted in two days, and 59-542:4% was eliminated via the urine in seven days.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "257e1de2"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "cH, cHOR ———— Glucuronide ak Ac cl C=N Desalkylprazepam Oxazepam There was little difference in the proportions of non-conjugated metabolites, glucuronides and sulphates in the urine of men treated with the 10 mg an 25 mg doses.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "b29c8ac8"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The urine collected for two days showed 3-hydroxyprazepam glucuronide to oxazepam glucuronide ratios of 1:32 for the higher dose and 0-68: for the lower dose. — ©.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "234b8823"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "These decreases were more pronounced in the 10 mg study in which, for example after administering the first dose of “C-prazepam the 3-hydroxyprazepam glucuronide to oxazepam glucuronide ratio in the urine was 0-82 on day 1 and 0-11 on day 7.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "4d875b8b"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "essentially unchanged and the same metabolites were excreted in similar quantities biotransformation of the compound in man.",
+    "named": [
+     "unchanged:urine"
+    ],
+    "pdf_page": 7,
+    "qid": "5f9c8ca0"
    }
   ]
  },
@@ -18383,6 +19178,530 @@
      "route:renal"
     ],
     "qid": "c069f3bf"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "miation exceeded that of acetone plus CO: How only detectable labeled urinary metabolite.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "7119ba09"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "expired air was fastest in mice and slowest in the rabbit, While part of the isonicotinyl moiety of iproniazid was excreted by the rat as N2-acetyl isonieotinic acid hydrazide the major portion was recovered in the form of free isonicotinic acid.",
+    "named": [
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 1,
+    "qid": "a535455d"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "intermediate was surmised from the finding that after high doses the rate of isonicotinic acid for ever, its direct demonstration in urines or tissues wis not possible.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 1,
+    "qid": "ffb16b63"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Two other labeled metabolites were distinguished in the urines of all three species after iproniazid treatment and could be partly characterized.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "6773d7cc"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "C“isocarboxazid was shown to be metabolized extremely rapidly in the rat by fn analogous hydrolysis and oxidation with for mation of C™ benzoic acid, which was excreted in the urine as C'-hippuric acid.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 1,
+    "qid": "4d8a7d86"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Determination of the radioactivity and its falloff in blood, urine, feces and respiratory COs, and characterization of the radioactive urinary metabolites yielded information on the fate of these drugs in man which could be correlated with similar data obtained in the other species.",
+    "named": [
+     "route:renal",
+     "route:fecal"
+    ],
+    "pdf_page": 1,
+    "qid": "181ee995"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The urine samples were collected in portions as voided.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 1,
+    "qid": "2086cd4b"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The radioactive urinary metabolites of C'iproniazid were separated and characterized by paper chromatography and paper electrophoresis using conditions previously employed (Koechlin and Iliev, 1959).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "2e0c3a4b"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The electropherograms were run at pH 3.7 (maintained by a 0.2 M Mcllvain buffer) under a potential of 6.1 volts/em for a 4to 6-hour period in a Reco Model E-800-2 instrument.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "5103115c"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The paper chromatographic systems employed were: 1) n-butanol saturated with water, run on paper buffered at pH 3.7 (0.2 M Mcllvain buffer) and 2) ethyl acetate-formic acid-water (65:5:30) run on untreated Whatman no.",
+    "named": [
+     "urine_ph:dependent",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 2,
+    "qid": "62fa97ab"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "A two-dimensional technique leading to a more complete separation of the metabolites consisted of an electrophoretic separation at pH 3.7 followed by a chromato graphic development in the second dimension at the same pH with n-butanol saturated with water.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "692c2ca6"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "While the urine specimens obtained in the present experiments did not meet these requirements it was possible to prepare suitable concentrates by selective extraction of the major metabolites.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 2,
+    "qid": "19925ea5"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The concentrated urines were saturated with sodium sulfate and extracted 2 times with 2 volumes of ethyl acetate, first at pH 8 and then at pH 3.",
+    "named": [
+     "route:renal",
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 2,
+    "qid": "6605c575"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Under these conditions iproniazid and certain basic and acidic metabolites present in rat urines have been found to be extracted quantitatively (> 95%).",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster",
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 2,
+    "qid": "db500a77"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "[PH-2: top curve and right ordinate scale.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 3,
+    "qid": "270df8fb"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Rates of urinary excretion of radio activity after C!iproniazid (50-mg oral dose) in 2 humans.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "3863a6e8"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Two-dimensional paper chromato graphic and electrophoretic separation of the ex tractable metabolites of C™-iproniazid from urines of human subject (IPH-1).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "16d85753"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Two-dimensional paper chromatographic and electrophoretic separation of the extractable metabolites of C!4-iproniazid from urines of human subject (IPH-2).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "f6091f0d"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The rates of urinary excretion of radioactivity are presented in figure 3.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "9f9904f4"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Urinary excretion accounted for only a small portion of the administered radioactivity: 138% (IPH-1) and 10% (IPH-2) in 72 hours.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "8711806d"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The urines collected during the first 24 hours in experiment IPH-1 were analyzed individually by paper chromatography of total urine aliquots.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 4,
+    "qid": "408c5f85"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The patterns all showed a distinct basic peak corresponding to iproniazid, the percentage of which decreased with the excretion time.",
+    "named": [
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 4,
+    "qid": "308fd1b6"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "``` Extraction with ethyl acetate of a 0- to 12-hour pooled urine sample as described in Murnops",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "8d189bd7"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "azid, a cationic component of slower mobility. to 12-hour urinary counts.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "2f69821c"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "the presence of “Base D,” a metabolite previously isolated from urines of iproniazid-treated rats (Koechlin and Iliev, 1959).",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "32db7588"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "was completely separated from the other metabo accurately; it represented 50% of the extractable urinary counts or 2 to 3% of the C“iproniazid",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "f92e09ad"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "``` Analysis by the same procedures of the urines",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "f958bd9f"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "diffuse spot was present in both patterns while other spots seen in JPH-2 urine did not correspond to any of those present in the IPH-1 urine.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "08f888ff"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "urines and its ethyl acetate extracts did not",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "896e0bbf"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Solvent extraction yielded only 27% of the 0- to 12-hour urinary radioactivity in the basic and 18% in the acidic fraction.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster",
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 5,
+    "qid": "1fd777f0"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Rates of urinary excretion of radioactivity after Cl jsocarboxazid (30-mg oral dose) in & human subject.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "55010dd1"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "``` TABLE 2 Percentage of the dose excreted in the urine as AMENtSt: C'-hippurate on the first day following",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "1293bf2a"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Total cpm | % of (a) Dose* | cpm in C¥-Hippurate Sampl | oof Dose as | =a C1-Hippurate Urine Sample | | (b)",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 5,
+    "qid": "f3813995"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The rates of urinary excretion of radioactivity are presented in figure 6.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "0bae5e02"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Sixty-four per cent of the dose was found in the urine in the first day.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "1f62ee48"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The percentage of the dose recovered in the urine after 8 days rose to 70%.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "c01b9745"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "From previous experiments in rats (Schwartz, 1960) hippurate was expected as the chief labeled urinary metabolite.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "8fca414d"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "1 paper pretreated with Sorensen phosphate buffer pH 6.9 in a solvent system of n-butanol saturated with water, almost all of the urinary radioactivity moved with authentic sodium hippurate (R¢ of 0.33).",
+    "named": [
+     "route:renal",
+     "urine_ph:dependent"
+    ],
+    "pdf_page": 6,
+    "qid": "61c832fc"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The contribution of C¥% hippurate to the total urinary radioactivity de ```",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "90bb11f9"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "``` creased from 98% in the 2- to 4-hour sample to 80% in the 6- to 12-hour sample; within 24 hours, 56% of the dose of C!-isocarboxazid dose was re covered as urinary C'-hippurate.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "81fd4df3"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Following oral administration of C*.iproniazid rapid absorption occurred in both subjects as indicated by a rapid rise of plasma radioactivity and an early appearance of C¥ in the urines.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 6,
+    "qid": "251ba718"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "In contrast, the excretion halflives of the urinary C™ portions were shorter in both individuals.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "6a3d5bb8"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Together with the rates of excretion of pulmonary C40, the patterns of the urinary metabo lites differed markedly in the two subjects.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "90969299"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "IPH-1, the slower oxidizing individual, excreted a much larger amount of intact iproniazid.",
+    "named": [
+     "unchanged:urine"
+    ],
+    "pdf_page": 7,
+    "qid": "5289fd54"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Here also a second basic exeretion product was detected which from its behavior appeared to be identical with “Base D.” This metabolite previously iso lated from urines of iproniazid-treated rats (Koechlin and Iliev, 1959) retains MAO inhibi tory activity.",
+    "named": [
+     "route:renal",
+     "urine_ph:alkaline_faster"
+    ],
+    "pdf_page": 7,
+    "qid": "ad713322"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The second subject excreted only traces of intact iproniazid together with a variety of minor labeled metabolites which could not be identified and which differed from those seen in the other urines.",
+    "named": [
+     "route:renal",
+     "unchanged:urine"
+    ],
+    "pdf_page": 7,
+    "qid": "ce27e3c5"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The labeled isocarboxazid was also very rapidly absorbed orally as evidenced by the sharp rise of the blood C¥ levels and an early onset of urinary excretion of radioactivity.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "007d106e"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The blood level and urinary excretion curves both indicated the presence of two components.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 7,
+    "qid": "9983dd6c"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Close to 90% of this urinary activity Was present in the form of C¥-hippuric acid.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 7,
+    "qid": "df5db37f"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The oxidation rates differed markedly between individuals as did the patterns of the radioactive urinary excretion products.",
+    "named": [
+     "route:renal"
+    ],
+    "pdf_page": 9,
+    "qid": "10b78abc"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "C\".jsocarboxazid was metabolized analogously by oxidation of the labeled benzyl moiety to Cbenzoic acid which was excreted as urinary C“hippurate and accounted for 56% of the dose in 24 hours.",
+    "named": [
+     "route:renal",
+     "urine_ph:acidic_faster"
+    ],
+    "pdf_page": 9,
+    "qid": "e87319b8"
    }
   ]
  },

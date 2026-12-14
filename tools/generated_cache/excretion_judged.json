@@ -2425,6 +2425,13 @@
    "index": 0,
    "qid": "febe001d",
    "value": "renal"
+  },
+  {
+   "amount": "70%",
+   "aspect": "route",
+   "index": 38,
+   "qid": "c01b9745",
+   "value": "renal"
   }
  ],
  "istradefylline": [
@@ -5807,6 +5814,12 @@
    "index": 5,
    "qid": "c069f3bf",
    "value": "renal"
+  },
+  {
+   "aspect": "unchanged",
+   "index": 51,
+   "qid": "ce27e3c5",
+   "value": "urine"
   }
  ],
  "etifoxine": [

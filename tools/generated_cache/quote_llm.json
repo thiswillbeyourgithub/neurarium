@@ -7108,6 +7108,9 @@
 "q_60e244d1a47d": {
 "drug:flupenthixol/bindings[h1:antagonist]": "sonnet"
 },
+"q_60ed1e7d93f9": {
+"drug:isocarboxazid/excretion[route:renal]": "opus"
+},
 "q_60f2eb4a6f5e": {
 "drug:doxepin/bioavailability[oral]": "opus"
 },
@@ -11446,6 +11449,9 @@
 "q_9924e877c92e": {
 "drug:topiramate/bindings[carbonic_anhydrase:enzyme_inhibitor]": "sonnet"
 },
+"q_9926213927d0": {
+"drug:iproniazid/excretion[unchanged:urine]": "opus"
+},
 "q_9927450cb5d6": {
 "drug:methylphenidate_dl/food_interactions[meal_delays]": "opus"
 },
@@ -13298,6 +13304,9 @@
 },
 "q_b0831b33f955": {
 "drug:blonanserin/bindings[alpha1:antagonist]": "opus"
+},
+"q_b083ec67ee18": {
+"drug:prazepam/tmax": "opus"
 },
 "q_b089d181e2a9": {
 "drug:frovatriptan/excretion[route:fecal]": "opus",

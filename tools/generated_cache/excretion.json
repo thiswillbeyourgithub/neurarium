@@ -4251,10 +4251,23 @@
      }
     ],
     "value": "renal"
+   },
+   {
+    "aspect": "unchanged",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "koechlin1962",
+      "provenance": "verified",
+      "quote": "The second subject excreted only traces of intact iproniazid together with a variety of minor labeled metabolites which could not be identified and which differed from those seen in the other urines."
+     }
+    ],
+    "value": "urine"
    }
   ],
   "isocarboxazid": [
    {
+    "amount": "70%",
     "aspect": "route",
     "sources": [
      {
@@ -4268,6 +4281,12 @@
       "page": "isocarboxazid",
       "provenance": "verified",
       "quote": "Excretion | Urine"
+     },
+     {
+      "corpus": "papers",
+      "page": "koechlin1962",
+      "provenance": "verified",
+      "quote": "The percentage of the dose recovered in the urine after 8 days rose to 70%."
      }
     ],
     "value": "renal"

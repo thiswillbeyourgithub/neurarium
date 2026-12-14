@@ -1369,6 +1369,97 @@
      }
     ],
     "qid": "3f35abf7"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "In the IPH-2 experiment more frequent CO, sampling during this latter period permitted estimation of a half-life of 10 hours.",
+    "durations": [
+     {
+      "hours": 10.0
+     }
+    ],
+    "pdf_page": 3,
+    "qid": "33b3927b"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The fall-off of both curves indicated at least two components, one with an approximate half-life of 10 hours and a second one with a half-life of 17 to 20 hours.",
+    "durations": [
+     {
+      "hours": 10.0
+     },
+     {
+      "hours": 17.0,
+      "hours_max": 20.0
+     }
+    ],
+    "pdf_page": 4,
+    "qid": "b563fc50"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Its decline during the subsequent 8 days.was biphasic, and the half-lives were estimated at 3.5 hours for the fast component and 3.2 days for the slow component.",
+    "durations": [
+     {
+      "hours": 192.0
+     },
+     {
+      "hours": 3.5
+     },
+     {
+      "hours": 76.8
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "fb1131a9"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The blood and plasma levels of radioactivity for the first 72 hours are plotted in figure 7; having reached highest concentrations 4 hours after drug ingestion, blood and plasma radioactivity showed a rapid decline with initial half-lives of 2 hours.",
+    "durations": [
+     {
+      "hours": 72.0
+     },
+     {
+      "hours": 4.0
+     },
+     {
+      "hours": 2.0
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "059de406"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "However, a small, more persistent component could be distinguished which was characterized by a half-life of about 36 hours.",
+    "durations": [
+     {
+      "hours": 36.0
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "de82d608"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "In blood and plasma the half-life of the major faster component was 2 hours while the smaller component had a half-life of over 30 hours and Sppeared to accumulate in the cellular fraction.",
+    "durations": [
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 30.0
+     }
+    ],
+    "pdf_page": 7,
+    "qid": "c11bad10"
    }
   ]
  },
@@ -2818,6 +2909,34 @@
      }
     ],
     "qid": "aa158293"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "The assay of whole blood in the 25 mg study showed a plateau of radioactivity from 6 to 24 h and suggested a half-life of approximately 78 h.",
+    "durations": [
+     {
+      "hours": 6.0,
+      "hours_max": 24.0
+     },
+     {
+      "hours": 78.0
+     }
+    ],
+    "pdf_page": 5,
+    "qid": "dfc9c7ad"
+   },
+   {
+    "corpus": "papers",
+    "page": "viau1973",
+    "line": "the plasma levels and with the absence of a significant effect from 1 week of t.id. treatment upon the plasma half-life (Vessell, et al., 1972).",
+    "durations": [
+     {
+      "hours": 168.0
+     }
+    ],
+    "pdf_page": 7,
+    "qid": "2a30b0bf"
    }
   ]
  },
@@ -6094,6 +6213,102 @@
      }
     ],
     "qid": "5418a8e9"
+   }
+  ]
+ },
+ "iproniazid": {
+  "name": "Iproniazid",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "In the IPH-2 experiment more frequent CO, sampling during this latter period permitted estimation of a half-life of 10 hours.",
+    "durations": [
+     {
+      "hours": 10.0
+     }
+    ],
+    "pdf_page": 3,
+    "qid": "33b3927b"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The fall-off of both curves indicated at least two components, one with an approximate half-life of 10 hours and a second one with a half-life of 17 to 20 hours.",
+    "durations": [
+     {
+      "hours": 10.0
+     },
+     {
+      "hours": 17.0,
+      "hours_max": 20.0
+     }
+    ],
+    "pdf_page": 4,
+    "qid": "b563fc50"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "Its decline during the subsequent 8 days.was biphasic, and the half-lives were estimated at 3.5 hours for the fast component and 3.2 days for the slow component.",
+    "durations": [
+     {
+      "hours": 192.0
+     },
+     {
+      "hours": 3.5
+     },
+     {
+      "hours": 76.8
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "fb1131a9"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "The blood and plasma levels of radioactivity for the first 72 hours are plotted in figure 7; having reached highest concentrations 4 hours after drug ingestion, blood and plasma radioactivity showed a rapid decline with initial half-lives of 2 hours.",
+    "durations": [
+     {
+      "hours": 72.0
+     },
+     {
+      "hours": 4.0
+     },
+     {
+      "hours": 2.0
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "059de406"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "However, a small, more persistent component could be distinguished which was characterized by a half-life of about 36 hours.",
+    "durations": [
+     {
+      "hours": 36.0
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "de82d608"
+   },
+   {
+    "corpus": "papers",
+    "page": "koechlin1962",
+    "line": "In blood and plasma the half-life of the major faster component was 2 hours while the smaller component had a half-life of over 30 hours and Sppeared to accumulate in the cellular fraction.",
+    "durations": [
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 30.0
+     }
+    ],
+    "pdf_page": 7,
+    "qid": "c11bad10"
    }
   ]
  },

@@ -4001,6 +4001,32 @@
      }
     ],
     "qid": "aa866a7a"
+   },
+   {
+    "corpus": "papers",
+    "page": "zheng2014",
+    "line": "Therefore, we planned that the pharmacokinetic sampling time points in this study would include the tmax values of 0.94 – 2.0 hours based on the pharmacokinetic data of previous studies [16, 17].",
+    "durations": [
+     {
+      "hours": 0.94,
+      "hours_max": 2.0
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "5d484300"
+   },
+   {
+    "corpus": "papers",
+    "page": "zheng2014",
+    "line": "Furthermore, in the current study, the tmax values ranged from 0.67 to 2 hours for both formulations, which were not the first time-points of concentration-time curve.",
+    "durations": [
+     {
+      "hours": 0.67,
+      "hours_max": 2.0
+     }
+    ],
+    "pdf_page": 6,
+    "qid": "a358361d"
    }
   ]
  },
