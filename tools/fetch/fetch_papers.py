@@ -169,6 +169,18 @@ PAPERS: dict[str, dict] = {
         "doi": "10.5414/CP202128",
         "pmid": "25109511",
         "drugs": ("tianeptine",)},
+    "viau1973": {
+        "title": "Prazepam metabolism after chronic administration to humans",
+        "authors": "Viau JP, Epps JE, Di Carlo FJ.",
+        "journal": "Xenobiotica 3(9):581-587, 1973",
+        "doi": "10.3109/00498257309151546", "pmid": "4763144",
+        "drugs": ("prazepam",)},
+    "koechlin1962": {
+        "title": "Metabolism of C14-iproniazid and C14-isocarboxazid in man",
+        "authors": "Koechlin BA, Schwartz MA, Oberhaensli WE.",
+        "journal": "Journal of Pharmacology and Experimental Therapeutics 138(1):11-20, 1962",
+        "doi": "10.1016/S0022-3565(25)26381-9", "pmid": "14034092",
+        "drugs": ("iproniazid", "isocarboxazid")},
 }
 
 
