@@ -1,6 +1,36 @@
 {
   "versions": [
     {
+      "version": "3.207.0",
+      "date": "2026-12-15",
+      "entries": [
+        {
+          "category": "added",
+          "text": "Drug panels: a \"Diazepam-equivalent dose\" section under Prescribing says what a published table puts level with a dose of diazepam (\"0.25 mg = 5 mg diazepam\", \"20x diazepam per mg\"), with the route when it is not oral",
+          "commits": [
+            "9988d235",
+            "cead3562"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "35 new sourced nodes over 25 benzodiazepines and z-drugs, read off two open-access equivalence tables (Cloos 2021, Horowitz 2026): each keeps its own reference dose, 10 or 5 mg, so a row says what its table says, and the comparable ratio is computed rather than stored",
+          "commits": [
+            "7405d415",
+            "cead3562"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Administration routes (oral, intravenous, ...) now come from one shared vocabulary, so bioavailability and the new equivalence rows name and translate them the same way",
+          "commits": [
+            "a82deb27",
+            "9988d235"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.206.5",
       "date": "2026-12-15",
       "entries": [
