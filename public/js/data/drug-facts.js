@@ -13,7 +13,7 @@ const pkValue = (v) => (v ? { ...v, uncertainty: mapUncertainty(v.uncertainty) }
 /** Resolve one drug's fact fields in place. */
 export function resolveDrugFacts(d, v) {
   const { drugCategoryLabels, releaseLabels, historyCountries, historyAgencies,
-          historyScopes, withdrawalReasons, workupTests, workupTimings, excretionAspects, bioavailabilityRoutes,
+          historyScopes, withdrawalReasons, workupTests, workupTimings, excretionAspects, administrationRoutes,
           occupancyMeasures, occupancyRegimens, doseUnitPers, drugTargets, drugEffectKinds } = v;
   d.description = d.description ? localize(d.description) : "";
   // Provenance grade of the description (llm synthesis vs a sourced Wikipedia
@@ -168,11 +168,22 @@ export function resolveDrugFacts(d, v) {
   // js/bioavailability.js + panel/sections.js appendBioavailability.
   d.bioavailability = (d.bioavailability || []).map((x) => ({
     route: x.route,
-    routeLabel: (bioavailabilityRoutes || {})[x.route] || x.route,
+    routeLabel: (administrationRoutes || {})[x.route] || x.route,
     percent: x.percent,
     percentMax: x.percent_max ?? null,
     // A route-less French label sentence cites its page header's route line too.
     sources: mapSources([...(x.sources || []), ...(x.route_sources || [])]),
+    provenance: strongestGrade(x.sources),
+  }));
+  // Diazepam-equivalent dose (kind drug_diazepam_equivalent, BETA): one node per
+  // published table, rendered by js/diazepam-equivalents.js + panel/sections.js
+  // appendDiazepamEquivalent. The scale line defining the table's reference dose is
+  // cited beside the row itself, as a route-less bioavailability sentence is.
+  d.diazepamEquivalent = (d.diazepam_equivalent || []).map((x) => ({
+    mg: x.mg, mgMax: x.mg_max ?? null, diazepamMg: x.diazepam_mg,
+    route: x.route,
+    routeLabel: (administrationRoutes || {})[x.route] || x.route,
+    sources: mapSources([...(x.sources || []), ...(x.scale_sources || [])]),
     provenance: strongestGrade(x.sources),
   }));
   // PET / SPECT target occupancy (kind drug_occupancy, BETA): one node per (target,

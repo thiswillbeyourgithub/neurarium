@@ -13,6 +13,7 @@ import { formatExcretion } from "../excretion.js";
 import { formatBioavailability } from "../bioavailability.js";
 import { formatOccupancy } from "../occupancy.js";
 import { formatDoseUnit } from "../dose-units.js";
+import { formatEquivalent, formatStrength } from "../diazepam-equivalents.js";
 import { transmitterVars } from "../release-modulation.js";
 import { stripSide } from "../util.js";
 import { shownGrade } from "../grades.js";
@@ -380,6 +381,13 @@ export function collectNodes(data, deps, opts = {}) {
       push("drug_occupancy", d.name,
         `${t("drug.occupancyShort")} ${n.targetName}, ${formatOccupancy(n, t("drug.occupancyAtDose"))}`,
         n.provenance, go, n);
+    }
+    for (const n of d.diazepamEquivalent || []) {
+      const row = formatEquivalent(n, (v) => t("drug.diazepamRow", v));
+      const per = formatStrength(n, (v) => t("drug.diazepamPerMg", v),
+                                 n.route === "oral" ? null : n.routeLabel);
+      push("drug_diazepam_equivalent", d.name,
+        `${t("drug.diazepamEquivalentShort")} ${row} (${per})`, n.provenance, go, n);
     }
     for (const n of d.doseUnits || []) {
       push("drug_dose_units", d.name,

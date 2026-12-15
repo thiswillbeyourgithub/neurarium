@@ -2,7 +2,7 @@
 // drug_bioavailability, data_generators/bioavailability.py; mapped in
 // js/data/drug-facts.js). One node per (drug, route): the share of a dose that reaches
 // the circulation by that route, a single figure or a range, the route labels coming
-// from meta.bioavailability_routes. Pure helpers only (no DOM), so
+// from meta.administration_routes. Pure helpers only (no DOM), so
 // tools/tests/bioavailability.test.mjs can pin the wording.
 // Built with the help of Claude Code.
 

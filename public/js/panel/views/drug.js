@@ -45,7 +45,7 @@ function metabolitePicker(on, onChange) {
 export function showDrug(P, drug, opts = {}) {
   const {
     addFactRow, appendAddons, appendLookupLink,
-    appendPossibleEffects, appendReference, appendReleaseChanges, appendWorkup, appendExcretion, appendBioavailability, appendOccupancy, appendDoseUnits, appendDrugEffects,
+    appendPossibleEffects, appendReference, appendReleaseChanges, appendWorkup, appendExcretion, appendBioavailability, appendOccupancy, appendDiazepamEquivalent, appendDoseUnits, appendDrugEffects,
     bindingRow, body, clearBody, clinpgxSearchUrl, data, derivedActiveMetabolites,
     derivedAutoModulation, derivedBox, derivedJumpBox, directionArrow, drugById, drugNameLink,
     drugVariantsSubsection, el,
@@ -692,7 +692,8 @@ export function showDrug(P, drug, opts = {}) {
   // Prescribing, last: what a prescriber reads off the label and the literature before
   // and during treatment (the doses France sells, the checks, seizure risk, sleep), all
   // BETA subsections, so the section itself only exists through them.
-  const rxKids = childSections([appendDoseUnits, appendWorkup, kindSection("seizure"),
+  const rxKids = childSections([appendDoseUnits, appendDiazepamEquivalent, appendWorkup,
+    kindSection("seizure"),
     kindSection("sleep"), unroutedKinds]);
   const rxWrap = panelSection(t("drug.prescribing"), t("drug.prescribingSub"),
     emptyUnless(rxKids.of, { key: "prescribing", cls: "info-bindings" }));

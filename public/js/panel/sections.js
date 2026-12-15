@@ -9,6 +9,7 @@ import { formatConditions, groupWorkup } from "../workup.js";
 import { formatValue, groupExcretion } from "../excretion.js";
 import { formatBioavailability } from "../bioavailability.js";
 import { formatOccupancy, groupOccupancy } from "../occupancy.js";
+import { formatEquivalent, formatStrength } from "../diazepam-equivalents.js";
 import { formatDoseUnit, formatProducts, groupDoseUnits } from "../dose-units.js";
 import { groupByVariant, variantsForDrug } from "../receptor-variants.js";
 import { groupByMode } from "../receptor-effects.js";
@@ -457,6 +458,15 @@ export function makeSections(P) {
     section: "occupancy", host, nodesOf: field("occupancy"), groups: groupOccupancy,
     name: (n) => formatOccupancy(n, t("drug.occupancyAtDose")),
   });
+  // "Diazepam-equivalent dose": the dose each published table puts level with its own
+  // reference dose of diazepam ("0.5 mg = 10 mg diazepam"), the comparable strength per
+  // milligram after it (and the route first, when it is not the oral default).
+  const appendDiazepamEquivalent = (drug, host) => drugNodeSection(drug, {
+    section: "diazepamEquivalent", host, nodesOf: field("diazepamEquivalent"), caveat: true,
+    name: (n) => formatEquivalent(n, (v) => t("drug.diazepamRow", v)),
+    note: (n) => formatStrength(n, (v) => t("drug.diazepamPerMg", v),
+                                n.route === "oral" ? null : n.routeLabel),
+  });
   // "Dose units (France)": a strength a French oral product offers, grouped by unit,
   // the products offering it after the figure.
   const appendDoseUnits = (drug, host) => drugNodeSection(drug, {
@@ -483,7 +493,7 @@ export function makeSections(P) {
   });
 
   return {
-    appendDemographics, appendExcretion, appendBioavailability, appendOccupancy, appendDoseUnits, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,
+    appendDemographics, appendExcretion, appendBioavailability, appendOccupancy, appendDiazepamEquivalent, appendDoseUnits, appendDrugEffects, appendDownstream, drugVariantsSubsection, appendEffects,
     appendPossibleEffects, appendReleaseChanges, appendVariants, appendWorkup,
     betaHeading, betaSection, derivedRow, effectLink, inStructure, linkName,
     variantRow, viaChip,
