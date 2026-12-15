@@ -3,7 +3,7 @@
 ## Added
 
 - Drug panels: a "Diazepam-equivalent dose" section under Prescribing says what a published table puts level with a dose of diazepam ("0.25 mg = 5 mg diazepam", "20x diazepam per mg"), with the route when it is not oral (9988d235, cead3562)
-  fr: Fiches médicament : une section « Dose équivalente de diazépam » dans Prescription indique la dose qu'une table publiée met au niveau d'une dose de diazépam (« 0,25 mg = 5 mg de diazépam », « 20x le diazépam par mg »), avec la voie d'administration quand elle n'est pas orale (9988d235, cead3562)
+  fr: Fiches médicament : une section « Dose équivalente au diazépam » dans Prescription indique la dose qu'une table publiée met au niveau d'une dose de diazépam (« 0.25 mg = 5 mg de diazépam », « 20x le diazépam par mg »), avec la voie d'administration quand elle n'est pas orale (9988d235, cead3562)
 
 ## Data
 
