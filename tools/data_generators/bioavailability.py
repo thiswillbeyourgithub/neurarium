@@ -8,9 +8,9 @@ Stahl #1, DailyMed #14, BDPM #16, held papers #25). A node is
 76.1 ± 24% is good for oral administration."
 
 ``route`` is a closed vocabulary (:data:`ROUTES`, emitted into meta
-``bioavailability_routes``); intravenous is not in it, being 100% by definition. Each
-route carries a pattern its quote must contain (``attests``, like ``excretion.ASPECTS``),
-so "oral" cannot ride a sentence about an injection.
+``bioavailability_routes``), the shared ``routes.ROUTES`` minus intravenous, which is
+100% by definition. Each route carries a pattern its quote must contain (``attests``,
+like ``excretion.ASPECTS``), so "oral" cannot ride a sentence about an injection.
 
 The figure gate (:func:`node_error`), shared by the applier and the generator:
 
@@ -39,7 +39,7 @@ from __future__ import annotations
 import re
 from typing import Any, Callable
 
-from . import caches
+from . import caches, routes
 from .caches import attests, labels
 from .occupancy import numbers_in
 from lib.parse.numbers import fmt_range
@@ -51,24 +51,8 @@ CACHE = caches.CACHE_DIR / "bioavailability.json"
 ABOUT = re.compile(r"bioavailab|biodisponib", re.IGNORECASE)
 
 
-# Route -> {en, fr, attests}. Order is display order. Patterns are case-insensitive
-# and bilingual (EN corpora + the French RCP 5.2).
-ROUTES: dict[str, dict[str, str]] = {
-    "oral": {"en": "oral", "fr": "orale",
-             "attests": r"\boral|by mouth|per os|tablet|capsule|comprim|g[ée]lule"},
-    "intramuscular": {"en": "intramuscular", "fr": "intramusculaire",
-                      "attests": r"intra-?muscula|\bi\.?m\.?(?![a-z])"},
-    "subcutaneous": {"en": "subcutaneous", "fr": "sous-cutanée",
-                     "attests": r"subcutan|sous-cutan|\bs\.?c\.?(?![a-z])"},
-    "rectal": {"en": "rectal", "fr": "rectale", "attests": r"rectal|suppositor"},
-    "sublingual": {"en": "sublingual", "fr": "sublinguale", "attests": r"sub-?lingu"},
-    "buccal": {"en": "buccal", "fr": "buccale", "attests": r"buccal|jugal"},
-    "intranasal": {"en": "intranasal", "fr": "intranasale",
-                   "attests": r"\bnasal|intra-?nasal"},
-    "transdermal": {"en": "transdermal", "fr": "transdermique",
-                    "attests": r"transderm|\bpatch"},
-    "inhaled": {"en": "inhaled", "fr": "inhalée", "attests": r"inhal"},
-}
+# The shared route vocabulary (``routes.ROUTES``) minus intravenous: see the docstring.
+ROUTES: dict[str, dict[str, str]] = routes.without("intravenous")
 
 
 # BDPM ``route:`` header word -> route. Only a single-route header maps: a multi-route
@@ -121,7 +105,7 @@ def named(text: str) -> list[str]:
 
 def routes_in(text: str | None) -> list[str]:
     """Every route ``text`` names, figure or not."""
-    return [r for r in ROUTES if says(r, text)]
+    return routes.named(text, ROUTES)
 
 
 def route_quote(node: dict, src: dict) -> str | None:
