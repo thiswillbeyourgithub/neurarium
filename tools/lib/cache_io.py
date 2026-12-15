@@ -153,6 +153,7 @@ FORMATS: dict[str, Format | Callable[[Any], str]] = {
     "excretion_judged.json": DEFAULT,
     "excretion_worklist.json": DEFAULT,
     "bioavailability.json": SORTED,
+    "diazepam_equivalents.json": SORTED,
     "bioavailability_judged.json": DEFAULT,
     "bioavailability_worklist.json": DEFAULT,
     "food_interactions.json": SORTED,

@@ -228,6 +228,15 @@ PAPERS: dict[str, str] = {
     "26171218": "metopimazine oral half-life (children)",
     "8799530": "metopimazine oral and rectal bioavailability",
     "43806": "lormetazepam peak plasma level about 2 h after oral dosing (14C study)",
+    # Diazepam-equivalent dose (kind drug_diazepam_equivalent,
+    # data_generators/diazepam_equivalents.py). Two open-access tables, read by code:
+    # the European set (including the French molecules) and the UK one (including the
+    # z-drugs). Nothing else on disk states an equivalence: Stahl doses each drug on its
+    # own scale and the French RCP never converts between molecules.
+    "34331787": "equivalent daily dose to 10 mg diazepam for 24 benzodiazepines, with the "
+                "defined daily dose and the usual therapeutic range (Cloos 2021, Table 5)",
+    "42312333": "dose equivalent to 5 mg diazepam for the benzodiazepines and z-drugs, "
+                "beside the GABA-A occupancy curve tapering follows (Horowitz 2026, Table 3)",
 }
 
 # Owner id -> PubMed ids --ki-prose reads beside the papers its Wikipedia article cites:

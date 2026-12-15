@@ -1,0 +1,883 @@
+{
+ "drugs": {
+  "alprazolam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 0.25,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Alprazolam | 0.25 mg | 6–12 | 0.25 mg, 0.5 mg | 1 mg/mL | 4.8b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 0.5,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Alprazolam | 0.5 | 1.00 | 0.25 | 4.00 | 10.00"
+     }
+    ]
+   }
+  ],
+  "bromazepam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 6.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Bromazepam | 6 | 10.00 | 3.00 | 18.00 | 60.00"
+     }
+    ]
+   }
+  ],
+  "brotizolam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 0.25,
+    "mg_max": 0.5,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Brotizolam | 0.25–0.5 | 0.25 | 0.13 | 0.25 | 0.50"
+     }
+    ]
+   }
+  ],
+  "chlordiazepoxide": [
+   {
+    "diazepam_mg": 5,
+    "mg": 12.5,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Chlordiazepoxide | 12.5 mg | 5–30 [36–200] | 5 mg, 10 mg | N/A | 2.0b"
+     }
+    ]
+   }
+  ],
+  "clobazam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 20.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Clobazam | 20 | 20.00 | 10.00 | 30.00 | 80.00"
+     }
+    ]
+   }
+  ],
+  "clonazepam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 0.25,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Clonazepam | 0.25 mg | 18–50 | 0.5 mg, 2 mg | 0.5 mg/5 mL,2 mg/5 mL | 9.2b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 0.5,
+    "mg_max": 2.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Clonazepam | 0.5–2 | 8.00 | 0.50 | 8.00 | 20.00"
+     }
+    ]
+   }
+  ],
+  "clorazepate": [
+   {
+    "diazepam_mg": 5,
+    "mg": 15.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Clorazepate | 15 mg | 20–160 | US: 3.75 mg, 7.5 mg, 15 mgEurope:5 mg, 10 mg, 20 mg, 50 mg | N/A | US:2.5b Europe:3.3b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 15.0,
+    "mg_max": 20.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Clorazepate | 15–20 | 20.00 | 15.00 | 60.00 | 90.00"
+     }
+    ]
+   }
+  ],
+  "clotiazepam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 5.0,
+    "mg_max": 10.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Clotiazepam | 5–10 | 15.00 | 5.00 | 15.00 | 60.00"
+     }
+    ]
+   }
+  ],
+  "eszopiclone": [
+   {
+    "diazepam_mg": 5,
+    "mg": 1.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Eszopiclone | 1 mg | 6 | 1 mg, 2 mg, 3 mg | N/A | 3.3b"
+     }
+    ]
+   }
+  ],
+  "flunitrazepam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 0.5,
+    "mg_max": 1.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Flunitrazepam | 0.5–1 | 1.00 | 0.50 | 1.00 | 2.00"
+     }
+    ]
+   }
+  ],
+  "flurazepam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 7.5,
+    "mg_max": 15.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Flurazepam | 7.5–15 mg | [40–250] | 15 mg, 30 mg | N/A | 7.1b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 15.0,
+    "mg_max": 30.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Flurazepam | 15–30 | 30.00 | 15.00 | 30.00 | 30.00"
+     }
+    ]
+   }
+  ],
+  "loflazepate": [
+   {
+    "diazepam_mg": 10,
+    "mg": 1.0,
+    "mg_max": 2.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Loflazepate | 1–2 | 2.00 | 1.00 | 3.00 | 4.00"
+     }
+    ]
+   }
+  ],
+  "loprazolam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 1.0,
+    "mg_max": 2.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Loprazolam | 1–2 | 1.00 | 0.50 | 1.00 | 2.00"
+     }
+    ]
+   }
+  ],
+  "lorazepam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 0.5,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Lorazepam | 0.5 mg | 10–20 | 0.5 g, 1 mg, 2.5 mg | 1 mg/mL | 4.8b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 1.0,
+    "mg_max": 2.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Lorazepam | 1–2 | 2.50 | 1.00 | 6.00 | 10.00"
+     }
+    ]
+   }
+  ],
+  "lormetazepam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 0.5,
+    "mg_max": 1.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Lormetazepam | 0.5 mg –1 mg | 10–12 | 500 μg, 1 mg | N/A | 4.8b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 1.0,
+    "mg_max": 2.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Lormetazepam | 1–2 | 1.00 | 0.50 | 2.00 | 4.00"
+     }
+    ]
+   }
+  ],
+  "midazolam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 5.0,
+    "mg_max": 7.5,
+    "route": "intravenous",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Midazolam (IV) | 5–7.5 | 20.00 | 2.00 | 20.00 | 0.35a"
+     }
+    ]
+   }
+  ],
+  "nitrazepam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 5.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Nitrazepam | 5 mg | 15–38 | 5 mg | 2.5 mg/5 mL | 4.8b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 5.0,
+    "mg_max": 10.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Nitrazepam | 5–10 | 5.00 | 2.50 | 10.00 | 20.00"
+     }
+    ]
+   }
+  ],
+  "nordazepam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 10.0,
+    "mg_max": 20.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Nordazepam | 10–20 | 15.00 | 5.00 | 15.00 | 20.00"
+     }
+    ]
+   }
+  ],
+  "oxazepam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 10.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Oxazepam | 10 mg | 4–15 | 10 mg, 15 mg | N/A | 4.8b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 20.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Oxazepam | 20 | 50.00 | 15.00 | 120.00 | 300.00"
+     }
+    ]
+   }
+  ],
+  "prazepam": [
+   {
+    "diazepam_mg": 10,
+    "mg": 10.0,
+    "mg_max": 20.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Prazepam | 10–20 | 30.00 | 10.00 | 60.00 | 60.00"
+     }
+    ]
+   }
+  ],
+  "temazepam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 10.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Temazepam | 10 mg | 8–22 | 10 mg, 20 mg | 10 mg/5 mL | 4.8b"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 20.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Temazepam | 20 | 20.00 | 10.00 | 20.00 | 40.00"
+     }
+    ]
+   }
+  ],
+  "triazolam": [
+   {
+    "diazepam_mg": 5,
+    "mg": 0.25,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Triazolam | 0.25 mg | 1.5–5.5 | 0.125 mg0.25 mg | N/A | 3 (Bottlaender et al., 1994; Nair & Jacob, 2016)"
+     }
+    ]
+   },
+   {
+    "diazepam_mg": 10,
+    "mg": 0.25,
+    "mg_max": 0.5,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Notes: Abbreviations: DDD, defined daily dose; EDD10, approximative equivalent dose of 10 mg of diazepam (1 EDD10 = 10 mg of diazepam); UTDmax, usual maximum therapeutic dose."
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "34331787",
+      "provenance": "verified",
+      "quote": "Triazolam | 0.25–0.5 | 0.25 | 0.13 | 0.25 | 0.50"
+     }
+    ]
+   }
+  ],
+  "zaleplon": [
+   {
+    "diazepam_mg": 5,
+    "mg": 10.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Zaleplon | 10 mg | 1–1.5 | 5 mg, 10 mg | N/A | 2.5b"
+     }
+    ]
+   }
+  ],
+  "zolpidem": [
+   {
+    "diazepam_mg": 5,
+    "mg": 10.0,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Zolpidem | 10 mg | 2 | 5 mg, 10 mg | N/A | 4.3 (Nair & Jacob, 2016; Schmid et al., 1995)"
+     }
+    ]
+   }
+  ],
+  "zopiclone": [
+   {
+    "diazepam_mg": 5,
+    "mg": 7.5,
+    "route": "oral",
+    "scale_sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Diazepam | 5 mg | 20–100 [36–200] | 2 mg, 5 mg, 10 mg | 2 mg/5 mL | 2.0 (Brouillet et al., 1991; Nair & Jacob, 2016)"
+     }
+    ],
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "extraction": "code",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "Zopiclone | 7.5 mg | 5–6 | 3.75 mg, 7.5 mg | N/A | 1.4 (Benavides et al., 1992; Nair & Jacob, 2016)"
+     }
+    ]
+   }
+  ]
+ },
+ "skipped": {
+  "34331787": [
+   "Cloxazolam",
+   "Ketazolam",
+   "Tetrazepam"
+  ]
+ }
+}
