@@ -1,6 +1,27 @@
 {
   "versions": [
     {
+      "version": "3.208.0",
+      "date": "2026-12-15",
+      "entries": [
+        {
+          "category": "added",
+          "text": "DrugsMap: a \"Kinetics\" input (beta) places drugs by half-life, time to peak, oral bioavailability, lipophilicity, polar surface area and brain entry instead of (or alongside) their binding profile. It is the axis benzodiazepines actually differ on, their receptor profiles being nearly identical, and it puts on the map the drugs that have no measured Ki at all",
+          "commits": [
+            "ee418f12",
+            "c8d0988d"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "DrugsMap: the Normalize switch now greys out per mode, so a view that normalization cannot touch says so on the mode itself rather than on the whole switch",
+          "commits": [
+            "ee418f12"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.207.0",
       "date": "2026-12-15",
       "entries": [
