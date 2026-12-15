@@ -93,7 +93,9 @@ LLM_FLAG = " (UNSOURCED: LLM memory, unchecked)"
 # claim key where the stem alone does not (`category_sources` grades `categories`).
 SOURCE_SUFFIXES = ("_sources", "_provenance")
 CLAIM_ALIASES = {"category": ("categories",), "originator_now": ("originator",),
-                 "location": ("locations", "regions")}
+                 "location": ("locations", "regions"),
+                 # A diazepam-equivalence node's `scale_sources` backs its reference dose.
+                 "scale": ("diazepam_mg",)}
 # Source keys that grade the record as a whole, not one field: kept as a Facts line.
 RECORD_GRADES = {"classification_provenance"}
 # The restart line (see the module docstring). Custom delimiters `{{%` / `%}}` so no page

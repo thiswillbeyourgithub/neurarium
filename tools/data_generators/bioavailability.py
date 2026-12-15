@@ -7,9 +7,9 @@ Stahl #1, DailyMed #14, BDPM #16, held papers #25). A node is
 ``{"route": "oral", "percent": 76.1}`` from Bun 1997 "A bioavailability of approximately
 76.1 ± 24% is good for oral administration."
 
-``route`` is a closed vocabulary (:data:`ROUTES`, emitted into meta
-``bioavailability_routes``), the shared ``routes.ROUTES`` minus intravenous, which is
-100% by definition. Each route carries a pattern its quote must contain (``attests``,
+``route`` is a closed vocabulary (:data:`ROUTES`), the shared ``routes.ROUTES`` minus
+intravenous, which is 100% by definition; its labels ride the shared meta map
+``administration_routes``. Each route carries a pattern its quote must contain (``attests``,
 like ``excretion.ASPECTS``), so "oral" cannot ride a sentence about an injection.
 
 The figure gate (:func:`node_error`), shared by the applier and the generator:
@@ -40,7 +40,7 @@ import re
 from typing import Any, Callable
 
 from . import caches, routes
-from .caches import attests, labels
+from .caches import attests
 from .occupancy import numbers_in
 from lib.parse.numbers import fmt_range
 from lib.parse.durations import SPREAD as _SPREAD  # stripped before reading figures
@@ -167,12 +167,6 @@ def claim_en(node: dict, name: str, quote_of=lambda r: r.get("quote")) -> str:
                   f"header line {' / '.join(repr(h) for h in headers)}, the product's only "
                   f"route, so judge whether the sentence gives that product's figure.")
     return claim
-
-
-def meta_labels() -> dict[str, dict[str, str]]:
-    """The ``bioavailability_routes`` meta map: route -> ``{en, fr}`` (patterns stay
-    author-side)."""
-    return labels(ROUTES)
 
 
 _DATA = caches.load(CACHE.name, required=False)

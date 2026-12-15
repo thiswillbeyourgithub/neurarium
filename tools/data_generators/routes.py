@@ -6,14 +6,17 @@ corpora + the French RCP). Order is display order.
 
 Two kinds read it today and each takes the slice it needs, rather than keeping its own
 copy: ``bioavailability`` drops ``intravenous`` (100% by definition, so never a node) and
-``diazepam_equivalents`` keeps it (Cloos tabulates midazolam intravenously). A kind that
-publishes route labels emits them through :func:`caches.labels`.
+``diazepam_equivalents`` keeps it (Cloos tabulates midazolam intravenously). The labels the
+viewer shows come from one meta map, ``administration_routes``
+(:func:`meta_labels`), covering every route whatever slice a kind gates on.
 
 Built with the help of Claude Code.
 """
 from __future__ import annotations
 
 import re
+
+from .caches import labels
 
 ROUTES: dict[str, dict[str, str]] = {
     "oral": {"en": "oral", "fr": "orale",
@@ -57,3 +60,13 @@ def named(text: str | None, vocab: dict[str, dict[str, str]] | None = None) -> l
     table = ROUTES if vocab is None else vocab
     return [r for r in table
             if text and re.search(table[r]["attests"], text, re.IGNORECASE)]
+
+
+def meta_labels(vocab: dict[str, dict[str, str]] | None = None) -> dict[str, dict[str, str]]:
+    """The ``administration_routes`` meta map: route -> ``{en, fr}`` (the ``attests``
+    patterns stay author-side, being a gate, not a label).
+
+    >>> meta_labels()["oral"]
+    {'en': 'oral', 'fr': 'orale'}
+    """
+    return labels(ROUTES if vocab is None else vocab)

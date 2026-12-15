@@ -75,6 +75,13 @@ def iter_drug_sources(drug):
         # Its page header's route line ("route: orale"), short by design.
         yield from _listed(f"{did} bioavailability[{bi}] route_sources",
                            x.get("route_sources"), True, "bioavailability_route", x)
+    # An equivalence quote is one table row ("Alprazolam | 0.5 | 1.00 | ..."), and its
+    # scale is the line defining the column ("Diazepam | 5 mg | ..."): short by design.
+    for ei, x in enumerate(drug.get("diazepam_equivalent", []) or []):
+        yield from _listed(f"{did} diazepam_equivalent[{ei}] sources", x.get("sources"),
+                           True, "diazepam_equivalent", x)
+        yield from _listed(f"{did} diazepam_equivalent[{ei}] scale_sources",
+                           x.get("scale_sources"), True, "diazepam_equivalent_scale", x)
     for oi, x in enumerate(drug.get("occupancy", []) or []):
         yield from _listed(f"{did} occupancy[{oi}] sources", x.get("sources"), False,
                            "occupancy", x)

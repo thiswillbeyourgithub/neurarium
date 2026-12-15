@@ -84,11 +84,6 @@ class FigureGateTest(unittest.TestCase):
         self.assertTrue(B.says("subcutaneous", "voie sous-cutanée"))
         self.assertIn("intravenous", B.__doc__)
 
-    def test_meta_labels_drop_patterns(self):
-        meta = B.meta_labels()
-        self.assertEqual(list(meta), list(B.ROUTES))
-        self.assertEqual(meta["oral"], {"en": "oral", "fr": "orale"})
-
 
 class DrugboxRowTest(unittest.TestCase):
     """A drugbox row naming its route is offered whole, a route-less one never."""

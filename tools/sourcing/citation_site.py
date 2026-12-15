@@ -103,6 +103,12 @@ def bioavailability_key(row: dict) -> str:
     return str(row.get("route"))
 
 
+def diazepam_key(row: dict) -> str:
+    """A diazepam-equivalence row's key: route AND reference dose (``oral:10``), one node
+    per published table, each tabulating against its own dose of diazepam."""
+    return f"{row.get('route')}:{row.get('diazepam_mg')}"
+
+
 def effect_key(row: dict) -> str:
     """A drug-level effect row's key (``drug_effect_kinds``): its effect (``lowers``)."""
     return str(row.get("effect"))
@@ -277,6 +283,7 @@ RESOLVERS = {
     "excretion.json": _drug_effect_site("excretion"),
     "bioavailability.json": _drug_effect_site("bioavailability"),
     "drug_occupancy.json": _drug_effect_site("occupancy"),
+    "diazepam_equivalents.json": _drug_effect_site("diazepam_equivalent"),
     **{k.cache.name: _drug_effect_site(k.field) for k in DRUG_EFFECT_KINDS},
     "receptor_effects.json": _owner_keyed("effects"),
     "receptor_demographics.json": _owner_keyed("demographics"),
@@ -366,6 +373,8 @@ def node_index(*, drugs=(), metabolites=(), receptors=(), targets=None,
             put(site("drug", did, f"bioavailability[{bioavailability_key(x)}]"), x)
         for x in d.get("occupancy") or []:
             put(site("drug", did, f"occupancy[{occupancy_key(x)}]"), x)
+        for x in d.get("diazepam_equivalent") or []:
+            put(site("drug", did, f"diazepam_equivalent[{diazepam_key(x)}]"), x)
         for x in d.get("dose_units") or []:
             put(site("drug", did, f"dose_units[{dose_unit_key(x)}]"), x)
         for k in DRUG_EFFECT_KINDS:
@@ -431,6 +440,8 @@ def member_label(obj, index: int) -> str:
             return excretion_key(obj)
         if "route" in obj and "percent" in obj:
             return bioavailability_key(obj)
+        if "route" in obj and "diazepam_mg" in obj:
+            return diazepam_key(obj)
         if "effect" in obj and "sources" in obj and len(obj) == 2:
             return effect_key(obj)
         for k in ("target", "name", "id", "enzyme", "region", "brand", "release", "market"):

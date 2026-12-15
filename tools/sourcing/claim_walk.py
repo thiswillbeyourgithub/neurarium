@@ -23,9 +23,11 @@ DATA = os.path.join(ROOT, "public", "data")
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from data_generators import history as HIST  # noqa: E402
 from lib.i18n_catalogue import catalogue as _catalogue  # noqa: E402
+from lib.parse.numbers import fmt_number  # noqa: E402
 from data_generators import workup as WORKUP  # noqa: E402
 from data_generators import excretion as EXCRETION  # noqa: E402
 from data_generators import bioavailability as BIO  # noqa: E402
+from data_generators import diazepam_equivalents as DIAZ  # noqa: E402
 from data_generators import occupancy as OCC  # noqa: E402
 from data_generators import dose_units as DU  # noqa: E402
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS  # noqa: E402
@@ -393,6 +395,15 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
                        f"the product: {BIO.ROUTES[x['route']]['en']}.",
                     CS.site("drug", d["id"],
                             f"bioavailability[{CS.bioavailability_key(x)}]/route"))
+        kind["now"] = "drug_diazepam_equivalent"
+        for x in d.get("diazepam_equivalent", []):
+            key = f"diazepam_equivalent[{CS.diazepam_key(x)}]"
+            for q in _qids(x.get("sources", [])):
+                add(q, DIAZ.claim_en(x, nm), CS.site("drug", d["id"], key))
+            for q in _qids(x.get("scale_sources", [])):
+                add(q, f"The table this equivalence is read from tabulates doses against "
+                       f"{fmt_number(x['diazepam_mg'])} mg of diazepam.",
+                    CS.site("drug", d["id"], key + "/scale"))
         kind["now"] = "drug_occupancy"
         for x in d.get("occupancy", []):
             claim = OCC.claim_en(x, nm, target_names.get(x["target"], x["target"]))

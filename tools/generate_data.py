@@ -188,6 +188,7 @@ from data_generators import workup  # noqa: E402 (RCP 4.2-4.4 workup, BDPM #24)
 from data_generators import excretion  # noqa: E402 (route, unchanged share, kidney, urine pH)
 from data_generators import bioavailability  # noqa: E402 (per-route share reaching the blood)
 from data_generators import occupancy  # noqa: E402 (PET / SPECT occupancy, Europe PMC #17)
+from data_generators import diazepam_equivalents  # noqa: E402 (benzo equivalence, Europe PMC #17)
 from data_generators import dose_units  # noqa: E402 (BDPM dose units, corpus #27)
 from data_generators.drug_effect_kinds import KINDS as DRUG_EFFECT_KINDS  # noqa: E402 (sleep, seizure threshold)
 from data_generators import functional_areas as FUNCTIONAL_AREAS  # noqa: E402 (BETA)
@@ -1337,6 +1338,9 @@ def _drug_record(drug: dict[str, Any], valid_targets: set[str],
     # Dose units a French product offers (kind drug_dose_units, BETA): one node per
     # (unit, release, amount, parts). data_generators/dose_units.py.
     out.update(dose_units.drug_dose_units(drug["id"], _quote_sources))
+    # Diazepam-equivalent dose (kind drug_diazepam_equivalent, BETA): one node per
+    # published table. See data_generators/diazepam_equivalents.py.
+    out.update(diazepam_equivalents.drug_diazepam_equivalents(drug["id"], _quote_sources))
     # Drug-level effect kinds (BETA: sleep, seizure threshold): one node per effect. See
     # data_generators/drug_effect_kinds.py.
     for kind in DRUG_EFFECT_KINDS:
