@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.206.5",
+      "date": "2026-12-15",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "Night theme: links and other purple text use the same violet as the day theme and the author's other sites, instead of a paler pink-looking one",
+          "commits": [
+            "1aeae414"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.206.4",
       "date": "2026-12-14",
       "entries": [
