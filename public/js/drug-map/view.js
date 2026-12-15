@@ -13,7 +13,7 @@
 // (also served as drugsmap.olicorne.org, see docs/drugs-map/README.md) without loading
 // three.js, the meshes or the panels.
 
-import { buildProfiles, COLOR_MODES, colorize, DEFAULT_VIEW, directPoints, EFFECT_PREFIX, filterDrugs, mappableDrugs, NORM_MODES, parseSources, pca, SLEEP_PREFIX, TONE_PREFIX } from "./model.js";
+import { buildProfiles, COLOR_MODES, colorize, DEFAULT_VIEW, directPoints, EFFECT_PREFIX, filterDrugs, mappableDrugs, NORM_MODES, parseSources, pca, PK_METRICS, PK_PREFIX, SLEEP_PREFIX, TONE_PREFIX } from "./model.js";
 import { placeLabels, sizesFor } from "./layout.js";
 import { spreadPoints } from "./spread.js";
 import { button, chipSearch, el, foldBox, H, rotate, svgEl, W } from "./dom.js";
@@ -56,7 +56,7 @@ export function createDrugMap({ data, onChange, start = null }) {
   const drugs = mappableDrugs(data.drugs || []).map((d) => ({ ...d, possibleEffects: effectsOf.get(d.id) || [] }));
   const catLabels = data.meta.drugCategoryLabels || {};
   // Every feature key -> its display name: targets, `tone:<kind>` systems, `effect:<id>`,
-  // `sleep:<effect>`.
+  // `sleep:<effect>`, `pk:<metric>`.
   const featureName = new Map();
   for (const d of drugs) for (const b of d.bindings || []) featureName.set(b.target, b.targetName || b.target);
   for (const d of drugs) {
@@ -68,6 +68,8 @@ export function createDrugMap({ data, onChange, start = null }) {
   for (const d of drugs) {
     for (const n of (d.effectNodes || {}).sleep || []) featureName.set(SLEEP_PREFIX + n.effect, n.label);
   }
+  // The pk metrics are a closed list, so every one is named whether a drug carries it or not.
+  for (const m of PK_METRICS) featureName.set(PK_PREFIX + m, t(`drugmap.pk.${m}`));
   const nameOf = (key) => featureName.get(key) || key;
   let view = start || { ...DEFAULT_VIEW, hidden: new Set() };
   // The camera: viewBox once zoomed / panned (null = fit) and the rotation (radians).

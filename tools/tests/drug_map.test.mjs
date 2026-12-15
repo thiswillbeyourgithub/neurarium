@@ -1,9 +1,9 @@
 // Unit tests for public/js/drug-map/model.js: affinity profiles (Ki floor, unmeasured
-// default, normalization, signed / tone / subset features), the 2-component PCA, the view filter, the colouring, label placement and the overlap spread.
+// default, normalization, signed / tone / subset features), the 2-component PCA, the pk z-scores, the view filter, the colouring, label placement and the overlap spread.
 // Run by tools/tests/test_js_units.py via `node --test`.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { DEFAULT_VIEW, PKI_FLOOR, PKI_UNMEASURED, buildProfiles, colorize, directPoints, filterDrugs, mappableDrugs, parseSources, pca, pickSet } from "../../public/js/drug-map/model.js";
+import { DEFAULT_VIEW, PKI_FLOOR, PKI_UNMEASURED, PK_PREFIX, buildProfiles, colorize, directPoints, filterDrugs, mappableDrugs, parseSources, pca, pickSet } from "../../public/js/drug-map/model.js";
 import { placeLabels, sizesFor, FONT_PX } from "../../public/js/drug-map/layout.js";
 import { spreadPoints } from "../../public/js/drug-map/spread.js";
 
@@ -26,6 +26,58 @@ test("measuredKi leaves unmeasured bindings out; a drug with no measured Ki is n
   assert.equal(p.has("none"), false);
   assert.equal(DEFAULT_VIEW.measuredKi, true);
   assert.deepEqual(mappableDrugs(drugs).map((d) => d.id), ["some"]);
+});
+
+test("pk: hours enter as log10 and a range averages geometrically", () => {
+  // 12-15 h (alprazolam) reads as sqrt(12*15) = 13.4164 h, not as the arithmetic 13.5.
+  const drugs = [
+    drug("range", [], { halfLife: { hours: 12, hours_max: 15 } }),
+    drug("point", [], { halfLife: { hours: Math.sqrt(180) } }),
+    drug("short", [], { halfLife: { hours: 1 } }),
+    drug("long", [], { halfLife: { hours: 100 } }),
+  ];
+  const p = buildProfiles(drugs, { sources: ["pk"] });
+  const z = (id) => p.get(id).get(PK_PREFIX + "half_life");
+  assert.ok(Math.abs(z("range") - z("point")) < 1e-12);
+  // z-scored over the roster: 1 h and 100 h sit symmetrically around the mean of 0, 1, 2...
+  const logs = [Math.log10(Math.sqrt(180)), Math.log10(Math.sqrt(180)), 0, 2];
+  const mean = logs.reduce((a, b) => a + b, 0) / logs.length;
+  const sd = Math.sqrt(logs.reduce((a, b) => a + (b - mean) ** 2, 0) / logs.length);
+  assert.ok(Math.abs(z("short") - (0 - mean) / sd) < 1e-12);
+  assert.ok(Math.abs(z("long") - (2 - mean) / sd) < 1e-12);
+  // A metric no drug carries is absent, not a column of zeroes.
+  assert.deepEqual([...p.get("short").keys()], [PK_PREFIX + "half_life"]);
+});
+
+test("pk: a drug right at the roster mean keeps its 0, and needs no Ki to be mappable", () => {
+  const drugs = [
+    drug("mid", [], { halfLife: { hours: 10 } }),
+    drug("lo", [], { halfLife: { hours: 1 } }),
+    drug("hi", [], { halfLife: { hours: 100 } }),
+  ];
+  const p = buildProfiles(drugs, { sources: ["pk"] });
+  // log10 1, 10, 100 -> 0, 1, 2: "mid" is exactly the mean, a real value the map must keep.
+  assert.equal(p.get("mid").get(PK_PREFIX + "half_life"), 0);
+  assert.equal(p.size, 3);
+  // No binding at all, yet placeable: this is what puts the benzodiazepines on the map.
+  assert.deepEqual(mappableDrugs(drugs).map((d) => d.id), ["mid", "lo", "hi"]);
+  assert.equal(mappableDrugs([drug("bare", [b("gaba_a")])]).length, 0);
+});
+
+test("pk: the oral bioavailability only, and no normalization touches the block", () => {
+  const drugs = [
+    drug("oral", [b("d2", 1)], { bioavailability: [{ route: "intranasal", percent: 95 }, { route: "oral", percent: 40, percentMax: 60 }] }),
+    drug("nose", [b("d2", 1)], { bioavailability: [{ route: "intranasal", percent: 95 }] }),
+    drug("full", [b("d2", 1)], { bioavailability: [{ route: "oral", percent: 100 }] }),
+  ];
+  const p = buildProfiles(drugs, { sources: ["receptors", "pk"], normalize: "shape" });
+  const key = PK_PREFIX + "bioavailability";
+  // 40-60% -> 0.5 raw; the roster is {0.5, 1.0}, so mean 0.75, sd 0.25.
+  assert.equal(p.get("oral").get(key), -1);
+  assert.equal(p.get("full").get(key), 1);
+  assert.equal(p.get("nose").has(key), false);     // an intranasal figure is not an oral one
+  // "shape" scaled the affinity block to unit length and left the z-score alone.
+  assert.equal(p.get("oral").get("d2"), 1);
 });
 
 test("normalize scales each profile to unit length; drugs with nothing drop out", () => {
@@ -341,5 +393,14 @@ test("inertOptions: the Advanced switches that cannot change this view", async (
   assert.deepEqual(Object.keys(v(["receptors", "tone"], ["tone:serotonin", "tone:dopamine", "tone:gaba"])), ["signed", "measuredKi"]);
   assert.deepEqual(v(["receptors", "effects"], ["d2", "h1", "effect:sedation"]), {});
   // One or two picked features are plotted raw: Normalize is inert.
-  assert.deepEqual(Object.keys(v(["receptors"], ["d2", "h1"])), ["normalize"]);
+  assert.deepEqual(Object.keys(v(["receptors"], ["d2", "h1"])), ["normalize.shape"]);
+  // Kinetics alone: no affinity switch applies, and neither normalization touches the block.
+  assert.deepEqual(v(["pk"]), {
+    signed: "drugmap.inert.signed",
+    measuredKi: "drugmap.inert.measuredKi",
+    "normalize.shape": "drugmap.inert.normPk",
+    "normalize.dose": "drugmap.inert.normPk",
+  });
+  // Mixed with receptors, both normalizations apply again (to the affinity block).
+  assert.deepEqual(v(["receptors", "pk"]), {});
 });

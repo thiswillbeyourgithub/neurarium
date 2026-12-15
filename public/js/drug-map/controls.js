@@ -203,13 +203,13 @@ export function createControls({ data, drugs, nameOf, featureKeys, getView, setV
       x.lab.classList.toggle("dm-inert", !!inert[x.key]);
       x.lab.title = inert[x.key] ? t(inert[x.key]) : x.key === "labels" ? "" : t(`drugmap.${x.key}Tip`);
     }
-    // "shape" greyed out like a switch when it cannot apply (inert.normalize).
+    // A mode greyed out like a switch when it cannot apply (inert["normalize.<mode>"]).
     for (const b of normSwitch.children) {
-      const inertHere = b.dataset.mode === "shape" && !!inert.normalize;
+      const reason = inert[`normalize.${b.dataset.mode}`];
       b.classList.toggle("active", b.dataset.mode === view.normalize);
-      b.classList.toggle("dm-inert", inertHere);
-      b.disabled = inertHere;
-      b.title = t(inertHere ? inert.normalize : `drugmap.normTip.${b.dataset.mode}`);
+      b.classList.toggle("dm-inert", !!reason);
+      b.disabled = !!reason;
+      b.title = t(reason || `drugmap.normTip.${b.dataset.mode}`);
     }
     const lit = presetBtns.find(({ p }) => matchesPreset(view, p));
     for (const { b } of presetBtns) b.classList.toggle("active", b === lit?.b);

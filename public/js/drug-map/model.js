@@ -23,6 +23,20 @@
 //     (`sleep:<effect>`, the drug_sleep nodes, `drug.effectNodes.sleep`), valued by the
 //     drug's strongest binding affinity (same scale, `measuredKi` applies): no binding
 //     stands behind a drug-level statement, so the drug's potency weighs it. Unsigned.
+//   - pk (BETA): one key per pharmacokinetic / physicochemical figure the drug carries
+//     (`pk:<metric>`, PK_METRICS), the axis benzodiazepines actually differ on, since
+//     their binding profiles are nearly identical. Hours (half-life, Tmax) span orders of
+//     magnitude, so they enter as log10(hours) and a range averages in log space (the
+//     geometric mean: alprazolam's 12-15 h -> 13.4 h). Bioavailability is the oral
+//     route's fraction, lipophilicity XLogP3, polarity TPSA, brain entry logBB. The six
+//     units are incomparable (0.3-300 h, -2..7, 10-150 Å², 0-1), and `pca` centres its
+//     columns but does not scale them, so each metric is z-scored over the whole roster
+//     handed to buildProfiles (a correlation-matrix PCA): a raw PCA would be TPSA's alone.
+//     Standardizing over the roster, not the filtered set, keeps the axes still when a
+//     filter changes; it also makes a drug the corpora have no figure for read as
+//     "average" rather than as an extreme 0. `normalize` never touches this block (unit
+//     length over z-scores is meaningless, and no dose equalizes hours), and a z-score of
+//     exactly 0 (a drug right at the mean) is kept, not dropped as an empty feature.
 //   Any non-empty set of sources sits side by side in one vector (`sources`).
 // `normalize` is one of NORM_MODES:
 //   "off" (the default) / "none" in the UI: raw values, so a potent, promiscuous drug
@@ -49,16 +63,74 @@ export const PKI_UNMEASURED = 7;
 /** Signed mode: a binding's net effect as a sign. A partial agonist / modulator
  *  ("modulate") counts as half an agonist; an affinity-only binding (no effect) as 0. */
 export const EFFECT_SIGN = { boost: 1, block: -1, modulate: 0.5 };
-export const FEATURE_SOURCES = ["receptors", "tone", "effects", "sleep"];
+export const FEATURE_SOURCES = ["receptors", "tone", "effects", "sleep", "pk"];
 export const TONE_PREFIX = "tone:";
 export const EFFECT_PREFIX = "effect:";
 export const SLEEP_PREFIX = "sleep:";
+export const PK_PREFIX = "pk:";
 /** The sources whose keys carry a prefix, in FEATURE_SOURCES order: [source, prefix]. */
-export const PREFIXED_SOURCES = [["tone", TONE_PREFIX], ["effects", EFFECT_PREFIX], ["sleep", SLEEP_PREFIX]];
+export const PREFIXED_SOURCES = [["tone", TONE_PREFIX], ["effects", EFFECT_PREFIX], ["sleep", SLEEP_PREFIX], ["pk", PK_PREFIX]];
 /** The BETA sources (their toggle reads "(beta)"). */
-export const BETA_SOURCES = new Set(["effects", "sleep"]);
-/** A receptor / target feature key, as opposed to a tone, body-effect or sleep key. */
+export const BETA_SOURCES = new Set(["effects", "sleep", "pk"]);
+/** A receptor / target feature key, as opposed to a tone, body-effect, sleep or pk key. */
 export const isTargetKey = (k) => !PREFIXED_SOURCES.some(([, p]) => k.startsWith(p));
+
+/** A figure and its optional upper bound as one number: the range's midpoint. */
+const mid = (lo, hi) => (typeof lo !== "number" ? null : typeof hi === "number" ? (lo + hi) / 2 : lo);
+/** Hours on the log10 axis, a range averaged there (so the midpoint is geometric). */
+const logHours = (v) => {
+  const lg = (h) => (typeof h === "number" && h > 0 ? Math.log10(h) : null);
+  return v ? mid(lg(v.hours), lg(v.hours_max)) : null;
+};
+/**
+ * The "pk" source's metrics, in picker order: a drug -> its value on that metric's own
+ * human axis (log10 hours, a fraction, XLogP3, Å², logBB), or null when no corpus states
+ * it. Read off the viewer-side drug (js/data/drug-facts.js), never the stored JSON.
+ */
+export const PK_VALUE = {
+  half_life: (d) => logHours(d.halfLife),
+  tmax: (d) => logHours(d.tmax),
+  // Oral only: comparing an oral figure with an intranasal one would plot the route.
+  bioavailability: (d) => {
+    const oral = (d.bioavailability || []).find((x) => x.route === "oral");
+    const p = oral ? mid(oral.percent, oral.percentMax) : null;
+    return p == null ? null : p / 100;
+  },
+  xlogp: (d) => (d.xlogp ? d.xlogp.value : null),
+  tpsa: (d) => (d.tpsa ? d.tpsa.value : null),
+  logbb: (d) => (d.bbb ? mid(d.bbb.logbb, d.bbb.logbbMax) : null),
+};
+export const PK_METRICS = Object.keys(PK_VALUE);
+const pkValueOf = (d, metric) => {
+  const v = PK_VALUE[metric](d);
+  return typeof v === "number" && Number.isFinite(v) ? v : null;
+};
+
+/**
+ * Standardize the "pk" metrics over one roster: mean 0, sd 1 per metric, so six
+ * incomparable units weigh the same in the PCA (see the module comment). A metric fewer
+ * than two drugs carry, or one every drug agrees on (sd 0), is dropped rather than
+ * divided by zero.
+ * @param {object[]} drugs
+ * @returns {(metric: string, value: number) => number|null} the z-score, null if dropped
+ */
+export function pkStandardizer(drugs) {
+  const stats = new Map();
+  for (const m of PK_METRICS) {
+    const xs = drugs.map((d) => pkValueOf(d, m)).filter((v) => v !== null);
+    if (xs.length < 2) continue;
+    const mean = xs.reduce((a, b) => a + b, 0) / xs.length;
+    const sd = Math.sqrt(xs.reduce((a, b) => a + (b - mean) ** 2, 0) / xs.length);
+    if (sd > 0) stats.set(m, { mean, sd });
+  }
+  return (metric, value) => {
+    const s = stats.get(metric);
+    return s ? (value - s.mean) / s.sd : null;
+  };
+}
+
+/** Whether a drug carries any "pk" figure at all (so the map can place it with no Ki). */
+export const hasPkFeature = (d) => PK_METRICS.some((m) => pkValueOf(d, m) !== null);
 
 export const NORM_MODES = ["off", "shape", "dose"]; // picker order, "off" first
 /** "dose" normalization: the occupancy each drug's strongest binding is dosed to. */
@@ -79,7 +151,8 @@ const strongestAffinity = (d, measuredKi) => Math.max(0, ...(d.bindings || [])
  * `drug.bindings` (which carries a prodrug's borrowed bindings, so lisdexamfetamine sits
  * by dextroamphetamine), not the separate active-metabolite bindings; a target bound
  * twice keeps its strongest value. `only` keeps just those keys (target ids,
- * `tone:<kind>` and/or `effect:<id>`; `[]` keeps none, null every one). `measuredKi`
+ * `tone:<kind>`, `effect:<id>`, `sleep:<effect>` and/or `pk:<metric>`; `[]` keeps none,
+ * null every one). `measuredKi`
  * drops the bindings with no measured Ki from the receptor and effect blocks. Drugs
  * whose vector is all zero get none (they cannot be placed). `normalize`: see the module
  * comment.
@@ -90,9 +163,11 @@ const strongestAffinity = (d, measuredKi) => Math.max(0, ...(d.bindings || [])
  */
 export function buildProfiles(drugs, { normalize = "off", signed = false, sources = ["receptors"], only = null, measuredKi = false } = {}) {
   const keep = only ? new Set(only) : null;
+  // Over the whole roster handed in, not the filtered subset: see the module comment.
+  const pkZ = sources.includes("pk") ? pkStandardizer(drugs) : null;
   const out = new Map();
   for (const d of drugs) {
-    const rec = new Map(), tone = new Map(), eff = new Map(), slp = new Map();
+    const rec = new Map(), tone = new Map(), eff = new Map(), slp = new Map(), pk = new Map();
     if (sources.includes("receptors")) {
       for (const b of d.bindings || []) {
         if (!b.target || (measuredKi && !hasMeasuredKi(b))) continue;
@@ -116,13 +191,21 @@ export function buildProfiles(drugs, { normalize = "off", signed = false, source
       const a = strongestAffinity(d, measuredKi);
       for (const n of (d.effectNodes || {}).sleep || []) if (a) slp.set(SLEEP_PREFIX + n.effect, a);
     }
+    if (pkZ) {
+      for (const m of PK_METRICS) {
+        const raw = pkValueOf(d, m);
+        const z = raw === null ? null : pkZ(m, raw);
+        if (z !== null) pk.set(PK_PREFIX + m, z);
+      }
+    }
     // The affinity blocks' values are pKi - PKI_FLOOR, so the anchor is too.
     const occupancy = normalize === "dose" ? doseOccupancy(d, measuredKi) : null;
     const v = new Map();
-    for (const block of [rec, tone, eff, slp]) {
-      const kept = [...block].filter(([k, w]) => w && (!keep || keep.has(k)));
+    for (const block of [rec, tone, eff, slp, pk]) {
+      // A pk z-score of 0 is a real value (the roster mean), not an absent feature.
+      const kept = [...block].filter(([k, w]) => (w || block === pk) && (!keep || keep.has(k)));
       const norm = Math.hypot(...kept.map(([, w]) => w));
-      const scale = normalize === "off" ? (w) => w
+      const scale = block === pk || normalize === "off" ? (w) => w
         : occupancy && block !== tone ? occupancy : (w) => w / norm;
       for (const [k, w] of kept) v.set(k, scale(w));
     }
@@ -299,9 +382,6 @@ function kiCoverage(d) {
   return n === bs.length ? "all" : n ? "some" : "none";
 }
 
-/** The drugs the map can show at all: those with at least one measured Ki. A drug with
- *  none (most benzodiazepines, barbiturates, anticonvulsants) would be placed by
- *  placeholder affinities alone, so it is left off rather than shown at a made-up spot. */
 /**
  * The `sources` a `dmsrc` URL value names, in FEATURE_SOURCES order; the default when it
  * names none. An old link's "both" still reads as receptors + tone.
@@ -319,12 +399,16 @@ export function parseSources(value) {
  * The Advanced switches that cannot change the map in this view, each with the i18n key
  * of why (shown greyed out with that reason, the stored value kept for when it applies
  * again). From buildProfiles: Signed only signs receptor bindings, Measured Ki only
- * filters bindings (read by the receptor, body-effect and sleep blocks, never by tone), and
- * the "shape" normalization is skipped when one or two picked features are plotted
- * directly (unit length would put every drug on one circle; "dose" still applies). A picked
- * subset (`only`) counts too: Signed is inert with only tone / effect features picked.
+ * filters bindings (read by the receptor, body-effect and sleep blocks, never by tone or
+ * pk), and the "shape" normalization is skipped when one or two picked features are
+ * plotted directly (unit length would put every drug on one circle; "dose" still
+ * applies). A picked subset (`only`) counts too: Signed is inert with only tone / effect
+ * features picked. The two normalization modes are keyed one by one
+ * (`normalize.<mode>`), since a pk-only view takes neither.
  * e.g. {sources: ["effects"]} -> {signed: "drugmap.inert.signed"}
  *      {sources: ["tone"]}    -> {signed: ..., measuredKi: "drugmap.inert.measuredKi"}
+ *      {sources: ["pk"]}      -> {signed: ..., measuredKi: ...,
+ *                                 "normalize.shape": "drugmap.inert.normPk", "normalize.dose": ...}
  * @param {{sources: string[], only: string[]|null}} view
  * @returns {Object<string, string>}  switch key -> reason i18n key
  */
@@ -334,14 +418,25 @@ export function inertOptions(view) {
   const receptors = uses("receptors", isTargetKey);
   const effects = uses("effects", (k) => k.startsWith(EFFECT_PREFIX));
   const sleep = uses("sleep", (k) => k.startsWith(SLEEP_PREFIX));
+  const tone = uses("tone", (k) => k.startsWith(TONE_PREFIX));
   const out = {};
   if (!receptors) out.signed = "drugmap.inert.signed";
   if (!receptors && !effects && !sleep) out.measuredKi = "drugmap.inert.measuredKi";
-  if (keys && keys.length <= 2) out.normalize = "drugmap.inert.normalize";
+  if (!receptors && !effects && !sleep && !tone) {
+    // Only pk features left: no normalization applies to that block at all.
+    out["normalize.shape"] = "drugmap.inert.normPk";
+    out["normalize.dose"] = "drugmap.inert.normPk";
+  } else if (keys && keys.length <= 2) out["normalize.shape"] = "drugmap.inert.normalize";
   return out;
 }
 
-export const mappableDrugs = (drugs) => drugs.filter((d) => (d.bindings || []).some(hasMeasuredKi));
+/** The drugs the map can show at all: those with at least one measured Ki, or any pk /
+ *  physchem figure. A drug with neither would be placed by placeholder affinities alone,
+ *  so it is left off rather than shown at a made-up spot; one with no Ki but a half-life
+ *  (most benzodiazepines, barbiturates, anticonvulsants) is placeable by the "pk" source,
+ *  and in a receptor view it simply gets no profile and counts as unplaced. */
+export const mappableDrugs = (drugs) =>
+  drugs.filter((d) => (d.bindings || []).some(hasMeasuredKi) || hasPkFeature(d));
 
 export const COLOR_MODES = ["category", "nbn", "year", "lab", "route", "ki"];
 
@@ -364,10 +459,10 @@ export function filterDrugs(drugs, view) {
 }
 
 const UNKNOWN_COLOR = "#8a8f98";
-// Ki coverage: every binding measured, or only some ("none" never reaches the map,
-// see mappableDrugs).
-const KI_KEYS = ["all", "some"];
-const KI_COLORS = { all: "hsl(140, 55%, 52%)", some: "hsl(42, 80%, 55%)" };
+// Ki coverage: every binding measured, only some, or none (a drug the map places by its
+// pk figures alone, see mappableDrugs). A drug with no binding at all gets no key.
+const KI_KEYS = ["all", "some", "none"];
+const KI_COLORS = { all: "hsl(140, 55%, 52%)", some: "hsl(42, 80%, 55%)", none: "hsl(5, 70%, 58%)" };
 // Categorical hue for the i-th key: golden-angle steps keep neighbours apart.
 const hue = (i) => `hsl(${Math.round((i * 137.508) % 360)}, 62%, 56%)`;
 
