@@ -125,5 +125,18 @@ class OneTextPurpleTest(unittest.TestCase):
         self.assertEqual(offenders, [], "purple text must use var(--accent-bright)")
 
 
+class OneHouseVioletTest(unittest.TestCase):
+
+    def test_both_accents_are_the_house_violet_in_both_themes(self):
+        # The user's sites share one violet by night and by day; the old paler night
+        # accent #b48bff read as pink next to the other sites.
+        css = stylesheet()
+        for selector in (":root", ':root[data-theme="light"]'):
+            block = _block(css, selector)
+            for token in ("--accent", "--accent-bright"):
+                value = re.search(rf"^\s*{token}\s*:\s*([^;]+);", block, re.M).group(1)
+                self.assertEqual(value.strip().lower(), "#8a5cf0", f"{token} in {selector}")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
