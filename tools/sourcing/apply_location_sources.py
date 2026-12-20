@@ -213,7 +213,7 @@ def main() -> int:
                     help="gtopdb judge results JSON [{receptor_id, matches:[{base, candidate}]}]")
     ap.add_argument("--dry-run", action="store_true",
                     help="report what would be written, change nothing")
-    ap.add_argument("--llm", choices=["haiku", "sonnet", "opus"],
+    ap.add_argument("--llm", choices=["haiku", "mistral-5-flash", "sonnet", "opus"],
                     help="model that ran the gtopdb judge; stamped onto each quote node "
                          "(ignored for --corpus allen, whose PACall call is deterministic)")
     args = ap.parse_args()

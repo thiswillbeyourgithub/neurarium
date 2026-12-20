@@ -1,6 +1,27 @@
 {
   "versions": [
     {
+      "version": "3.208.3",
+      "date": "2026-12-20",
+      "entries": [
+        {
+          "category": "improved",
+          "text": "Sourcing: `mistral-5-flash` is now a registered judge model (`SOURCING_LLMS`, ranked just below sonnet), so quotes picked and judged by Mistral Vibe carry an honest stamp; the judging rule is now sonnet/opus/mistral-5-flash, never haiku",
+          "commits": []
+        },
+        {
+          "category": "improved",
+          "text": "Fixed doc-drift guards and the llms.txt link that still pointed at the renamed CLAUDE.md (now AGENTS.md)",
+          "commits": []
+        },
+        {
+          "category": "fixed",
+          "text": "Drug data: removed the metopimazine (2 h) and periciazine (12 h) half-life entries added in 3.208.1: their quotes (\"approximately two hours\", \"12 h\") are not readable by the shared duration parser, so the stored-duration guard failed; both return to the gap list for the judged pipeline (BDPM wins for metopimazine)",
+          "commits": []
+        }
+      ]
+    },
+    {
       "version": "3.208.2",
       "date": "2026-12-20",
       "entries": [

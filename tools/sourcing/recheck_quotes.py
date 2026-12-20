@@ -457,7 +457,7 @@ def main():
                    help="embed only the quotes' neighbourhoods on a page longer than this")
     b.add_argument("--kinds", default="",
                    help="comma-separated node kinds to judge (default: every kind)")
-    b.add_argument("--stamped-by", default="", choices=("", "haiku", "sonnet", "opus"),
+    b.add_argument("--stamped-by", default="", choices=("", "haiku", "mistral-5-flash", "sonnet", "opus"),
                    help="judge only the quotes this model stamped (a second, corroborating read)")
     b.add_argument("--unjudged", action="store_true",
                    help="judge only the quotes a model PICKED and none has judged "
@@ -479,7 +479,7 @@ def main():
     a = sub.add_parser("apply", help="apply aggregated verdicts -> quote_llm.json + flagged")
     a.add_argument("--batches", required=True, help="the build --out directory")
     a.add_argument("--verdicts", required=True, help="aggregated {verdicts:{qid:{present,supports,note}}}")
-    a.add_argument("--llm", default="sonnet", choices=["haiku", "sonnet", "opus"],
+    a.add_argument("--llm", default="sonnet", choices=["haiku", "mistral-5-flash", "sonnet", "opus"],
                    help="model that judged (stamped on confirmed quotes; default sonnet)")
     a.set_defaults(func=cmd_apply)
     args = ap.parse_args()

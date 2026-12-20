@@ -786,9 +786,9 @@ class FamilyCountTest(unittest.TestCase):
             (self.ROOT / "docs" / "DATA_CHECKS.md").read_text(encoding="utf-8").split())
         # assertIn would print the whole document on failure; the count is the message.
         self.assertTrue(want in checks, f"docs/DATA_CHECKS.md does not say {want!r}")
-        claude = (self.ROOT / "CLAUDE.md").read_text(encoding="utf-8")
-        self.assertTrue(f"{word} families (" in claude,
-                        f"CLAUDE.md does not say {word!r} families")
+        agents = (self.ROOT / "AGENTS.md").read_text(encoding="utf-8")
+        self.assertTrue(f"{word} families (" in agents,
+                        f"AGENTS.md does not say {word!r} families")
 
 
 class RehydrateQuotesTest(unittest.TestCase):

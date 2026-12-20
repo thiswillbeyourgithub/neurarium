@@ -1,4 +1,40 @@
 {
+ "2cb": {
+  "name": "2C-B",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "2c_b",
+    "line": "The drug's onset is about 0.5 to 1.2 hours, with a range of 0.3 to 1.5 hours, and its time to peak effects is about 2.5 hours on average.",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 1.2
+     },
+     {
+      "hours": 0.3,
+      "hours_max": 1.5
+     },
+     {
+      "hours": 2.5
+     }
+    ],
+    "qid": "5302dec7"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "2c_b",
+    "line": "The time to peak levels is 2.0 to 2.4 hours.",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 2.4
+     }
+    ],
+    "qid": "379f340b"
+   }
+  ]
+ },
  "acamprosate": {
   "name": "Acamprosate",
   "candidates": [
@@ -66,6 +102,80 @@
      }
     ],
     "qid": "5349ca8a"
+   }
+  ]
+ },
+ "almotriptan": {
+  "name": "Almotriptan",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "almotriptan",
+    "line": "C max is observed 1.5–4 hours after oral administration, and approximately 50% of the drug is excreted unchanged in the urine.",
+    "durations": [
+     {
+      "hours": 1.5,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "2432a39b"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+    "line": "The absolute bioavailability of almotriptan is about 70%, with peak plasma levels occurring 1 to 3 hours after administration;",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "6cd522a3"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+    "line": "Co-administration of almotriptan and moclobemide (150 mg twice daily for 8 days) resulted in a 27% decrease in almotriptan clearance and an increase in C max of approximately 6%.",
+    "durations": [
+     {
+      "hours": 192.0
+     }
+    ],
+    "qid": "45fdf45c"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+    "line": "Co-administration of almotriptan and fluoxetine (60 mg daily for 8 days), a potent inhibitor of CYP2D6, had no effect on almotriptan clearance, but maximal concentrations of almotriptan were increased 18%.",
+    "durations": [
+     {
+      "hours": 192.0
+     }
+    ],
+    "qid": "0f32a83b"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+    "line": "Co-administration of almotriptan and verapamil (120 mg sustained-release tablets twice daily for 7 days), an inhibitor of CYP3A4, resulted in a 20% increase in the area under the plasma concentration-time curve, and in a 24% increase in maximal plasma concentrations of almotriptan.",
+    "durations": [
+     {
+      "hours": 168.0
+     }
+    ],
+    "qid": "5af80952"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "64165648",
+    "line": "Les concentrations plasmatiques maximales (Cmax) sont atteintes à peu près entre 1,5 et 3 heures après l'administration.",
+    "durations": [
+     {
+      "hours": 1.5,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "799c9d48"
    }
   ]
  },
@@ -240,6 +350,62 @@
      }
     ],
     "qid": "d31d938e"
+   }
+  ]
+ },
+ "apomorphine": {
+  "name": "Apomorphine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "apomorphine",
+    "line": "It reaches peak plasma concentration in 10–60 minutes.",
+    "durations": [
+     {
+      "hours": 0.167,
+      "hours_max": 1.0
+     }
+    ],
+    "qid": "8ea409f2"
+   }
+  ]
+ },
+ "aprepitant": {
+  "name": "Aprepitant",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "696f9e80-9cae-403b-de9e-078343ce4713",
+    "line": "The C max of 1.6 mcg/mL and 1.4 mcg/mL were reached in approximately 4 hours (T max ) on Day 1 and Day 3, respectively.",
+    "durations": [
+     {
+      "hours": 4.0
+     }
+    ],
+    "qid": "32ec91fa"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "66046596",
+    "line": "Le pic de concentration plasmatique (Cmax) médian était d'environ 1,3 µg/mL à J1, atteint au bout de 4 heures environ.",
+    "durations": [
+     {
+      "hours": 4.0
+     }
+    ],
+    "qid": "ba143cc3"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "66046596",
+    "line": "Le pic de concentration plasmatique (Cmax) médian était d'environ 1,2 µg/mL à J1, atteint entre 5 et 7 heures.",
+    "durations": [
+     {
+      "hours": 5.0,
+      "hours_max": 7.0
+     }
+    ],
+    "qid": "71fac455"
    }
   ]
  },
@@ -419,6 +585,47 @@
    }
   ]
  },
+ "atropine": {
+  "name": "Atropine",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "a116af5c-ba4c-408c-9a02-4bc33772aa8d",
+    "line": "Maximum concentration was reached in 28 ± 27 min after administration.",
+    "durations": [
+     {
+      "hours": 0.467
+     }
+    ],
+    "qid": "0f8828af"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "a116af5c-ba4c-408c-9a02-4bc33772aa8d",
+    "line": "The mean (± standard deviation (SD)) Cmax of l-hyoscyamine in these patients was 860 ± 402 pg/mL, achieved within 8 minutes of eyedrop instillation.",
+    "durations": [
+     {
+      "hours": 0.133
+     }
+    ],
+    "qid": "9aa0399a"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "63358772",
+    "line": "Les concentrations plasmatiques maximales de l’atropine suite à une administration intramusculaire sont atteintes dans les 30 minutes, bien que des effets maximaux sur le coeur, la transpiration et la salivation puissent survenir 1 heure après une administration intramusculaire.",
+    "durations": [
+     {
+      "hours": 0.5
+     },
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "9936f7dd"
+   }
+  ]
+ },
  "baclofen": {
   "name": "Baclofen",
   "candidates": [
@@ -508,6 +715,67 @@
    }
   ]
  },
+ "brivaracetam": {
+  "name": "Brivaracetam",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+    "line": "The median T max for tablets taken without food is 1 hour (range 0.25 to 3 hours).",
+    "durations": [
+     {
+      "hours": 1.0
+     },
+     {
+      "hours": 0.25,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "fc83e48e"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+    "line": "Specifically, when a 50 mg tablet was administered with a high-fat meal, C max (maximum brivaracetam plasma concentration during a dose interval, an exposure metric) was decreased by 37% and T max was delayed by 3 hours, but AUC (area under the brivaracetam plasma concentration versus time curve, an exposure metric) was essentially unchanged (decreased by 5%).",
+    "durations": [
+     {
+      "hours": 3.0
+     }
+    ],
+    "qid": "1a60fab0"
+   }
+  ]
+ },
+ "bromocriptine": {
+  "name": "Bromocriptine",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
+    "line": "Following single 5 mg bromocriptine mesylate capsules dose (two 2.5 mg tablets) to five healthy volunteers under fasted conditions, the mean peak bromocriptine plasma levels, time to reach peak bromocriptine plasma concentrations and elimination half-life were 465 pg/mL ± 226, 2.5 hours ± 2 and 4.9 hours, respectively.",
+    "durations": [
+     {
+      "hours": 2.5
+     },
+     {
+      "hours": 4.9
+     }
+    ],
+    "qid": "7f317324"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
+    "line": "Following administration of 5 mg of bromocriptine mesylate capsules twice daily for 14 days, the bromocriptine C max and AUC at steady-state were 628 ± 375 pg/mL and 2377 ± 1186 pg*hr/mL, respectively.",
+    "durations": [
+     {
+      "hours": 336.0
+     }
+    ],
+    "qid": "4fea982d"
+   }
+  ]
+ },
  "buprenorphine": {
   "name": "Buprenorphine",
   "candidates": [
@@ -582,6 +850,54 @@
    }
   ]
  },
+ "butorphanol": {
+  "name": "Butorphanol",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "9822ca3f-aee2-46e5-8a96-495400e65d10",
+    "line": "Butorphanol Tartrate Injection is rapidly absorbed after IM injection and peak plasma levels are reached in 20 to 40 minutes.",
+    "durations": [
+     {
+      "hours": 0.333,
+      "hours_max": 0.667
+     }
+    ],
+    "qid": "0bf9e669"
+   }
+  ]
+ },
+ "cabergoline": {
+  "name": "Cabergoline",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "69671845",
+    "line": "Après administration orale, la cabergoline est rapidement absorbée au niveau du tractus gastro-intestinal et le pic de concentration plasmatique est atteint après 0,5 à 4 heures.",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "c1c9ac3d"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "69671845",
+    "line": "Sur la base de la demi-vie d'élimination, l'état d'équilibre doit être atteint après 4 semaines, comme le confirment les concentrations plasmatiques maximales moyennes observées après administration d'une dose unique de 0,5 mg de cabergoline (37 ± 8 pg/ml) et après un traitement à doses répétées de 4 semaines (101 ± 43 pg/ml).",
+    "durations": [
+     {
+      "hours": 672.0
+     },
+     {
+      "hours": 672.0
+     }
+    ],
+    "qid": "beb2b77e"
+   }
+  ]
+ },
  "caffeine": {
   "name": "Caffeine",
   "candidates": [
@@ -599,6 +915,23 @@
    }
   ]
  },
+ "cannabidiol": {
+  "name": "Cannabidiol",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+    "line": "Cannabidiol has a time to maximum plasma concentration (T max ) of 2.5 to 5 hours at steady state (C ss ).",
+    "durations": [
+     {
+      "hours": 2.5,
+      "hours_max": 5.0
+     }
+    ],
+    "qid": "33c45865"
+   }
+  ]
+ },
  "carbamazepine": {
   "name": "Carbamazepine",
   "candidates": [
@@ -612,6 +945,84 @@
      }
     ],
     "qid": "27033846"
+   }
+  ]
+ },
+ "carbidopa": {
+  "name": "Carbidopa",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+    "line": "Following administration of carbidopa, levodopa and entacapone tablets as a single dose to healthy male and female subjects, the peak concentration of carbidopa was reached within 2.5 hours to 3.4 hours on average.",
+    "durations": [
+     {
+      "hours": 2.5
+     },
+     {
+      "hours": 3.4
+     }
+    ],
+    "qid": "0b8cca4c"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+    "line": "Following administration of carbidopa, levodopa and entacapone tablets as a single dose to healthy male and female subjects, the peak concentration of entacapone in plasma was reached within 0.8 hour to 1.2 hours on average.",
+    "durations": [
+     {
+      "hours": 0.8
+     },
+     {
+      "hours": 1.2
+     }
+    ],
+    "qid": "b931069f"
+   }
+  ]
+ },
+ "carisoprodol": {
+  "name": "Carisoprodol",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "1f08f4af-37c2-49b5-a4e3-284414f866fa",
+    "line": "The mean time to peak plasma concentrations (Tmax) of carisoprodol was approximately 1.5 to 2 hours.",
+    "durations": [
+     {
+      "hours": 1.5,
+      "hours_max": 2.0
+     }
+    ],
+    "qid": "c9cdd719"
+   }
+  ]
+ },
+ "cenobamate": {
+  "name": "Cenobamate",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
+    "line": "At least 88% of XCOPRI is absorbed following oral administration, with median T max ranging from 1 to 4 hours.",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "87a048ed"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
+    "line": "The median T max for crushed tablets is 0.5 hours.",
+    "durations": [
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "a94d5802"
    }
   ]
  },
@@ -866,6 +1277,22 @@
    }
   ]
  },
+ "cyclobenzaprine": {
+  "name": "Cyclobenzaprine",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "b524d150-0a83-42d1-a884-b930e49760cd",
+    "line": "(n = 18), peak plasma concentration was 25.9 ng/mL (range, 12.8 to 46.1 ng/mL), and area under the concentration-time (AUC) curve over an 8-hour dosing interval was 177 ng·hr/mL (range, 80 to 319 ng·hr/mL).",
+    "durations": [
+     {
+      "hours": 8.0
+     }
+    ],
+    "qid": "2b4c5133"
+   }
+  ]
+ },
  "cyproheptadine": {
   "name": "Cyproheptadine",
   "candidates": [
@@ -880,6 +1307,23 @@
      }
     ],
     "qid": "00810961"
+   }
+  ]
+ },
+ "dantrolene": {
+  "name": "Dantrolene",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "60385682",
+    "line": "Après l'administration de 25 mg de dantrolène sodique, les concentrations plasmatiques maximales ont été atteintes après 3 à 4 heures et étaient de 0,22 µg/mL.",
+    "durations": [
+     {
+      "hours": 3.0,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "f4dbc97d"
    }
   ]
  },
@@ -1033,6 +1477,69 @@
      }
     ],
     "qid": "59b30f1a"
+   }
+  ]
+ },
+ "dihydrocodeine": {
+  "name": "Dihydrocodeine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "dihydrocodeine",
+    "line": "After oral absorption, the drug is absorbed relatively rapidly with mean peak concentration at 1.7 hours.",
+    "durations": [
+     {
+      "hours": 1.7
+     }
+    ],
+    "qid": "a35faec2"
+   }
+  ]
+ },
+ "dihydroergotamine": {
+  "name": "Dihydroergotamine",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "0982a44a-dc0c-75c0-e063-6394a90a6d6c",
+    "line": "Following ATZUMI administration, the mean maximum plasma concentration was 2.1 ng/mL, and the median time from dosing to maximum plasma concentration was approximately 0.5 hours.",
+    "durations": [
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "82726397"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "62455371",
+    "line": "Après administration nasale, la dihydroergotamine est rapidement absorbée (Tmax d’environ 45 min).",
+    "durations": [
+     {
+      "hours": 0.75
+     }
+    ],
+    "qid": "70179ef4"
+   }
+  ]
+ },
+ "dimenhydrinate": {
+  "name": "Dimenhydrinate",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "dimenhydrinate",
+    "line": "The diphenhydramine component requires about 2 hours to reach peak concentration after either oral or sublingual administration of dimen­hydrinate, and has a half-life of 5 – 6 hours in healthy adults.",
+    "durations": [
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 5.0,
+      "hours_max": 6.0
+     }
+    ],
+    "qid": "9313c978"
    }
   ]
  },
@@ -1233,6 +1740,99 @@
    }
   ]
  },
+ "eletriptan": {
+  "name": "Eletriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
+    "line": "Absorption: Eletriptan is well absorbed after oral administration with peak plasma levels occurring approximately 1.5 hours after dosing to healthy subjects.",
+    "durations": [
+     {
+      "hours": 1.5
+     }
+    ],
+    "qid": "b7a930bc"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
+    "line": "In patients with moderate to severe migraine the median T max is 2.0 hours.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "3219a47e"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "63476564",
+    "line": "Le Tmax moyen est de 1,5 heures après l'administration orale.",
+    "durations": [
+     {
+      "hours": 1.5
+     }
+    ],
+    "qid": "37005f63"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "63476564",
+    "line": "Après une administration orale pendant une crise de migraine, une réduction d'environ 30 % de l'ASC a été observée, et le Tmax a été prolongé jusqu'à 2,8 heures.",
+    "durations": [
+     {
+      "hours": 2.8
+     }
+    ],
+    "qid": "297568a0"
+   }
+  ]
+ },
+ "entacapone": {
+  "name": "Entacapone",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+    "line": "Following administration of carbidopa, levodopa and entacapone tablets as a single dose to healthy male and female subjects, the peak concentration of carbidopa was reached within 2.5 hours to 3.4 hours on average.",
+    "durations": [
+     {
+      "hours": 2.5
+     },
+     {
+      "hours": 3.4
+     }
+    ],
+    "qid": "0b8cca4c"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+    "line": "Following administration of carbidopa, levodopa and entacapone tablets as a single dose to healthy male and female subjects, the peak concentration of entacapone in plasma was reached within 0.8 hour to 1.2 hours on average.",
+    "durations": [
+     {
+      "hours": 0.8
+     },
+     {
+      "hours": 1.2
+     }
+    ],
+    "qid": "b931069f"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "65562898",
+    "line": "Les concentrations plasmatiques maximales (Cmax) sont généralement atteintes environ 1 heure après l’administration d’un comprimé de 200 mg d’entacapone.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "f55279e5"
+   }
+  ]
+ },
  "escitalopram": {
   "name": "Escitalopram",
   "candidates": [
@@ -1291,6 +1891,34 @@
    }
   ]
  },
+ "eslicarbazepine_acetate": {
+  "name": "Eslicarbazepine acetate",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "eslicarbazepine_acetate",
+    "line": "Oxcarbazepine, for comparison, is also nearly completely absorbed from the gut, and peak plasma concentrations of licarbazepine are reached after 4.5 hours on average after oxcarbazepine intake.",
+    "durations": [
+     {
+      "hours": 4.5
+     }
+    ],
+    "qid": "33b1fcfb"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "63927729",
+    "line": "La Cmax de l’eslicarbazépine est atteinte en 2 à 3 heures après administration de la dose (tmax).",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "4bab2bfc"
+   }
+  ]
+ },
  "estazolam": {
   "name": "Estazolam",
   "candidates": [
@@ -1321,6 +1949,102 @@
      }
     ],
     "qid": "52b0e754"
+   }
+  ]
+ },
+ "ethanol": {
+  "name": "Ethanol",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "alcohol_drug",
+    "line": "Onset of action | Peak concentrations : • Range: 30–90 minutes • Mean: 45–60 minutes • Fasting : 30 minutes",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 1.5
+     },
+     {
+      "hours": 0.75,
+      "hours_max": 1.0
+     },
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "2c3b6ad5"
+   }
+  ]
+ },
+ "ethosuximide": {
+  "name": "Ethosuximide",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "68481191",
+    "line": "Des pics plasmatiques de 38 mcg/ml en moyenne sont observés 3 à 7 heures après administration d'une dose unique de 500 mg chez l'enfant.",
+    "durations": [
+     {
+      "hours": 3.0,
+      "hours_max": 7.0
+     }
+    ],
+    "qid": "99a222a2"
+   }
+  ]
+ },
+ "etifoxine": {
+  "name": "Etifoxine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "etifoxine",
+    "line": "The time to peak levels of etifoxine is 2 to 3 hours.",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "4cb73b8e"
+   }
+  ]
+ },
+ "felbamate": {
+  "name": "Felbamate",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "60223278",
+    "line": "Des études à doses uniques et multiples conduites chez des sujets sains et chez des patients épileptiques ont montré que le Tmax apparaissait 2 à 6 heures après la prise.",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 6.0
+     }
+    ],
+    "qid": "e292e8c8"
+   }
+  ]
+ },
+ "fentanyl": {
+  "name": "Fentanyl",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "f969e2bc-6297-4e29-89d3-a3685a2c7c6b",
+    "line": "The median time to maximum plasma concentration (Tmax) across these four doses of ABSTRAL varied from 30 to 60 minutes (range of 15 - 240 minutes).",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 1.0
+     },
+     {
+      "hours": 0.25,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "74b1b96f"
    }
   ]
  },
@@ -1469,6 +2193,90 @@
    }
   ]
  },
+ "fosaprepitant": {
+  "name": "Fosaprepitant",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+    "line": "0-24hr , peak plasma concentration (C",
+    "durations": [
+     {
+      "hours": 0.0,
+      "hours_max": 24.0
+     }
+    ],
+    "qid": "dc323bd9"
+   }
+  ]
+ },
+ "fosphenytoin": {
+  "name": "Fosphenytoin",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "bb38bc6a-99c7-4cda-b3f0-37f629d060cf",
+    "line": "Peak concentrations occur at approximately 30 minutes postdose.",
+    "durations": [
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "5ab6426d"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60771794",
+    "line": "les concentrations maximales sont atteintes environ 30 minutes après l'injection.",
+    "durations": [
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "2c414b71"
+   }
+  ]
+ },
+ "frovatriptan": {
+  "name": "Frovatriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "d303af88-e0c1-4fb2-ba8e-83b7e6d163cd",
+    "line": "Mean maximum blood concentrations (C max ) in patients are achieved approximately 2 to 4 hours after administration of a single oral dose of frovatriptan 2.5 mg.",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "c5814501"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60435263",
+    "line": "Après l'administration à des sujets sains d'une dose orale unique de frovatriptan à 2,5 mg, la concentration moyenne maximale déterminée sur sang total (concentration sanguine) en frovatriptan (Cmax), est atteinte entre 2 et 4 heures, elle était de 4,2 ng/ml chez les hommes et 7,0 ng/ml chez les femmes.",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "fe027e73"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60435263",
+    "line": "L'alimentation n'a aucun effet significatif sur la biodisponibilité du frovatriptan, mais allonge légèrement le tmax d'environ 1 heure.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "d2b05ee2"
+   }
+  ]
+ },
  "furosemide": {
   "name": "Furosemide",
   "candidates": [
@@ -1543,6 +2351,23 @@
      }
     ],
     "qid": "75185749"
+   }
+  ]
+ },
+ "ganaxolone": {
+  "name": "Ganaxolone",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
+    "line": "Following oral administration of ZTALMY, ganaxolone is absorbed with a time to maximum plasma concentration (T max ) of 2 to 3 hours.",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "9b9d5677"
    }
   ]
  },
@@ -1629,6 +2454,23 @@
      }
     ],
     "qid": "76c6ca7c"
+   }
+  ]
+ },
+ "hydromorphone": {
+  "name": "Hydromorphone",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "hydromorphone",
+    "line": "Peak plasma levels usually occur between 30 and 60 minutes after oral dosing.",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 1.0
+     }
+    ],
+    "qid": "91729c43"
    }
   ]
  },
@@ -1732,6 +2574,50 @@
    }
   ]
  },
+ "lacosamide": {
+  "name": "Lacosamide",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+    "line": "Compared to lacosamide the major metabolite, O-desmethyl metabolite, has a longer T max (0.5 to 12 hours) and elimination half-life (15 to 23 hours).",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 12.0
+     },
+     {
+      "hours": 15.0,
+      "hours_max": 23.0
+     }
+    ],
+    "qid": "baa647f1"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+    "line": "For the 15-minute intravenous infusion, bioequivalence was met for AUC (0-tz) but not for C max .",
+    "durations": [
+     {
+      "hours": 0.25
+     }
+    ],
+    "qid": "9fd339a4"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60575525",
+    "line": "Après administration orale, la concentration plasmatique du lacosamide sous forme inchangée augmente rapidement et la Cmax est atteinte environ 0,5 à 4 heures après l’administration.",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "3d16d9f2"
+   }
+  ]
+ },
  "lamotrigine": {
   "name": "Lamotrigine",
   "candidates": [
@@ -1746,6 +2632,33 @@
      }
     ],
     "qid": "9e8f5ef5"
+   }
+  ]
+ },
+ "lasmiditan": {
+  "name": "Lasmiditan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+    "line": "Following oral administration, lasmiditan is rapidly absorbed with a median t max of 1.8 hours.",
+    "durations": [
+     {
+      "hours": 1.8
+     }
+    ],
+    "qid": "5d1572ec"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+    "line": "Coadministration of lasmiditan with a high-fat meal increased the mean lasmiditan C max and AUC values by 22% and 19%, respectively, and delayed the median t max by 1 hour.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "8e9228c9"
    }
   ]
  },
@@ -2269,6 +3182,26 @@
    }
   ]
  },
+ "meclizine": {
+  "name": "Meclizine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "meclizine",
+    "line": "Meclizine reaches peak plasma concentration in about 1.5 hours and has an elimination half-life of 5–6 hours.",
+    "durations": [
+     {
+      "hours": 1.5
+     },
+     {
+      "hours": 5.0,
+      "hours_max": 6.0
+     }
+    ],
+    "qid": "941172ff"
+   }
+  ]
+ },
  "melatonin": {
   "name": "Melatonin",
   "candidates": [
@@ -2303,6 +3236,78 @@
      }
     ],
     "qid": "23f2ea32"
+   }
+  ]
+ },
+ "mescaline": {
+  "name": "Mescaline",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "mescaline",
+    "line": "Mescaline induces a psychedelic experience characterized by visual changes , altered perception of time, space, and self, synesthesia , and spiritual experiences , with an onset of 30 to 60 minutes, a time to peak of 2 to 4 hours, and a duration that increases with dose and ranges from 6 to 14 hours.",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 1.0
+     },
+     {
+      "hours": 2.0,
+      "hours_max": 4.0
+     },
+     {
+      "hours": 6.0,
+      "hours_max": 14.0
+     }
+    ],
+    "qid": "96000e0e"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "mescaline",
+    "line": "Given intravenously, mescaline has been reported to have an onset of several minutes or within 10 minutes, a time to peak of 1 to 2 hours, and a duration of approximately 4 to 9 hours in different studies.",
+    "durations": [
+     {
+      "hours": 0.167
+     },
+     {
+      "hours": 1.0,
+      "hours_max": 2.0
+     },
+     {
+      "hours": 4.0,
+      "hours_max": 9.0
+     }
+    ],
+    "qid": "3b173a2b"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "mescaline",
+    "line": "Peak concentrations of mescaline occur after approximately 1.6 to 2.3 hours on average (range 1.0–6.0 hours).",
+    "durations": [
+     {
+      "hours": 1.6,
+      "hours_max": 2.3
+     },
+     {
+      "hours": 1.0,
+      "hours_max": 6.0
+     }
+    ],
+    "qid": "3501dacf"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "mescaline",
+    "line": "However, there is a delay of 1 to 2 hours following peak levels in terms of the drug producing maximal psychoactive and behavioral effects.",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 2.0
+     }
+    ],
+    "qid": "86170510"
    }
   ]
  },
@@ -2396,6 +3401,162 @@
      }
     ],
     "qid": "fd576918"
+   }
+  ]
+ },
+ "metoclopramide": {
+  "name": "Metoclopramide",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "595439ae-cf01-821c-e063-6294a90af16a",
+    "line": "Peak plasma concentrations occurred at about 1 to 2 hours after a single oral dose.",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 2.0
+     }
+    ],
+    "qid": "d4e35585"
+   }
+  ]
+ },
+ "metopimazine": {
+  "name": "Metopimazine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "metopimazine",
+    "line": "The maximum plasma concentration (Cmax) of metopimazine is reached approximately 60 minutes after oral administration, and the elimination half-life is approximately two hours.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "ffd0cc1c"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "metopimazine",
+    "line": "Metopimazine is rapidly metabolized to metopimazine acid (Tmax ~2 hours), its major metabolite in humans.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "01dd0985"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "61183089",
+    "line": "Après administration orale, le pic plasmatique est atteint en 30 minutes.",
+    "durations": [
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "e0b0d404"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "MPZ is quickly absorbed with a median C max of 17.2 ng/mL at one hour and its half-life is 2.18 h.",
+    "durations": [
+     {
+      "hours": 2.18
+     }
+    ],
+    "qid": "d55af02b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "The plasmatic concentrations of AMPZ were higher than MPZ with a median C max of 76.3 ng/mL, a T max to 150 min and its concentration was approximately maintained at 50 ng/mL from 1 to 4 h.",
+    "durations": [
+     {
+      "hours": 2.5
+     },
+     {
+      "hours": 1.0,
+      "hours_max": 4.0
+     }
+    ],
+    "qid": "17ca3001"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "MPZ given by oral route is quickly absorbed with a Tmax of 1 h and Cmax 17.2 ng/mL (6.4–92.2).",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "daa9291d"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "Median MPZ Tmax | 52 min | 1 h",
+    "durations": [
+     {
+      "hours": 0.867
+     },
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "3e30486f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "Median AMPZ Cmax | 2 h | 2 h 30 min",
+    "durations": [
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "5b704b51"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "The AMPZ plasmatic concentrations are higher than MPZ with a median Cmax of 73.6 ng/mL [range 36.9–145.7] and a Tmax to 150 min.",
+    "durations": [
+     {
+      "hours": 2.5
+     }
+    ],
+    "qid": "d97e50a5"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "After a preprandial oral dose of 20 mg, these authors observed a Tmax of 120 min, a median Cmax of 107.5 ng/mL for AMPZ and a Cmax ratio of 1.72.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "92cd1fa6"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26171218",
+    "line": "showed that after a MPZ administration of 40 mg in six healthy volunteers, the median AMPZ Cmax of 296 ng/mL was obtained after a Tmax of 120 min.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "b8cc3eeb"
    }
   ]
  },
@@ -2587,6 +3748,22 @@
    }
   ]
  },
+ "nabilone": {
+  "name": "Nabilone",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "83c7ac15-ece9-47de-b83c-d575544fa449",
+    "line": "Following oral administration of a 2 mg dose of radiolabeled nabilone, peak plasma concentrations of approximately 2 ng/mL nabilone and 10 ng equivalents/mL total radioactivity are achieved within 2.0 hours.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "ffbf50ab"
+   }
+  ]
+ },
  "naltrexone": {
   "name": "Naltrexone",
   "candidates": [
@@ -2600,6 +3777,35 @@
      }
     ],
     "qid": "fd53a7a0"
+   }
+  ]
+ },
+ "naratriptan": {
+  "name": "Naratriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "63ea356f-0895-4540-b242-8e611eacd938",
+    "line": "Following administration of a 2.5-mg tablet, the peak concentrations are obtained in 2 to 3 hours.",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "c723e3bf"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "67586588",
+    "line": "Après administration orale, le naratriptan est absorbé avec des concentrations plasmatiques maximales observées à 2-3 heures.",
+    "durations": [
+     {
+      "hours": 2.0,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "5efd7e9d"
    }
   ]
  },
@@ -2628,6 +3834,37 @@
      }
     ],
     "qid": "b102f099"
+   }
+  ]
+ },
+ "nefopam": {
+  "name": "Nefopam",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "68943687",
+    "line": "Après administration d'une dose de 20 mg par voie IM, le pic plasmatique (Tmax) est situé entre 0,5 et 1 heure et les concentrations maximales (Cmax) sont en moyenne de 25 ng/ml.",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 1.0
+     }
+    ],
+    "qid": "8f000e27"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "22123270",
+    "line": "The mean time to reach maximum plasma concentration (T(max)) values of reference and test formulations was 1.63 ± 0.13 h (± SEM) and 1.83 ± 0.07 h (± SEM), respectively.",
+    "durations": [
+     {
+      "hours": 1.63
+     },
+     {
+      "hours": 1.83
+     }
+    ],
+    "qid": "bbab61f4"
    }
   ]
  },
@@ -2730,6 +3967,49 @@
    }
   ]
  },
+ "opicapone": {
+  "name": "Opicapone",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "a511a531-112e-43f8-a43f-5334b0efe979",
+    "line": "Following a moderate fat/moderate calorie meal, the mean peak plasma concentration (C max ) for opicapone decreased 62%, the mean overall plasma exposure (AUC) decreased 31%, and the T max was delayed by 4 hours.",
+    "durations": [
+     {
+      "hours": 4.0
+     }
+    ],
+    "qid": "2acfb967"
+   }
+  ]
+ },
+ "opipramol": {
+  "name": "Opipramol",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "opipramol",
+    "line": "After single oral administration of 50 mg, the peak plasma concentration of the drug is reached after 3.3 hours and amounts to 15.6 ng/mL.",
+    "durations": [
+     {
+      "hours": 3.3
+     }
+    ],
+    "qid": "b1d75088"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "opipramol",
+    "line": "After single oral administration of 100 mg the maximum plasma concentration is reached after 3 hours and amounts to 33.2 ng/mL.",
+    "durations": [
+     {
+      "hours": 3.0
+     }
+    ],
+    "qid": "33d8efc9"
+   }
+  ]
+ },
  "oxazepam": {
   "name": "Oxazepam",
   "candidates": [
@@ -2759,6 +4039,60 @@
      }
     ],
     "qid": "526cefa8"
+   }
+  ]
+ },
+ "oxycodone": {
+  "name": "Oxycodone",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "oxycodone",
+    "line": "Buccal bioavailability ~55%, Tmax ~60 min.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "5ba76f2f"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "oxycodone",
+    "line": "Sublingual bioavailability 20% (non alkalized) ~55% (alkalized) Tmax ~60 minutes.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "9a4dac3a"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "oxycodone",
+    "line": "After a dose of conventional (immediate-release) oral oxycodone, the onset of action is 10 to 30 minutes, and peak plasma levels of the drug are attained within roughly 30 to 60 minutes;",
+    "durations": [
+     {
+      "hours": 0.167,
+      "hours_max": 0.5
+     },
+     {
+      "hours": 0.5,
+      "hours_max": 1.0
+     }
+    ],
+    "qid": "35553831"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "oxycodone",
+    "line": "After transmucosal administration, C max was between 16 and 22 ng/mL, T max was 60 min, and bioavailability was 55%",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "4b527d30"
    }
   ]
  },
@@ -2795,6 +4129,102 @@
    }
   ]
  },
+ "palonosetron": {
+  "name": "Palonosetron",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+    "line": "Upon single oral administration of AKYNZEO capsules to healthy subjects and patients, netupitant and palonosetron were measurable within 1 hour after administration and reached the maximum concentration (Cmax) in approximately 4 to 5 hours (Table 8).",
+    "durations": [
+     {
+      "hours": 1.0
+     },
+     {
+      "hours": 4.0,
+      "hours_max": 5.0
+     }
+    ],
+    "qid": "26117480"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+    "line": "In cancer patients who received a single dose of AKYNZEO capsules 1 hour prior to chemotherapy (docetaxel, etoposide, or cyclophosphamide), the C max and the area under the concentration-time curve from time zero to infinity (AUC inf ) of netupitant and its metabolites were similar to those in healthy subjects.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "d5de85f7"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+    "line": "Following single intravenous doses of AKYNZEO for injection in patients or fosnetupitant in healthy subjects, C max of netupitant and palonosetron were achieved at the end of the 30-minute infusion (Table 9).",
+    "durations": [
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "e4a5a034"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+    "line": "The median t max for metabolite M2 was 5 hours and was about 17 to 32 hours for metabolites M1 and M3, respectively.",
+    "durations": [
+     {
+      "hours": 5.0
+     },
+     {
+      "hours": 17.0,
+      "hours_max": 32.0
+     }
+    ],
+    "qid": "48577656"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+    "line": "Following single intravenous doses of AKYNZEO for injection in patients (235 mg fosnetupitant and 0.25 mg palonosetron infused in 30 minutes) or fosnetupitant in healthy subjects (235 mg fosnetupitant infused in 30 minutes), maximum concentrations of fosnetupitant were achieved at the end of the 30-minute infusion (Table 11).",
+    "durations": [
+     {
+      "hours": 0.5
+     },
+     {
+      "hours": 0.5
+     },
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "4af1b1c5"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+    "line": "The median t max for M1, M2, and M3 were 12, 2 and 12 hours, respectively.",
+    "durations": [
+     {
+      "hours": 12.0
+     }
+    ],
+    "qid": "47c661d5"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "67044648",
+    "line": "Après une perfusion intraveineuse unique de palonosétron 20 μg/kg, les concentrations plasmatiques maximales (CT) observées à la fin de la perfusion de 15 minutes ont été très variables dans toutes les tranches d’âge et avaient tendance à être plus faibles chez les patients âgés de moins de 6 ans que chez les patients pédiatriques plus âgés.",
+    "durations": [
+     {
+      "hours": 0.25
+     }
+    ],
+    "qid": "19528987"
+   }
+  ]
+ },
  "paroxetine": {
   "name": "Paroxetine",
   "candidates": [
@@ -2813,6 +4243,33 @@
      }
     ],
     "qid": "96c8a5b1"
+   }
+  ]
+ },
+ "pentazocine": {
+  "name": "Pentazocine",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "a28450a0-ac93-4235-b9a6-58cdf24773cb",
+    "line": "The time to mean peak concentration in 24 normal volunteers was 1.7 hours (range 0.5 to 4 hours) after oral administration and the mean plasma elimination half-life was 3.6 hours (range 1.5 to 10 hours).",
+    "durations": [
+     {
+      "hours": 1.7
+     },
+     {
+      "hours": 0.5,
+      "hours_max": 4.0
+     },
+     {
+      "hours": 3.6
+     },
+     {
+      "hours": 1.5,
+      "hours_max": 10.0
+     }
+    ],
+    "qid": "e06ae257"
    }
   ]
  },
@@ -2952,6 +4409,22 @@
      }
     ],
     "qid": "62b9b5bd"
+   }
+  ]
+ },
+ "phentermine": {
+  "name": "Phentermine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "phentermine",
+    "line": "Peak concentrations of phentermine are reached 6 hours following oral administration of a dose of 15 mg.",
+    "durations": [
+     {
+      "hours": 6.0
+     }
+    ],
+    "qid": "8dd2a9ad"
    }
   ]
  },
@@ -3131,6 +4604,22 @@
    }
   ]
  },
+ "pizotifen": {
+  "name": "Pizotifen",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "pizotifen",
+    "line": "Onset of action | 5 hours ( T max",
+    "durations": [
+     {
+      "hours": 5.0
+     }
+    ],
+    "qid": "fa980454"
+   }
+  ]
+ },
  "pramipexole": {
   "name": "Pramipexole",
   "candidates": [
@@ -3247,6 +4736,53 @@
    }
   ]
  },
+ "pseudoephedrine": {
+  "name": "Pseudoephedrine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "pseudoephedrine",
+    "line": "The drug reaches peak concentrations after 1 to 4 hours (mean 1.9 hours) in the case of the immediate-release formulation and after 2 to 6 hours in the case of the extended-release formulation.",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 4.0
+     },
+     {
+      "hours": 1.9
+     },
+     {
+      "hours": 2.0,
+      "hours_max": 6.0
+     }
+    ],
+    "qid": "fc513e70"
+   }
+  ]
+ },
+ "psilocybin": {
+  "name": "Psilocybin",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "psilocybin",
+    "line": "The mean time to peak levels for psilocin is 1.05 to 3.71 hours in different studies, with most around 2 hours and the upper limit of 3.71 hours being an outlier.",
+    "durations": [
+     {
+      "hours": 1.05,
+      "hours_max": 3.71
+     },
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 3.71
+     }
+    ],
+    "qid": "578cd818"
+   }
+  ]
+ },
  "quazepam": {
   "name": "Quazepam",
   "candidates": [
@@ -3307,6 +4843,92 @@
      }
     ],
     "qid": "069287a6"
+   }
+  ]
+ },
+ "rasagiline": {
+  "name": "Rasagiline",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "rasagiline",
+    "line": "The time to peak levels of rasagiline is 0.5 to 0.7 hours and steady-state peak levels are on average 8.5 ng/mL.",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 0.7
+     }
+    ],
+    "qid": "bf61c5db"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "rasagiline",
+    "line": "At steady-state, the time to peak levels of rasagiline's major metabolite ( R )-1-aminoindan is 2.1 hours, its peak levels are 2.6 ng/mL, and its area-under-the-curve levels are 10.1 ng/h/mL.",
+    "durations": [
+     {
+      "hours": 2.1
+     }
+    ],
+    "qid": "d97a6a10"
+   }
+  ]
+ },
+ "riluzole": {
+  "name": "Riluzole",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "68413596",
+    "line": "Le riluzole est rapidement absorbé après administration orale et les concentrations plasmatiques maximales sont atteintes en 60 à 90 minutes (Cmax = 173 ± 72 (DS) ng/ml).",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 1.5
+     }
+    ],
+    "qid": "7a7266cd"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "68413596",
+    "line": "Le riluzole est plus rapidement absorbé après administration de suspension buvable (Tmax d'environ 30 minutes), avec une Cmax environ 20 % supérieure à celle de l'administration de riluzole en comprimés (Rapport 122,32 % ;",
+    "durations": [
+     {
+      "hours": 0.5
+     }
+    ],
+    "qid": "8a7f72f5"
+   }
+  ]
+ },
+ "rimonabant": {
+  "name": "Rimonabant",
+  "candidates": [
+   {
+    "corpus": "papers",
+    "page": "nandi2011",
+    "line": "Time to reach maximum plasma concentration (tmax) was observed at 3.33 to 3.67 h after drug adminis",
+    "durations": [
+     {
+      "hours": 3.33,
+      "hours_max": 3.67
+     }
+    ],
+    "pdf_page": 4,
+    "qid": "eb28d962"
+   },
+   {
+    "corpus": "papers",
+    "page": "nandi2011",
+    "line": "tion produced Cmax of 211.28 – 8.11 ng/ml at the time 3.67 – 0.88 h (tmax).",
+    "durations": [
+     {
+      "hours": 3.67
+     }
+    ],
+    "pdf_page": 5,
+    "qid": "cba25242"
    }
   ]
  },
@@ -3403,6 +5025,45 @@
    }
   ]
  },
+ "rizatriptan": {
+  "name": "Rizatriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
+    "line": "The mean oral absolute bioavailability of the rizatriptan benzoate tablet is about 45% and mean peak plasma concentrations (Cmax) are reached in approximately 1-1.5 hours (Tmax).",
+    "durations": [
+     {
+      "hours": 1.0,
+      "hours_max": 1.5
+     }
+    ],
+    "qid": "386f8b7f"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
+    "line": "The bioavailability and Cmax of rizatriptan were similar following administration of rizatriptan benzoate tablets and rizatriptan benzoate orally disintegrating tablets, but the rate of absorption is somewhat slower with the orally disintegrating tablets, with Tmax delayed by up to 0.7 hour.",
+    "durations": [
+     {
+      "hours": 0.7
+     }
+    ],
+    "qid": "ec3ac791"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
+    "line": "the maximum peak plasma concentrations were achieved in 1.4 hours.",
+    "durations": [
+     {
+      "hours": 1.4
+     }
+    ],
+    "qid": "8c23780e"
+   }
+  ]
+ },
  "ropinirole": {
   "name": "Ropinirole",
   "candidates": [
@@ -3428,6 +5089,50 @@
      }
     ],
     "qid": "82d64295"
+   }
+  ]
+ },
+ "rufinamide": {
+  "name": "Rufinamide",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "rufinamide",
+    "line": "t max = 4–6 hours",
+    "durations": [
+     {
+      "hours": 4.0,
+      "hours_max": 6.0
+     }
+    ],
+    "qid": "2a342a16"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+    "line": "Following oral administration of rufinamide, peak plasma concentrations occur between 4 and 6 hours (T",
+    "durations": [
+     {
+      "hours": 4.0,
+      "hours_max": 6.0
+     }
+    ],
+    "qid": "580dc9a6"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+    "line": "Given the dosing frequency of every 12 hours and the half-life of 6 to 10 hours, the observed steady-state peak concentration of about two to three times the peak concentration after a single dose is expected.",
+    "durations": [
+     {
+      "hours": 12.0
+     },
+     {
+      "hours": 6.0,
+      "hours_max": 10.0
+     }
+    ],
+    "qid": "b099def4"
    }
   ]
  },
@@ -3527,6 +5232,25 @@
      }
     ],
     "qid": "52a944ae"
+   }
+  ]
+ },
+ "sibutramine": {
+  "name": "Sibutramine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "sibutramine",
+    "line": "The drug itself reaches its peak plasma level after 1 hour and has also a half-life of 1 hour.",
+    "durations": [
+     {
+      "hours": 1.0
+     },
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "d7930d9b"
    }
   ]
  },
@@ -3631,6 +5355,22 @@
    }
   ]
  },
+ "stiripentol": {
+  "name": "Stiripentol",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "61501691",
+    "line": "Il atteint sa concentration plasmatique maximale au bout d’environ 1,5 heures.",
+    "durations": [
+     {
+      "hours": 1.5
+     }
+    ],
+    "qid": "0884d704"
+   }
+  ]
+ },
  "sulpiride": {
   "name": "Sulpiride",
   "candidates": [
@@ -3645,6 +5385,36 @@
      }
     ],
     "qid": "ab16aa27"
+   }
+  ]
+ },
+ "sumatriptan": {
+  "name": "Sumatriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "1d2cd01c-05e7-44cf-a71d-0f474e826b7e",
+    "line": "The C max is similar during a migraine attack and during a migraine-free period, but the T max is slightly later during the attack, approximately 2.5 hours compared with 2.0 hours.",
+    "durations": [
+     {
+      "hours": 2.5
+     },
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "f3446448"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "64676030",
+    "line": "Après administration orale, le sumatriptan est rapidement absorbé, 70% de la concentration maximale survenant en 45 minutes.",
+    "durations": [
+     {
+      "hours": 0.75
+     }
+    ],
+    "qid": "70b5b195"
    }
   ]
  },
@@ -3709,6 +5479,22 @@
      }
     ],
     "qid": "c6530264"
+   }
+  ]
+ },
+ "tapentadol": {
+  "name": "Tapentadol",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "5b769a76-5ca5-b2e9-e063-6394a90a1b1b",
+    "line": "Maximum serum concentrations of tapentadol are typically observed at around 1.25 hours after dosing.",
+    "durations": [
+     {
+      "hours": 1.25
+     }
+    ],
+    "qid": "88922c67"
    }
   ]
  },
@@ -3914,6 +5700,47 @@
    }
   ]
  },
+ "thiocolchicoside": {
+  "name": "Thiocolchicoside",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "65617572",
+    "line": "Pour ces deux métabolites, les concentrations plasmatiques maximales surviennent 1 heure après administration de thiocolchicoside.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "1bcde0e4"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "65617572",
+    "line": "Pour SL59.0955 ces valeurs sont beaucoup plus faibles : Cmax d’environ 13 ng/mL et AUC allant de 15,5 ng.h/mL (AUC calculée jusqu’à 3 h) à 39,7 ng.h/mL (AUC jusqu’à 24 h).",
+    "durations": [
+     {
+      "hours": 3.0
+     },
+     {
+      "hours": 24.0
+     }
+    ],
+    "qid": "2ebc9e5f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "8983937",
+    "line": "Irrespective of the formulation used, the drug was rapidly absorbed from the gastrointestinal tract, peak levels of about 17 ng/ml being detected within 1 h in most subjects.",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "115cb482"
+   }
+  ]
+ },
  "thiothixene": {
   "name": "Thiothixene",
   "candidates": [
@@ -4030,6 +5857,38 @@
    }
   ]
  },
+ "tiapride": {
+  "name": "Tiapride",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tiapride",
+    "line": "Bioavailability | ~75% (oral) ( T max = 1 hour)",
+    "durations": [
+     {
+      "hours": 1.0
+     }
+    ],
+    "qid": "c2de13a1"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tiapride",
+    "line": "Peak plasma concentrations are attained between 0.4 and 1.5 hours following administration, and steady-state concentrations achieved 24 to 48 hours after beginning administration 3 times a day.",
+    "durations": [
+     {
+      "hours": 0.4,
+      "hours_max": 1.5
+     },
+     {
+      "hours": 24.0,
+      "hours_max": 48.0
+     }
+    ],
+    "qid": "7cea31ac"
+   }
+  ]
+ },
  "tizanidine": {
   "name": "Tizanidine",
   "candidates": [
@@ -4089,6 +5948,22 @@
    }
   ]
  },
+ "tolperisone": {
+  "name": "Tolperisone",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tolperisone",
+    "line": "Tolperisone is absorbed nearly completely from the gut and reaches its peak blood plasma concentration after 1.5 hours.",
+    "durations": [
+     {
+      "hours": 1.5
+     }
+    ],
+    "qid": "aac091d1"
+   }
+  ]
+ },
  "topiramate": {
   "name": "Topiramate",
   "candidates": [
@@ -4114,6 +5989,22 @@
      }
     ],
     "qid": "b6e6dac5"
+   }
+  ]
+ },
+ "tramadol": {
+  "name": "Tramadol",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "60477650",
+    "line": "Le pic sérique après administration orale de 100 mg de tramadol est d'environ 300 ng/ml (Cmax) et est atteint après environ 2 h (tmax).",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "fd5eb4b9"
    }
   ]
  },
@@ -4270,6 +6161,22 @@
    }
   ]
  },
+ "ubrogepant": {
+  "name": "Ubrogepant",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "36106b14-d410-4faf-a361-2871de8198c3",
+    "line": "Following oral administration of UBRELVY, ubrogepant is absorbed with peak plasma concentrations at approximately 1.5 hours.",
+    "durations": [
+     {
+      "hours": 1.5
+     }
+    ],
+    "qid": "4952799c"
+   }
+  ]
+ },
  "valproate": {
   "name": "Valproate",
   "candidates": [
@@ -4372,6 +6279,36 @@
      }
     ],
     "qid": "771d500a"
+   }
+  ]
+ },
+ "vigabatrin": {
+  "name": "Vigabatrin",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "93ba3894-fd97-4432-9f2d-e7050371e91f",
+    "line": "The time to maximum concentration (T max ) is approximately 1 hour for children and adolescents (3 years to 16 years of age) and adults, and approximately 2.5 hours for infants (5 months to 2 years of age).",
+    "durations": [
+     {
+      "hours": 1.0
+     },
+     {
+      "hours": 2.5
+     }
+    ],
+    "qid": "bb9c7dee"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "93ba3894-fd97-4432-9f2d-e7050371e91f",
+    "line": "A food effect study involving administration of vigabatrin to healthy volunteers under fasting and fed conditions indicated that the C max was decreased by 33%, T max was increased to 2 hours, and AUC was unchanged under fed conditions.",
+    "durations": [
+     {
+      "hours": 2.0
+     }
+    ],
+    "qid": "6d9d0bda"
    }
   ]
  },
@@ -4529,6 +6466,25 @@
    }
   ]
  },
+ "zolmitriptan": {
+  "name": "Zolmitriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "333caafc-2e63-49f8-a0c6-534e528d228d",
+    "line": "The AUC and C max of zolmitriptan are similar following administration of zolmitriptan tablets and zolmitriptan orally disintegrating tablets, but the T max is somewhat later with zolmitriptan orally disintegrating tablets, with a median T max of 3 hours for zolmitriptan orally disintegrating tablet compared with 1.5 hours for the zolmitriptan tablet.",
+    "durations": [
+     {
+      "hours": 3.0
+     },
+     {
+      "hours": 1.5
+     }
+    ],
+    "qid": "3cf49d87"
+   }
+  ]
+ },
  "zolpidem": {
   "name": "Zolpidem",
   "candidates": [
@@ -4628,1962 +6584,6 @@
      }
     ],
     "qid": "a3c86943"
-   }
-  ]
- },
- "ethanol": {
-  "name": "Ethanol",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "alcohol_drug",
-    "line": "Onset of action | Peak concentrations : • Range: 30–90 minutes • Mean: 45–60 minutes • Fasting : 30 minutes",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 1.5
-     },
-     {
-      "hours": 0.75,
-      "hours_max": 1.0
-     },
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "2c3b6ad5"
-   }
-  ]
- },
- "apomorphine": {
-  "name": "Apomorphine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "apomorphine",
-    "line": "It reaches peak plasma concentration in 10–60 minutes.",
-    "durations": [
-     {
-      "hours": 0.167,
-      "hours_max": 1.0
-     }
-    ],
-    "qid": "8ea409f2"
-   }
-  ]
- },
- "bromocriptine": {
-  "name": "Bromocriptine",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
-    "line": "Following single 5 mg bromocriptine mesylate capsules dose (two 2.5 mg tablets) to five healthy volunteers under fasted conditions, the mean peak bromocriptine plasma levels, time to reach peak bromocriptine plasma concentrations and elimination half-life were 465 pg/mL ± 226, 2.5 hours ± 2 and 4.9 hours, respectively.",
-    "durations": [
-     {
-      "hours": 2.5
-     },
-     {
-      "hours": 4.9
-     }
-    ],
-    "qid": "7f317324"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
-    "line": "Following administration of 5 mg of bromocriptine mesylate capsules twice daily for 14 days, the bromocriptine C max and AUC at steady-state were 628 ± 375 pg/mL and 2377 ± 1186 pg*hr/mL, respectively.",
-    "durations": [
-     {
-      "hours": 336.0
-     }
-    ],
-    "qid": "4fea982d"
-   }
-  ]
- },
- "cabergoline": {
-  "name": "Cabergoline",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "69671845",
-    "line": "Après administration orale, la cabergoline est rapidement absorbée au niveau du tractus gastro-intestinal et le pic de concentration plasmatique est atteint après 0,5 à 4 heures.",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "c1c9ac3d"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "69671845",
-    "line": "Sur la base de la demi-vie d'élimination, l'état d'équilibre doit être atteint après 4 semaines, comme le confirment les concentrations plasmatiques maximales moyennes observées après administration d'une dose unique de 0,5 mg de cabergoline (37 ± 8 pg/ml) et après un traitement à doses répétées de 4 semaines (101 ± 43 pg/ml).",
-    "durations": [
-     {
-      "hours": 672.0
-     },
-     {
-      "hours": 672.0
-     }
-    ],
-    "qid": "beb2b77e"
-   }
-  ]
- },
- "rasagiline": {
-  "name": "Rasagiline",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "rasagiline",
-    "line": "The time to peak levels of rasagiline is 0.5 to 0.7 hours and steady-state peak levels are on average 8.5 ng/mL.",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 0.7
-     }
-    ],
-    "qid": "bf61c5db"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "rasagiline",
-    "line": "At steady-state, the time to peak levels of rasagiline's major metabolite ( R )-1-aminoindan is 2.1 hours, its peak levels are 2.6 ng/mL, and its area-under-the-curve levels are 10.1 ng/h/mL.",
-    "durations": [
-     {
-      "hours": 2.1
-     }
-    ],
-    "qid": "d97a6a10"
-   }
-  ]
- },
- "cannabidiol": {
-  "name": "Cannabidiol",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
-    "line": "Cannabidiol has a time to maximum plasma concentration (T max ) of 2.5 to 5 hours at steady state (C ss ).",
-    "durations": [
-     {
-      "hours": 2.5,
-      "hours_max": 5.0
-     }
-    ],
-    "qid": "33c45865"
-   }
-  ]
- },
- "nabilone": {
-  "name": "Nabilone",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "83c7ac15-ece9-47de-b83c-d575544fa449",
-    "line": "Following oral administration of a 2 mg dose of radiolabeled nabilone, peak plasma concentrations of approximately 2 ng/mL nabilone and 10 ng equivalents/mL total radioactivity are achieved within 2.0 hours.",
-    "durations": [
-     {
-      "hours": 2.0
-     }
-    ],
-    "qid": "ffbf50ab"
-   }
-  ]
- },
- "rimonabant": {
-  "name": "Rimonabant",
-  "candidates": [
-   {
-    "corpus": "papers",
-    "page": "nandi2011",
-    "line": "Time to reach maximum plasma concentration (tmax) was observed at 3.33 to 3.67 h after drug adminis",
-    "durations": [
-     {
-      "hours": 3.33,
-      "hours_max": 3.67
-     }
-    ],
-    "pdf_page": 4,
-    "qid": "eb28d962"
-   },
-   {
-    "corpus": "papers",
-    "page": "nandi2011",
-    "line": "tion produced Cmax of 211.28 – 8.11 ng/ml at the time 3.67 – 0.88 h (tmax).",
-    "durations": [
-     {
-      "hours": 3.67
-     }
-    ],
-    "pdf_page": 5,
-    "qid": "cba25242"
-   }
-  ]
- },
- "tramadol": {
-  "name": "Tramadol",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "60477650",
-    "line": "Le pic sérique après administration orale de 100 mg de tramadol est d'environ 300 ng/ml (Cmax) et est atteint après environ 2 h (tmax).",
-    "durations": [
-     {
-      "hours": 2.0
-     }
-    ],
-    "qid": "fd5eb4b9"
-   }
-  ]
- },
- "oxycodone": {
-  "name": "Oxycodone",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "oxycodone",
-    "line": "Buccal bioavailability ~55%, Tmax ~60 min.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "5ba76f2f"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "oxycodone",
-    "line": "Sublingual bioavailability 20% (non alkalized) ~55% (alkalized) Tmax ~60 minutes.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "9a4dac3a"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "oxycodone",
-    "line": "After a dose of conventional (immediate-release) oral oxycodone, the onset of action is 10 to 30 minutes, and peak plasma levels of the drug are attained within roughly 30 to 60 minutes;",
-    "durations": [
-     {
-      "hours": 0.167,
-      "hours_max": 0.5
-     },
-     {
-      "hours": 0.5,
-      "hours_max": 1.0
-     }
-    ],
-    "qid": "35553831"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "oxycodone",
-    "line": "After transmucosal administration, C max was between 16 and 22 ng/mL, T max was 60 min, and bioavailability was 55%",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "4b527d30"
-   }
-  ]
- },
- "fentanyl": {
-  "name": "Fentanyl",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "f969e2bc-6297-4e29-89d3-a3685a2c7c6b",
-    "line": "The median time to maximum plasma concentration (Tmax) across these four doses of ABSTRAL varied from 30 to 60 minutes (range of 15 - 240 minutes).",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 1.0
-     },
-     {
-      "hours": 0.25,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "74b1b96f"
-   }
-  ]
- },
- "hydromorphone": {
-  "name": "Hydromorphone",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "hydromorphone",
-    "line": "Peak plasma levels usually occur between 30 and 60 minutes after oral dosing.",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 1.0
-     }
-    ],
-    "qid": "91729c43"
-   }
-  ]
- },
- "tapentadol": {
-  "name": "Tapentadol",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "5b769a76-5ca5-b2e9-e063-6394a90a1b1b",
-    "line": "Maximum serum concentrations of tapentadol are typically observed at around 1.25 hours after dosing.",
-    "durations": [
-     {
-      "hours": 1.25
-     }
-    ],
-    "qid": "88922c67"
-   }
-  ]
- },
- "pentazocine": {
-  "name": "Pentazocine",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "a28450a0-ac93-4235-b9a6-58cdf24773cb",
-    "line": "The time to mean peak concentration in 24 normal volunteers was 1.7 hours (range 0.5 to 4 hours) after oral administration and the mean plasma elimination half-life was 3.6 hours (range 1.5 to 10 hours).",
-    "durations": [
-     {
-      "hours": 1.7
-     },
-     {
-      "hours": 0.5,
-      "hours_max": 4.0
-     },
-     {
-      "hours": 3.6
-     },
-     {
-      "hours": 1.5,
-      "hours_max": 10.0
-     }
-    ],
-    "qid": "e06ae257"
-   }
-  ]
- },
- "metoclopramide": {
-  "name": "Metoclopramide",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "595439ae-cf01-821c-e063-6294a90af16a",
-    "line": "Peak plasma concentrations occurred at about 1 to 2 hours after a single oral dose.",
-    "durations": [
-     {
-      "hours": 1.0,
-      "hours_max": 2.0
-     }
-    ],
-    "qid": "d4e35585"
-   }
-  ]
- },
- "meclizine": {
-  "name": "Meclizine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "meclizine",
-    "line": "Meclizine reaches peak plasma concentration in about 1.5 hours and has an elimination half-life of 5–6 hours.",
-    "durations": [
-     {
-      "hours": 1.5
-     },
-     {
-      "hours": 5.0,
-      "hours_max": 6.0
-     }
-    ],
-    "qid": "941172ff"
-   }
-  ]
- },
- "dimenhydrinate": {
-  "name": "Dimenhydrinate",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "dimenhydrinate",
-    "line": "The diphenhydramine component requires about 2 hours to reach peak concentration after either oral or sublingual administration of dimen­hydrinate, and has a half-life of 5 – 6 hours in healthy adults.",
-    "durations": [
-     {
-      "hours": 2.0
-     },
-     {
-      "hours": 5.0,
-      "hours_max": 6.0
-     }
-    ],
-    "qid": "9313c978"
-   }
-  ]
- },
- "psilocybin": {
-  "name": "Psilocybin",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "psilocybin",
-    "line": "The mean time to peak levels for psilocin is 1.05 to 3.71 hours in different studies, with most around 2 hours and the upper limit of 3.71 hours being an outlier.",
-    "durations": [
-     {
-      "hours": 1.05,
-      "hours_max": 3.71
-     },
-     {
-      "hours": 2.0
-     },
-     {
-      "hours": 3.71
-     }
-    ],
-    "qid": "578cd818"
-   }
-  ]
- },
- "mescaline": {
-  "name": "Mescaline",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "mescaline",
-    "line": "Mescaline induces a psychedelic experience characterized by visual changes , altered perception of time, space, and self, synesthesia , and spiritual experiences , with an onset of 30 to 60 minutes, a time to peak of 2 to 4 hours, and a duration that increases with dose and ranges from 6 to 14 hours.",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 1.0
-     },
-     {
-      "hours": 2.0,
-      "hours_max": 4.0
-     },
-     {
-      "hours": 6.0,
-      "hours_max": 14.0
-     }
-    ],
-    "qid": "96000e0e"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "mescaline",
-    "line": "Given intravenously, mescaline has been reported to have an onset of several minutes or within 10 minutes, a time to peak of 1 to 2 hours, and a duration of approximately 4 to 9 hours in different studies.",
-    "durations": [
-     {
-      "hours": 0.167
-     },
-     {
-      "hours": 1.0,
-      "hours_max": 2.0
-     },
-     {
-      "hours": 4.0,
-      "hours_max": 9.0
-     }
-    ],
-    "qid": "3b173a2b"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "mescaline",
-    "line": "Peak concentrations of mescaline occur after approximately 1.6 to 2.3 hours on average (range 1.0–6.0 hours).",
-    "durations": [
-     {
-      "hours": 1.6,
-      "hours_max": 2.3
-     },
-     {
-      "hours": 1.0,
-      "hours_max": 6.0
-     }
-    ],
-    "qid": "3501dacf"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "mescaline",
-    "line": "However, there is a delay of 1 to 2 hours following peak levels in terms of the drug producing maximal psychoactive and behavioral effects.",
-    "durations": [
-     {
-      "hours": 1.0,
-      "hours_max": 2.0
-     }
-    ],
-    "qid": "86170510"
-   }
-  ]
- },
- "2cb": {
-  "name": "2C-B",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "2c_b",
-    "line": "The drug's onset is about 0.5 to 1.2 hours, with a range of 0.3 to 1.5 hours, and its time to peak effects is about 2.5 hours on average.",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 1.2
-     },
-     {
-      "hours": 0.3,
-      "hours_max": 1.5
-     },
-     {
-      "hours": 2.5
-     }
-    ],
-    "qid": "5302dec7"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "2c_b",
-    "line": "The time to peak levels is 2.0 to 2.4 hours.",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 2.4
-     }
-    ],
-    "qid": "379f340b"
-   }
-  ]
- },
- "vigabatrin": {
-  "name": "Vigabatrin",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "93ba3894-fd97-4432-9f2d-e7050371e91f",
-    "line": "The time to maximum concentration (T max ) is approximately 1 hour for children and adolescents (3 years to 16 years of age) and adults, and approximately 2.5 hours for infants (5 months to 2 years of age).",
-    "durations": [
-     {
-      "hours": 1.0
-     },
-     {
-      "hours": 2.5
-     }
-    ],
-    "qid": "bb9c7dee"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "93ba3894-fd97-4432-9f2d-e7050371e91f",
-    "line": "A food effect study involving administration of vigabatrin to healthy volunteers under fasting and fed conditions indicated that the C max was decreased by 33%, T max was increased to 2 hours, and AUC was unchanged under fed conditions.",
-    "durations": [
-     {
-      "hours": 2.0
-     }
-    ],
-    "qid": "6d9d0bda"
-   }
-  ]
- },
- "ethosuximide": {
-  "name": "Ethosuximide",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "68481191",
-    "line": "Des pics plasmatiques de 38 mcg/ml en moyenne sont observés 3 à 7 heures après administration d'une dose unique de 500 mg chez l'enfant.",
-    "durations": [
-     {
-      "hours": 3.0,
-      "hours_max": 7.0
-     }
-    ],
-    "qid": "99a222a2"
-   }
-  ]
- },
- "lacosamide": {
-  "name": "Lacosamide",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
-    "line": "Compared to lacosamide the major metabolite, O-desmethyl metabolite, has a longer T max (0.5 to 12 hours) and elimination half-life (15 to 23 hours).",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 12.0
-     },
-     {
-      "hours": 15.0,
-      "hours_max": 23.0
-     }
-    ],
-    "qid": "baa647f1"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
-    "line": "For the 15-minute intravenous infusion, bioequivalence was met for AUC (0-tz) but not for C max .",
-    "durations": [
-     {
-      "hours": 0.25
-     }
-    ],
-    "qid": "9fd339a4"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "60575525",
-    "line": "Après administration orale, la concentration plasmatique du lacosamide sous forme inchangée augmente rapidement et la Cmax est atteinte environ 0,5 à 4 heures après l’administration.",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "3d16d9f2"
-   }
-  ]
- },
- "brivaracetam": {
-  "name": "Brivaracetam",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
-    "line": "The median T max for tablets taken without food is 1 hour (range 0.25 to 3 hours).",
-    "durations": [
-     {
-      "hours": 1.0
-     },
-     {
-      "hours": 0.25,
-      "hours_max": 3.0
-     }
-    ],
-    "qid": "fc83e48e"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
-    "line": "Specifically, when a 50 mg tablet was administered with a high-fat meal, C max (maximum brivaracetam plasma concentration during a dose interval, an exposure metric) was decreased by 37% and T max was delayed by 3 hours, but AUC (area under the brivaracetam plasma concentration versus time curve, an exposure metric) was essentially unchanged (decreased by 5%).",
-    "durations": [
-     {
-      "hours": 3.0
-     }
-    ],
-    "qid": "1a60fab0"
-   }
-  ]
- },
- "carbidopa": {
-  "name": "Carbidopa",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
-    "line": "Following administration of carbidopa, levodopa and entacapone tablets as a single dose to healthy male and female subjects, the peak concentration of carbidopa was reached within 2.5 hours to 3.4 hours on average.",
-    "durations": [
-     {
-      "hours": 2.5
-     },
-     {
-      "hours": 3.4
-     }
-    ],
-    "qid": "0b8cca4c"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
-    "line": "Following administration of carbidopa, levodopa and entacapone tablets as a single dose to healthy male and female subjects, the peak concentration of entacapone in plasma was reached within 0.8 hour to 1.2 hours on average.",
-    "durations": [
-     {
-      "hours": 0.8
-     },
-     {
-      "hours": 1.2
-     }
-    ],
-    "qid": "b931069f"
-   }
-  ]
- },
- "entacapone": {
-  "name": "Entacapone",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
-    "line": "Following administration of carbidopa, levodopa and entacapone tablets as a single dose to healthy male and female subjects, the peak concentration of carbidopa was reached within 2.5 hours to 3.4 hours on average.",
-    "durations": [
-     {
-      "hours": 2.5
-     },
-     {
-      "hours": 3.4
-     }
-    ],
-    "qid": "0b8cca4c"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
-    "line": "Following administration of carbidopa, levodopa and entacapone tablets as a single dose to healthy male and female subjects, the peak concentration of entacapone in plasma was reached within 0.8 hour to 1.2 hours on average.",
-    "durations": [
-     {
-      "hours": 0.8
-     },
-     {
-      "hours": 1.2
-     }
-    ],
-    "qid": "b931069f"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "65562898",
-    "line": "Les concentrations plasmatiques maximales (Cmax) sont généralement atteintes environ 1 heure après l’administration d’un comprimé de 200 mg d’entacapone.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "f55279e5"
-   }
-  ]
- },
- "sumatriptan": {
-  "name": "Sumatriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "1d2cd01c-05e7-44cf-a71d-0f474e826b7e",
-    "line": "The C max is similar during a migraine attack and during a migraine-free period, but the T max is slightly later during the attack, approximately 2.5 hours compared with 2.0 hours.",
-    "durations": [
-     {
-      "hours": 2.5
-     },
-     {
-      "hours": 2.0
-     }
-    ],
-    "qid": "f3446448"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "64676030",
-    "line": "Après administration orale, le sumatriptan est rapidement absorbé, 70% de la concentration maximale survenant en 45 minutes.",
-    "durations": [
-     {
-      "hours": 0.75
-     }
-    ],
-    "qid": "70b5b195"
-   }
-  ]
- },
- "rizatriptan": {
-  "name": "Rizatriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
-    "line": "The mean oral absolute bioavailability of the rizatriptan benzoate tablet is about 45% and mean peak plasma concentrations (Cmax) are reached in approximately 1-1.5 hours (Tmax).",
-    "durations": [
-     {
-      "hours": 1.0,
-      "hours_max": 1.5
-     }
-    ],
-    "qid": "386f8b7f"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
-    "line": "The bioavailability and Cmax of rizatriptan were similar following administration of rizatriptan benzoate tablets and rizatriptan benzoate orally disintegrating tablets, but the rate of absorption is somewhat slower with the orally disintegrating tablets, with Tmax delayed by up to 0.7 hour.",
-    "durations": [
-     {
-      "hours": 0.7
-     }
-    ],
-    "qid": "ec3ac791"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
-    "line": "the maximum peak plasma concentrations were achieved in 1.4 hours.",
-    "durations": [
-     {
-      "hours": 1.4
-     }
-    ],
-    "qid": "8c23780e"
-   }
-  ]
- },
- "pizotifen": {
-  "name": "Pizotifen",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "pizotifen",
-    "line": "Onset of action | 5 hours ( T max",
-    "durations": [
-     {
-      "hours": 5.0
-     }
-    ],
-    "qid": "fa980454"
-   }
-  ]
- },
- "phentermine": {
-  "name": "Phentermine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "phentermine",
-    "line": "Peak concentrations of phentermine are reached 6 hours following oral administration of a dose of 15 mg.",
-    "durations": [
-     {
-      "hours": 6.0
-     }
-    ],
-    "qid": "8dd2a9ad"
-   }
-  ]
- },
- "pseudoephedrine": {
-  "name": "Pseudoephedrine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "pseudoephedrine",
-    "line": "The drug reaches peak concentrations after 1 to 4 hours (mean 1.9 hours) in the case of the immediate-release formulation and after 2 to 6 hours in the case of the extended-release formulation.",
-    "durations": [
-     {
-      "hours": 1.0,
-      "hours_max": 4.0
-     },
-     {
-      "hours": 1.9
-     },
-     {
-      "hours": 2.0,
-      "hours_max": 6.0
-     }
-    ],
-    "qid": "fc513e70"
-   }
-  ]
- },
- "sibutramine": {
-  "name": "Sibutramine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "sibutramine",
-    "line": "The drug itself reaches its peak plasma level after 1 hour and has also a half-life of 1 hour.",
-    "durations": [
-     {
-      "hours": 1.0
-     },
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "d7930d9b"
-   }
-  ]
- },
- "tiapride": {
-  "name": "Tiapride",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tiapride",
-    "line": "Bioavailability | ~75% (oral) ( T max = 1 hour)",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "c2de13a1"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tiapride",
-    "line": "Peak plasma concentrations are attained between 0.4 and 1.5 hours following administration, and steady-state concentrations achieved 24 to 48 hours after beginning administration 3 times a day.",
-    "durations": [
-     {
-      "hours": 0.4,
-      "hours_max": 1.5
-     },
-     {
-      "hours": 24.0,
-      "hours_max": 48.0
-     }
-    ],
-    "qid": "7cea31ac"
-   }
-  ]
- },
- "opipramol": {
-  "name": "Opipramol",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "opipramol",
-    "line": "After single oral administration of 50 mg, the peak plasma concentration of the drug is reached after 3.3 hours and amounts to 15.6 ng/mL.",
-    "durations": [
-     {
-      "hours": 3.3
-     }
-    ],
-    "qid": "b1d75088"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "opipramol",
-    "line": "After single oral administration of 100 mg the maximum plasma concentration is reached after 3 hours and amounts to 33.2 ng/mL.",
-    "durations": [
-     {
-      "hours": 3.0
-     }
-    ],
-    "qid": "33d8efc9"
-   }
-  ]
- },
- "atropine": {
-  "name": "Atropine",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "a116af5c-ba4c-408c-9a02-4bc33772aa8d",
-    "line": "Maximum concentration was reached in 28 ± 27 min after administration.",
-    "durations": [
-     {
-      "hours": 0.467
-     }
-    ],
-    "qid": "0f8828af"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "a116af5c-ba4c-408c-9a02-4bc33772aa8d",
-    "line": "The mean (± standard deviation (SD)) Cmax of l-hyoscyamine in these patients was 860 ± 402 pg/mL, achieved within 8 minutes of eyedrop instillation.",
-    "durations": [
-     {
-      "hours": 0.133
-     }
-    ],
-    "qid": "9aa0399a"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "63358772",
-    "line": "Les concentrations plasmatiques maximales de l’atropine suite à une administration intramusculaire sont atteintes dans les 30 minutes, bien que des effets maximaux sur le coeur, la transpiration et la salivation puissent survenir 1 heure après une administration intramusculaire.",
-    "durations": [
-     {
-      "hours": 0.5
-     },
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "9936f7dd"
-   }
-  ]
- },
- "etifoxine": {
-  "name": "Etifoxine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "etifoxine",
-    "line": "The time to peak levels of etifoxine is 2 to 3 hours.",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 3.0
-     }
-    ],
-    "qid": "4cb73b8e"
-   }
-  ]
- },
- "nefopam": {
-  "name": "Nefopam",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "68943687",
-    "line": "Après administration d'une dose de 20 mg par voie IM, le pic plasmatique (Tmax) est situé entre 0,5 et 1 heure et les concentrations maximales (Cmax) sont en moyenne de 25 ng/ml.",
-    "durations": [
-     {
-      "hours": 0.5,
-      "hours_max": 1.0
-     }
-    ],
-    "qid": "8f000e27"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "22123270",
-    "line": "The mean time to reach maximum plasma concentration (T(max)) values of reference and test formulations was 1.63 ± 0.13 h (± SEM) and 1.83 ± 0.07 h (± SEM), respectively.",
-    "durations": [
-     {
-      "hours": 1.63
-     },
-     {
-      "hours": 1.83
-     }
-    ],
-    "qid": "bbab61f4"
-   }
-  ]
- },
- "eslicarbazepine_acetate": {
-  "name": "Eslicarbazepine acetate",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "eslicarbazepine_acetate",
-    "line": "Oxcarbazepine, for comparison, is also nearly completely absorbed from the gut, and peak plasma concentrations of licarbazepine are reached after 4.5 hours on average after oxcarbazepine intake.",
-    "durations": [
-     {
-      "hours": 4.5
-     }
-    ],
-    "qid": "33b1fcfb"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "63927729",
-    "line": "La Cmax de l’eslicarbazépine est atteinte en 2 à 3 heures après administration de la dose (tmax).",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 3.0
-     }
-    ],
-    "qid": "4bab2bfc"
-   }
-  ]
- },
- "stiripentol": {
-  "name": "Stiripentol",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "61501691",
-    "line": "Il atteint sa concentration plasmatique maximale au bout d’environ 1,5 heures.",
-    "durations": [
-     {
-      "hours": 1.5
-     }
-    ],
-    "qid": "0884d704"
-   }
-  ]
- },
- "palonosetron": {
-  "name": "Palonosetron",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
-    "line": "Upon single oral administration of AKYNZEO capsules to healthy subjects and patients, netupitant and palonosetron were measurable within 1 hour after administration and reached the maximum concentration (Cmax) in approximately 4 to 5 hours (Table 8).",
-    "durations": [
-     {
-      "hours": 1.0
-     },
-     {
-      "hours": 4.0,
-      "hours_max": 5.0
-     }
-    ],
-    "qid": "26117480"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
-    "line": "In cancer patients who received a single dose of AKYNZEO capsules 1 hour prior to chemotherapy (docetaxel, etoposide, or cyclophosphamide), the C max and the area under the concentration-time curve from time zero to infinity (AUC inf ) of netupitant and its metabolites were similar to those in healthy subjects.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "d5de85f7"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
-    "line": "Following single intravenous doses of AKYNZEO for injection in patients or fosnetupitant in healthy subjects, C max of netupitant and palonosetron were achieved at the end of the 30-minute infusion (Table 9).",
-    "durations": [
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "e4a5a034"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
-    "line": "The median t max for metabolite M2 was 5 hours and was about 17 to 32 hours for metabolites M1 and M3, respectively.",
-    "durations": [
-     {
-      "hours": 5.0
-     },
-     {
-      "hours": 17.0,
-      "hours_max": 32.0
-     }
-    ],
-    "qid": "48577656"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
-    "line": "Following single intravenous doses of AKYNZEO for injection in patients (235 mg fosnetupitant and 0.25 mg palonosetron infused in 30 minutes) or fosnetupitant in healthy subjects (235 mg fosnetupitant infused in 30 minutes), maximum concentrations of fosnetupitant were achieved at the end of the 30-minute infusion (Table 11).",
-    "durations": [
-     {
-      "hours": 0.5
-     },
-     {
-      "hours": 0.5
-     },
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "4af1b1c5"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
-    "line": "The median t max for M1, M2, and M3 were 12, 2 and 12 hours, respectively.",
-    "durations": [
-     {
-      "hours": 12.0
-     }
-    ],
-    "qid": "47c661d5"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "67044648",
-    "line": "Après une perfusion intraveineuse unique de palonosétron 20 μg/kg, les concentrations plasmatiques maximales (CT) observées à la fin de la perfusion de 15 minutes ont été très variables dans toutes les tranches d’âge et avaient tendance à être plus faibles chez les patients âgés de moins de 6 ans que chez les patients pédiatriques plus âgés.",
-    "durations": [
-     {
-      "hours": 0.25
-     }
-    ],
-    "qid": "19528987"
-   }
-  ]
- },
- "metopimazine": {
-  "name": "Metopimazine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "metopimazine",
-    "line": "The maximum plasma concentration (Cmax) of metopimazine is reached approximately 60 minutes after oral administration, and the elimination half-life is approximately two hours.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "ffd0cc1c"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "metopimazine",
-    "line": "Metopimazine is rapidly metabolized to metopimazine acid (Tmax ~2 hours), its major metabolite in humans.",
-    "durations": [
-     {
-      "hours": 2.0
-     }
-    ],
-    "qid": "01dd0985"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "61183089",
-    "line": "Après administration orale, le pic plasmatique est atteint en 30 minutes.",
-    "durations": [
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "e0b0d404"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "MPZ is quickly absorbed with a median C max of 17.2 ng/mL at one hour and its half-life is 2.18 h.",
-    "durations": [
-     {
-      "hours": 2.18
-     }
-    ],
-    "qid": "d55af02b"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "The plasmatic concentrations of AMPZ were higher than MPZ with a median C max of 76.3 ng/mL, a T max to 150 min and its concentration was approximately maintained at 50 ng/mL from 1 to 4 h.",
-    "durations": [
-     {
-      "hours": 2.5
-     },
-     {
-      "hours": 1.0,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "17ca3001"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "MPZ given by oral route is quickly absorbed with a Tmax of 1 h and Cmax 17.2 ng/mL (6.4–92.2).",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "daa9291d"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "Median MPZ Tmax | 52 min | 1 h",
-    "durations": [
-     {
-      "hours": 0.867
-     },
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "3e30486f"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "Median AMPZ Cmax | 2 h | 2 h 30 min",
-    "durations": [
-     {
-      "hours": 2.0
-     },
-     {
-      "hours": 2.0
-     },
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "5b704b51"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "The AMPZ plasmatic concentrations are higher than MPZ with a median Cmax of 73.6 ng/mL [range 36.9–145.7] and a Tmax to 150 min.",
-    "durations": [
-     {
-      "hours": 2.5
-     }
-    ],
-    "qid": "d97e50a5"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "After a preprandial oral dose of 20 mg, these authors observed a Tmax of 120 min, a median Cmax of 107.5 ng/mL for AMPZ and a Cmax ratio of 1.72.",
-    "durations": [
-     {
-      "hours": 2.0
-     }
-    ],
-    "qid": "92cd1fa6"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26171218",
-    "line": "showed that after a MPZ administration of 40 mg in six healthy volunteers, the median AMPZ Cmax of 296 ng/mL was obtained after a Tmax of 120 min.",
-    "durations": [
-     {
-      "hours": 2.0
-     }
-    ],
-    "qid": "b8cc3eeb"
-   }
-  ]
- },
- "dihydrocodeine": {
-  "name": "Dihydrocodeine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "dihydrocodeine",
-    "line": "After oral absorption, the drug is absorbed relatively rapidly with mean peak concentration at 1.7 hours.",
-    "durations": [
-     {
-      "hours": 1.7
-     }
-    ],
-    "qid": "a35faec2"
-   }
-  ]
- },
- "butorphanol": {
-  "name": "Butorphanol",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "9822ca3f-aee2-46e5-8a96-495400e65d10",
-    "line": "Butorphanol Tartrate Injection is rapidly absorbed after IM injection and peak plasma levels are reached in 20 to 40 minutes.",
-    "durations": [
-     {
-      "hours": 0.333,
-      "hours_max": 0.667
-     }
-    ],
-    "qid": "0bf9e669"
-   }
-  ]
- },
- "cyclobenzaprine": {
-  "name": "Cyclobenzaprine",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "b524d150-0a83-42d1-a884-b930e49760cd",
-    "line": "(n = 18), peak plasma concentration was 25.9 ng/mL (range, 12.8 to 46.1 ng/mL), and area under the concentration-time (AUC) curve over an 8-hour dosing interval was 177 ng·hr/mL (range, 80 to 319 ng·hr/mL).",
-    "durations": [
-     {
-      "hours": 8.0
-     }
-    ],
-    "qid": "2b4c5133"
-   }
-  ]
- },
- "carisoprodol": {
-  "name": "Carisoprodol",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "1f08f4af-37c2-49b5-a4e3-284414f866fa",
-    "line": "The mean time to peak plasma concentrations (Tmax) of carisoprodol was approximately 1.5 to 2 hours.",
-    "durations": [
-     {
-      "hours": 1.5,
-      "hours_max": 2.0
-     }
-    ],
-    "qid": "c9cdd719"
-   }
-  ]
- },
- "tolperisone": {
-  "name": "Tolperisone",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tolperisone",
-    "line": "Tolperisone is absorbed nearly completely from the gut and reaches its peak blood plasma concentration after 1.5 hours.",
-    "durations": [
-     {
-      "hours": 1.5
-     }
-    ],
-    "qid": "aac091d1"
-   }
-  ]
- },
- "thiocolchicoside": {
-  "name": "Thiocolchicoside",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "65617572",
-    "line": "Pour ces deux métabolites, les concentrations plasmatiques maximales surviennent 1 heure après administration de thiocolchicoside.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "1bcde0e4"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "65617572",
-    "line": "Pour SL59.0955 ces valeurs sont beaucoup plus faibles : Cmax d’environ 13 ng/mL et AUC allant de 15,5 ng.h/mL (AUC calculée jusqu’à 3 h) à 39,7 ng.h/mL (AUC jusqu’à 24 h).",
-    "durations": [
-     {
-      "hours": 3.0
-     },
-     {
-      "hours": 24.0
-     }
-    ],
-    "qid": "2ebc9e5f"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "8983937",
-    "line": "Irrespective of the formulation used, the drug was rapidly absorbed from the gastrointestinal tract, peak levels of about 17 ng/ml being detected within 1 h in most subjects.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "115cb482"
-   }
-  ]
- },
- "opicapone": {
-  "name": "Opicapone",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "a511a531-112e-43f8-a43f-5334b0efe979",
-    "line": "Following a moderate fat/moderate calorie meal, the mean peak plasma concentration (C max ) for opicapone decreased 62%, the mean overall plasma exposure (AUC) decreased 31%, and the T max was delayed by 4 hours.",
-    "durations": [
-     {
-      "hours": 4.0
-     }
-    ],
-    "qid": "2acfb967"
-   }
-  ]
- },
- "cenobamate": {
-  "name": "Cenobamate",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
-    "line": "At least 88% of XCOPRI is absorbed following oral administration, with median T max ranging from 1 to 4 hours.",
-    "durations": [
-     {
-      "hours": 1.0,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "87a048ed"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
-    "line": "The median T max for crushed tablets is 0.5 hours.",
-    "durations": [
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "a94d5802"
-   }
-  ]
- },
- "rufinamide": {
-  "name": "Rufinamide",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "rufinamide",
-    "line": "t max = 4–6 hours",
-    "durations": [
-     {
-      "hours": 4.0,
-      "hours_max": 6.0
-     }
-    ],
-    "qid": "2a342a16"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
-    "line": "Following oral administration of rufinamide, peak plasma concentrations occur between 4 and 6 hours (T",
-    "durations": [
-     {
-      "hours": 4.0,
-      "hours_max": 6.0
-     }
-    ],
-    "qid": "580dc9a6"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
-    "line": "Given the dosing frequency of every 12 hours and the half-life of 6 to 10 hours, the observed steady-state peak concentration of about two to three times the peak concentration after a single dose is expected.",
-    "durations": [
-     {
-      "hours": 12.0
-     },
-     {
-      "hours": 6.0,
-      "hours_max": 10.0
-     }
-    ],
-    "qid": "b099def4"
-   }
-  ]
- },
- "felbamate": {
-  "name": "Felbamate",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "60223278",
-    "line": "Des études à doses uniques et multiples conduites chez des sujets sains et chez des patients épileptiques ont montré que le Tmax apparaissait 2 à 6 heures après la prise.",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 6.0
-     }
-    ],
-    "qid": "e292e8c8"
-   }
-  ]
- },
- "fosphenytoin": {
-  "name": "Fosphenytoin",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "bb38bc6a-99c7-4cda-b3f0-37f629d060cf",
-    "line": "Peak concentrations occur at approximately 30 minutes postdose.",
-    "durations": [
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "5ab6426d"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "60771794",
-    "line": "les concentrations maximales sont atteintes environ 30 minutes après l'injection.",
-    "durations": [
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "2c414b71"
-   }
-  ]
- },
- "ganaxolone": {
-  "name": "Ganaxolone",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "d91612c4-b03a-4be4-a1ee-6a13e3b83d4e",
-    "line": "Following oral administration of ZTALMY, ganaxolone is absorbed with a time to maximum plasma concentration (T max ) of 2 to 3 hours.",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 3.0
-     }
-    ],
-    "qid": "9b9d5677"
-   }
-  ]
- },
- "riluzole": {
-  "name": "Riluzole",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "68413596",
-    "line": "Le riluzole est rapidement absorbé après administration orale et les concentrations plasmatiques maximales sont atteintes en 60 à 90 minutes (Cmax = 173 ± 72 (DS) ng/ml).",
-    "durations": [
-     {
-      "hours": 1.0,
-      "hours_max": 1.5
-     }
-    ],
-    "qid": "7a7266cd"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "68413596",
-    "line": "Le riluzole est plus rapidement absorbé après administration de suspension buvable (Tmax d'environ 30 minutes), avec une Cmax environ 20 % supérieure à celle de l'administration de riluzole en comprimés (Rapport 122,32 % ;",
-    "durations": [
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "8a7f72f5"
-   }
-  ]
- },
- "aprepitant": {
-  "name": "Aprepitant",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "696f9e80-9cae-403b-de9e-078343ce4713",
-    "line": "The C max of 1.6 mcg/mL and 1.4 mcg/mL were reached in approximately 4 hours (T max ) on Day 1 and Day 3, respectively.",
-    "durations": [
-     {
-      "hours": 4.0
-     }
-    ],
-    "qid": "32ec91fa"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "66046596",
-    "line": "Le pic de concentration plasmatique (Cmax) médian était d'environ 1,3 µg/mL à J1, atteint au bout de 4 heures environ.",
-    "durations": [
-     {
-      "hours": 4.0
-     }
-    ],
-    "qid": "ba143cc3"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "66046596",
-    "line": "Le pic de concentration plasmatique (Cmax) médian était d'environ 1,2 µg/mL à J1, atteint entre 5 et 7 heures.",
-    "durations": [
-     {
-      "hours": 5.0,
-      "hours_max": 7.0
-     }
-    ],
-    "qid": "71fac455"
-   }
-  ]
- },
- "fosaprepitant": {
-  "name": "Fosaprepitant",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
-    "line": "0-24hr , peak plasma concentration (C",
-    "durations": [
-     {
-      "hours": 0.0,
-      "hours_max": 24.0
-     }
-    ],
-    "qid": "dc323bd9"
-   }
-  ]
- },
- "dantrolene": {
-  "name": "Dantrolene",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "60385682",
-    "line": "Après l'administration de 25 mg de dantrolène sodique, les concentrations plasmatiques maximales ont été atteintes après 3 à 4 heures et étaient de 0,22 µg/mL.",
-    "durations": [
-     {
-      "hours": 3.0,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "f4dbc97d"
-   }
-  ]
- },
- "zolmitriptan": {
-  "name": "Zolmitriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "333caafc-2e63-49f8-a0c6-534e528d228d",
-    "line": "The AUC and C max of zolmitriptan are similar following administration of zolmitriptan tablets and zolmitriptan orally disintegrating tablets, but the T max is somewhat later with zolmitriptan orally disintegrating tablets, with a median T max of 3 hours for zolmitriptan orally disintegrating tablet compared with 1.5 hours for the zolmitriptan tablet.",
-    "durations": [
-     {
-      "hours": 3.0
-     },
-     {
-      "hours": 1.5
-     }
-    ],
-    "qid": "3cf49d87"
-   }
-  ]
- },
- "eletriptan": {
-  "name": "Eletriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
-    "line": "Absorption: Eletriptan is well absorbed after oral administration with peak plasma levels occurring approximately 1.5 hours after dosing to healthy subjects.",
-    "durations": [
-     {
-      "hours": 1.5
-     }
-    ],
-    "qid": "b7a930bc"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
-    "line": "In patients with moderate to severe migraine the median T max is 2.0 hours.",
-    "durations": [
-     {
-      "hours": 2.0
-     }
-    ],
-    "qid": "3219a47e"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "63476564",
-    "line": "Le Tmax moyen est de 1,5 heures après l'administration orale.",
-    "durations": [
-     {
-      "hours": 1.5
-     }
-    ],
-    "qid": "37005f63"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "63476564",
-    "line": "Après une administration orale pendant une crise de migraine, une réduction d'environ 30 % de l'ASC a été observée, et le Tmax a été prolongé jusqu'à 2,8 heures.",
-    "durations": [
-     {
-      "hours": 2.8
-     }
-    ],
-    "qid": "297568a0"
-   }
-  ]
- },
- "naratriptan": {
-  "name": "Naratriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "63ea356f-0895-4540-b242-8e611eacd938",
-    "line": "Following administration of a 2.5-mg tablet, the peak concentrations are obtained in 2 to 3 hours.",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 3.0
-     }
-    ],
-    "qid": "c723e3bf"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "67586588",
-    "line": "Après administration orale, le naratriptan est absorbé avec des concentrations plasmatiques maximales observées à 2-3 heures.",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 3.0
-     }
-    ],
-    "qid": "5efd7e9d"
-   }
-  ]
- },
- "almotriptan": {
-  "name": "Almotriptan",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "almotriptan",
-    "line": "C max is observed 1.5–4 hours after oral administration, and approximately 50% of the drug is excreted unchanged in the urine.",
-    "durations": [
-     {
-      "hours": 1.5,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "2432a39b"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
-    "line": "The absolute bioavailability of almotriptan is about 70%, with peak plasma levels occurring 1 to 3 hours after administration;",
-    "durations": [
-     {
-      "hours": 1.0,
-      "hours_max": 3.0
-     }
-    ],
-    "qid": "6cd522a3"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
-    "line": "Co-administration of almotriptan and moclobemide (150 mg twice daily for 8 days) resulted in a 27% decrease in almotriptan clearance and an increase in C max of approximately 6%.",
-    "durations": [
-     {
-      "hours": 192.0
-     }
-    ],
-    "qid": "45fdf45c"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
-    "line": "Co-administration of almotriptan and fluoxetine (60 mg daily for 8 days), a potent inhibitor of CYP2D6, had no effect on almotriptan clearance, but maximal concentrations of almotriptan were increased 18%.",
-    "durations": [
-     {
-      "hours": 192.0
-     }
-    ],
-    "qid": "0f32a83b"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
-    "line": "Co-administration of almotriptan and verapamil (120 mg sustained-release tablets twice daily for 7 days), an inhibitor of CYP3A4, resulted in a 20% increase in the area under the plasma concentration-time curve, and in a 24% increase in maximal plasma concentrations of almotriptan.",
-    "durations": [
-     {
-      "hours": 168.0
-     }
-    ],
-    "qid": "5af80952"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "64165648",
-    "line": "Les concentrations plasmatiques maximales (Cmax) sont atteintes à peu près entre 1,5 et 3 heures après l'administration.",
-    "durations": [
-     {
-      "hours": 1.5,
-      "hours_max": 3.0
-     }
-    ],
-    "qid": "799c9d48"
-   }
-  ]
- },
- "frovatriptan": {
-  "name": "Frovatriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "d303af88-e0c1-4fb2-ba8e-83b7e6d163cd",
-    "line": "Mean maximum blood concentrations (C max ) in patients are achieved approximately 2 to 4 hours after administration of a single oral dose of frovatriptan 2.5 mg.",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "c5814501"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "60435263",
-    "line": "Après l'administration à des sujets sains d'une dose orale unique de frovatriptan à 2,5 mg, la concentration moyenne maximale déterminée sur sang total (concentration sanguine) en frovatriptan (Cmax), est atteinte entre 2 et 4 heures, elle était de 4,2 ng/ml chez les hommes et 7,0 ng/ml chez les femmes.",
-    "durations": [
-     {
-      "hours": 2.0,
-      "hours_max": 4.0
-     }
-    ],
-    "qid": "fe027e73"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "60435263",
-    "line": "L'alimentation n'a aucun effet significatif sur la biodisponibilité du frovatriptan, mais allonge légèrement le tmax d'environ 1 heure.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "d2b05ee2"
-   }
-  ]
- },
- "lasmiditan": {
-  "name": "Lasmiditan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
-    "line": "Following oral administration, lasmiditan is rapidly absorbed with a median t max of 1.8 hours.",
-    "durations": [
-     {
-      "hours": 1.8
-     }
-    ],
-    "qid": "5d1572ec"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
-    "line": "Coadministration of lasmiditan with a high-fat meal increased the mean lasmiditan C max and AUC values by 22% and 19%, respectively, and delayed the median t max by 1 hour.",
-    "durations": [
-     {
-      "hours": 1.0
-     }
-    ],
-    "qid": "8e9228c9"
-   }
-  ]
- },
- "ubrogepant": {
-  "name": "Ubrogepant",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "36106b14-d410-4faf-a361-2871de8198c3",
-    "line": "Following oral administration of UBRELVY, ubrogepant is absorbed with peak plasma concentrations at approximately 1.5 hours.",
-    "durations": [
-     {
-      "hours": 1.5
-     }
-    ],
-    "qid": "4952799c"
-   }
-  ]
- },
- "dihydroergotamine": {
-  "name": "Dihydroergotamine",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "0982a44a-dc0c-75c0-e063-6394a90a6d6c",
-    "line": "Following ATZUMI administration, the mean maximum plasma concentration was 2.1 ng/mL, and the median time from dosing to maximum plasma concentration was approximately 0.5 hours.",
-    "durations": [
-     {
-      "hours": 0.5
-     }
-    ],
-    "qid": "82726397"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "62455371",
-    "line": "Après administration nasale, la dihydroergotamine est rapidement absorbée (Tmax d’environ 45 min).",
-    "durations": [
-     {
-      "hours": 0.75
-     }
-    ],
-    "qid": "70179ef4"
    }
   ]
  }

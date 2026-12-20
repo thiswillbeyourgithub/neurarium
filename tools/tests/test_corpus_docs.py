@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Doc-drift guard: every SOURCE_CORPORA key is named in CLAUDE.md and docs/PROVENANCE.md.
+"""Doc-drift guard: every SOURCE_CORPORA key is named in AGENTS.md and docs/PROVENANCE.md.
 
 A corpus added to ``data_generators/corpora.py`` without a mention in the two
 docs that list the corpora would leave readers with a stale map. Each key must
@@ -18,7 +18,7 @@ sys.path.insert(0, str(TOOLS))
 
 from data_generators.corpora import SOURCE_CORPORA  # noqa: E402
 
-DOCS = ("CLAUDE.md", "docs/PROVENANCE.md")
+DOCS = ("AGENTS.md", "docs/PROVENANCE.md")
 
 
 class CorpusDocsTest(unittest.TestCase):

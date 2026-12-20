@@ -59,10 +59,10 @@ def _wiki(slug: str, quote: str) -> dict[str, Any]:
             "provenance": "verified", "llm": "opus"}
 
 
-def _book(corpus: str, page: int, quote: str) -> dict[str, Any]:
+def _book(corpus: str, page: int, quote: str, llm: str = "opus") -> dict[str, Any]:
     """A denial read off a book corpus page, judged like any LLM-picked quote."""
     return {"corpus": corpus, "page": page, "quote": quote,
-            "provenance": "verified", "llm": "opus"}
+            "provenance": "verified", "llm": llm}
 
 
 def _dailymed(setid: str, quote: str) -> dict[str, Any]:
@@ -303,7 +303,8 @@ CONTRADICTIONS: dict[str, dict[str, Any] | list[dict[str, Any]]] = {
         "in pregnant women and 2.0 h in non-pregnant women"),
     # Stahl p.682 prints pitolisant's median T½ as 20 h; Wikipedia and the French RCP
     # (CIS 60227166) both give 10-12 h. The Wiki range is kept as the node value;
-    # Stahl is flagged as the denying source.
+    # Stahl is flagged as the denying source. (Entry written and judged by
+    # mistral-5-flash, not opus like the older entries above.)
     "drug:pitolisant/half_life": _book(
-        "stahl", 682, "Median half-life approximately 20 hours"),
+        "stahl", 682, "Median half-life approximately 20 hours", llm="mistral-5-flash"),
 }

@@ -222,7 +222,7 @@ def main() -> int:
     ap.add_argument("--judged", default=JUDGED, help="judged file to apply")
     ap.add_argument("--strength-judged", default=STRENGTH_JUDGED,
                     help="tier pass to apply on top (skipped when the file is absent)")
-    ap.add_argument("--llm", default="opus", choices=("haiku", "sonnet", "opus"),
+    ap.add_argument("--llm", default="opus", choices=("haiku", "mistral-5-flash", "sonnet", "opus"),
                     help="the model that judged this file (stamped on every quote)")
     args = ap.parse_args()
 

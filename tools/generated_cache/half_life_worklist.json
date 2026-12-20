@@ -6275,6 +6275,58 @@
    }
   ]
  },
+ "pitolisant": {
+  "name": "Pitolisant",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "pitolisant",
+    "line": "Elimination half-life | 10–12 hours",
+    "durations": [
+     {
+      "hours": 10.0,
+      "hours_max": 12.0
+     }
+    ],
+    "qid": "b831040b"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "pitolisant",
+    "line": "The biological half-life of Pitolisant ranges from 10 to 12 hours.",
+    "durations": [
+     {
+      "hours": 10.0,
+      "hours_max": 12.0
+     }
+    ],
+    "qid": "6e13af52"
+   },
+   {
+    "corpus": "stahl",
+    "page": 682,
+    "line": "Median half-life approximately 20 hours",
+    "durations": [
+     {
+      "hours": 20.0
+     }
+    ],
+    "qid": "375629c4"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60227166",
+    "line": "La demi-vie plasmatique du pitolisant est de 10 à 12 heures.",
+    "durations": [
+     {
+      "hours": 10.0,
+      "hours_max": 12.0
+     }
+    ],
+    "qid": "42500cb1"
+   }
+  ]
+ },
  "pizotifen": {
   "name": "Pizotifen",
   "candidates": [

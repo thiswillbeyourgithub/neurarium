@@ -38,7 +38,7 @@ The grade key lists only `NOSOURCE` / UNKNOWN / `llm` / `uncertain` / `verified`
 live-Wikipedia rows were dropped: no knowledge node is ever graded `sourced`). How the tally buckets
 these grades (and why `llm` counts as unbacked): see The "% sourced" figure.
 
-**The sourcing model.** A verified quote node may carry an optional `llm` (`haiku`/`sonnet`/`opus`,
+**The sourcing model.** A verified quote node may carry an optional `llm` (`haiku`/`mistral-5-flash`/`sonnet`/`opus`,
 `SOURCING_LLMS`) naming the model that extracted+judged it, so a reader can weigh a quote by that
 model's capability; it is quote-node metadata (not part of the id hash), absent = unknown. Any new
 sourcing/recheck pass must stamp it (a non-LLM deterministic source like Allen's PACall omits it).
@@ -74,7 +74,7 @@ dataset was already honest about.
 **The rule: no LLM-picked quote ships unjudged by Sonnet or better.** A sentence a model *chose* out of
 prose is the one that can be chosen wrongly (right page, wrong claim), so it is not backed until a
 second model, which never saw the first one's reasoning, has agreed it supports the claim, and that
-second model is `sonnet` or `opus`, never `haiku`. `check_data.py` family 5 fails on any citation whose
+second model is `mistral-5-flash`, `sonnet` or `opus`, never `haiku`. `check_data.py` family 5 fails on any citation whose
 pipeline has an `extract_llm` step and no `judge_llm` step, so a new extraction pass cannot ship its
 quotes and leave the judging for later. A quote **code** copied out of a table has no such failure mode
 and needs no judge. A stamp names the **strongest** model that has confirmed a quote, so a second,

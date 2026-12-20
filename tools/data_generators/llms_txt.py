@@ -129,7 +129,7 @@ The data is under `public/data/`. For a handful of lookups, fetching the individ
 
 The whole codebase (viewer, data generator, sourcing pipeline, deploy) is documented in the repository. It was written with the help of Claude Code, and the docs are written to be read by an agent:
 
-- [CLAUDE.md]({REPO_URL}/blob/main/CLAUDE.md): the map of the repository and its non-obvious rules; start here
+- [AGENTS.md]({REPO_URL}/blob/main/AGENTS.md): the map of the repository and its non-obvious rules; start here
 - [docs/ARCHITECTURE.md]({REPO_URL}/blob/main/docs/ARCHITECTURE.md): the node model, data flow, module graph
 - [docs/PROVENANCE.md]({REPO_URL}/blob/main/docs/PROVENANCE.md): sources, grades, how a quote is verified
 - [docs/DRUGS.md]({REPO_URL}/blob/main/docs/DRUGS.md): the drug dataset and how each field is sourced

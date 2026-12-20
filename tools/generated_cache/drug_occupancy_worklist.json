@@ -269,6 +269,144 @@
    }
   ]
  },
+ "aprepitant": {
+  "name": "Aprepitant",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "42701103",
+    "title": "Netupitant versus aprepitant: model-predicted neurokinin-1 receptor occupancy and implications for long-delayed nausea and vomiting prevention.",
+    "line": "We used pharmacokinetic/pharmacodynamic (PK/PD) modeling to estimate the NK 1 receptor occupancy (RO), a proxy for clinical efficacy, for up to 20 days after a single 300 mg dose of oral netupitant, 3-day oral aprepitant (125 mg on day 1; 80 mg on days 2-3), or a single 165 mg dose of oral aprepitant.",
+    "qid": "1ea5856d"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42701103",
+    "title": "Netupitant versus aprepitant: model-predicted neurokinin-1 receptor occupancy and implications for long-delayed nausea and vomiting prevention.",
+    "line": "Thereafter, RO declined more gradually with netupitant (76%, 70%, 60%, and 21% on days 5, 7, 10, and 20, respectively) than with 3-day aprepitant (81%, 39%, 3%, and negligible) or single-dose aprepitant (45%, 10%, 1 RO (EC 50 ) through day 10, whereas aprepitant concentrations fell below the EC 50 by ~ days 7 and 5 after repeated and single dosing, respectively.",
+    "qid": "7813e589"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "28753469",
+    "title": "NK1 receptor antagonists for depression: Why a validated concept was abandoned.",
+    "line": "In PET studies, doses of 80 and 160mg achieved a high level (~ 90%) of occupancy of NK1 receptors in the human brain and were selected for Phase III.",
+    "qid": "8f5496b7"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "28753469",
+    "title": "NK1 receptor antagonists for depression: Why a validated concept was abandoned.",
+    "line": "However, subsequent studies with other compounds showed that a higher level of NK1 receptor occupancy (100%) was required for antidepressant efficacy.",
+    "qid": "bda3d5ee"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25609595",
+    "title": "Quantification of central substance P receptor occupancy by aprepitant using small animal positron emission tomography.",
+    "line": "Methods Here, we applied small animal positron emission tomography (PET) and a radioligand for NK-1 receptors ([(18)F]FE-SPA-RQ) for measuring occupancies of these receptors by a selective antagonist (aprepitant) in order to examine the validity of this in vivo imaging system for preclinical characterization of candidate agents acting on NK-1 receptors, and as a tool for predicting optimal doses in humans.",
+    "qid": "6aa8281c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25609595",
+    "title": "Quantification of central substance P receptor occupancy by aprepitant using small animal positron emission tomography.",
+    "line": "In a pilot study of a marmoset, we obtained more accurate determinations of NK-1 receptor occupancy, less affected by spillover of signals from extracranial tissues than in gerbil experiments.",
+    "qid": "9bcc34d8"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "22739139",
+    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
+    "line": "This study evaluated the magnitude and duration of brain NK1R occupancy over a period of 5 days after single-dose i.v. infusion of 150-mg fosaprepitant and single-dose oral administration of 165-mg aprepitant, using serial [(18)F]MK-0999 positron emission tomography (PET) in 16 healthy subjects.",
+    "qid": "fbe56716"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "22739139",
+    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
+    "line": "Brain NK1R occupancy rates after i.v. fosaprepitant at time to peak concentration (T(max); ~30 min), 24, 48, and 120 h after the dose were 100, 100, ≥97, and 41-75%, respectively.",
+    "qid": "3842b678"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "22739139",
+    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
+    "line": "After aprepitant, NK1R occupancy rates at these time points (T(max) ~4 h) were ≥99, ≥99, ≥97, and 37-76%, respectively.",
+    "qid": "0486263a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25030801",
+    "title": "The neurokinin-1 receptor antagonist aprepitant in co-morbid alcohol dependence and posttraumatic stress disorder: a human experimental study.",
+    "line": "Methods Fifty-three patients with PTSD and alcoholism were admitted for 4 weeks to an inpatient unit at the NIH Clinical Center and randomized to double-blind aprepitant (125 mg/day; based on PET studies reporting >90 % central receptor occupancy at this dose) or placebo.",
+    "qid": "b237400e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "23687442",
+    "title": "Safety, efficacy, and patient acceptability of single-dose fosaprepitant regimen for the prevention of chemotherapy-induced nausea and vomiting.",
+    "line": "The clinical efficacy is consistent with the findings from a time-on-target, positron-emission tomography study evaluating the NK-1R occupancy in the central nervous system (CNS) over 5 days after a single-dose infusion of 150 mg fosaprepitant in healthy participants.",
+    "qid": "ff373a2e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "15121485",
+    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
+    "line": "Here, we report the use of positron emission tomography imaging with the NK(1) receptor binding-selective tracer [(18)F]SPA-RQC to determine the levels of central NK(1) receptor occupancy achieved by therapeutically relevant doses of aprepitant in healthy humans.",
+    "qid": "4a2f391e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "15121485",
+    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
+    "line": "The first study evaluated the plasma concentration-occupancy relationships for aprepitant dosed orally at 10, 30, 100, or 300 mg, or placebo (n = 12).",
+    "qid": "4b31d802"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "15121485",
+    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
+    "line": "The ratio of striatal/cerebellar [(18)F]SPA-RQ (high receptor density region/reference region lacking receptors) was used to calculate trough receptor occupancy 24 hours after the last dose of aprepitant.",
+    "qid": "a3b8da52"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "15121485",
+    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
+    "line": "Results Brain NK(1) receptor occupancy increased after oral aprepitant dosing in both a plasma concentration-related (r =.97; 95% confidence interval [CI] =.94-1.00, p or =90%) receptor occupancy was achieved at doses of 100 mg/day or greater.",
+    "qid": "cf2401b7"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "15121485",
+    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
+    "line": "The plasma concentrations of aprepitant that achieved 50% and 90% occupancy were estimated as approximately 10 ng/mL and approximately 100 ng/mL, respectively.",
+    "qid": "217dd6c0"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "15121485",
+    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
+    "line": "Conclusions Positron emission tomography imaging with [(18)F]SPA-RQ allows brain NK(1) receptor occupancy by aprepitant to be predicted from plasma drug concentrations and can be used to guide dose selection for clinical trials of NK(1) receptor antagonists in central therapeutic indications.",
+    "qid": "db29e687"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "16248986",
+    "title": "Lack of efficacy of the substance p (neurokinin1 receptor) antagonist aprepitant in the treatment of major depressive disorder.",
+    "line": "A positron emission tomography (PET) study was also performed in normal subjects to determine the relationship between neurokinin(1) receptor occupancy and aprepitant plasma concentrations in dosing regimens relevant to the trials.",
+    "qid": "6aadbaab"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "12562139",
+    "title": "Imaging substance P receptors (NK1) in the living human brain using positron emission tomography.",
+    "line": "Subsequent PET occupancy studies in humans predicted that very high levels of central NK1 receptor occupancy (> 90%) were associated with therapeutically significant antidepressant and antiemetic effects.",
+    "qid": "87a38090"
+   }
+  ]
+ },
  "aripiprazole": {
   "name": "Aripiprazole",
   "candidates": [
@@ -473,6 +611,18 @@
    }
   ]
  },
+ "atogepant": {
+  "name": "Atogepant",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "31020659",
+    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
+    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
+    "qid": "897a1c4a"
+   }
+  ]
+ },
  "atomoxetine": {
   "name": "Atomoxetine",
   "candidates": [
@@ -550,6 +700,18 @@
     "title": "Prolactin plasma levels and D2-dopamine receptor occupancy measured with IBZM-SPECT.",
     "line": "This study investigated the relationship between receptor occupancy and plasma prolactin levels in 12 male patients treated with haloperidol, benperidol or clozapine.",
     "qid": "384fe0b6"
+   }
+  ]
+ },
+ "benserazide": {
+  "name": "Benserazide",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "8579768",
+    "title": "Effects of trihexyphenidyl and L-dopa on brain muscarinic cholinergic receptor binding measured by positron emission tomography.",
+    "line": "There was a mean 28% inhibition of K3 values in the brain in the presence of trihexyphenidyl, which was assumed to reflect mAChR occupancy.",
+    "qid": "e52ee347"
    }
   ]
  },
@@ -869,6 +1031,25 @@
    }
   ]
  },
+ "brivaracetam": {
+  "name": "Brivaracetam",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "30924924",
+    "title": "A single-center, open-label positron emission tomography study to evaluate brivaracetam and levetiracetam synaptic vesicle glycoprotein 2A binding in healthy volunteers.",
+    "line": "Half-saturation concentrations (IC 50 ) were determined from calculated SO.",
+    "qid": "6a9a364c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30924924",
+    "title": "A single-center, open-label positron emission tomography study to evaluate brivaracetam and levetiracetam synaptic vesicle glycoprotein 2A binding in healthy volunteers.",
+    "line": "The IC 50 of BRV (0.46 μg/mL) was 8.7-fold lower than of LEV (4.02 μg/mL).",
+    "qid": "4babaa7b"
+   }
+  ]
+ },
  "bromazepam": {
   "name": "Bromazepam",
   "candidates": [
@@ -1171,6 +1352,25 @@
     "title": "Caffeine occupancy of human cerebral A1 adenosine receptors: in vivo quantification with 18F-CPFPX and PET.",
     "line": "Conclusion Given a biologic half-life of about 5 h, caffeine might therefore occupy up to 50% of the cerebral A(1)AR when caffeinated beverages are repeatedly consumed during a day.",
     "qid": "8dd3f922"
+   }
+  ]
+ },
+ "carbidopa": {
+  "name": "Carbidopa",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "10348466",
+    "title": "Effect of treatment with L-dopa/carbidopa or L-selegiline on striatal dopamine transporter SPECT imaging with [123I]beta-CIT.",
+    "line": "Comparison of scans 2 and 3 provided a measure of drug occupancy of the [123I]beta-CIT binding site; comparison of scans 1 and 2 provided a measure of both up- or downregulation of DAT levels and drug occupancy following subchronic drug treatment.",
+    "qid": "7975dc35"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "10348466",
+    "title": "Effect of treatment with L-dopa/carbidopa or L-selegiline on striatal dopamine transporter SPECT imaging with [123I]beta-CIT.",
+    "line": "These results suggest that typical clinical doses of L-dopa/carbidopa and L-selegiline do not induce significant occupancy of the [123I]beta-CIT binding site and that 4-6 weeks of treatment causes no significant modulation of DAT levels.",
+    "qid": "c592bc84"
    }
   ]
  },
@@ -1784,6 +1984,18 @@
    }
   ]
  },
+ "dantrolene": {
+  "name": "Dantrolene",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "8914102",
+    "title": "Imaging of dopamine receptors with [123I]iodobenzamide single-photon emission-computed tomography in neuroleptic malignant syndrome.",
+    "line": "With the tracer [123I]iodobenzamide ([123I]-IBZM), it is possible to image dopamine receptor occupancy with single-photon emission-computed tomography (SPECT).",
+    "qid": "add5a4db"
+   }
+  ]
+ },
  "desipramine": {
   "name": "Desipramine",
   "candidates": [
@@ -2200,6 +2412,70 @@
    }
   ]
  },
+ "eletriptan": {
+  "name": "Eletriptan",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
+    "qid": "5226162e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
+    "qid": "f1d9d25e"
+   }
+  ]
+ },
+ "ephedrine": {
+  "name": "Ephedrine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "35711596",
+    "title": "Effect of DL-Methylephedrine on Dopamine Transporter Using Positron Emission Tomography With [<sup>18</sup>F]FE-PE2I.",
+    "line": "Objectives The purpose of this study was to evaluate DAT occupancy by a single oral administration of a daily dose of dl-methylephedrine using positron emission tomography (PET) with [ 18 F]FE-PE2I to characterize its stimulatory effect on the central nervous system.",
+    "qid": "0f450f2e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35711596",
+    "title": "Effect of DL-Methylephedrine on Dopamine Transporter Using Positron Emission Tomography With [<sup>18</sup>F]FE-PE2I.",
+    "line": "Mean DAT occupancy in the caudate was 4.4% for dl-methylephedrine and 1.2% for placebo.",
+    "qid": "4773c76e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35711596",
+    "title": "Effect of DL-Methylephedrine on Dopamine Transporter Using Positron Emission Tomography With [<sup>18</sup>F]FE-PE2I.",
+    "line": "Mean DAT occupancy in the putamen was 3.6% for dl-methylephedrine and 0.5% for placebo.",
+    "qid": "55ac71c6"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35711596",
+    "title": "Effect of DL-Methylephedrine on Dopamine Transporter Using Positron Emission Tomography With [<sup>18</sup>F]FE-PE2I.",
+    "line": "Conclusion In this study, the urinary concentration of dl-methylephedrine (13.9 μg/mL) was higher than the prohibited reference value (10.0 μg/mL), and there was no significant difference in DAT occupancy between dl-methylephedrine and placebo.",
+    "qid": "800b4e89"
+   }
+  ]
+ },
+ "erenumab": {
+  "name": "Erenumab",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "31020659",
+    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
+    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
+    "qid": "897a1c4a"
+   }
+  ]
+ },
  "escitalopram": {
   "name": "Escitalopram",
   "candidates": [
@@ -2293,6 +2569,131 @@
     "title": "Time-course of serotonin transporter occupancy by single dose of three SSRIs in human brain: A positron emission tomography study with [(11)C]DASB.",
     "line": "Applying the reported concentration of multiple dosing, 20mg paroxetine will induce over 80% occupancy.",
     "qid": "cdfcca4e"
+   }
+  ]
+ },
+ "ethanol": {
+  "name": "Ethanol",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "35218059",
+    "title": "High-yielding, automated radiosynthesis of [<sup>11</sup> C]martinostat using [<sup>11</sup> C]methyl triflate.",
+    "line": "Histone deacetylases (HDACs) mediate epigenetic mechanisms implicated in a broad range of central nervous system dysfunction, including neurodegenerative diseases and neuropsychiatric disorders. [ 11 C]Martinostat allows in vivo quantification of class I/IIb HDACs and may be useful for the quantification of drug-occupancy relationship, facilitating drug development for disease modifying therapies.",
+    "qid": "5e7b2ec4"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26628406",
+    "title": "Receptor Occupancy of the κ-Opioid Antagonist LY2456302 Measured with Positron Emission Tomography and the Novel Radiotracer 11C-LY2795050.",
+    "line": "Based on the pharmacokinetic (PK)-RO model, the rmax and IC50 of LY2456302 were estimated as 93% and 0.58 ng/ml to 0.65 ng/ml, respectively.",
+    "qid": "9fb58675"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "26628406",
+    "title": "Receptor Occupancy of the κ-Opioid Antagonist LY2456302 Measured with Positron Emission Tomography and the Novel Radiotracer 11C-LY2795050.",
+    "line": "Assuming that rmax is 100%, IC50 was estimated as 0.83 ng/ml.",
+    "qid": "2ecfaa15"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "24263088",
+    "title": "(11)C-MK-8278 PET as a tool for pharmacodynamic brain occupancy of histamine 3 receptor inverse agonists.",
+    "line": "Methods Using PET and a novel high-affinity and selective radioligand (11)C-MK-8278, we studied the tracer biodistribution, quantification, and brain H3 receptor occupancy (RO) of MK-0249 and MK-3134, 2 potential IA drugs targeting cerebral H3 receptors, in 6 healthy male subjects (age, 19-40 y).",
+    "qid": "d4b75c47"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "24263088",
+    "title": "(11)C-MK-8278 PET as a tool for pharmacodynamic brain occupancy of histamine 3 receptor inverse agonists.",
+    "line": "Conclusion (11)C-MK-8278 is a useful novel PET radioligand for determination of human cerebral H3 receptor binding and allows highly reproducible in vivo brain occupancy of H3-targeting drugs, hereby enabling the evaluation of novel compounds in early development to select doses and schedules.",
+    "qid": "18ac7f6f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "19770002",
+    "title": "Preclinical and clinical pharmacology of the GABAA receptor alpha5 subtype-selective inverse agonist alpha5IA.",
+    "line": "Although this precluded it from being dosed to humans over prolonged periods of time, alpha5IA is, nevertheless, well tolerated in young and elderly subjects up to a dose of 6mg in multiple-dose studies and gives a plasma EC(50) for alpha5IA occupancy measured using [(11)C]flumazenil PET of 10ng/mL.",
+    "qid": "ef177591"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "2505772",
+    "title": "Phospholipase D in homogenates from HL-60 granulocytes: implications of calcium and G protein control.",
+    "line": "Occupancy of chemotactic peptide receptors leads to rapid initiation of phospholipase D (PLD) activity in intact dimethylsulfoxide-differentiated HL-60 granulocytes (Pai, J.-K, Siegel, M.I., Egan, R.W., and Billah, M.M. (1988) J.",
+    "qid": "a1c981d6"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "1314112",
+    "title": "Thrombin stimulation of human endothelial cell phospholipase D activity. Regulation by phospholipase C, protein kinase C, and cyclic adenosine 3'5'-monophosphate.",
+    "line": "In this model of PLD activation, alpha-thrombin receptor occupancy leads to the breakdown of phosphatidylinositol 4,5-bisphosphate catalyzed by phospholipase C producing the Ca2+ secretagogue IP3 and DAG.(ABSTRACT TRUNCATED AT 400 WORDS)",
+    "qid": "2067cbbe"
+   }
+  ]
+ },
+ "etifoxine": {
+  "name": "Etifoxine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "We conclude that oral XBD173 dosing at 90 mg once daily will achieve pharmacologically relevant TSPO occupancy.",
+    "qid": "9affe8a1"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "However, the occupancy is too low for TSPO mediated effects after oral dosing of etifoxine at 50 mg 3 times daily.",
+    "qid": "a0ca423e"
+   }
+  ]
+ },
+ "fenfluramine": {
+  "name": "Fenfluramine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "21484884",
+    "title": "Assessing the sensitivity of [¹¹C]p943, a novel 5-HT1B radioligand, to endogenous serotonin release.",
+    "line": "Fenfluramine-induced changes in 5-HT(1B) occupancy were compared to those obtained by self-block with unlabeled P943.",
+    "qid": "f13bf604"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "21484884",
+    "title": "Assessing the sensitivity of [¹¹C]p943, a novel 5-HT1B radioligand, to endogenous serotonin release.",
+    "line": "Receptor occupancy by the low dose of fenfluramine (1 mg/kg) in the baboons was 25 and 29% and by the high dose of fenfluramine (5 mg/kg) in the rhesus macaque was 42%.",
+    "qid": "08e64579"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "21484884",
+    "title": "Assessing the sensitivity of [¹¹C]p943, a novel 5-HT1B radioligand, to endogenous serotonin release.",
+    "line": "Receptor occupancy by P943 (0.2 mg/kg) was 68 and 86% in the baboons.",
+    "qid": "35a7355d"
+   }
+  ]
+ },
+ "fentanyl": {
+  "name": "Fentanyl",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "40341091",
+    "title": "[&lt;sup&gt;11&lt;/sup&gt;C]Carfentanil PET Whole-Body Imaging of μ-Opioid Receptors: A First in-Human Study.",
+    "line": "Women showed greater receptor occupancy in the thalamus, amygdala, hippocampus, and frontal and temporal lobes and a greater naloxone-induced reduction in thalamic MOR availability than men ( P Conclusion: [ 11 C]carfentanil whole-body PET scans are useful for understanding MOR physiology under both baseline and blocking conditions.",
+    "qid": "29b50a60"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25637376",
+    "title": "Determining pharmacological selectivity of the kappa opioid receptor antagonist LY2456302 using pupillometry as a translational biomarker in rat and human.",
+    "line": "Results In rats, morphine-induced mydriasis was completely blocked by the nonselective opioid receptor antagonist naloxone (3mg/kg, which produced 90% mu opioid receptor occupancy), while 100 and 300 mg/kg LY2456302 (which produced 56% and 87% mu opioid receptor occupancy, respectively) only partially blocked morphine-induced mydriasis.",
+    "qid": "a9578c1b"
    }
   ]
  },
@@ -2811,6 +3212,39 @@
    }
   ]
  },
+ "fosaprepitant": {
+  "name": "Fosaprepitant",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "22739139",
+    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
+    "line": "This study evaluated the magnitude and duration of brain NK1R occupancy over a period of 5 days after single-dose i.v. infusion of 150-mg fosaprepitant and single-dose oral administration of 165-mg aprepitant, using serial [(18)F]MK-0999 positron emission tomography (PET) in 16 healthy subjects.",
+    "qid": "fbe56716"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "22739139",
+    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
+    "line": "Brain NK1R occupancy rates after i.v. fosaprepitant at time to peak concentration (T(max); ~30 min), 24, 48, and 120 h after the dose were 100, 100, ≥97, and 41-75%, respectively.",
+    "qid": "3842b678"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "22739139",
+    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
+    "line": "After aprepitant, NK1R occupancy rates at these time points (T(max) ~4 h) were ≥99, ≥99, ≥97, and 37-76%, respectively.",
+    "qid": "0486263a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "23687442",
+    "title": "Safety, efficacy, and patient acceptability of single-dose fosaprepitant regimen for the prevention of chemotherapy-induced nausea and vomiting.",
+    "line": "The clinical efficacy is consistent with the findings from a time-on-target, positron-emission tomography study evaluating the NK-1R occupancy in the central nervous system (CNS) over 5 days after a single-dose infusion of 150 mg fosaprepitant in healthy participants.",
+    "qid": "ff373a2e"
+   }
+  ]
+ },
  "haloperidol": {
   "name": "Haloperidol",
   "candidates": [
@@ -2865,6 +3299,30 @@
    }
   ]
  },
+ "heroin": {
+  "name": "Heroin",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "16950210",
+    "title": "Buprenorphine duration of action: mu-opioid receptor availability and pharmacokinetic and behavioral indices.",
+    "line": "Conclusions Together with our previous findings, it appears that microOR availability predicts changes in pharmacokinetic and pharmacodynamic measures and that about 50%-60% BUP occupancy is required for adequate withdrawal symptom suppression (in the absence of other opioids) and HYD blockade.",
+    "qid": "d7e29b96"
+   }
+  ]
+ },
+ "hydromorphone": {
+  "name": "Hydromorphone",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "16950210",
+    "title": "Buprenorphine duration of action: mu-opioid receptor availability and pharmacokinetic and behavioral indices.",
+    "line": "Conclusions Together with our previous findings, it appears that microOR availability predicts changes in pharmacokinetic and pharmacodynamic measures and that about 50%-60% BUP occupancy is required for adequate withdrawal symptom suppression (in the absence of other opioids) and HYD blockade.",
+    "qid": "d7e29b96"
+   }
+  ]
+ },
  "hydroxyzine": {
   "name": "Hydroxyzine",
   "candidates": [
@@ -2881,6 +3339,81 @@
     "title": "Central effects of fexofenadine and cetirizine: measurement of psychomotor performance, subjective sleepiness, and brain histamine H1-receptor occupancy using 11C-doxepin positron emission tomography.",
     "line": "This study compared the sedative profiles of the second-generation antihistamines, fexofenadine and cetirizine, using 3 different criteria: subjective sleepiness evaluated by the Stanford Sleepiness Scale, objective psychomotor tests (simple and choice reaction time tests and visual discrimination tests at 4 different exposure durations), and measurement of histamine H1-receptor occupancy (H1RO) in the brain.",
     "qid": "ab802404"
+   }
+  ]
+ },
+ "istradefylline": {
+  "name": "Istradefylline",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "30253174",
+    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
+    "line": "The present study aimed to calculate occupancy rates of A 2A Rs by administrating istradefylline 20 mg or 40 mg, which is the currently approved dose for PD in Japan.",
+    "qid": "962de191"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30253174",
+    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
+    "line": "Maximal A 2A R occupancy and ED 50 were estimated by modeling the dose-occupancy curves.",
+    "qid": "9fe4313c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30253174",
+    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
+    "line": "Maximal A 2A R occupancy and ED 50 were 93.5% and 28.6 mg in the ventral striatum, 69.5% and 10.8 mg in the caudate, and 66.8% and 14.8 mg in the putamen, respectively.",
+    "qid": "27961314"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30253174",
+    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
+    "line": "A sufficient occupancy of A 2A Rs could be obtained by administrating the approved dose of istradefylline.",
+    "qid": "b3631e1c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25082853",
+    "title": "Adenosine 2A receptor occupancy by tozadenant and preladenant in rhesus monkeys.",
+    "line": "We developed a new A(2A) PET radiotracer, (18)F-MNI-444, and used it to investigate the relationship between plasma levels and A(2A) occupancy by preladenant and tozadenant in nonhuman primates (NHP).",
+    "qid": "76ce512a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25082853",
+    "title": "Adenosine 2A receptor occupancy by tozadenant and preladenant in rhesus monkeys.",
+    "line": "Human pharmacokinetic parameters for tozadenant and preladenant were used to predict A(2A) occupancy in humans, based on median effective concentration (EC(50)) values estimated from the NHP PET measurements.",
+    "qid": "c7eaf094"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25082853",
+    "title": "Adenosine 2A receptor occupancy by tozadenant and preladenant in rhesus monkeys.",
+    "line": "Pharmacokinetic modeling predicted that tozadenant and preladenant may have different profiles of A(2A) receptor occupancy in humans.",
+    "qid": "82319351"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25082853",
+    "title": "Adenosine 2A receptor occupancy by tozadenant and preladenant in rhesus monkeys.",
+    "line": "Assuming that EC(50) in humans is similar to that in NHP, it appears that tozadenant will provide a more sustained A(2A) receptor occupancy than preladenant in humans at clinically tested doses.",
+    "qid": "d69d0629"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "18566974",
+    "title": "Positron emission tomography analysis of [11C]KW-6002 binding to human and rat adenosine A2A receptors in the brain.",
+    "line": "The objectives of this study were to investigate the regional binding of the novel positron emission tomography tracer [(11)C]KW-6002 in the healthy human brain and the rat brain, along with receptor occupancy by cold KW-6002 at varying doses in human.",
+    "qid": "8873ed7f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "18566974",
+    "title": "Positron emission tomography analysis of [11C]KW-6002 binding to human and rat adenosine A2A receptors in the brain.",
+    "line": "Over 90% receptor occupancy was achieved with daily oral doses of greater than 5 mg.",
+    "qid": "41b065b8"
    }
   ]
  },
@@ -3190,6 +3723,39 @@
     "title": "Synthesis and Preclinical Evaluation of 11C-UCB-J as a PET Tracer for Imaging the Synaptic Vesicle Glycoprotein 2A in the Brain.",
     "line": "Analysis of the self-blocking scans yielded a Kd estimate of 3.4 nM and Bmax of 125-350 nM, in good agreement with the in vitro inhibition constant (Ki) of 6.3 nM and regional Bmax in humans.",
     "qid": "8a6b18f8"
+   }
+  ]
+ },
+ "levodopa": {
+  "name": "Levodopa",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "30253174",
+    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
+    "line": "The present study aimed to calculate occupancy rates of A 2A Rs by administrating istradefylline 20 mg or 40 mg, which is the currently approved dose for PD in Japan.",
+    "qid": "962de191"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30253174",
+    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
+    "line": "Maximal A 2A R occupancy and ED 50 were estimated by modeling the dose-occupancy curves.",
+    "qid": "9fe4313c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30253174",
+    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
+    "line": "Maximal A 2A R occupancy and ED 50 were 93.5% and 28.6 mg in the ventral striatum, 69.5% and 10.8 mg in the caudate, and 66.8% and 14.8 mg in the putamen, respectively.",
+    "qid": "27961314"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30253174",
+    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
+    "line": "A sufficient occupancy of A 2A Rs could be obtained by administrating the approved dose of istradefylline.",
+    "qid": "b3631e1c"
    }
   ]
  },
@@ -3767,6 +4333,44 @@
    }
   ]
  },
+ "morphine": {
+  "name": "Morphine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "25637376",
+    "title": "Determining pharmacological selectivity of the kappa opioid receptor antagonist LY2456302 using pupillometry as a translational biomarker in rat and human.",
+    "line": "Results In rats, morphine-induced mydriasis was completely blocked by the nonselective opioid receptor antagonist naloxone (3mg/kg, which produced 90% mu opioid receptor occupancy), while 100 and 300 mg/kg LY2456302 (which produced 56% and 87% mu opioid receptor occupancy, respectively) only partially blocked morphine-induced mydriasis.",
+    "qid": "a9578c1b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "23638492",
+    "title": "(20R)-4,5-α-Epoxy-6-(2-[18F])fluoroethoxy)-3-hydroxy-α,17-dimethyl-α-(2-phenyleth-1-yl)-6,14-ethenomorphinan-7-methanol",
+    "line": "However, pharmacological studies in humans (17) and rats (18) have demonstrated minimal competition between the high-efficacy agonists and the non-subtype–selective antagonist radioligand [11C]DPN, which limits the use of [11C]DPN PET to monitor in vivo occupancy (20R). -4,5-α-Epoxy-17-methyl-3-hydroxy-6-methoxy-α,17-dimethyl-α-(2-phenylethyl)-6,14-ethenomorphinan-7-methanol (PEO) has been found to be a highly potent opioid receptor agonist (19). [6-O-methyl-11C]PEO ([11C]PEO) was evaluated for use with PET imaging of opioid receptors in rats, and the agent showed specific accumulation in the striatum, thalamus, and frontal cortex.",
+    "qid": "514b8e45"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "20641482",
+    "title": "(20R)-4,5-α-Epoxy-17-methyl-3-hydroxy-6-[11C]methoxy-α,17-dimethyl-α-(2-phenylethyl)-6,14-ethenomorphinan-7-methanol",
+    "line": "However, pharmacological studies in humans (17) and rats (18) demonstrated minimal competition between the high-efficacy agonists and the non-subtype–selective antagonist radioligand [11C]DPN, which limits the use of [11C]DPN PET to monitor in vivo occupancy. (20R)-4,5-α-Epoxy-17-methyl-3-hydroxy-6-methoxy-α,17-dimethyl-α-(2-phenylethyl)-6,14-ethenomorphinan-7-methanol (PEO) was found to be a highly potent opioid receptor agonist (19). [6-O-methyl-11C]PEO ([11C]PEO) has been evaluated for PET imaging of opioid receptors in rats.",
+    "qid": "f220f439"
+   }
+  ]
+ },
+ "nabilone": {
+  "name": "Nabilone",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "42269696",
+    "title": "Therapeutic Drug Monitoring of Cannabinoids: Therapeutic Reference Ranges for Delta-9-tetrahydrocannabinol in Medical Cannabis, Nabiximols, Dronabinol and Nabilone.",
+    "line": "Studies reporting blood concentrations and clinical effects/adverse effects or assessing cannabinoid receptors 1 and 2 occupancy were selected through a systematic literature search in the MEDLINE database via PubMed.",
+    "qid": "d04f861e"
+   }
+  ]
+ },
  "nalmefene": {
   "name": "Nalmefene",
   "candidates": [
@@ -3989,6 +4593,25 @@
     "title": "Pharmacological differentiation of opioid receptor antagonists by molecular and functional imaging of target occupancy and food reward-related brain activation in humans.",
     "line": "GSK1521498 had high affinity for human brain ORs (GSK1521498 effective concentration 50 = 7.10 ng ml(-1)) and there was a direct relationship between receptor occupancy (RO) and plasma concentrations of GSK1521498.",
     "qid": "129966e7"
+   }
+  ]
+ },
+ "naratriptan": {
+  "name": "Naratriptan",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
+    "qid": "5226162e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
+    "qid": "f1d9d25e"
    }
   ]
  },
@@ -4369,6 +4992,18 @@
    }
   ]
  },
+ "oxycodone": {
+  "name": "Oxycodone",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "35543868",
+    "title": "Current Perspectives on Selective Dopamine D&lt;sub&gt;3&lt;/sub&gt; Receptor Antagonists/Partial Agonists as Pharmacotherapeutics for Opioid and Psychostimulant Use Disorders.",
+    "line": "The availability of PET ligands to assess clinically relevant receptor occupancy by selective D 3 R antagonists/partial agonists, the definition of reliable dosing, and the prospect of using human laboratory models may further guide the design of clinical proof of concept studies.",
+    "qid": "2fddc2b7"
+   }
+  ]
+ },
  "paliperidone": {
   "name": "Paliperidone",
   "candidates": [
@@ -4427,6 +5062,18 @@
     "title": "Dose-finding study of paliperidone ER based on striatal and extrastriatal dopamine D2 receptor occupancy in patients with schizophrenia.",
     "line": "Conclusions The data from this study suggest that paliperidone ER at 6-9 mg provides an estimated level of dopamine D2 receptor occupancy between 70-80% and that the magnitude of dopamine D2 receptor occupancy is similar between the striatum and temporal cortex.",
     "qid": "09fe34e6"
+   }
+  ]
+ },
+ "palonosetron": {
+  "name": "Palonosetron",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "30685793",
+    "title": "Timing flexibility of oral NEPA, netupitant-palonosetron combination, administration for the prevention of chemotherapy-induced nausea and vomiting (CINV).",
+    "line": "Methods NK 1 receptor occupancy (NK 1 RO) time course in the brain was determined using positron emission tomography; netupitant and palonosetron plasma concentration-time profiles were described by pharmacokinetic (PK) models; and the rate, extent, and duration of RO by netupitant and palonosetron were predicted by pharmacodynamic modeling.",
+    "qid": "4d28f753"
    }
   ]
  },
@@ -4652,6 +5299,18 @@
     "title": "D1- and D2-dopamine receptor occupancy during treatment with conventional and atypical neuroleptics.",
     "line": "The highest D1-dopamine receptor occupancy, 42%, was found in the patient treated with clozapine 150 mg b.i.d.",
     "qid": "3de625f9"
+   }
+  ]
+ },
+ "phencyclidine": {
+  "name": "Phencyclidine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "38049583",
+    "title": "Activation of prefrontal parvalbumin interneurons ameliorates working memory deficit even under clinically comparable antipsychotic treatment in a mouse model of schizophrenia.",
+    "line": "Continuous administration of olanzapine, which achieved a sustained therapeutic window of dopamine D2 receptor occupancy (60-80%) in the striatum, did not ameliorate these synaptic abnormalities and working memory deficit in the chronic PCP-treated mice.",
+    "qid": "714348a3"
    }
   ]
  },
@@ -4928,6 +5587,121 @@
    }
   ]
  },
+ "pseudoephedrine": {
+  "name": "Pseudoephedrine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "39242643",
+    "title": "A randomized placebo controlled trial demonstrates the effect of dl-methylephedrine on brain functions is weaker than that of pseudoephedrine.",
+    "line": "The urinary concentration of dl-methylephedrine (12.7 µg/mL) exceeded the prohibited concentration (10 µg/mL), but the DAT occupancy with dl-methylephedrine (6.1%) did not differ (p = 0.92) from that with placebo (6.2%).",
+    "qid": "83c6f181"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "39242643",
+    "title": "A randomized placebo controlled trial demonstrates the effect of dl-methylephedrine on brain functions is weaker than that of pseudoephedrine.",
+    "line": "By contrast, although the urinary concentration of pseudoephedrine (144.8 µg/mL) was below the prohibited concentration (150 μg/mL), DAT occupancy with pseudoephedrine was 18.4%, which was higher than that with placebo (p = 0.009).",
+    "qid": "21c772ec"
+   }
+  ]
+ },
+ "psilocybin": {
+  "name": "Psilocybin",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "42864445",
+    "title": "Investigating molecular and hemodynamic effects of LSD in the human brain.",
+    "line": "Here we show that LSD occupies 5-HT2AR with a high affinity and increases both global cerebral blood flow (CBF) and internal carotid artery flow.",
+    "qid": "8add7a35"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42766349",
+    "title": "Targeting the serotonin 1B receptor for the treatment of depression and anxiety.",
+    "line": "Expert opinion We propose prioritized research avenues: PET-based occupancy biomarkers, clinical trials with 5-HT1BR agonists, and exploration of sex and stress dependent effects.",
+    "qid": "5a7f0b4e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "38235248",
+    "title": "Human Cortical Serotonin 2A Receptor Occupancy by Psilocybin Measured Using [&lt;sup&gt;11&lt;/sup&gt;C]MDL 100,907 Dynamic PET and a Resting-State fMRI-Based Brain Parcellation.",
+    "line": "M100,907) and cortical regions of interest (ROIs) derived from resting-state functional connectivity-based brain parcellations in 4 healthy volunteers (2 females) to determine regional occupancy/target engagement of 5-HT 2A receptors after oral administration of a psychoactive dose of psilocybin (10 mg/70 kg).",
+    "qid": "669627ce"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "38235248",
+    "title": "Human Cortical Serotonin 2A Receptor Occupancy by Psilocybin Measured Using [&lt;sup&gt;11&lt;/sup&gt;C]MDL 100,907 Dynamic PET and a Resting-State fMRI-Based Brain Parcellation.",
+    "line": "Average 5-HT 2A receptor occupancy across all ROIs was 39.5% (± 10.9% SD).",
+    "qid": "b93c280a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "38235248",
+    "title": "Human Cortical Serotonin 2A Receptor Occupancy by Psilocybin Measured Using [&lt;sup&gt;11&lt;/sup&gt;C]MDL 100,907 Dynamic PET and a Resting-State fMRI-Based Brain Parcellation.",
+    "line": "Three of the ROIs with greatest occupancy (between 63.12 and 74.72% occupancy) were within the default mode network (subgenual anterior cingulate and bilateral angular gyri).",
+    "qid": "b51d9226"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "38235248",
+    "title": "Human Cortical Serotonin 2A Receptor Occupancy by Psilocybin Measured Using [&lt;sup&gt;11&lt;/sup&gt;C]MDL 100,907 Dynamic PET and a Resting-State fMRI-Based Brain Parcellation.",
+    "line": "These data support further investigation of the relationship between individual differences in the acute and enduring effects of psilocybin and the degree of regional 5-HT 2A receptor occupancy.",
+    "qid": "296b842a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "37783788",
+    "title": "Repeated low doses of psilocybin increase resilience to stress, lower compulsive actions, and strengthen cortical connections to the paraventricular thalamic nucleus in rats.",
+    "line": "Here we establish and validate a psilocybin microdose-like regimen in rats with repeated low doses of psilocybin administration at a dose derived from occupancy at rat brain 5-HT 2A receptors in vivo.",
+    "qid": "31201db0"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30685771",
+    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
+    "line": "We here report for the first time the relationship between intensity of psychedelic effects, cerebral 5-HT2AR occupancy and plasma levels of psilocin in humans.",
+    "qid": "c504fde3"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30685771",
+    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
+    "line": "5-HT2AR occupancy was calculated as the percent change in cerebral 5-HT2AR binding relative to baseline.",
+    "qid": "a8ce9684"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30685771",
+    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
+    "line": "Relations between subjective intensity, 5-HT2AR occupancy, and plasma psilocin levels were modeled using non-linear regression.",
+    "qid": "d04d47a0"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30685771",
+    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
+    "line": "Psilocybin intake resulted in dose-related 5-HT2AR occupancies up to 72%; plasma psilocin levels and 5-HT2AR occupancy conformed to a single-site binding model.",
+    "qid": "a92113c4"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30685771",
+    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
+    "line": "Subjective intensity was correlated with both 5-HT2AR occupancy and psilocin levels as well as questionnaire scores.",
+    "qid": "ea5dd320"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "30685771",
+    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
+    "line": "We report for the first time that intake of psilocybin leads to significant 5-HT2AR occupancy in the human brain, and that both psilocin plasma levels and 5-HT2AR occupancy are closely associated with subjective intensity ratings, strongly supporting that stimulation of 5-HT2AR is a key determinant for the psychedelic experience.",
+    "qid": "0981f977"
+   }
+  ]
+ },
  "quetiapine": {
   "name": "Quetiapine",
   "candidates": [
@@ -5106,6 +5880,37 @@
    }
   ]
  },
+ "reserpine": {
+  "name": "Reserpine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "11333372",
+    "title": "Absolute quantification by positron emission tomography of the endogenous ligand.",
+    "line": "For example, several groups found that the percentage of D2 receptor sites occupied by the endogenous dopamine ranged from 25% to 40% at basal level.",
+    "qid": "d8379f57"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "11333372",
+    "title": "Absolute quantification by positron emission tomography of the endogenous ligand.",
+    "line": "From the data obtained using FLB 457 with baboons, the authors found that approximately 53% of the D2 receptor sites are occupied by dopamine in the striatum and that the free dopamine concentration is approximately 120 nmol/L at basal level.",
+    "qid": "ea377fe7"
+   }
+  ]
+ },
+ "rimegepant": {
+  "name": "Rimegepant",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "31020659",
+    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
+    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
+    "qid": "897a1c4a"
+   }
+  ]
+ },
  "risperidone": {
   "name": "Risperidone",
   "candidates": [
@@ -5178,6 +5983,25 @@
     "title": "Threshold of Dopamine D2/3 Receptor Occupancy for Hyperprolactinemia in Older Patients With Schizophrenia.",
     "line": "The D2/3R occupancy thresholds for hyperprolactinemia were explored using Fisher exact tests.",
     "qid": "e3c3546c"
+   }
+  ]
+ },
+ "rizatriptan": {
+  "name": "Rizatriptan",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
+    "qid": "5226162e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
+    "qid": "f1d9d25e"
    }
   ]
  },
@@ -5614,6 +6438,53 @@
    }
   ]
  },
+ "sibutramine": {
+  "name": "Sibutramine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "19890256",
+    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
+    "line": "Twelve healthy male patients (mean age 41 years) completed a double-blind, placebo-controlled, within-subject crossover investigation of brain SERT occupancy by sibutramine 15 mg daily at steady state.",
+    "qid": "082b028c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "19890256",
+    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
+    "line": "Correlations were measured between occupancy and (i) plasma concentrations of sibutramine, M1 and M2; (ii) appetite suppression. (11)C-DASB PET scans were performed on the HRRT camera.",
+    "qid": "a02d93e7"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "19890256",
+    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
+    "line": "SERT occupancy was modest (mean 30+/-10%), was similar across brain regions, but varied widely across subjects (15-46%).",
+    "qid": "bed4b36b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "19890256",
+    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
+    "line": "Occupancy was correlated positively (p=0.09) with M2 concentration, but not with sibutramine or M1.",
+    "qid": "12842688"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "19890256",
+    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
+    "line": "No significant appetite suppression was seen at <25% occupancy and greatest suppression was associated with highest occupancy (25-46%).",
+    "qid": "0ec5f61e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "19890256",
+    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
+    "line": "However, several subjects with occupancy (36-39%) in the higher range had no appetite suppression.",
+    "qid": "b3774294"
+   }
+  ]
+ },
  "sodium_oxybate": {
   "name": "Sodium Oxybate",
   "candidates": [
@@ -5806,6 +6677,53 @@
    }
   ]
  },
+ "sumatriptan": {
+  "name": "Sumatriptan",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "31135819",
+    "title": "Association Between Sumatriptan Treatment During a Migraine Attack and Central 5-HT1B Receptor Binding.",
+    "line": "Objectives To determine the occupancy of sumatriptan to central 5-HT1B receptors, and to investigate changes in brain serotonin levels during migraine attacks.",
+    "qid": "547ac372"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "31135819",
+    "title": "Association Between Sumatriptan Treatment During a Migraine Attack and Central 5-HT1B Receptor Binding.",
+    "line": "The occupancy of sumatriptan was estimated from the 2 scans before and after sumatriptan administration.",
+    "qid": "04b7e213"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "31135819",
+    "title": "Association Between Sumatriptan Treatment During a Migraine Attack and Central 5-HT1B Receptor Binding.",
+    "line": "Sumatriptan was associated with statistically significantly reduced 5-HT1B receptor binding across pain-modulating regions (mean [SD] binding potential, 1.20 [0.20] vs 1.02 [0.22]; P = .001), corresponding to a mean (SD) drug occupancy rate of 16.0% (5.3%).",
+    "qid": "c6ab68d2"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "31020659",
+    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
+    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
+    "qid": "897a1c4a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
+    "qid": "5226162e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
+    "qid": "f1d9d25e"
+   }
+  ]
+ },
  "thc": {
   "name": "Tetrahydrocannabinol",
   "candidates": [
@@ -5856,6 +6774,46 @@
    }
   ]
  },
+ "tramadol": {
+  "name": "Tramadol",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "24423243",
+    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
+    "line": "However, there has been no report of 5-HT transporter (5-HTT) occupancy by tramadol at clinical doses in humans.",
+    "qid": "6dde8f0c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "24423243",
+    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
+    "line": "In the present study, we investigated 5-HTT occupancy by tramadol in five subjects receiving various doses of tramadol by using positron emission tomography (PET) scanning with the radioligand [11C]DASB.",
+    "qid": "d4b4a442"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "24423243",
+    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
+    "line": "Our data showed that mean 5-HTT occupancies in the thalamus by single doses of tramadol were 34.7% at 50 mg and 50.2% at 100 mg.",
+    "qid": "e1418128"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "24423243",
+    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
+    "line": "The estimated median effective dose (ED50) of tramadol was 98.1 mg, and the plasma concentration was 0.33 μg/ml 2 h after its administration; 5-HTT occupancy by tramadol was dose-dependent.",
+    "qid": "6745b9fe"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "24423243",
+    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
+    "line": "We estimated 5-HTT occupancy at 78.7% upon taking an upper limit dose (400 mg) of tramadol.",
+    "qid": "9147b864"
+   }
+  ]
+ },
  "tranylcypromine": {
   "name": "Tranylcypromine",
   "candidates": [
@@ -5889,6 +6847,37 @@
     "title": "Effects of trihexyphenidyl and L-dopa on brain muscarinic cholinergic receptor binding measured by positron emission tomography.",
     "line": "There was a mean 28% inhibition of K3 values in the brain in the presence of trihexyphenidyl, which was assumed to reflect mAChR occupancy.",
     "qid": "e52ee347"
+   }
+  ]
+ },
+ "tropisetron": {
+  "name": "Tropisetron",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "23430308",
+    "title": "Occupancy of α7 Nicotinic Acetylcholine Receptors in the Brain by Tropisetron: A Positron Emission Tomography Study Using [(11)C]CHIBA-1001 in Healthy Human Subjects.",
+    "line": "In the present study, we evaluated the receptor occupancy in the human brain after a single oral administration of tropisetron and ondansetron using [(11)C]CHIBA-1001 and PET.",
+    "qid": "53236971"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "23430308",
+    "title": "Occupancy of α7 Nicotinic Acetylcholine Receptors in the Brain by Tropisetron: A Positron Emission Tomography Study Using [(11)C]CHIBA-1001 in Healthy Human Subjects.",
+    "line": "Therefore, [(11)C]CHIBA-1001 may be a useful PET radioligand to measure the occupancy of α7-nAChRs in the human brain.",
+    "qid": "ce4de549"
+   }
+  ]
+ },
+ "ubrogepant": {
+  "name": "Ubrogepant",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "31020659",
+    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
+    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
+    "qid": "897a1c4a"
    }
   ]
  },
@@ -6204,6 +7193,18 @@
    }
   ]
  },
+ "yohimbine": {
+  "name": "Yohimbine",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "34224852",
+    "title": "Modeling [<sup>11</sup>C]yohimbine PET human brain kinetics with test-retest reliability, competition sensitivity studies and search for a suitable reference region.",
+    "line": "Conclusion The results add experimental support for the suitability of [ 11 C]yohimbine PET in the quantitative assessment of α2-ARs occupancy in vivo in the human brain.",
+    "qid": "6117b309"
+   }
+  ]
+ },
  "ziprasidone": {
   "name": "Ziprasidone",
   "candidates": [
@@ -6353,6 +7354,46 @@
     "title": "Predicting dopamine D₂ receptor occupancy from plasma levels of antipsychotic drugs: a systematic review and pooled analysis.",
     "line": "All data points for each antipsychotic were fit to a one-site binding model to estimate the total plasma concentration of each antipsychotic associated with a 50% occupancy (ED₅₀) of brain D₂ receptors.",
     "qid": "02c19bca"
+   }
+  ]
+ },
+ "zolmitriptan": {
+  "name": "Zolmitriptan",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "23430984",
+    "title": "A PET study with [11C]AZ10419369 to determine brain 5-HT1B receptor occupancy of zolmitriptan in healthy male volunteers.",
+    "line": "Aim To investigate the occupancy at brain 5-hydroxytryptamine (5-HT) 1B receptors in human subjects after administration of the antimigraine drug zolmitriptan.",
+    "qid": "8cdfdc90"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "23430984",
+    "title": "A PET study with [11C]AZ10419369 to determine brain 5-HT1B receptor occupancy of zolmitriptan in healthy male volunteers.",
+    "line": "Results After administration of 10 mg zolmitriptan, mean receptor occupancy was 4-5%.",
+    "qid": "13c05ec1"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "23430984",
+    "title": "A PET study with [11C]AZ10419369 to determine brain 5-HT1B receptor occupancy of zolmitriptan in healthy male volunteers.",
+    "line": "Conclusion This is the first demonstration of CNS 5-HT1B receptor occupancy of a triptan.",
+    "qid": "636cd647"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
+    "qid": "5226162e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "25488888",
+    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
+    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
+    "qid": "f1d9d25e"
    }
   ]
  },
@@ -6508,1047 +7549,6 @@
     "title": "Central D2 receptor occupancy and effects of zuclopenthixol acetate in humans.",
     "line": "Extrapolation of data to a clinical dose interval indicates that 50-150 mg ZPTA should induce very high D2 receptor occupancy lasting several days after injection.",
     "qid": "3328b16e"
-   }
-  ]
- },
- "reserpine": {
-  "name": "Reserpine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "11333372",
-    "title": "Absolute quantification by positron emission tomography of the endogenous ligand.",
-    "line": "For example, several groups found that the percentage of D2 receptor sites occupied by the endogenous dopamine ranged from 25% to 40% at basal level.",
-    "qid": "d8379f57"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "11333372",
-    "title": "Absolute quantification by positron emission tomography of the endogenous ligand.",
-    "line": "From the data obtained using FLB 457 with baboons, the authors found that approximately 53% of the D2 receptor sites are occupied by dopamine in the striatum and that the free dopamine concentration is approximately 120 nmol/L at basal level.",
-    "qid": "ea377fe7"
-   }
-  ]
- },
- "ethanol": {
-  "name": "Ethanol",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "35218059",
-    "title": "High-yielding, automated radiosynthesis of [<sup>11</sup> C]martinostat using [<sup>11</sup> C]methyl triflate.",
-    "line": "Histone deacetylases (HDACs) mediate epigenetic mechanisms implicated in a broad range of central nervous system dysfunction, including neurodegenerative diseases and neuropsychiatric disorders. [ 11 C]Martinostat allows in vivo quantification of class I/IIb HDACs and may be useful for the quantification of drug-occupancy relationship, facilitating drug development for disease modifying therapies.",
-    "qid": "5e7b2ec4"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26628406",
-    "title": "Receptor Occupancy of the κ-Opioid Antagonist LY2456302 Measured with Positron Emission Tomography and the Novel Radiotracer 11C-LY2795050.",
-    "line": "Based on the pharmacokinetic (PK)-RO model, the rmax and IC50 of LY2456302 were estimated as 93% and 0.58 ng/ml to 0.65 ng/ml, respectively.",
-    "qid": "9fb58675"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "26628406",
-    "title": "Receptor Occupancy of the κ-Opioid Antagonist LY2456302 Measured with Positron Emission Tomography and the Novel Radiotracer 11C-LY2795050.",
-    "line": "Assuming that rmax is 100%, IC50 was estimated as 0.83 ng/ml.",
-    "qid": "2ecfaa15"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "24263088",
-    "title": "(11)C-MK-8278 PET as a tool for pharmacodynamic brain occupancy of histamine 3 receptor inverse agonists.",
-    "line": "Methods Using PET and a novel high-affinity and selective radioligand (11)C-MK-8278, we studied the tracer biodistribution, quantification, and brain H3 receptor occupancy (RO) of MK-0249 and MK-3134, 2 potential IA drugs targeting cerebral H3 receptors, in 6 healthy male subjects (age, 19-40 y).",
-    "qid": "d4b75c47"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "24263088",
-    "title": "(11)C-MK-8278 PET as a tool for pharmacodynamic brain occupancy of histamine 3 receptor inverse agonists.",
-    "line": "Conclusion (11)C-MK-8278 is a useful novel PET radioligand for determination of human cerebral H3 receptor binding and allows highly reproducible in vivo brain occupancy of H3-targeting drugs, hereby enabling the evaluation of novel compounds in early development to select doses and schedules.",
-    "qid": "18ac7f6f"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "19770002",
-    "title": "Preclinical and clinical pharmacology of the GABAA receptor alpha5 subtype-selective inverse agonist alpha5IA.",
-    "line": "Although this precluded it from being dosed to humans over prolonged periods of time, alpha5IA is, nevertheless, well tolerated in young and elderly subjects up to a dose of 6mg in multiple-dose studies and gives a plasma EC(50) for alpha5IA occupancy measured using [(11)C]flumazenil PET of 10ng/mL.",
-    "qid": "ef177591"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "2505772",
-    "title": "Phospholipase D in homogenates from HL-60 granulocytes: implications of calcium and G protein control.",
-    "line": "Occupancy of chemotactic peptide receptors leads to rapid initiation of phospholipase D (PLD) activity in intact dimethylsulfoxide-differentiated HL-60 granulocytes (Pai, J.-K, Siegel, M.I., Egan, R.W., and Billah, M.M. (1988) J.",
-    "qid": "a1c981d6"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "1314112",
-    "title": "Thrombin stimulation of human endothelial cell phospholipase D activity. Regulation by phospholipase C, protein kinase C, and cyclic adenosine 3'5'-monophosphate.",
-    "line": "In this model of PLD activation, alpha-thrombin receptor occupancy leads to the breakdown of phosphatidylinositol 4,5-bisphosphate catalyzed by phospholipase C producing the Ca2+ secretagogue IP3 and DAG.(ABSTRACT TRUNCATED AT 400 WORDS)",
-    "qid": "2067cbbe"
-   }
-  ]
- },
- "nabilone": {
-  "name": "Nabilone",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "42269696",
-    "title": "Therapeutic Drug Monitoring of Cannabinoids: Therapeutic Reference Ranges for Delta-9-tetrahydrocannabinol in Medical Cannabis, Nabiximols, Dronabinol and Nabilone.",
-    "line": "Studies reporting blood concentrations and clinical effects/adverse effects or assessing cannabinoid receptors 1 and 2 occupancy were selected through a systematic literature search in the MEDLINE database via PubMed.",
-    "qid": "d04f861e"
-   }
-  ]
- },
- "morphine": {
-  "name": "Morphine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "25637376",
-    "title": "Determining pharmacological selectivity of the kappa opioid receptor antagonist LY2456302 using pupillometry as a translational biomarker in rat and human.",
-    "line": "Results In rats, morphine-induced mydriasis was completely blocked by the nonselective opioid receptor antagonist naloxone (3mg/kg, which produced 90% mu opioid receptor occupancy), while 100 and 300 mg/kg LY2456302 (which produced 56% and 87% mu opioid receptor occupancy, respectively) only partially blocked morphine-induced mydriasis.",
-    "qid": "a9578c1b"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "23638492",
-    "title": "(20R)-4,5-α-Epoxy-6-(2-[18F])fluoroethoxy)-3-hydroxy-α,17-dimethyl-α-(2-phenyleth-1-yl)-6,14-ethenomorphinan-7-methanol",
-    "line": "However, pharmacological studies in humans (17) and rats (18) have demonstrated minimal competition between the high-efficacy agonists and the non-subtype–selective antagonist radioligand [11C]DPN, which limits the use of [11C]DPN PET to monitor in vivo occupancy (20R). -4,5-α-Epoxy-17-methyl-3-hydroxy-6-methoxy-α,17-dimethyl-α-(2-phenylethyl)-6,14-ethenomorphinan-7-methanol (PEO) has been found to be a highly potent opioid receptor agonist (19). [6-O-methyl-11C]PEO ([11C]PEO) was evaluated for use with PET imaging of opioid receptors in rats, and the agent showed specific accumulation in the striatum, thalamus, and frontal cortex.",
-    "qid": "514b8e45"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "20641482",
-    "title": "(20R)-4,5-α-Epoxy-17-methyl-3-hydroxy-6-[11C]methoxy-α,17-dimethyl-α-(2-phenylethyl)-6,14-ethenomorphinan-7-methanol",
-    "line": "However, pharmacological studies in humans (17) and rats (18) demonstrated minimal competition between the high-efficacy agonists and the non-subtype–selective antagonist radioligand [11C]DPN, which limits the use of [11C]DPN PET to monitor in vivo occupancy. (20R)-4,5-α-Epoxy-17-methyl-3-hydroxy-6-methoxy-α,17-dimethyl-α-(2-phenylethyl)-6,14-ethenomorphinan-7-methanol (PEO) was found to be a highly potent opioid receptor agonist (19). [6-O-methyl-11C]PEO ([11C]PEO) has been evaluated for PET imaging of opioid receptors in rats.",
-    "qid": "f220f439"
-   }
-  ]
- },
- "tramadol": {
-  "name": "Tramadol",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "24423243",
-    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
-    "line": "However, there has been no report of 5-HT transporter (5-HTT) occupancy by tramadol at clinical doses in humans.",
-    "qid": "6dde8f0c"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "24423243",
-    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
-    "line": "In the present study, we investigated 5-HTT occupancy by tramadol in five subjects receiving various doses of tramadol by using positron emission tomography (PET) scanning with the radioligand [11C]DASB.",
-    "qid": "d4b4a442"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "24423243",
-    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
-    "line": "Our data showed that mean 5-HTT occupancies in the thalamus by single doses of tramadol were 34.7% at 50 mg and 50.2% at 100 mg.",
-    "qid": "e1418128"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "24423243",
-    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
-    "line": "The estimated median effective dose (ED50) of tramadol was 98.1 mg, and the plasma concentration was 0.33 μg/ml 2 h after its administration; 5-HTT occupancy by tramadol was dose-dependent.",
-    "qid": "6745b9fe"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "24423243",
-    "title": "Occupancy of serotonin transporter by tramadol: a positron emission tomography study with [11C]DASB.",
-    "line": "We estimated 5-HTT occupancy at 78.7% upon taking an upper limit dose (400 mg) of tramadol.",
-    "qid": "9147b864"
-   }
-  ]
- },
- "oxycodone": {
-  "name": "Oxycodone",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "35543868",
-    "title": "Current Perspectives on Selective Dopamine D&lt;sub&gt;3&lt;/sub&gt; Receptor Antagonists/Partial Agonists as Pharmacotherapeutics for Opioid and Psychostimulant Use Disorders.",
-    "line": "The availability of PET ligands to assess clinically relevant receptor occupancy by selective D 3 R antagonists/partial agonists, the definition of reliable dosing, and the prospect of using human laboratory models may further guide the design of clinical proof of concept studies.",
-    "qid": "2fddc2b7"
-   }
-  ]
- },
- "fentanyl": {
-  "name": "Fentanyl",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "40341091",
-    "title": "[&lt;sup&gt;11&lt;/sup&gt;C]Carfentanil PET Whole-Body Imaging of μ-Opioid Receptors: A First in-Human Study.",
-    "line": "Women showed greater receptor occupancy in the thalamus, amygdala, hippocampus, and frontal and temporal lobes and a greater naloxone-induced reduction in thalamic MOR availability than men ( P Conclusion: [ 11 C]carfentanil whole-body PET scans are useful for understanding MOR physiology under both baseline and blocking conditions.",
-    "qid": "29b50a60"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25637376",
-    "title": "Determining pharmacological selectivity of the kappa opioid receptor antagonist LY2456302 using pupillometry as a translational biomarker in rat and human.",
-    "line": "Results In rats, morphine-induced mydriasis was completely blocked by the nonselective opioid receptor antagonist naloxone (3mg/kg, which produced 90% mu opioid receptor occupancy), while 100 and 300 mg/kg LY2456302 (which produced 56% and 87% mu opioid receptor occupancy, respectively) only partially blocked morphine-induced mydriasis.",
-    "qid": "a9578c1b"
-   }
-  ]
- },
- "hydromorphone": {
-  "name": "Hydromorphone",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "16950210",
-    "title": "Buprenorphine duration of action: mu-opioid receptor availability and pharmacokinetic and behavioral indices.",
-    "line": "Conclusions Together with our previous findings, it appears that microOR availability predicts changes in pharmacokinetic and pharmacodynamic measures and that about 50%-60% BUP occupancy is required for adequate withdrawal symptom suppression (in the absence of other opioids) and HYD blockade.",
-    "qid": "d7e29b96"
-   }
-  ]
- },
- "heroin": {
-  "name": "Heroin",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "16950210",
-    "title": "Buprenorphine duration of action: mu-opioid receptor availability and pharmacokinetic and behavioral indices.",
-    "line": "Conclusions Together with our previous findings, it appears that microOR availability predicts changes in pharmacokinetic and pharmacodynamic measures and that about 50%-60% BUP occupancy is required for adequate withdrawal symptom suppression (in the absence of other opioids) and HYD blockade.",
-    "qid": "d7e29b96"
-   }
-  ]
- },
- "psilocybin": {
-  "name": "Psilocybin",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "42864445",
-    "title": "Investigating molecular and hemodynamic effects of LSD in the human brain.",
-    "line": "Here we show that LSD occupies 5-HT2AR with a high affinity and increases both global cerebral blood flow (CBF) and internal carotid artery flow.",
-    "qid": "8add7a35"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "42766349",
-    "title": "Targeting the serotonin 1B receptor for the treatment of depression and anxiety.",
-    "line": "Expert opinion We propose prioritized research avenues: PET-based occupancy biomarkers, clinical trials with 5-HT1BR agonists, and exploration of sex and stress dependent effects.",
-    "qid": "5a7f0b4e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "38235248",
-    "title": "Human Cortical Serotonin 2A Receptor Occupancy by Psilocybin Measured Using [&lt;sup&gt;11&lt;/sup&gt;C]MDL 100,907 Dynamic PET and a Resting-State fMRI-Based Brain Parcellation.",
-    "line": "M100,907) and cortical regions of interest (ROIs) derived from resting-state functional connectivity-based brain parcellations in 4 healthy volunteers (2 females) to determine regional occupancy/target engagement of 5-HT 2A receptors after oral administration of a psychoactive dose of psilocybin (10 mg/70 kg).",
-    "qid": "669627ce"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "38235248",
-    "title": "Human Cortical Serotonin 2A Receptor Occupancy by Psilocybin Measured Using [&lt;sup&gt;11&lt;/sup&gt;C]MDL 100,907 Dynamic PET and a Resting-State fMRI-Based Brain Parcellation.",
-    "line": "Average 5-HT 2A receptor occupancy across all ROIs was 39.5% (± 10.9% SD).",
-    "qid": "b93c280a"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "38235248",
-    "title": "Human Cortical Serotonin 2A Receptor Occupancy by Psilocybin Measured Using [&lt;sup&gt;11&lt;/sup&gt;C]MDL 100,907 Dynamic PET and a Resting-State fMRI-Based Brain Parcellation.",
-    "line": "Three of the ROIs with greatest occupancy (between 63.12 and 74.72% occupancy) were within the default mode network (subgenual anterior cingulate and bilateral angular gyri).",
-    "qid": "b51d9226"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "38235248",
-    "title": "Human Cortical Serotonin 2A Receptor Occupancy by Psilocybin Measured Using [&lt;sup&gt;11&lt;/sup&gt;C]MDL 100,907 Dynamic PET and a Resting-State fMRI-Based Brain Parcellation.",
-    "line": "These data support further investigation of the relationship between individual differences in the acute and enduring effects of psilocybin and the degree of regional 5-HT 2A receptor occupancy.",
-    "qid": "296b842a"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "37783788",
-    "title": "Repeated low doses of psilocybin increase resilience to stress, lower compulsive actions, and strengthen cortical connections to the paraventricular thalamic nucleus in rats.",
-    "line": "Here we establish and validate a psilocybin microdose-like regimen in rats with repeated low doses of psilocybin administration at a dose derived from occupancy at rat brain 5-HT 2A receptors in vivo.",
-    "qid": "31201db0"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30685771",
-    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
-    "line": "We here report for the first time the relationship between intensity of psychedelic effects, cerebral 5-HT2AR occupancy and plasma levels of psilocin in humans.",
-    "qid": "c504fde3"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30685771",
-    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
-    "line": "5-HT2AR occupancy was calculated as the percent change in cerebral 5-HT2AR binding relative to baseline.",
-    "qid": "a8ce9684"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30685771",
-    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
-    "line": "Relations between subjective intensity, 5-HT2AR occupancy, and plasma psilocin levels were modeled using non-linear regression.",
-    "qid": "d04d47a0"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30685771",
-    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
-    "line": "Psilocybin intake resulted in dose-related 5-HT2AR occupancies up to 72%; plasma psilocin levels and 5-HT2AR occupancy conformed to a single-site binding model.",
-    "qid": "a92113c4"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30685771",
-    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
-    "line": "Subjective intensity was correlated with both 5-HT2AR occupancy and psilocin levels as well as questionnaire scores.",
-    "qid": "ea5dd320"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30685771",
-    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels.",
-    "line": "We report for the first time that intake of psilocybin leads to significant 5-HT2AR occupancy in the human brain, and that both psilocin plasma levels and 5-HT2AR occupancy are closely associated with subjective intensity ratings, strongly supporting that stimulation of 5-HT2AR is a key determinant for the psychedelic experience.",
-    "qid": "0981f977"
-   }
-  ]
- },
- "phencyclidine": {
-  "name": "Phencyclidine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "38049583",
-    "title": "Activation of prefrontal parvalbumin interneurons ameliorates working memory deficit even under clinically comparable antipsychotic treatment in a mouse model of schizophrenia.",
-    "line": "Continuous administration of olanzapine, which achieved a sustained therapeutic window of dopamine D2 receptor occupancy (60-80%) in the striatum, did not ameliorate these synaptic abnormalities and working memory deficit in the chronic PCP-treated mice.",
-    "qid": "714348a3"
-   }
-  ]
- },
- "brivaracetam": {
-  "name": "Brivaracetam",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "30924924",
-    "title": "A single-center, open-label positron emission tomography study to evaluate brivaracetam and levetiracetam synaptic vesicle glycoprotein 2A binding in healthy volunteers.",
-    "line": "Half-saturation concentrations (IC 50 ) were determined from calculated SO.",
-    "qid": "6a9a364c"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30924924",
-    "title": "A single-center, open-label positron emission tomography study to evaluate brivaracetam and levetiracetam synaptic vesicle glycoprotein 2A binding in healthy volunteers.",
-    "line": "The IC 50 of BRV (0.46 μg/mL) was 8.7-fold lower than of LEV (4.02 μg/mL).",
-    "qid": "4babaa7b"
-   }
-  ]
- },
- "levodopa": {
-  "name": "Levodopa",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "30253174",
-    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
-    "line": "The present study aimed to calculate occupancy rates of A 2A Rs by administrating istradefylline 20 mg or 40 mg, which is the currently approved dose for PD in Japan.",
-    "qid": "962de191"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30253174",
-    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
-    "line": "Maximal A 2A R occupancy and ED 50 were estimated by modeling the dose-occupancy curves.",
-    "qid": "9fe4313c"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30253174",
-    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
-    "line": "Maximal A 2A R occupancy and ED 50 were 93.5% and 28.6 mg in the ventral striatum, 69.5% and 10.8 mg in the caudate, and 66.8% and 14.8 mg in the putamen, respectively.",
-    "qid": "27961314"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30253174",
-    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
-    "line": "A sufficient occupancy of A 2A Rs could be obtained by administrating the approved dose of istradefylline.",
-    "qid": "b3631e1c"
-   }
-  ]
- },
- "carbidopa": {
-  "name": "Carbidopa",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "10348466",
-    "title": "Effect of treatment with L-dopa/carbidopa or L-selegiline on striatal dopamine transporter SPECT imaging with [123I]beta-CIT.",
-    "line": "Comparison of scans 2 and 3 provided a measure of drug occupancy of the [123I]beta-CIT binding site; comparison of scans 1 and 2 provided a measure of both up- or downregulation of DAT levels and drug occupancy following subchronic drug treatment.",
-    "qid": "7975dc35"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "10348466",
-    "title": "Effect of treatment with L-dopa/carbidopa or L-selegiline on striatal dopamine transporter SPECT imaging with [123I]beta-CIT.",
-    "line": "These results suggest that typical clinical doses of L-dopa/carbidopa and L-selegiline do not induce significant occupancy of the [123I]beta-CIT binding site and that 4-6 weeks of treatment causes no significant modulation of DAT levels.",
-    "qid": "c592bc84"
-   }
-  ]
- },
- "benserazide": {
-  "name": "Benserazide",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "8579768",
-    "title": "Effects of trihexyphenidyl and L-dopa on brain muscarinic cholinergic receptor binding measured by positron emission tomography.",
-    "line": "There was a mean 28% inhibition of K3 values in the brain in the presence of trihexyphenidyl, which was assumed to reflect mAChR occupancy.",
-    "qid": "e52ee347"
-   }
-  ]
- },
- "istradefylline": {
-  "name": "Istradefylline",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "30253174",
-    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
-    "line": "The present study aimed to calculate occupancy rates of A 2A Rs by administrating istradefylline 20 mg or 40 mg, which is the currently approved dose for PD in Japan.",
-    "qid": "962de191"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30253174",
-    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
-    "line": "Maximal A 2A R occupancy and ED 50 were estimated by modeling the dose-occupancy curves.",
-    "qid": "9fe4313c"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30253174",
-    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
-    "line": "Maximal A 2A R occupancy and ED 50 were 93.5% and 28.6 mg in the ventral striatum, 69.5% and 10.8 mg in the caudate, and 66.8% and 14.8 mg in the putamen, respectively.",
-    "qid": "27961314"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "30253174",
-    "title": "Occupancy of adenosine A<sub>2A</sub> receptors by istradefylline in patients with Parkinson's disease using <sup>11</sup>C-preladenant PET.",
-    "line": "A sufficient occupancy of A 2A Rs could be obtained by administrating the approved dose of istradefylline.",
-    "qid": "b3631e1c"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25082853",
-    "title": "Adenosine 2A receptor occupancy by tozadenant and preladenant in rhesus monkeys.",
-    "line": "We developed a new A(2A) PET radiotracer, (18)F-MNI-444, and used it to investigate the relationship between plasma levels and A(2A) occupancy by preladenant and tozadenant in nonhuman primates (NHP).",
-    "qid": "76ce512a"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25082853",
-    "title": "Adenosine 2A receptor occupancy by tozadenant and preladenant in rhesus monkeys.",
-    "line": "Human pharmacokinetic parameters for tozadenant and preladenant were used to predict A(2A) occupancy in humans, based on median effective concentration (EC(50)) values estimated from the NHP PET measurements.",
-    "qid": "c7eaf094"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25082853",
-    "title": "Adenosine 2A receptor occupancy by tozadenant and preladenant in rhesus monkeys.",
-    "line": "Pharmacokinetic modeling predicted that tozadenant and preladenant may have different profiles of A(2A) receptor occupancy in humans.",
-    "qid": "82319351"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25082853",
-    "title": "Adenosine 2A receptor occupancy by tozadenant and preladenant in rhesus monkeys.",
-    "line": "Assuming that EC(50) in humans is similar to that in NHP, it appears that tozadenant will provide a more sustained A(2A) receptor occupancy than preladenant in humans at clinically tested doses.",
-    "qid": "d69d0629"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "18566974",
-    "title": "Positron emission tomography analysis of [11C]KW-6002 binding to human and rat adenosine A2A receptors in the brain.",
-    "line": "The objectives of this study were to investigate the regional binding of the novel positron emission tomography tracer [(11)C]KW-6002 in the healthy human brain and the rat brain, along with receptor occupancy by cold KW-6002 at varying doses in human.",
-    "qid": "8873ed7f"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "18566974",
-    "title": "Positron emission tomography analysis of [11C]KW-6002 binding to human and rat adenosine A2A receptors in the brain.",
-    "line": "Over 90% receptor occupancy was achieved with daily oral doses of greater than 5 mg.",
-    "qid": "41b065b8"
-   }
-  ]
- },
- "sumatriptan": {
-  "name": "Sumatriptan",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "31135819",
-    "title": "Association Between Sumatriptan Treatment During a Migraine Attack and Central 5-HT1B Receptor Binding.",
-    "line": "Objectives To determine the occupancy of sumatriptan to central 5-HT1B receptors, and to investigate changes in brain serotonin levels during migraine attacks.",
-    "qid": "547ac372"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "31135819",
-    "title": "Association Between Sumatriptan Treatment During a Migraine Attack and Central 5-HT1B Receptor Binding.",
-    "line": "The occupancy of sumatriptan was estimated from the 2 scans before and after sumatriptan administration.",
-    "qid": "04b7e213"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "31135819",
-    "title": "Association Between Sumatriptan Treatment During a Migraine Attack and Central 5-HT1B Receptor Binding.",
-    "line": "Sumatriptan was associated with statistically significantly reduced 5-HT1B receptor binding across pain-modulating regions (mean [SD] binding potential, 1.20 [0.20] vs 1.02 [0.22]; P = .001), corresponding to a mean (SD) drug occupancy rate of 16.0% (5.3%).",
-    "qid": "c6ab68d2"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "31020659",
-    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
-    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
-    "qid": "897a1c4a"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
-    "qid": "5226162e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
-    "qid": "f1d9d25e"
-   }
-  ]
- },
- "rizatriptan": {
-  "name": "Rizatriptan",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
-    "qid": "5226162e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
-    "qid": "f1d9d25e"
-   }
-  ]
- },
- "erenumab": {
-  "name": "Erenumab",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "31020659",
-    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
-    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
-    "qid": "897a1c4a"
-   }
-  ]
- },
- "rimegepant": {
-  "name": "Rimegepant",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "31020659",
-    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
-    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
-    "qid": "897a1c4a"
-   }
-  ]
- },
- "fenfluramine": {
-  "name": "Fenfluramine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "21484884",
-    "title": "Assessing the sensitivity of [¹¹C]p943, a novel 5-HT1B radioligand, to endogenous serotonin release.",
-    "line": "Fenfluramine-induced changes in 5-HT(1B) occupancy were compared to those obtained by self-block with unlabeled P943.",
-    "qid": "f13bf604"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "21484884",
-    "title": "Assessing the sensitivity of [¹¹C]p943, a novel 5-HT1B radioligand, to endogenous serotonin release.",
-    "line": "Receptor occupancy by the low dose of fenfluramine (1 mg/kg) in the baboons was 25 and 29% and by the high dose of fenfluramine (5 mg/kg) in the rhesus macaque was 42%.",
-    "qid": "08e64579"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "21484884",
-    "title": "Assessing the sensitivity of [¹¹C]p943, a novel 5-HT1B radioligand, to endogenous serotonin release.",
-    "line": "Receptor occupancy by P943 (0.2 mg/kg) was 68 and 86% in the baboons.",
-    "qid": "35a7355d"
-   }
-  ]
- },
- "ephedrine": {
-  "name": "Ephedrine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "35711596",
-    "title": "Effect of DL-Methylephedrine on Dopamine Transporter Using Positron Emission Tomography With [<sup>18</sup>F]FE-PE2I.",
-    "line": "Objectives The purpose of this study was to evaluate DAT occupancy by a single oral administration of a daily dose of dl-methylephedrine using positron emission tomography (PET) with [ 18 F]FE-PE2I to characterize its stimulatory effect on the central nervous system.",
-    "qid": "0f450f2e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "35711596",
-    "title": "Effect of DL-Methylephedrine on Dopamine Transporter Using Positron Emission Tomography With [<sup>18</sup>F]FE-PE2I.",
-    "line": "Mean DAT occupancy in the caudate was 4.4% for dl-methylephedrine and 1.2% for placebo.",
-    "qid": "4773c76e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "35711596",
-    "title": "Effect of DL-Methylephedrine on Dopamine Transporter Using Positron Emission Tomography With [<sup>18</sup>F]FE-PE2I.",
-    "line": "Mean DAT occupancy in the putamen was 3.6% for dl-methylephedrine and 0.5% for placebo.",
-    "qid": "55ac71c6"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "35711596",
-    "title": "Effect of DL-Methylephedrine on Dopamine Transporter Using Positron Emission Tomography With [<sup>18</sup>F]FE-PE2I.",
-    "line": "Conclusion In this study, the urinary concentration of dl-methylephedrine (13.9 μg/mL) was higher than the prohibited reference value (10.0 μg/mL), and there was no significant difference in DAT occupancy between dl-methylephedrine and placebo.",
-    "qid": "800b4e89"
-   }
-  ]
- },
- "pseudoephedrine": {
-  "name": "Pseudoephedrine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "39242643",
-    "title": "A randomized placebo controlled trial demonstrates the effect of dl-methylephedrine on brain functions is weaker than that of pseudoephedrine.",
-    "line": "The urinary concentration of dl-methylephedrine (12.7 µg/mL) exceeded the prohibited concentration (10 µg/mL), but the DAT occupancy with dl-methylephedrine (6.1%) did not differ (p = 0.92) from that with placebo (6.2%).",
-    "qid": "83c6f181"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "39242643",
-    "title": "A randomized placebo controlled trial demonstrates the effect of dl-methylephedrine on brain functions is weaker than that of pseudoephedrine.",
-    "line": "By contrast, although the urinary concentration of pseudoephedrine (144.8 µg/mL) was below the prohibited concentration (150 μg/mL), DAT occupancy with pseudoephedrine was 18.4%, which was higher than that with placebo (p = 0.009).",
-    "qid": "21c772ec"
-   }
-  ]
- },
- "sibutramine": {
-  "name": "Sibutramine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "19890256",
-    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
-    "line": "Twelve healthy male patients (mean age 41 years) completed a double-blind, placebo-controlled, within-subject crossover investigation of brain SERT occupancy by sibutramine 15 mg daily at steady state.",
-    "qid": "082b028c"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "19890256",
-    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
-    "line": "Correlations were measured between occupancy and (i) plasma concentrations of sibutramine, M1 and M2; (ii) appetite suppression. (11)C-DASB PET scans were performed on the HRRT camera.",
-    "qid": "a02d93e7"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "19890256",
-    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
-    "line": "SERT occupancy was modest (mean 30+/-10%), was similar across brain regions, but varied widely across subjects (15-46%).",
-    "qid": "bed4b36b"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "19890256",
-    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
-    "line": "Occupancy was correlated positively (p=0.09) with M2 concentration, but not with sibutramine or M1.",
-    "qid": "12842688"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "19890256",
-    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
-    "line": "No significant appetite suppression was seen at <25% occupancy and greatest suppression was associated with highest occupancy (25-46%).",
-    "qid": "0ec5f61e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "19890256",
-    "title": "Brain serotonin transporter occupancy by oral sibutramine dosed to steady state: a PET study using (11)C-DASB in healthy humans.",
-    "line": "However, several subjects with occupancy (36-39%) in the higher range had no appetite suppression.",
-    "qid": "b3774294"
-   }
-  ]
- },
- "yohimbine": {
-  "name": "Yohimbine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "34224852",
-    "title": "Modeling [<sup>11</sup>C]yohimbine PET human brain kinetics with test-retest reliability, competition sensitivity studies and search for a suitable reference region.",
-    "line": "Conclusion The results add experimental support for the suitability of [ 11 C]yohimbine PET in the quantitative assessment of α2-ARs occupancy in vivo in the human brain.",
-    "qid": "6117b309"
-   }
-  ]
- },
- "etifoxine": {
-  "name": "Etifoxine",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "35524344",
-    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
-    "line": "We conclude that oral XBD173 dosing at 90 mg once daily will achieve pharmacologically relevant TSPO occupancy.",
-    "qid": "9affe8a1"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "35524344",
-    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
-    "line": "However, the occupancy is too low for TSPO mediated effects after oral dosing of etifoxine at 50 mg 3 times daily.",
-    "qid": "a0ca423e"
-   }
-  ]
- },
- "palonosetron": {
-  "name": "Palonosetron",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "30685793",
-    "title": "Timing flexibility of oral NEPA, netupitant-palonosetron combination, administration for the prevention of chemotherapy-induced nausea and vomiting (CINV).",
-    "line": "Methods NK 1 receptor occupancy (NK 1 RO) time course in the brain was determined using positron emission tomography; netupitant and palonosetron plasma concentration-time profiles were described by pharmacokinetic (PK) models; and the rate, extent, and duration of RO by netupitant and palonosetron were predicted by pharmacodynamic modeling.",
-    "qid": "4d28f753"
-   }
-  ]
- },
- "tropisetron": {
-  "name": "Tropisetron",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "23430308",
-    "title": "Occupancy of α7 Nicotinic Acetylcholine Receptors in the Brain by Tropisetron: A Positron Emission Tomography Study Using [(11)C]CHIBA-1001 in Healthy Human Subjects.",
-    "line": "In the present study, we evaluated the receptor occupancy in the human brain after a single oral administration of tropisetron and ondansetron using [(11)C]CHIBA-1001 and PET.",
-    "qid": "53236971"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "23430308",
-    "title": "Occupancy of α7 Nicotinic Acetylcholine Receptors in the Brain by Tropisetron: A Positron Emission Tomography Study Using [(11)C]CHIBA-1001 in Healthy Human Subjects.",
-    "line": "Therefore, [(11)C]CHIBA-1001 may be a useful PET radioligand to measure the occupancy of α7-nAChRs in the human brain.",
-    "qid": "ce4de549"
-   }
-  ]
- },
- "aprepitant": {
-  "name": "Aprepitant",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "42701103",
-    "title": "Netupitant versus aprepitant: model-predicted neurokinin-1 receptor occupancy and implications for long-delayed nausea and vomiting prevention.",
-    "line": "We used pharmacokinetic/pharmacodynamic (PK/PD) modeling to estimate the NK 1 receptor occupancy (RO), a proxy for clinical efficacy, for up to 20 days after a single 300 mg dose of oral netupitant, 3-day oral aprepitant (125 mg on day 1; 80 mg on days 2-3), or a single 165 mg dose of oral aprepitant.",
-    "qid": "1ea5856d"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "42701103",
-    "title": "Netupitant versus aprepitant: model-predicted neurokinin-1 receptor occupancy and implications for long-delayed nausea and vomiting prevention.",
-    "line": "Thereafter, RO declined more gradually with netupitant (76%, 70%, 60%, and 21% on days 5, 7, 10, and 20, respectively) than with 3-day aprepitant (81%, 39%, 3%, and negligible) or single-dose aprepitant (45%, 10%, 1 RO (EC 50 ) through day 10, whereas aprepitant concentrations fell below the EC 50 by ~ days 7 and 5 after repeated and single dosing, respectively.",
-    "qid": "7813e589"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "28753469",
-    "title": "NK1 receptor antagonists for depression: Why a validated concept was abandoned.",
-    "line": "In PET studies, doses of 80 and 160mg achieved a high level (~ 90%) of occupancy of NK1 receptors in the human brain and were selected for Phase III.",
-    "qid": "8f5496b7"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "28753469",
-    "title": "NK1 receptor antagonists for depression: Why a validated concept was abandoned.",
-    "line": "However, subsequent studies with other compounds showed that a higher level of NK1 receptor occupancy (100%) was required for antidepressant efficacy.",
-    "qid": "bda3d5ee"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25609595",
-    "title": "Quantification of central substance P receptor occupancy by aprepitant using small animal positron emission tomography.",
-    "line": "Methods Here, we applied small animal positron emission tomography (PET) and a radioligand for NK-1 receptors ([(18)F]FE-SPA-RQ) for measuring occupancies of these receptors by a selective antagonist (aprepitant) in order to examine the validity of this in vivo imaging system for preclinical characterization of candidate agents acting on NK-1 receptors, and as a tool for predicting optimal doses in humans.",
-    "qid": "6aa8281c"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25609595",
-    "title": "Quantification of central substance P receptor occupancy by aprepitant using small animal positron emission tomography.",
-    "line": "In a pilot study of a marmoset, we obtained more accurate determinations of NK-1 receptor occupancy, less affected by spillover of signals from extracranial tissues than in gerbil experiments.",
-    "qid": "9bcc34d8"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "22739139",
-    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
-    "line": "This study evaluated the magnitude and duration of brain NK1R occupancy over a period of 5 days after single-dose i.v. infusion of 150-mg fosaprepitant and single-dose oral administration of 165-mg aprepitant, using serial [(18)F]MK-0999 positron emission tomography (PET) in 16 healthy subjects.",
-    "qid": "fbe56716"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "22739139",
-    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
-    "line": "Brain NK1R occupancy rates after i.v. fosaprepitant at time to peak concentration (T(max); ~30 min), 24, 48, and 120 h after the dose were 100, 100, ≥97, and 41-75%, respectively.",
-    "qid": "3842b678"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "22739139",
-    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
-    "line": "After aprepitant, NK1R occupancy rates at these time points (T(max) ~4 h) were ≥99, ≥99, ≥97, and 37-76%, respectively.",
-    "qid": "0486263a"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25030801",
-    "title": "The neurokinin-1 receptor antagonist aprepitant in co-morbid alcohol dependence and posttraumatic stress disorder: a human experimental study.",
-    "line": "Methods Fifty-three patients with PTSD and alcoholism were admitted for 4 weeks to an inpatient unit at the NIH Clinical Center and randomized to double-blind aprepitant (125 mg/day; based on PET studies reporting >90 % central receptor occupancy at this dose) or placebo.",
-    "qid": "b237400e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "23687442",
-    "title": "Safety, efficacy, and patient acceptability of single-dose fosaprepitant regimen for the prevention of chemotherapy-induced nausea and vomiting.",
-    "line": "The clinical efficacy is consistent with the findings from a time-on-target, positron-emission tomography study evaluating the NK-1R occupancy in the central nervous system (CNS) over 5 days after a single-dose infusion of 150 mg fosaprepitant in healthy participants.",
-    "qid": "ff373a2e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "15121485",
-    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
-    "line": "Here, we report the use of positron emission tomography imaging with the NK(1) receptor binding-selective tracer [(18)F]SPA-RQC to determine the levels of central NK(1) receptor occupancy achieved by therapeutically relevant doses of aprepitant in healthy humans.",
-    "qid": "4a2f391e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "15121485",
-    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
-    "line": "The first study evaluated the plasma concentration-occupancy relationships for aprepitant dosed orally at 10, 30, 100, or 300 mg, or placebo (n = 12).",
-    "qid": "4b31d802"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "15121485",
-    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
-    "line": "The ratio of striatal/cerebellar [(18)F]SPA-RQ (high receptor density region/reference region lacking receptors) was used to calculate trough receptor occupancy 24 hours after the last dose of aprepitant.",
-    "qid": "a3b8da52"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "15121485",
-    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
-    "line": "Results Brain NK(1) receptor occupancy increased after oral aprepitant dosing in both a plasma concentration-related (r =.97; 95% confidence interval [CI] =.94-1.00, p or =90%) receptor occupancy was achieved at doses of 100 mg/day or greater.",
-    "qid": "cf2401b7"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "15121485",
-    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
-    "line": "The plasma concentrations of aprepitant that achieved 50% and 90% occupancy were estimated as approximately 10 ng/mL and approximately 100 ng/mL, respectively.",
-    "qid": "217dd6c0"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "15121485",
-    "title": "Human positron emission tomography studies of brain neurokinin 1 receptor occupancy by aprepitant.",
-    "line": "Conclusions Positron emission tomography imaging with [(18)F]SPA-RQ allows brain NK(1) receptor occupancy by aprepitant to be predicted from plasma drug concentrations and can be used to guide dose selection for clinical trials of NK(1) receptor antagonists in central therapeutic indications.",
-    "qid": "db29e687"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "16248986",
-    "title": "Lack of efficacy of the substance p (neurokinin1 receptor) antagonist aprepitant in the treatment of major depressive disorder.",
-    "line": "A positron emission tomography (PET) study was also performed in normal subjects to determine the relationship between neurokinin(1) receptor occupancy and aprepitant plasma concentrations in dosing regimens relevant to the trials.",
-    "qid": "6aadbaab"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "12562139",
-    "title": "Imaging substance P receptors (NK1) in the living human brain using positron emission tomography.",
-    "line": "Subsequent PET occupancy studies in humans predicted that very high levels of central NK1 receptor occupancy (> 90%) were associated with therapeutically significant antidepressant and antiemetic effects.",
-    "qid": "87a38090"
-   }
-  ]
- },
- "fosaprepitant": {
-  "name": "Fosaprepitant",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "22739139",
-    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
-    "line": "This study evaluated the magnitude and duration of brain NK1R occupancy over a period of 5 days after single-dose i.v. infusion of 150-mg fosaprepitant and single-dose oral administration of 165-mg aprepitant, using serial [(18)F]MK-0999 positron emission tomography (PET) in 16 healthy subjects.",
-    "qid": "fbe56716"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "22739139",
-    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
-    "line": "Brain NK1R occupancy rates after i.v. fosaprepitant at time to peak concentration (T(max); ~30 min), 24, 48, and 120 h after the dose were 100, 100, ≥97, and 41-75%, respectively.",
-    "qid": "3842b678"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "22739139",
-    "title": "Equivalent dynamic human brain NK1-receptor occupancy following single-dose i.v. fosaprepitant vs. oral aprepitant as assessed by PET imaging.",
-    "line": "After aprepitant, NK1R occupancy rates at these time points (T(max) ~4 h) were ≥99, ≥99, ≥97, and 37-76%, respectively.",
-    "qid": "0486263a"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "23687442",
-    "title": "Safety, efficacy, and patient acceptability of single-dose fosaprepitant regimen for the prevention of chemotherapy-induced nausea and vomiting.",
-    "line": "The clinical efficacy is consistent with the findings from a time-on-target, positron-emission tomography study evaluating the NK-1R occupancy in the central nervous system (CNS) over 5 days after a single-dose infusion of 150 mg fosaprepitant in healthy participants.",
-    "qid": "ff373a2e"
-   }
-  ]
- },
- "dantrolene": {
-  "name": "Dantrolene",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "8914102",
-    "title": "Imaging of dopamine receptors with [123I]iodobenzamide single-photon emission-computed tomography in neuroleptic malignant syndrome.",
-    "line": "With the tracer [123I]iodobenzamide ([123I]-IBZM), it is possible to image dopamine receptor occupancy with single-photon emission-computed tomography (SPECT).",
-    "qid": "add5a4db"
-   }
-  ]
- },
- "zolmitriptan": {
-  "name": "Zolmitriptan",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "23430984",
-    "title": "A PET study with [11C]AZ10419369 to determine brain 5-HT1B receptor occupancy of zolmitriptan in healthy male volunteers.",
-    "line": "Aim To investigate the occupancy at brain 5-hydroxytryptamine (5-HT) 1B receptors in human subjects after administration of the antimigraine drug zolmitriptan.",
-    "qid": "8cdfdc90"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "23430984",
-    "title": "A PET study with [11C]AZ10419369 to determine brain 5-HT1B receptor occupancy of zolmitriptan in healthy male volunteers.",
-    "line": "Results After administration of 10 mg zolmitriptan, mean receptor occupancy was 4-5%.",
-    "qid": "13c05ec1"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "23430984",
-    "title": "A PET study with [11C]AZ10419369 to determine brain 5-HT1B receptor occupancy of zolmitriptan in healthy male volunteers.",
-    "line": "Conclusion This is the first demonstration of CNS 5-HT1B receptor occupancy of a triptan.",
-    "qid": "636cd647"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
-    "qid": "5226162e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
-    "qid": "f1d9d25e"
-   }
-  ]
- },
- "eletriptan": {
-  "name": "Eletriptan",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
-    "qid": "5226162e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
-    "qid": "f1d9d25e"
-   }
-  ]
- },
- "naratriptan": {
-  "name": "Naratriptan",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "In the present study, we retrospectively analyzed the relationships of clinical efficacy (headache relief) in Japanese and 5-HT1B/1D receptor occupancy (Φ1B and Φ1D).",
-    "qid": "5226162e"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "25488888",
-    "title": "Theory-based analysis of clinical efficacy of triptans using receptor occupancy.",
-    "line": "Results Our calculations showed that Фmax1B and Фmax1D were relatively high at 32.0-89.4% and 68.4-96.2%, respectively, suggesting that it is likely that a high occupancy is necessary to attain the clinical effect.",
-    "qid": "f1d9d25e"
-   }
-  ]
- },
- "ubrogepant": {
-  "name": "Ubrogepant",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "31020659",
-    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
-    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
-    "qid": "897a1c4a"
-   }
-  ]
- },
- "atogepant": {
-  "name": "Atogepant",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "31020659",
-    "title": "Calcitonin Gene-Related Peptide Modulators - The History and Renaissance of a New Migraine Drug Class.",
-    "line": "More recently, CGRP target engagement imaging studies using a CGRP receptor PET ligand [ 11 C]MK-4232 demonstrated that there was no brain CGRP receptor occupancy at clinically effective antimigraine doses of telcagepant, a prototypic CGRP-RA.",
-    "qid": "897a1c4a"
    }
   ]
  }

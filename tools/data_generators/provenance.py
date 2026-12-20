@@ -47,7 +47,11 @@ DEFAULT_PROVENANCE = "llm"
 # capability of the model that sourced it. Optional: a quote authored before this was
 # tracked (or a non-LLM deterministic source like Allen's PACall) simply omits it and
 # reads as "unknown" until a recheck stamps it. Any new sourcing/recheck pass MUST set it.
-SOURCING_LLMS: tuple[str, ...] = ("haiku", "sonnet", "opus")
+# Order is weakest first: a stronger model's doubt demotes a weaker one's stamp, a
+# weaker one's doubt only escalates to a dispute. mistral-5-flash sits just below
+# sonnet: the two are the accepted judging tier, and existing sonnet/opus stamps keep
+# their authority over a mistral doubt.
+SOURCING_LLMS: tuple[str, ...] = ("haiku", "mistral-5-flash", "sonnet", "opus")
 
 # How a quote came to be on the page it is cited from, and what checked it on the way.
 # The grade above says how well a claim is backed; this says by what *mechanism*, which

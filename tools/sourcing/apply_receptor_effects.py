@@ -176,7 +176,7 @@ def _main_unknown_log() -> int:
     from data_generators import unknown                     # noqa: E402
     ap = argparse.ArgumentParser(description="write the receptor-effect UNKNOWN entries")
     ap.add_argument("--unknown-log", action="store_true")
-    ap.add_argument("--model", required=True, choices=("sonnet", "opus"),
+    ap.add_argument("--model", required=True, choices=("mistral-5-flash", "sonnet", "opus"),
                     help="the model that read the offered candidates and picked none")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()

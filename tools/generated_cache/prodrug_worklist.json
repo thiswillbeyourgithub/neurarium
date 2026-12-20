@@ -1,6 +1,55 @@
 {
  "instructions": "Mark a drug a prodrug ONLY when a candidate says the drug ITSELF is inactive (or is a prodrug) and its effect comes from a named active metabolite. A drug that is active itself AND has an active metabolite is NOT a prodrug; a sentence about a different prodrug (an ester of this drug, another molecule) does not count. Answer {drug_id: {index, metabolite, drug_id|null}} with the metabolite named in that very sentence; omit a drug that is not a prodrug. Every pick that names a candidate by `index` also copies that candidate's `qid` verbatim beside it.",
  "drugs": {
+  "2cb": {
+   "name": "2C-B",
+   "bindings": 16,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "2c_b",
+     "line": "Another N -substituted derivative, 2C-B-AN , is an N -benzylphenethylamine-like prodrug of 2C-B.",
+     "qid": "8133e1ee"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "2c_b",
+     "line": "\"Prodrugs of New Psychoactive Substances (NPS): A New Challenge\".",
+     "qid": "1d4edef2"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "2c_b",
+     "line": "\"The use of prodrugs as drugs of abuse\" .",
+     "qid": "57d90251"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "2c_b",
+     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "570f76ef"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "2c_b",
+     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
+     "qid": "ae383a1d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "2c_b",
+     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "ec84d6fa"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "2c_b",
+     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
+     "qid": "47b4735f"
+    }
+   ]
+  },
   "amphetamine_d": {
    "name": "Amphetamine (D)",
    "bindings": 5,
@@ -87,6 +136,38 @@
     }
    ]
   },
+  "apomorphine": {
+   "name": "Apomorphine",
+   "bindings": 18,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "apomorphine",
+     "line": "\"In vivo evaluation of lipid-based formulations for oral delivery of apomorphine and its diester prodrugs\".",
+     "qid": "41f669b1"
+    }
+   ]
+  },
+  "aprepitant": {
+   "name": "Aprepitant",
+   "bindings": 1,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "aprepitant",
+     "line": "A prodrug , fosaprepitant , is also available for intravenous administration.",
+     "qid": "bfe1337e"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "aprepitant",
+     "line": "Following IV administration of a 14 C-labeled prodrug of aprepitant (L-758298), which is converted rapidly and completely to aprepitant, approximately 57% of the total radioactivity is excreted in the urine and 45% in feces.",
+     "qid": "3848364a"
+    }
+   ]
+  },
   "aripiprazole": {
    "name": "Aripiprazole",
    "bindings": 36,
@@ -149,6 +230,19 @@
     }
    ]
   },
+  "brivaracetam": {
+   "name": "Brivaracetam",
+   "bindings": 1,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "brivaracetam",
+     "line": "The three major metabolites (hydroxy, acid, and hydroxyacid) are pharmacologically inactive.",
+     "qid": "7ccb6306"
+    }
+   ]
+  },
   "bromperidol": {
    "name": "Bromperidol",
    "bindings": 1,
@@ -177,6 +271,24 @@
      "page": "bupropion",
      "line": "In fact, bupropion could accurately be conceptualized as a prodrug of these metabolites.",
      "qid": "98570d8b"
+    }
+   ]
+  },
+  "carisoprodol": {
+   "name": "Carisoprodol",
+   "bindings": 1,
+   "metabolites": [
+    {
+     "name": "Meprobamate",
+     "drug_id": "meprobamate"
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "carisoprodol",
+     "line": "Reports from Norway have shown carisoprodol has addictive potential as a prodrug of meprobamate and/or potentiator of hydrocodone , oxycodone , codeine , and similar drugs.",
+     "qid": "93cbe03b"
     }
    ]
   },
@@ -221,6 +333,30 @@
      "page": "cocaine",
      "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
      "qid": "9a842ccc"
+    }
+   ]
+  },
+  "codeine": {
+   "name": "Codeine",
+   "bindings": 0,
+   "metabolites": [
+    {
+     "name": "Morphine",
+     "drug_id": "morphine"
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "codeine",
+     "line": "Codeine is an opiate and prodrug of morphine mainly used to treat pain , coughing , and diarrhea .",
+     "qid": "939039e3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "codeine",
+     "line": "Instead of acting directly on the MOR, codeine functions as a prodrug of its major active metabolites morphine and codeine-6-glucuronide , which are far more potent MOR agonists in comparison.",
+     "qid": "96d8d28c"
     }
    ]
   },
@@ -310,6 +446,85 @@
     }
    ]
   },
+  "eslicarbazepine_acetate": {
+   "name": "Eslicarbazepine acetate",
+   "bindings": 0,
+   "metabolites": [
+    {
+     "name": "Eslicarbazepine",
+     "drug_id": null
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "eslicarbazepine_acetate",
+     "line": "Similarly to oxcarbazepine , ESL behaves as a prodrug to ( S )-(+)- licarbazepine .",
+     "qid": "db1d8b97"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "eslicarbazepine_acetate",
+     "line": "The active component, eslicarbazepine, has the same mechanism of action as oxcarbazepine (which is a prodrug for licarbazepine, the racemate of eslicarbazepine) and most likely the closely related carbamazepine.",
+     "qid": "8fdf6ea0"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "eslicarbazepine_acetate",
+     "line": "As the name suggests, eslicarbazepine acetate is the acetate ester prodrug of eslicarbazepine.",
+     "qid": "d89ea1b2"
+    }
+   ]
+  },
+  "ethanol": {
+   "name": "Ethanol",
+   "bindings": 5,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "alcohol_drug",
+     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
+     "qid": "9a842ccc"
+    }
+   ]
+  },
+  "fenfluramine": {
+   "name": "Fenfluramine",
+   "bindings": 15,
+   "metabolites": [
+    {
+     "name": "Norfenfluramine",
+     "drug_id": null
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fenfluramine",
+     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "570f76ef"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fenfluramine",
+     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
+     "qid": "ae383a1d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fenfluramine",
+     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "ec84d6fa"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fenfluramine",
+     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
+     "qid": "47b4735f"
+    }
+   ]
+  },
   "fluphenazine": {
    "name": "Fluphenazine",
    "bindings": 26,
@@ -326,6 +541,54 @@
      "page": "fluphenazine",
      "line": "Pharmacokinetic studies of fluphenazine and four ester prodrugs (Ph.D.",
      "qid": "5ecaed72"
+    }
+   ]
+  },
+  "fosaprepitant": {
+   "name": "Fosaprepitant",
+   "bindings": 0,
+   "metabolites": [
+    {
+     "name": "Aprepitant",
+     "drug_id": "aprepitant"
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fosaprepitant",
+     "line": "It is a prodrug of aprepitant .",
+     "qid": "49c8561a"
+    }
+   ]
+  },
+  "fosphenytoin": {
+   "name": "Fosphenytoin",
+   "bindings": 0,
+   "metabolites": [
+    {
+     "name": "Phenytoin",
+     "drug_id": "phenytoin"
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fosphenytoin",
+     "line": "Fosphenytoin , also known as fosphenytoin sodium , and sold under the brand name Cerebyx among others, is a water-soluble phenytoin prodrug that is administered intravenously to deliver phenytoin, potentially more safely than intravenous phenytoin .",
+     "qid": "f03ab9bd"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fosphenytoin",
+     "line": "One solution was to develop a prodrug that did not have these drawbacks.",
+     "qid": "c9740512"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "fosphenytoin",
+     "line": "\"Low-melting phenytoin prodrugs as alternative oral delivery modes for phenytoin: a model for other high-melting sparingly water-soluble drugs\".",
+     "qid": "8bfc4f40"
     }
    ]
   },
@@ -361,6 +624,76 @@
     }
    ]
   },
+  "gbl": {
+   "name": "GBL",
+   "bindings": 0,
+   "metabolites": [
+    {
+     "name": "GHB (gamma-hydroxybutyrate)",
+     "drug_id": "sodium_oxybate"
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gamma_butyrolactone",
+     "line": "In humans, GBL acts as a prodrug for gamma -hydroxybutyric acid (GHB) and is often used as a recreational drug .",
+     "qid": "d3eb73a9"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gamma_butyrolactone",
+     "line": "its mechanism of action stems from its identity as a prodrug of GHB.",
+     "qid": "b16457fb"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gamma_butyrolactone",
+     "line": "Due to its property of being a prodrug of GHB which increases sleep related growth hormone (GH) secretion, GBL was sold as a nutritional supplement after the scheduling of GHB, under the names Revivarant and Renewtrient , until they were banned by the FDA.",
+     "qid": "93bdb7ec"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "gamma_butyrolactone",
+     "line": "GBL is a prodrug of GHB (naturally produced) and its recreational use comes entirely as a result of this.",
+     "qid": "31e1585d"
+    }
+   ]
+  },
+  "heroin": {
+   "name": "Heroin",
+   "bindings": 0,
+   "metabolites": [
+    {
+     "name": "6-Monoacetylmorphine",
+     "drug_id": null
+    },
+    {
+     "name": "Morphine",
+     "drug_id": "morphine"
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "heroin",
+     "line": "When taken orally, heroin undergoes extensive first-pass metabolism via deacetylation , making it a prodrug for the systemic delivery of morphine.",
+     "qid": "eeff46bc"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "heroin",
+     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
+     "qid": "9a842ccc"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "heroin",
+     "line": "Prodrug",
+     "qid": "d982ef5f"
+    }
+   ]
+  },
   "isocarboxazid": {
    "name": "Isocarboxazid",
    "bindings": 2,
@@ -393,6 +726,72 @@
      "page": "ketamine",
      "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
      "qid": "9a842ccc"
+    }
+   ]
+  },
+  "levodopa": {
+   "name": "Levodopa",
+   "bindings": 1,
+   "metabolites": [
+    {
+     "name": "Dopamine",
+     "drug_id": null
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "The drug is a centrally permeable monoamine precursor and prodrug of dopamine and hence acts as a dopamine receptor agonist .",
+     "qid": "4a769121"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "In addition to levodopa itself, certain prodrugs of levodopa are available, including melevodopa ( melevodopa/carbidopa ) (used orally) and foslevodopa ( foslevodopa/foscarbidopa ) (used subcutaneously ).",
+     "qid": "2bad75dd"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "Levodopa is a dopamine precursor and prodrug of dopamine and hence acts as a non-selective dopamine receptor agonist , including of the D 1 -like receptors ( D 1 , D 5 ) and the D 2 -like receptors ( D 2 , D 3 , D 4 ).",
+     "qid": "d6623974"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "Analogues and prodrugs of levodopa include melevodopa , etilevodopa , foslevodopa , and XP-21279 .",
+     "qid": "27762025"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "Other analogues include methyldopa , an antihypertensive agent , and droxidopa ( L -DOPS), a norepinephrine precursor and prodrug.",
+     "qid": "8a46defd"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "6-Hydroxydopa , a prodrug of 6-hydroxydopamine (6-OHDA), is a potent dopaminergic neurotoxin used in scientific research .",
+     "qid": "15e2ac8d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "Produodopa is a soluble prodrug formulation of fosfolevodopa/foscarbidopa developed for a 24 hour subcutaneous infusion.",
+     "qid": "cc336291"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "After the infusion, the prodrug is converted by phosphatases into active levodopa and carbidopa that manage to stabilize their concentration in the blood.",
+     "qid": "289f7582"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "levodopa",
+     "line": "Compared with levodopa/carbidopa, the prodrug approach increases ON time without troublesome dyskinesia by 1.75 hours and reduced OFF time by 1.79 hours other than improvements also in quality of life, motor fluctuations and sleep.",
+     "qid": "6f251bf5"
     }
    ]
   },
@@ -645,6 +1044,37 @@
     }
    ]
   },
+  "mescaline": {
+   "name": "Mescaline",
+   "bindings": 7,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "mescaline",
+     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "570f76ef"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "mescaline",
+     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
+     "qid": "ae383a1d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "mescaline",
+     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "ec84d6fa"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "mescaline",
+     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
+     "qid": "47b4735f"
+    }
+   ]
+  },
   "methamphetamine": {
    "name": "Methamphetamine",
    "bindings": 10,
@@ -663,6 +1093,60 @@
     }
    ]
   },
+  "methysergide": {
+   "name": "Methysergide",
+   "bindings": 9,
+   "metabolites": [
+    {
+     "name": "Methylergonovine",
+     "drug_id": null
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methysergide",
+     "line": "The drug is a prodrug of methylergometrine (methylergonovine), which circulates at levels about 10 times higher than those of methysergide.",
+     "qid": "673cdce3"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methysergide",
+     "line": "However, subsequent research has found that methysergide is a rapidly converted prodrug of methylergometrine , an efficacious serotonin receptor agonist , and that both methysergide and methylergometrine produce psychedelic effects themselves at supratherapeutic doses.",
+     "qid": "ef1e2662"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methysergide",
+     "line": "As such, methysergide may be considered a prodrug of methylergonovine.",
+     "qid": "4d10f2c6"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methysergide",
+     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "570f76ef"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methysergide",
+     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
+     "qid": "ae383a1d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methysergide",
+     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "ec84d6fa"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "methysergide",
+     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
+     "qid": "47b4735f"
+    }
+   ]
+  },
   "modafinil": {
    "name": "Modafinil",
    "bindings": 1,
@@ -673,6 +1157,31 @@
      "page": "modafinil",
      "line": "Additionally, it is offered as the ( R )- enantiomer , known as armodafinil , and as a prodrug named adrafinil .",
      "qid": "a4eb0404"
+    }
+   ]
+  },
+  "morphine": {
+   "name": "Morphine",
+   "bindings": 3,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "morphine",
+     "line": "The choice of heroin and morphine over other opioids by former drug addicts may also be because heroin is an ester of morphine and morphine prodrug , essentially meaning they are identical drugs in vivo .",
+     "qid": "1fd78ae7"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "morphine",
+     "line": "Codeine analogues of morphine-based drugs often serve as prodrugs of the stronger drug, as in codeine and morphine, hydrocodone and hydromorphone, oxycodone and oxymorphone, nicocodeine and nicomorphine , dihydrocodeine and dihydromorphine, etc.",
+     "qid": "26f7cf7c"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "morphine",
+     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
+     "qid": "9a842ccc"
     }
    ]
   },
@@ -691,6 +1200,25 @@
      "page": "nicotine",
      "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
      "qid": "9a842ccc"
+    }
+   ]
+  },
+  "nordazepam": {
+   "name": "Nordazepam",
+   "bindings": 1,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "nordazepam",
+     "line": "Nordazepam is among the longest lasting (longest half-life) benzodiazepines, and its occurrence as a metabolite is responsible for most cumulative side-effects of its myriad pro-drugs when they are used repeatedly at moderate-high doses;",
+     "qid": "90d0e940"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "nordazepam",
+     "line": "the nordazepam metabolite oxazepam is also active (and is a more potent, full BZD-site agonist), which contributes to nordazepam cumulative side-effects but occur too minutely to contribute to the cumulative side-effects of nordazepam pro-drugs (except when they are abused chronically in extremely supra-therapeutic doses).",
+     "qid": "2b039900"
     }
    ]
   },
@@ -718,6 +1246,19 @@
     }
    ]
   },
+  "phencyclidine": {
+   "name": "Phencyclidine",
+   "bindings": 3,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "phencyclidine",
+     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
+     "qid": "9a842ccc"
+    }
+   ]
+  },
   "prazepam": {
    "name": "Prazepam",
    "bindings": 0,
@@ -725,6 +1266,10 @@
     {
      "name": "Desmethyldiazepam (nordazepam)",
      "drug_id": "nordazepam"
+    },
+    {
+     "name": "Oxazepam",
+     "drug_id": "oxazepam"
     }
    ],
    "candidates": [
@@ -758,6 +1303,92 @@
      "page": "pregabalin",
      "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
      "qid": "9a842ccc"
+    }
+   ]
+  },
+  "propofol": {
+   "name": "Propofol",
+   "bindings": 1,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "propofol",
+     "line": "A water-soluble prodrug , fospropofol , has been developed and tested with positive results.",
+     "qid": "532d7f30"
+    }
+   ]
+  },
+  "psilocybin": {
+   "name": "Psilocybin",
+   "bindings": 0,
+   "metabolites": [
+    {
+     "name": "Psilocin",
+     "drug_id": null
+    }
+   ],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "psilocybin",
+     "line": "The compound psilocybin itself is biologically inactive but quickly converted by the body to psilocin.",
+     "qid": "12d6300b"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "psilocybin",
+     "line": "Psilocybin is a serotonergic psychedelic that acts as a prodrug of psilocin , the active form of the drug.",
+     "qid": "0cc4d484"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "psilocybin",
+     "line": "Psilocybin is dephosphorylated into its active form psilocin in the body and hence is a prodrug .",
+     "qid": "1cee1a86"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "psilocybin",
+     "line": "We have also shown that the drug psilocin, the active form of the prodrug psilocybin, has virtually the same potency as (R)-DOI (Flanagan et al., 2021), indicating that the effects are not limited to (R)-DOI or are chemotype dependent.",
+     "qid": "59ca50d4"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "psilocybin",
+     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "570f76ef"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "psilocybin",
+     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
+     "qid": "ae383a1d"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "psilocybin",
+     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
+     "qid": "ec84d6fa"
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "psilocybin",
+     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
+     "qid": "47b4735f"
+    }
+   ]
+  },
+  "riluzole": {
+   "name": "Riluzole",
+   "bindings": 2,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "riluzole",
+     "line": "A prodrug formulation of riluzole, troriluzole , has been researched as a potential treatment for several different conditions.",
+     "qid": "b904ad0b"
     }
    ]
   },
@@ -823,453 +1454,6 @@
     }
    ]
   },
-  "thc": {
-   "name": "Tetrahydrocannabinol",
-   "bindings": 1,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "tetrahydrocannabinol",
-     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
-     "qid": "9a842ccc"
-    }
-   ]
-  },
-  "valbenazine": {
-   "name": "Valbenazine",
-   "bindings": 1,
-   "metabolites": [
-    {
-     "name": "(+)-alpha-Dihydrotetrabenazine",
-     "drug_id": null
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "valbenazine",
-     "line": "Valbenazine is a prodrug which is an ester of -α- dihydrotetrabenazine (DTBZ) with the amino acid L - valine .",
-     "qid": "5cf321c8"
-    }
-   ]
-  },
-  "ethanol": {
-   "name": "Ethanol",
-   "bindings": 5,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "alcohol_drug",
-     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
-     "qid": "9a842ccc"
-    }
-   ]
-  },
-  "apomorphine": {
-   "name": "Apomorphine",
-   "bindings": 18,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "apomorphine",
-     "line": "\"In vivo evaluation of lipid-based formulations for oral delivery of apomorphine and its diester prodrugs\".",
-     "qid": "41f669b1"
-    }
-   ]
-  },
-  "morphine": {
-   "name": "Morphine",
-   "bindings": 3,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "morphine",
-     "line": "The choice of heroin and morphine over other opioids by former drug addicts may also be because heroin is an ester of morphine and morphine prodrug , essentially meaning they are identical drugs in vivo .",
-     "qid": "1fd78ae7"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "morphine",
-     "line": "Codeine analogues of morphine-based drugs often serve as prodrugs of the stronger drug, as in codeine and morphine, hydrocodone and hydromorphone, oxycodone and oxymorphone, nicocodeine and nicomorphine , dihydrocodeine and dihydromorphine, etc.",
-     "qid": "26f7cf7c"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "morphine",
-     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
-     "qid": "9a842ccc"
-    }
-   ]
-  },
-  "codeine": {
-   "name": "Codeine",
-   "bindings": 0,
-   "metabolites": [
-    {
-     "name": "Morphine",
-     "drug_id": "morphine"
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "codeine",
-     "line": "Codeine is an opiate and prodrug of morphine mainly used to treat pain , coughing , and diarrhea .",
-     "qid": "939039e3"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "codeine",
-     "line": "Instead of acting directly on the MOR, codeine functions as a prodrug of its major active metabolites morphine and codeine-6-glucuronide , which are far more potent MOR agonists in comparison.",
-     "qid": "96d8d28c"
-    }
-   ]
-  },
-  "tapentadol": {
-   "name": "Tapentadol",
-   "bindings": 2,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "tapentadol",
-     "line": "Given that tapentadol is a highly selective full agonist of the μ-opioid receptor , and given that is not a pro-drug, with no ceiling effect , studies have found that it is significantly more abusable than tramadol , and similar to hydrocodone and other full agonists of the μ-opioid receptor (such as oxycodone and hydromorphone ) in terms of addiction and dependence liability.",
-     "qid": "becb4f46"
-    }
-   ]
-  },
-  "heroin": {
-   "name": "Heroin",
-   "bindings": 0,
-   "metabolites": [
-    {
-     "name": "6-Monoacetylmorphine",
-     "drug_id": null
-    },
-    {
-     "name": "Morphine",
-     "drug_id": "morphine"
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "heroin",
-     "line": "When taken orally, heroin undergoes extensive first-pass metabolism via deacetylation , making it a prodrug for the systemic delivery of morphine.",
-     "qid": "eeff46bc"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "heroin",
-     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
-     "qid": "9a842ccc"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "heroin",
-     "line": "Prodrug",
-     "qid": "d982ef5f"
-    }
-   ]
-  },
-  "psilocybin": {
-   "name": "Psilocybin",
-   "bindings": 0,
-   "metabolites": [
-    {
-     "name": "Psilocin",
-     "drug_id": null
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "psilocybin",
-     "line": "The compound psilocybin itself is biologically inactive but quickly converted by the body to psilocin.",
-     "qid": "12d6300b"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "psilocybin",
-     "line": "Psilocybin is a serotonergic psychedelic that acts as a prodrug of psilocin , the active form of the drug.",
-     "qid": "0cc4d484"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "psilocybin",
-     "line": "Psilocybin is dephosphorylated into its active form psilocin in the body and hence is a prodrug .",
-     "qid": "1cee1a86"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "psilocybin",
-     "line": "We have also shown that the drug psilocin, the active form of the prodrug psilocybin, has virtually the same potency as (R)-DOI (Flanagan et al., 2021), indicating that the effects are not limited to (R)-DOI or are chemotype dependent.",
-     "qid": "59ca50d4"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "psilocybin",
-     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "570f76ef"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "psilocybin",
-     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
-     "qid": "ae383a1d"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "psilocybin",
-     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "ec84d6fa"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "psilocybin",
-     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
-     "qid": "47b4735f"
-    }
-   ]
-  },
-  "mescaline": {
-   "name": "Mescaline",
-   "bindings": 7,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mescaline",
-     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "570f76ef"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mescaline",
-     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
-     "qid": "ae383a1d"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mescaline",
-     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "ec84d6fa"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mescaline",
-     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
-     "qid": "47b4735f"
-    }
-   ]
-  },
-  "2cb": {
-   "name": "2C-B",
-   "bindings": 16,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "2c_b",
-     "line": "Another N -substituted derivative, 2C-B-AN , is an N -benzylphenethylamine-like prodrug of 2C-B.",
-     "qid": "8133e1ee"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "2c_b",
-     "line": "\"Prodrugs of New Psychoactive Substances (NPS): A New Challenge\".",
-     "qid": "1d4edef2"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "2c_b",
-     "line": "\"The use of prodrugs as drugs of abuse\" .",
-     "qid": "57d90251"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "2c_b",
-     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "570f76ef"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "2c_b",
-     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
-     "qid": "ae383a1d"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "2c_b",
-     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "ec84d6fa"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "2c_b",
-     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
-     "qid": "47b4735f"
-    }
-   ]
-  },
-  "phencyclidine": {
-   "name": "Phencyclidine",
-   "bindings": 3,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "phencyclidine",
-     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
-     "qid": "9a842ccc"
-    }
-   ]
-  },
-  "propofol": {
-   "name": "Propofol",
-   "bindings": 1,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "propofol",
-     "line": "A water-soluble prodrug , fospropofol , has been developed and tested with positive results.",
-     "qid": "532d7f30"
-    }
-   ]
-  },
-  "brivaracetam": {
-   "name": "Brivaracetam",
-   "bindings": 1,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "brivaracetam",
-     "line": "The three major metabolites (hydroxy, acid, and hydroxyacid) are pharmacologically inactive.",
-     "qid": "7ccb6306"
-    }
-   ]
-  },
-  "levodopa": {
-   "name": "Levodopa",
-   "bindings": 1,
-   "metabolites": [
-    {
-     "name": "Dopamine",
-     "drug_id": null
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "The drug is a centrally permeable monoamine precursor and prodrug of dopamine and hence acts as a dopamine receptor agonist .",
-     "qid": "4a769121"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "In addition to levodopa itself, certain prodrugs of levodopa are available, including melevodopa ( melevodopa/carbidopa ) (used orally) and foslevodopa ( foslevodopa/foscarbidopa ) (used subcutaneously ).",
-     "qid": "2bad75dd"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "Levodopa is a dopamine precursor and prodrug of dopamine and hence acts as a non-selective dopamine receptor agonist , including of the D 1 -like receptors ( D 1 , D 5 ) and the D 2 -like receptors ( D 2 , D 3 , D 4 ).",
-     "qid": "d6623974"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "Analogues and prodrugs of levodopa include melevodopa , etilevodopa , foslevodopa , and XP-21279 .",
-     "qid": "27762025"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "Other analogues include methyldopa , an antihypertensive agent , and droxidopa ( L -DOPS), a norepinephrine precursor and prodrug.",
-     "qid": "8a46defd"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "6-Hydroxydopa , a prodrug of 6-hydroxydopamine (6-OHDA), is a potent dopaminergic neurotoxin used in scientific research .",
-     "qid": "15e2ac8d"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "Produodopa is a soluble prodrug formulation of fosfolevodopa/foscarbidopa developed for a 24 hour subcutaneous infusion.",
-     "qid": "cc336291"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "After the infusion, the prodrug is converted by phosphatases into active levodopa and carbidopa that manage to stabilize their concentration in the blood.",
-     "qid": "289f7582"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "levodopa",
-     "line": "Compared with levodopa/carbidopa, the prodrug approach increases ON time without troublesome dyskinesia by 1.75 hours and reduced OFF time by 1.79 hours other than improvements also in quality of life, motor fluctuations and sleep.",
-     "qid": "6f251bf5"
-    }
-   ]
-  },
-  "tolcapone": {
-   "name": "Tolcapone",
-   "bindings": 1,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "tolcapone",
-     "line": "Levodopa is a prodrug for dopamine , which reduces Parkinson symptoms;",
-     "qid": "20ece972"
-    }
-   ]
-  },
-  "fenfluramine": {
-   "name": "Fenfluramine",
-   "bindings": 15,
-   "metabolites": [
-    {
-     "name": "Norfenfluramine",
-     "drug_id": null
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "fenfluramine",
-     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "570f76ef"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "fenfluramine",
-     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
-     "qid": "ae383a1d"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "fenfluramine",
-     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "ec84d6fa"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "fenfluramine",
-     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
-     "qid": "47b4735f"
-    }
-   ]
-  },
   "sibutramine": {
    "name": "Sibutramine",
    "bindings": 0,
@@ -1292,52 +1476,60 @@
     }
    ]
   },
-  "nordazepam": {
-   "name": "Nordazepam",
+  "tapentadol": {
+   "name": "Tapentadol",
+   "bindings": 2,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tapentadol",
+     "line": "Given that tapentadol is a highly selective full agonist of the μ-opioid receptor , and given that is not a pro-drug, with no ceiling effect , studies have found that it is significantly more abusable than tramadol , and similar to hydrocodone and other full agonists of the μ-opioid receptor (such as oxycodone and hydromorphone ) in terms of addiction and dependence liability.",
+     "qid": "becb4f46"
+    }
+   ]
+  },
+  "thc": {
+   "name": "Tetrahydrocannabinol",
    "bindings": 1,
    "metabolites": [],
    "candidates": [
     {
      "corpus": "wikipedia_pharm",
-     "page": "nordazepam",
-     "line": "Nordazepam is among the longest lasting (longest half-life) benzodiazepines, and its occurrence as a metabolite is responsible for most cumulative side-effects of its myriad pro-drugs when they are used repeatedly at moderate-high doses;",
-     "qid": "90d0e940"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "nordazepam",
-     "line": "the nordazepam metabolite oxazepam is also active (and is a more potent, full BZD-site agonist), which contributes to nordazepam cumulative side-effects but occur too minutely to contribute to the cumulative side-effects of nordazepam pro-drugs (except when they are abused chronically in extremely supra-therapeutic doses).",
-     "qid": "2b039900"
+     "page": "tetrahydrocannabinol",
+     "line": "Nitric oxide prodrugs (e.g., alkyl nitrites ( poppers ))",
+     "qid": "9a842ccc"
     }
    ]
   },
-  "eslicarbazepine_acetate": {
-   "name": "Eslicarbazepine acetate",
-   "bindings": 0,
+  "tolcapone": {
+   "name": "Tolcapone",
+   "bindings": 1,
+   "metabolites": [],
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "tolcapone",
+     "line": "Levodopa is a prodrug for dopamine , which reduces Parkinson symptoms;",
+     "qid": "20ece972"
+    }
+   ]
+  },
+  "valbenazine": {
+   "name": "Valbenazine",
+   "bindings": 1,
    "metabolites": [
     {
-     "name": "Eslicarbazepine",
+     "name": "(+)-alpha-Dihydrotetrabenazine",
      "drug_id": null
     }
    ],
    "candidates": [
     {
      "corpus": "wikipedia_pharm",
-     "page": "eslicarbazepine_acetate",
-     "line": "Similarly to oxcarbazepine , ESL behaves as a prodrug to ( S )-(+)- licarbazepine .",
-     "qid": "db1d8b97"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "eslicarbazepine_acetate",
-     "line": "The active component, eslicarbazepine, has the same mechanism of action as oxcarbazepine (which is a prodrug for licarbazepine, the racemate of eslicarbazepine) and most likely the closely related carbamazepine.",
-     "qid": "8fdf6ea0"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "eslicarbazepine_acetate",
-     "line": "As the name suggests, eslicarbazepine acetate is the acetate ester prodrug of eslicarbazepine.",
-     "qid": "d89ea1b2"
+     "page": "valbenazine",
+     "line": "Valbenazine is a prodrug which is an ester of -α- dihydrotetrabenazine (DTBZ) with the amino acid L - valine .",
+     "qid": "5cf321c8"
     }
    ]
   },
@@ -1356,194 +1548,6 @@
      "page": "valpromide",
      "line": "Hydrolysis in Drug and Prodrug Metabolism: Chemistry, Biochemistry, and Enzymology by Bernard Testa, Joachim M.",
      "qid": "45117e8e"
-    }
-   ]
-  },
-  "carisoprodol": {
-   "name": "Carisoprodol",
-   "bindings": 1,
-   "metabolites": [
-    {
-     "name": "Meprobamate",
-     "drug_id": "meprobamate"
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "carisoprodol",
-     "line": "Reports from Norway have shown carisoprodol has addictive potential as a prodrug of meprobamate and/or potentiator of hydrocodone , oxycodone , codeine , and similar drugs.",
-     "qid": "93cbe03b"
-    }
-   ]
-  },
-  "fosphenytoin": {
-   "name": "Fosphenytoin",
-   "bindings": 0,
-   "metabolites": [
-    {
-     "name": "Phenytoin",
-     "drug_id": "phenytoin"
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "fosphenytoin",
-     "line": "Fosphenytoin , also known as fosphenytoin sodium , and sold under the brand name Cerebyx among others, is a water-soluble phenytoin prodrug that is administered intravenously to deliver phenytoin, potentially more safely than intravenous phenytoin .",
-     "qid": "f03ab9bd"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "fosphenytoin",
-     "line": "One solution was to develop a prodrug that did not have these drawbacks.",
-     "qid": "c9740512"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "fosphenytoin",
-     "line": "\"Low-melting phenytoin prodrugs as alternative oral delivery modes for phenytoin: a model for other high-melting sparingly water-soluble drugs\".",
-     "qid": "8bfc4f40"
-    }
-   ]
-  },
-  "riluzole": {
-   "name": "Riluzole",
-   "bindings": 2,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "riluzole",
-     "line": "A prodrug formulation of riluzole, troriluzole , has been researched as a potential treatment for several different conditions.",
-     "qid": "b904ad0b"
-    }
-   ]
-  },
-  "aprepitant": {
-   "name": "Aprepitant",
-   "bindings": 1,
-   "metabolites": [],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "aprepitant",
-     "line": "A prodrug , fosaprepitant , is also available for intravenous administration.",
-     "qid": "bfe1337e"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "aprepitant",
-     "line": "Following IV administration of a 14 C-labeled prodrug of aprepitant (L-758298), which is converted rapidly and completely to aprepitant, approximately 57% of the total radioactivity is excreted in the urine and 45% in feces.",
-     "qid": "3848364a"
-    }
-   ]
-  },
-  "fosaprepitant": {
-   "name": "Fosaprepitant",
-   "bindings": 0,
-   "metabolites": [
-    {
-     "name": "Aprepitant",
-     "drug_id": "aprepitant"
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "fosaprepitant",
-     "line": "It is a prodrug of aprepitant .",
-     "qid": "49c8561a"
-    }
-   ]
-  },
-  "methysergide": {
-   "name": "Methysergide",
-   "bindings": 9,
-   "metabolites": [
-    {
-     "name": "Methylergonovine",
-     "drug_id": null
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "methysergide",
-     "line": "The drug is a prodrug of methylergometrine (methylergonovine), which circulates at levels about 10 times higher than those of methysergide.",
-     "qid": "673cdce3"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "methysergide",
-     "line": "However, subsequent research has found that methysergide is a rapidly converted prodrug of methylergometrine , an efficacious serotonin receptor agonist , and that both methysergide and methylergometrine produce psychedelic effects themselves at supratherapeutic doses.",
-     "qid": "ef1e2662"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "methysergide",
-     "line": "As such, methysergide may be considered a prodrug of methylergonovine.",
-     "qid": "4d10f2c6"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "methysergide",
-     "line": "DDH-LSD) 6-Alkyllysergamides: BU-LAD CE-LAD (CHLORETH-LAD) CPM-LAD CYP-LAD (TRALA-22) ETH-LAD FLUORETH-LAD (FE-LAD) FP-LAD IP-LAD NBOMe-LAD PARGY-LAD PRO-LAD 1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "570f76ef"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "methysergide",
-     "line": "UML-491) MLA-74 (1-methyl-LAE) MLD-41 (1-methyl-LSD) MPD-75 (1-methyl-LPD) OML-632 (1-hydroxymethyl-LSD) 1-Acyllysergamides (prodrugs): 1-Formyl-LSD 1B-LSD 1BP-LSD 1Bz-LSD 1cP-AL-LAD 1cP-LSD 1cP-MiPLA 1D-AL-LAD 1D-LSD 1DD-LSD 1F-LSD 1Fe-LSD 1H-LSD 1P-AL-LAD 1P-ETH-LAD 1P-LSD 1P-MiPLA 1S-LSD 1SB-LSD (1BS-LSD;",
-     "qid": "ae383a1d"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "methysergide",
-     "line": "1-Alkyllysergamides (prodrugs): Methysergide (1-methylmethylergonovine;",
-     "qid": "ec84d6fa"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "methysergide",
-     "line": "1-Acyllysergamides (prodrugs): 1-Formyl-LSD",
-     "qid": "47b4735f"
-    }
-   ]
-  },
-  "gbl": {
-   "name": "GBL",
-   "bindings": 0,
-   "metabolites": [
-    {
-     "name": "GHB (gamma-hydroxybutyrate)",
-     "drug_id": "sodium_oxybate"
-    }
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "gamma_butyrolactone",
-     "line": "In humans, GBL acts as a prodrug for gamma -hydroxybutyric acid (GHB) and is often used as a recreational drug .",
-     "qid": "d3eb73a9"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "gamma_butyrolactone",
-     "line": "its mechanism of action stems from its identity as a prodrug of GHB.",
-     "qid": "b16457fb"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "gamma_butyrolactone",
-     "line": "Due to its property of being a prodrug of GHB which increases sleep related growth hormone (GH) secretion, GBL was sold as a nutritional supplement after the scheduling of GHB, under the names Revivarant and Renewtrient , until they were banned by the FDA.",
-     "qid": "93bdb7ec"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "gamma_butyrolactone",
-     "line": "GBL is a prodrug of GHB (naturally produced) and its recreational use comes entirely as a result of this.",
-     "qid": "31e1585d"
     }
    ]
   }
