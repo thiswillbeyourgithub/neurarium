@@ -12829,8 +12829,8 @@
         "unknown": 0
       },
       "drug_half_life": {
-        "total": 327,
-        "verified": 316,
+        "total": 329,
+        "verified": 318,
         "uncertain": 6,
         "sourced": 0,
         "llm": 0,
@@ -12889,8 +12889,8 @@
         "unknown": 0
       },
       "drug_originator": {
-        "total": 137,
-        "verified": 137,
+        "total": 138,
+        "verified": 138,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13099,8 +13099,8 @@
         "unknown": 0
       },
       "drug_metabolites": {
-        "total": 84,
-        "verified": 81,
+        "total": 87,
+        "verified": 84,
         "uncertain": 2,
         "sourced": 1,
         "llm": 0,
@@ -13370,15 +13370,15 @@
       }
     },
     "nodes": {
-      "total": 13639,
-      "verified": 12771,
+      "total": 13645,
+      "verified": 12777,
       "uncertain": 448,
       "sourced": 1,
       "llm": 250,
       "nosource": 169,
       "missing": 419,
       "unknown": 594,
-      "backed": 13220,
+      "backed": 13226,
       "pct_backed": 97
     },
     "ki_coverage": {
