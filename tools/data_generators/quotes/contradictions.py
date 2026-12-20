@@ -301,4 +301,9 @@ CONTRADICTIONS: dict[str, dict[str, Any] | list[dict[str, Any]]] = {
         "Mean pharmacokinetic parameters for clorazepate were absorption half life 0.77 h "
         "in pregnant women and 0.56 h in non-pregnant women; elimination half life 1.3 h "
         "in pregnant women and 2.0 h in non-pregnant women"),
+    # Stahl p.682 prints pitolisant's median T½ as 20 h; Wikipedia and the French RCP
+    # (CIS 60227166) both give 10-12 h. The Wiki range is kept as the node value;
+    # Stahl is flagged as the denying source.
+    "drug:pitolisant/half_life": _book(
+        "stahl", 682, "Median half-life approximately 20 hours"),
 }
