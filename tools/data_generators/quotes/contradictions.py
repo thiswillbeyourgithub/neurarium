@@ -53,10 +53,10 @@ from __future__ import annotations
 from typing import Any
 
 
-def _wiki(slug: str, quote: str) -> dict[str, Any]:
+def _wiki(slug: str, quote: str, llm: str = "opus") -> dict[str, Any]:
     """A denial read off the stored English article (corpus #9), graded like any quote."""
     return {"corpus": "wikipedia_pharm", "page": slug, "quote": quote,
-            "provenance": "verified", "llm": "opus"}
+            "provenance": "verified", "llm": llm}
 
 
 def _book(corpus: str, page: int, quote: str, llm: str = "opus") -> dict[str, Any]:
@@ -101,11 +101,11 @@ def _pdsp(ki_id: int, radioligand: str, reference: str) -> dict[str, Any]:
             "reference": reference, "note": ">", "provenance": "verified"}
 
 
-def _europepmc(pmid: str, quote: str) -> dict[str, Any]:
+def _europepmc(pmid: str, quote: str, llm: str = "opus") -> dict[str, Any]:
     """A sentence read off a stored Europe PMC abstract (corpus #17, ``page`` = PMID),
     judged like any LLM-picked quote."""
     return {"corpus": "europepmc", "page": pmid, "quote": quote,
-            "provenance": "verified", "llm": "opus"}
+            "provenance": "verified", "llm": llm}
 
 
 # Each value is one denying source, or a list of them (one denial may need two sentences,
@@ -307,4 +307,16 @@ CONTRADICTIONS: dict[str, dict[str, Any] | list[dict[str, Any]]] = {
     # mistral-5-flash, not opus like the older entries above.)
     "drug:pitolisant/half_life": _book(
         "stahl", 682, "Median half-life approximately 20 hours", llm="mistral-5-flash"),
+    # Metopimazine's stored T1/2 is the French RCP's 4 h 30 (CIS 61183089), held on the
+    # odt formulation. Two sources sit outside it: Wikipedia's "approximately two hours"
+    # (an adult claim) and PMID 26171218's measured 2.18 h, which that paper took in
+    # CHILDREN (0.33 mg/kg oral), so part of the gap may be age physiology rather than
+    # error; both are flagged so the UI states the discrepancy either way. (Entry
+    # written and judged by mistral-5-flash, not opus like the older entries above.)
+    "drug:metopimazine/formulations[odt]/half_life": [
+        _wiki("metopimazine", "the elimination half-life is approximately two hours",
+              llm="mistral-5-flash"),
+        _europepmc("26171218", "MPZ is quickly absorbed with a median C max of 17.2 ng/mL "
+                   "at one hour and its half-life is 2.18 h.", llm="mistral-5-flash"),
+    ],
 }

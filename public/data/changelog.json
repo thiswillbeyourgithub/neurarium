@@ -1,6 +1,22 @@
 {
   "versions": [
     {
+      "version": "3.208.4",
+      "date": "2026-12-20",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Drug data: levomepromazine's half-life is now the French RCP's 15-80 h range (BDPM CIS 67348996, quote judged by mistral-5-flash), replacing Wikipedia's ~20 h, which sits inside that range",
+          "commits": []
+        },
+        {
+          "category": "data",
+          "text": "Drug data: metopimazine's half-life (the French RCP's 4 h 30, held on the odt formulation) now carries a contradiction flag: Wikipedia's \"approximately two hours\" and a pediatric Europe PMC measurement of 2.18 h (PMID 26171218) both sit outside it, so the panel states the discrepancy explicitly instead of hiding it",
+          "commits": []
+        }
+      ]
+    },
+    {
       "version": "3.208.3",
       "date": "2026-12-20",
       "entries": [

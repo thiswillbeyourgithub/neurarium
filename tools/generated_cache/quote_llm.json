@@ -10886,6 +10886,9 @@
 "q_92104f7f53b5": {
 "drug:guanfacine/categories": "sonnet"
 },
+"q_923403b1a993": {
+"drug:levomepromazine/half_life": "mistral-5-flash"
+},
 "q_92354a256c1c": {
 "drug:hydroxyzine/excretion[route:fecal]": "opus",
 "drug:hydroxyzine/excretion[route:renal]": "opus"

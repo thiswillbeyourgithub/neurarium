@@ -4747,6 +4747,7 @@
 {"id": "q_6346dd8e6718", "corpus": "pubchem", "page": "5584", "quote": "Topological polar surface area: 6.5 Å²", "fetched": "2026-10-15"}
 {"id": "q_6347e21bd2de", "corpus": "agnp_tdm", "page": 9, "quote": "Drugs: Nalmefene | Enzymes and transporters: UGT"}
 {"id": "q_634b97c564f2", "corpus": "bdpm", "page": "67077388", "quote": "holder: VIATRIS HEALTHCARE (IRLANDE)", "fetched": "2026-10-10"}
+{"id": "q_634fd40cd79d", "corpus": "europepmc", "page": "26171218", "quote": "MPZ is quickly absorbed with a median C max of 17.2 ng/mL at one hour and its half-life is 2.18 h.", "llm": "mistral-5-flash"}
 {"id": "q_6352ad437b30", "corpus": "wikipedia_pharm", "page": "tolperisone", "quote": "Tolperisone (trade name Mydocalm among others) is a centrally acting skeletal muscle relaxant used for the treatment of increased muscle tone associated with neurological diseases .", "llm": "opus", "fetched": "2026-11-27"}
 {"id": "q_63559b4e983f", "corpus": "stahl", "page": 823, "quote": "Stablon", "llm": "sonnet", "heading": ["Tianeptine", "Therapeutics", "Brands"]}
 {"id": "q_635985842122", "corpus": "bdpm_compo", "page": "63657828", "quote": "Composition: gélule | MÉTHYLPHÉNIDATE | 17,3 mg | une gélule | FT", "fetched": "2026-10-10"}
@@ -4867,7 +4868,6 @@
 {"id": "q_654a14cc83b3", "corpus": "europepmc", "page": "12192085", "quote": "Salvinorin A had no significant activity against a battery of 50 receptors, transporters, and ion channels and showed a distinctive profile compared with the prototypic hallucinogen lysergic acid diethylamide.", "llm": "opus"}
 {"id": "q_65588650daa7", "corpus": "bdpm_compo", "page": "67066018", "quote": "SILDENAFIL ZENTIVA 50 mg, comprimé pelliculé : comprimé pelliculé bleu, rond, biconvexe, avec une barre de sécabilité, gravé « 125 » sur une face et « J » sur l’autre. Le comprimé peut être divisé en deux doses égales.", "fetched": "2026-07-26"}
 {"id": "q_65619c2a3825", "corpus": "wikipedia_fr", "page": "thiocolchicoside", "quote": "Miorel", "llm": "opus", "fetched": "2026-11-27"}
-{"id": "q_6561a31210b0", "corpus": "wikipedia_pharm", "page": "levomepromazine", "quote": "Elimination half-life | ~20 hours", "llm": "sonnet", "fetched": "2026-10-11"}
 {"id": "q_6569434aee3c", "corpus": "stahl_essential", "page": 97, "quote": "D2-like receptors, which include D2, D3, and D4, are inhibitory and thus inhibit the postsynaptic neuron.", "llm": "opus", "heading": ["4 Psychosis, Schizophrenia, and the Neurotransmitter Networks Dopamine, Serotonin, and Glutamate"]}
 {"id": "q_656d27d1ff9f", "corpus": "stahl", "page": 431, "quote": "SNRI (dual serotonin and norepinephrine reuptake inhibitor); antidepressant", "llm": "sonnet", "heading": ["Levomilnacipran", "Therapeutics", "Class"]}
 {"id": "q_656f68f0258f", "corpus": "wikipedia_pharm", "page": "ziprasidone", "quote": "α 2A | 160 | Antagonist", "fetched": "2026-10-11"}
@@ -6972,6 +6972,7 @@
 {"id": "q_9210dcf32b36", "corpus": "gtopdb_class", "page": 23, "quote": "α1B-adrenoceptor (ADRA1B), GtoPdb target 23 | transduction: Gq/G11 family | effectors: Phospholipase C stimulation, Calcium channel, Other - See Comments", "fetched": "2026-10-12"}
 {"id": "q_9226d33c205d", "corpus": "bdpm_compo", "page": "61956319", "quote": "Composition: comprimé | LÉVÉTIRACÉTAM | 500 mg | un comprimé | SA", "fetched": "2026-07-24"}
 {"id": "q_92334085302d", "corpus": "bdpm", "page": "64061763", "quote": "holder: RAD NEURIM PHARMACEUTICALS EEC", "fetched": "2026-10-10"}
+{"id": "q_923403b1a993", "corpus": "bdpm", "page": "67348996", "quote": "La demi-vie de la lévomépromazine est très variable selon les sujets (15 à 80 heures).", "llm": "mistral-5-flash", "fetched": "2026-10-10"}
 {"id": "q_92354a256c1c", "corpus": "wikipedia_pharm", "page": "hydroxyzine", "quote": "Excretion | Urine , feces", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_9236db9bbd43", "corpus": "clinpgx", "page": "1451148520", "quote": "Patients with chronic pain and the AG genotype may be more likely to develop hyperalgesia when treated with long-term opioids as compared to patients with the AA or GG genotypes. Other genetic and clinical factors may also affect a patient's likelihood of developing hyperalgesia.", "fetched": "2026-10-13"}
 {"id": "q_924582e0d59a", "corpus": "stahl", "page": 235, "quote": "Minimally metabolized by CYP3A4", "llm": "opus", "heading": ["Desvenlafaxine", "Dosing and use", "Pharmacokinetics"]}
@@ -10806,6 +10807,7 @@
 {"id": "q_e00821887db8", "corpus": "wikipedia_pharm", "page": "pimozide", "quote": "Pimozide acts as an antagonist of the D 2 , D 3 , and D 4 receptors and the 5-HT 7 receptor . It is also a hERG blocker .", "llm": "sonnet", "fetched": "2026-10-11"}
 {"id": "q_e00aafa768ee", "corpus": "bdpm_compo", "page": "60217108", "quote": "Composition: comprimé | OLANZAPINE | 5 mg | un comprimé | SA", "fetched": "2026-07-20"}
 {"id": "q_e00b70489300", "corpus": "clinpgx", "page": "1452569820", "quote": "Patients with migraine and the rs4680 GG genotype may have a decreased response to fremanezumab as compared to patients with the AA or AG genotypes. Other genetic and clinical factors may also influence response to fremanezumab.", "fetched": "2026-10-13"}
+{"id": "q_e00d2434885d", "corpus": "wikipedia_pharm", "page": "metopimazine", "quote": "the elimination half-life is approximately two hours", "llm": "mistral-5-flash", "fetched": "2026-11-27"}
 {"id": "q_e01093fc00b1", "corpus": "stahl", "page": 305, "quote": "Esketamine may increase the effects of other sedatives, including benzodiazepines, barbiturates, opioids, anesthetics, and alcohol", "llm": "opus"}
 {"id": "q_e011f6c7e19e", "corpus": "allen_ahba", "page": "CNR1", "quote": "CNR1 detected in globus_pallidus: probe 1028488 PACall present in 38/39 samples (donors 9861,10021,12876,14380,15496,15697)", "species": "Human", "fetched": "2026-07-04"}
 {"id": "q_e0163fad3c6a", "corpus": "wikipedia_fr", "page": "mescaline", "quote": "Elle agit comme un agoniste sur les récepteurs sérotoninergiques , en particulier sur les récepteurs 5-HT 2A et 5-HT 2C . La raison pour laquelle l'activation de ces récepteurs induit des effets psychédéliques reste méconnue, mais il semblerait que ce soit lié à l'activation de neurones dans le cortex préfrontal .", "llm": "opus", "fetched": "2026-10-11"}

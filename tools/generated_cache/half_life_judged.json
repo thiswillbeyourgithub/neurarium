@@ -578,5 +578,11 @@
   "hours": 22.0,
   "index": 1,
   "qid": "498c8f87"
+ },
+ "levomepromazine": {
+  "index": 1,
+  "qid": "3fbbda31",
+  "hours": 15.0,
+  "hours_max": 80.0
  }
 }

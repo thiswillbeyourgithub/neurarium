@@ -18,7 +18,7 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | `projection_sign` | 42 | 17 | 13 | 0 | 12 | 0 | 0 |
 | `drug_categories` | 362 | 351 | 0 | 0 | 11 | 0 | 0 |
 | `functional_areas` | 43 | 35 | 0 | 0 | 0 | 8 | 0 |
-| `drug_half_life` | 327 | 315 | 7 | 0 | 0 | 5 | 0 |
+| `drug_half_life` | 327 | 314 | 8 | 0 | 0 | 5 | 0 |
 | `receptor_sign` | 57 | 52 | 0 | 0 | 5 | 0 | 0 |
 | `projections` | 123 | 88 | 34 | 0 | 0 | 1 | 0 |
 | `drug_brands` | 622 | 621 | 0 | 0 | 0 | 1 | 0 |
