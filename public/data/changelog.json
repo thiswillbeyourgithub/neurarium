@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "version": "3.208.5",
+      "date": "2026-12-20",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Drug data: 27 half-life values judged from label sources (BDPM French RCP and dailymed US FDA labels, same tier) replacing or upgrading Wikipedia and Stahl figures, each quote judged by mistral-5-flash; includes 2 gap fills (methohexital, nabilone) and 5 NOSOURCE values now sourced (deutetrabenazine, dextromethorphanbupropion, dextromethorphanquinidine, methylfolate_l, phenterminetopiramate)",
+          "commits": []
+        },
+        {
+          "category": "data",
+          "text": "Drug data: 5 more half-lives re-judged after a duration-parser fix that reads \"X hour to Y hour\" as a range instead of splitting it into points: carbidopa 0.7-4 h, entacapone 0.3-4.5 h, pentazocine 1.5-10 h (all dailymed full ranges), lormetazepam 13.6 h (BDPM terminal phase), propofol 0.5-1 h (BDPM beta-phase)",
+          "commits": []
+        },
+        {
+          "category": "data",
+          "text": "Drug data: 16 contradiction flags on half-life values, each quoting the denying source so the panel states the discrepancy explicitly: ethosuximide, etomidate, ondansetron (label value outside wiki), carbidopa, entacapone, pentazocine, lormetazepam, propofol (label range or phase vs wiki), atropine, naloxone, tramadol, phenobarbital, primidone (label range encompasses wiki, flagged because the spread is information), and ketamine, methaqualone, trazodone (genuinely multiphasic drugs where different phases give very different half-lives)",
+          "commits": []
+        },
+        {
+          "category": "fixed",
+          "text": "Duration parser: \"X hour to Y hour\" (unit repeated after each number, the dailymed label style) now parses as a range {hours, hours_max} instead of two independent points; previously only \"X to Y hours\" (unit at the end) was recognized as a range",
+          "commits": []
+        }
+      ]
+    },
+    {
       "version": "3.208.4",
       "date": "2026-12-20",
       "entries": [

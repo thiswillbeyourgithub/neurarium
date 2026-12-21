@@ -484,10 +484,8 @@
     "line": "Significant levels are achieved in the CNS within 30 minutes to 1 hour and disappear rapidly from the blood with a half-life of 2 hours.",
     "durations": [
      {
-      "hours": 0.5
-     },
-     {
-      "hours": 1.0
+      "hours": 0.5,
+      "hours_max": 1.0
      },
      {
       "hours": 2.0
@@ -1133,10 +1131,8 @@
     "line": "The antidepressant fluvoxamine (Luvox) reduces the clearance of caffeine by more than 90%, and increases its elimination half-life more than tenfold, from 4.9 hours to 56 hours.",
     "durations": [
      {
-      "hours": 4.9
-     },
-     {
-      "hours": 56.0
+      "hours": 4.9,
+      "hours_max": 56.0
      }
     ],
     "qid": "69737dc2"
@@ -1254,10 +1250,8 @@
       "hours": 1.7
      },
      {
-      "hours": 1.1
-     },
-     {
-      "hours": 3.2
+      "hours": 1.1,
+      "hours_max": 3.2
      }
     ],
     "qid": "ae34b41a"
@@ -1268,16 +1262,12 @@
     "line": "The elimination half-life of carbidopa was on average 1.6 hours to 2 hours (range 0.7 hour to 4 hours).",
     "durations": [
      {
-      "hours": 1.6
+      "hours": 1.6,
+      "hours_max": 2.0
      },
      {
-      "hours": 2.0
-     },
-     {
-      "hours": 0.7
-     },
-     {
-      "hours": 4.0
+      "hours": 0.7,
+      "hours_max": 4.0
      }
     ],
     "qid": "620189e2"
@@ -1288,16 +1278,12 @@
     "line": "The elimination half-life of entacapone was on average 0.8 hour to 1 hour (0.3 hour to 4.5 hours).",
     "durations": [
      {
-      "hours": 0.8
+      "hours": 0.8,
+      "hours_max": 1.0
      },
      {
-      "hours": 1.0
-     },
-     {
-      "hours": 0.3
-     },
-     {
-      "hours": 4.5
+      "hours": 0.3,
+      "hours_max": 4.5
      }
     ],
     "qid": "15cb5764"
@@ -1549,10 +1535,8 @@
     "line": "The elimination half-life of the drug and its metabolites range from 6.5 hours to 18 hours.",
     "durations": [
      {
-      "hours": 6.5
-     },
-     {
-      "hours": 18.0
+      "hours": 6.5,
+      "hours_max": 18.0
      }
     ],
     "qid": "1e49434b"
@@ -1928,45 +1912,6 @@
    }
   ]
  },
- "dextromethorphanquinidine": {
-  "name": "Dextromethorphan + Quinidine",
-  "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 254,
-    "line": "Elimination half-life of dextromethorphan is approximately 13 hours",
-    "durations": [
-     {
-      "hours": 13.0
-     }
-    ],
-    "qid": "19f577f6"
-   },
-   {
-    "corpus": "stahl",
-    "page": 254,
-    "line": "Elimination half-life of quinidine is approximately 7 hours",
-    "durations": [
-     {
-      "hours": 7.0
-     }
-    ],
-    "qid": "b9c34008"
-   },
-   {
-    "corpus": "stahl",
-    "page": 254,
-    "line": "Do not start an MAOI for at least 5 halflives (5 to 7 days for most drugs) after discontinuing dextromethorphan–quinidine",
-    "durations": [
-     {
-      "hours": 120.0,
-      "hours_max": 168.0
-     }
-    ],
-    "qid": "c2c832d5"
-   }
-  ]
- },
  "dihydrocodeine": {
   "name": "Dihydrocodeine",
   "candidates": [
@@ -2309,10 +2254,8 @@
       "hours": 1.7
      },
      {
-      "hours": 1.1
-     },
-     {
-      "hours": 3.2
+      "hours": 1.1,
+      "hours_max": 3.2
      }
     ],
     "qid": "ae34b41a"
@@ -2323,16 +2266,12 @@
     "line": "The elimination half-life of carbidopa was on average 1.6 hours to 2 hours (range 0.7 hour to 4 hours).",
     "durations": [
      {
-      "hours": 1.6
+      "hours": 1.6,
+      "hours_max": 2.0
      },
      {
-      "hours": 2.0
-     },
-     {
-      "hours": 0.7
-     },
-     {
-      "hours": 4.0
+      "hours": 0.7,
+      "hours_max": 4.0
      }
     ],
     "qid": "620189e2"
@@ -2343,16 +2282,12 @@
     "line": "The elimination half-life of entacapone was on average 0.8 hour to 1 hour (0.3 hour to 4.5 hours).",
     "durations": [
      {
-      "hours": 0.8
+      "hours": 0.8,
+      "hours_max": 1.0
      },
      {
-      "hours": 1.0
-     },
-     {
-      "hours": 0.3
-     },
-     {
-      "hours": 4.5
+      "hours": 0.3,
+      "hours_max": 4.5
      }
     ],
     "qid": "15cb5764"
@@ -3278,10 +3213,8 @@
       "hours": 17.0
      },
      {
-      "hours": 10.0
-     },
-     {
-      "hours": 30.0
+      "hours": 10.0,
+      "hours_max": 30.0
      }
     ],
     "qid": "fdeaa490"
@@ -3292,10 +3225,8 @@
     "line": "Younger patients tend to have shorter elimination half-lives (13 hours to 14 hours) while older patients tend to have half-lives at the upper end of the range.",
     "durations": [
      {
-      "hours": 13.0
-     },
-     {
-      "hours": 14.0
+      "hours": 13.0,
+      "hours_max": 14.0
      }
     ],
     "qid": "7fbca393"
@@ -4751,22 +4682,6 @@
    }
   ]
  },
- "methylfolate_l": {
-  "name": "Methylfolate L",
-  "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 508,
-    "line": "Mean elimination half-life approximately 3 hours for d,l-methylfolate",
-    "durations": [
-     {
-      "hours": 3.0
-     }
-    ],
-    "qid": "fdfbaff8"
-   }
-  ]
- },
  "metoclopramide": {
   "name": "Metoclopramide",
   "candidates": [
@@ -5883,9 +5798,6 @@
     "durations": [
      {
       "hours": 56.8
-     },
-     {
-      "hours": 25.0
      }
     ],
     "qid": "18bb123e"
@@ -6099,33 +6011,6 @@
      }
     ],
     "qid": "94611f3f"
-   }
-  ]
- },
- "phenterminetopiramate": {
-  "name": "Phentermine–Topiramate",
-  "candidates": [
-   {
-    "corpus": "stahl",
-    "page": 661,
-    "line": "Phentermine mean terminal half-life approximately 20 hours",
-    "durations": [
-     {
-      "hours": 20.0
-     }
-    ],
-    "qid": "1448f2d9"
-   },
-   {
-    "corpus": "stahl",
-    "page": 661,
-    "line": "Topiramate mean terminal half-life approximately 65 hours",
-    "durations": [
-     {
-      "hours": 65.0
-     }
-    ],
-    "qid": "b73b1568"
    }
   ]
  },
@@ -7737,10 +7622,8 @@
     "line": "This is due to a decrease in levodopa clearance resulting in a prolongation of the terminal elimination half-life of levodopa (from approximately 2 hours to 3.5 hours).",
     "durations": [
      {
-      "hours": 2.0
-     },
-     {
-      "hours": 3.5
+      "hours": 2.0,
+      "hours_max": 3.5
      }
     ],
     "qid": "cb882aa1"

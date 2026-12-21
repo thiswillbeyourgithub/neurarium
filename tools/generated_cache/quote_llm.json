@@ -352,6 +352,9 @@
 "q_052428836076": {
 "drug:diazepam/seizure_threshold[raises]": "opus"
 },
+"q_052f6120e10a": {
+"drug:tramadol/half_life": "mistral-5-flash"
+},
 "q_053b0373eb8a": {
 "drug:mirtazapine/excretion[route:fecal]": "opus",
 "drug:mirtazapine/excretion[route:renal]": "opus"
@@ -571,6 +574,7 @@
 },
 "q_07c727caef6e": {
 "drug:pentazocine/formulations[ir]/tmax": "opus",
+"drug:pentazocine/half_life": "mistral-5-flash",
 "drug:pentazocine/tmax": "sonnet"
 },
 "q_07c9b5773e7a": {
@@ -1777,6 +1781,9 @@
 "drug:prazepam/formulations[ir]/half_life": "opus",
 "drug:prazepam/half_life": "opus"
 },
+"q_18d5cacad5c4": {
+"drug:deutetrabenazine/half_life": "mistral-5-flash"
+},
 "q_18e2779cde70": {
 "drug:primidone/categories": "sonnet"
 },
@@ -2736,6 +2743,9 @@
 "drug:furosemide/workup[electrolytes:before]": "opus",
 "drug:furosemide/workup[electrolytes:during]": "opus"
 },
+"q_244e9ac75155": {
+"drug:lormetazepam/half_life": "mistral-5-flash"
+},
 "q_2455c9e893fa": {
 "drug:midazolam/categories": "sonnet"
 },
@@ -3197,6 +3207,9 @@
 "q_2a1863bd380b": {
 "drug:loxapine/food_interactions[alcohol_avoid]": "opus"
 },
+"q_2a2f29799b03": {
+"drug:phenterminetopiramate/half_life": "mistral-5-flash"
+},
 "q_2a30c6ce8da3": {
 "drug:thiothixene/half_life": "sonnet"
 },
@@ -3595,6 +3608,9 @@
 },
 "q_30f0067c2de5": {
 "drug:paroxetine/first_approval": "opus"
+},
+"q_30f19445643b": {
+"drug:tolcapone/half_life": "mistral-5-flash"
 },
 "q_30fd51dcef97": {
 "drug:cyproheptadine/brands[Periactine]": "sonnet"
@@ -4108,6 +4124,9 @@
 "q_374ec0edb818": {
 "addon:drug:loxapine": "opus"
 },
+"q_37692e202f12": {
+"drug:methohexital/half_life": "mistral-5-flash"
+},
 "q_3775dc8afdfc": {
 "drug:nortriptyline/nbn": "sonnet"
 },
@@ -4578,6 +4597,9 @@
 "q_3ddce7b97cc0": {
 "drug:istradefylline/categories": "sonnet"
 },
+"q_3de0dd627174": {
+"drug:etomidate/half_life": "mistral-5-flash"
+},
 "q_3dedfa81b7cb": {
 "drug:sildenafil/categories": "sonnet"
 },
@@ -4749,6 +4771,9 @@
 },
 "q_404ffac56b06": {
 "drug:zotepine/metabolites[norzotepine]": "sonnet"
+},
+"q_405b47335a90": {
+"drug:nabilone/half_life": "mistral-5-flash"
 },
 "q_405c8937cb10": {
 "receptor:5ht1a/release_modulation[heteroreceptor:frontal:gaba_interneuron:acetylcholine:increase]": "opus",
@@ -5107,6 +5132,9 @@
 },
 "q_44fd60244e5f": {
 "drug:thiocolchicoside/brands[Coltramyl]": "opus"
+},
+"q_4503bd83976a": {
+"drug:methylfolate_l/half_life": "mistral-5-flash"
 },
 "q_45051c92b3d6": {
 "drug:buspirone/food_interactions[grapefruit_raises]": "opus"
@@ -6679,6 +6707,9 @@
 "q_5b32b94c6b94": {
 "drug:benserazide/categories": "sonnet"
 },
+"q_5b3f76091a9d": {
+"drug:pitolisant/half_life": "mistral-5-flash"
+},
 "q_5b65909be0e4": {
 "drug:rimonabant/first_approval": "opus"
 },
@@ -7054,6 +7085,9 @@
 "drug:galantamine/excretion[route:fecal]": "opus",
 "drug:galantamine/excretion[route:renal]": "opus"
 },
+"q_604ca8d91756": {
+"drug:dextromethorphanbupropion/half_life": "mistral-5-flash"
+},
 "q_6051ecb730b3": {
 "drug:rivastigmine/workup[weight:during]": "opus"
 },
@@ -7292,6 +7326,9 @@
 "q_6323580aa74c": {
 "drug:tofisopam/excretion[route:renal]": "opus"
 },
+"q_635264917b38": {
+"drug:propofol/half_life": "mistral-5-flash"
+},
 "q_6352ad437b30": {
 "drug:tolperisone/categories": "opus"
 },
@@ -7474,6 +7511,9 @@
 },
 "q_64f23156af19": {
 "drug:brexanolone/bindings[gaba_a_rho:pam]": "opus"
+},
+"q_64f42ae0e9ab": {
+"drug:dextromethorphanquinidine/half_life": "mistral-5-flash"
 },
 "q_6507e74cca59": {
 "drug:lofepramine/half_life": "sonnet"
@@ -9511,6 +9551,9 @@
 "q_8042df305cc6": {
 "drug:protriptyline/originator": "opus"
 },
+"q_80557b00a8ba": {
+"drug:ondansetron/half_life": "mistral-5-flash"
+},
 "q_805b2ea26f19": {
 "structure:subthalamic_nucleus_L": "sonnet",
 "structure:subthalamic_nucleus_R": "sonnet"
@@ -9667,6 +9710,9 @@
 },
 "q_82b20eed402d": {
 "drug:lormetazepam/half_life": "sonnet"
+},
+"q_82bf3d19a2f8": {
+"drug:lacosamide/half_life": "mistral-5-flash"
 },
 "q_82ce39b8cab7": {
 "drug:dantrolene/excretion[route:fecal]": "opus",
@@ -10294,6 +10340,9 @@
 "q_8b29c3c16bb9": {
 "drug:naltrexone/categories": "sonnet"
 },
+"q_8b2a5d8c7704": {
+"drug:yohimbine/half_life": "mistral-5-flash"
+},
 "q_8b2abc544040": {
 "drug:lofepramine/bindings[m1:antagonist]": "sonnet",
 "drug:lofepramine/bindings[m2:antagonist]": "sonnet",
@@ -10463,6 +10512,9 @@
 },
 "q_8cd6fe0cb5b7": {
 "drug:diphenhydramine/first_approval": "opus"
+},
+"q_8cdd3b6323d2": {
+"drug:carbidopa/half_life": "mistral-5-flash"
 },
 "q_8cdfea08fb3a": {
 "drug:topiramate/food_interactions[alcohol_potentiates]": "opus"
@@ -10839,6 +10891,9 @@
 "q_914990871503": {
 "drug:pitolisant/originator": "opus",
 "drug:pitolisant/originator_country": "opus"
+},
+"q_914ac887abca": {
+"drug:clotiazepam/half_life": "mistral-5-flash"
 },
 "q_916d3741c216": {
 "drug:amisulpride/bindings[d3:antagonist]": "sonnet"
@@ -11922,6 +11977,9 @@
 "q_9df40a2f3429": {
 "drug:nefazodone/categories": "sonnet"
 },
+"q_9df4be048912": {
+"drug:naloxone/half_life": "mistral-5-flash"
+},
 "q_9df9ebe6ff32": {
 "drug:clomipramine/bindings[net:reuptake_inhibitor]": "sonnet"
 },
@@ -12683,6 +12741,9 @@
 "drug:dihydroergotamine/formulations[nasal]/half_life": "opus",
 "drug:dihydroergotamine/half_life": "opus"
 },
+"q_a730f1b7c936": {
+"drug:atropine/half_life": "mistral-5-flash"
+},
 "q_a73d38689af3": {
 "drug:amphetamine_d/food_interactions[alcohol_avoid]": "opus"
 },
@@ -13057,6 +13118,9 @@
 "q_ad0f71b3a92d": {
 "drug:cannabidiol/workup[liver_function:before]": "opus"
 },
+"q_ad0f99f30b4a": {
+"drug:phenobarbital/half_life": "mistral-5-flash"
+},
 "q_ad17a0aad2f5": {
 "receptor:5ht2a/effects[antagonism:antipsychotic]": "opus"
 },
@@ -13074,6 +13138,9 @@
 },
 "q_ad4d2baa0ce2": {
 "drug:carbamazepine/brands[Carbatrol]": "sonnet"
+},
+"q_ad52131aa8c3": {
+"drug:clobazam/half_life": "mistral-5-flash"
 },
 "q_ad5fb75dcc1a": {
 "drug:clorazepate/brands[Tranxene]": "opus",
@@ -13326,6 +13393,9 @@
 },
 "q_b0bd5e887d7a": {
 "drug:levetiracetam/seizure_threshold[raises]": "opus"
+},
+"q_b0c63849cc56": {
+"drug:perampanel/half_life": "mistral-5-flash"
 },
 "q_b0e00703bddb": {
 "drug:ziconotide/half_life": "opus"
@@ -13812,6 +13882,9 @@
 "q_b77488139ba9": {
 "drug:nefopam/food_interactions[alcohol_avoid]": "opus"
 },
+"q_b7753f93903b": {
+"drug:ethosuximide/half_life": "mistral-5-flash"
+},
 "q_b77a32c405f3": {
 "drug:diphenhydramine/bioavailability[oral]": "opus",
 "drug:diphenhydramine/tmax": "sonnet"
@@ -13842,6 +13915,9 @@
 "q_b7b026617202": {
 "drug:guanfacine/food_interactions[meal_increases]": "opus",
 "drug:guanfacine/food_interactions[meal_no_effect]": "opus"
+},
+"q_b7c3a4bdb235": {
+"drug:entacapone/half_life": "mistral-5-flash"
 },
 "q_b7cd218460c9": {
 "drug:baclofen/brands[Baclocur]": "sonnet"
@@ -14416,6 +14492,9 @@
 "q_bf38ba0191ee": {
 "target:ache/classification": "sonnet",
 "target:bche/classification": "sonnet"
+},
+"q_bf3f6ad86492": {
+"drug:tapentadol/half_life": "mistral-5-flash"
 },
 "q_bf3f7ebd0c1f": {
 "drug:pseudoephedrine/categories": "sonnet"
@@ -15917,6 +15996,9 @@
 "drug:opipramol/excretion[route:renal]": "opus",
 "drug:opipramol/excretion[unchanged:urine]": "opus"
 },
+"q_d40a4d8a2246": {
+"drug:eslicarbazepine_acetate/half_life": "mistral-5-flash"
+},
 "q_d4100299dcae": {
 "drug:furosemide/food_interactions[meal_delays]": "opus"
 },
@@ -16553,6 +16635,9 @@
 },
 "q_dcad38916a84": {
 "drug:sulpiride/food_interactions[alcohol_potentiates]": "opus"
+},
+"q_dcba725c3f05": {
+"drug:metoclopramide/half_life": "mistral-5-flash"
 },
 "q_dcbbdd6e9bba": {
 "drug:mianserin/excretion[route:fecal]": "opus"
@@ -18060,6 +18145,9 @@
 "q_f0c91e540217": {
 "network:central_executive": "opus"
 },
+"q_f0c9a27ffa81": {
+"drug:primidone/half_life": "mistral-5-flash"
+},
 "q_f0d3707fe8c7": {
 "drug:yohimbine/seizure_threshold[lowers]": "opus",
 "drug:yohimbine/seizure_threshold[possibly_lowers]": "opus"
@@ -18740,6 +18828,9 @@
 },
 "q_f9a09e878827": {
 "drug:clobazam/tmax": "sonnet"
+},
+"q_f9a51692eb58": {
+"drug:brivaracetam/half_life": "mistral-5-flash"
 },
 "q_f9bdfb79fc01": {
 "drug:chloral_hydrate/bindings[gaba_a:pam]": "opus"

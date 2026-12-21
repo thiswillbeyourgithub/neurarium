@@ -43,6 +43,23 @@ def _range_re(units: str) -> re.Pattern:
 _DURATION = _range_re(r"minute|min|hour|hr|day|week")
 
 
+def _repeated_range_re(units: str) -> re.Pattern:
+    """A range with the unit repeated after each number: "0.8 hour to 1 hour".
+
+    Dailymed labels write ranges this way ("on average 1.6 hours to 2 hours"); the
+    simple pattern above reads them as two independent points because the unit sits
+    between the numbers. Matched first and blanked out so the simple pattern never
+    sees the pieces.
+    """
+    return re.compile(
+        rf"(?P<lo>{_NUM})\s*(?P<unit1>{units})s?\s+(?:to|[-–])\s+"
+        rf"(?P<hi>{_NUM})\s*(?P<unit2>{units})s?\b",
+        re.IGNORECASE)
+
+
+_DURATION_REPEATED = _repeated_range_re(r"minute|min|hour|hr|day|week")
+
+
 _UNIT_HOURS = {
     "minute": 1 / 60, "min": 1 / 60,
     "hour": 1.0, "hr": 1.0, "h": 1.0,
@@ -117,6 +134,8 @@ def durations_in(line: str) -> list[dict]:
     [{'hours': 1.5, 'hours_max': 3.0}]
     >>> durations_in("a half-life of 6.5 ± 1.5 hours")
     [{'hours': 6.5}]
+    >>> durations_in("on average 0.8 hour to 1 hour (0.3 hour to 4.5 hours)")
+    [{'hours': 0.8, 'hours_max': 1.0}, {'hours': 0.3, 'hours_max': 4.5}]
 
     Parameters
     ----------
@@ -128,7 +147,18 @@ def durations_in(line: str) -> list[dict]:
     list of dict
         One record per duration found; empty when the line states none.
     """
-    return [_record(m) for m in _DURATION.finditer(_unspread(line))]
+    text = _unspread(line)                                     # keeps offsets for ordering
+    found: list[tuple[int, dict]] = []
+    for m in _DURATION_REPEATED.finditer(text):
+        lo = number(m.group("lo")) * _UNIT_HOURS[m.group("unit1").lower()]
+        hi = number(m.group("hi")) * _UNIT_HOURS[m.group("unit2").lower()]
+        rec = {"hours": round(lo, 3)}
+        if hi >= lo:
+            rec["hours_max"] = round(hi, 3)
+        found.append((m.start(), rec))
+        text = text[:m.start()] + " " * (m.end() - m.start()) + text[m.end():]
+    found += [(m.start(), _record(m)) for m in _DURATION.finditer(text)]
+    return [rec for _, rec in sorted(found, key=lambda f: f[0])]
 
 
 # A paper abstract's terse shape, kept apart from ``_DURATION`` so the label and book

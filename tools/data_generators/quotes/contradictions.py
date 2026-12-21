@@ -72,11 +72,11 @@ def _dailymed(setid: str, quote: str) -> dict[str, Any]:
             "provenance": "verified", "llm": "opus"}
 
 
-def _bdpm_rcp(cis: str, quote: str) -> dict[str, Any]:
+def _bdpm_rcp(cis: str, quote: str, llm: str = "opus") -> dict[str, Any]:
     """A denial read off a stored French RCP section 4.x / 5.1 (corpus #24, ``page`` =
     product CIS), judged like any LLM-picked quote."""
     return {"corpus": "bdpm_rcp", "page": cis, "quote": quote,
-            "provenance": "verified", "llm": "opus"}
+            "provenance": "verified", "llm": llm}
 
 
 def _gtopdb_class(target_id: int, quote: str) -> dict[str, Any]:
@@ -319,4 +319,124 @@ CONTRADICTIONS: dict[str, dict[str, Any] | list[dict[str, Any]]] = {
         _europepmc("26171218", "MPZ is quickly absorbed with a median C max of 17.2 ng/mL "
                    "at one hour and its half-life is 2.18 h.", llm="mistral-5-flash"),
     ],
+    # Ethosuximide's stored T1/2 is the French RCP's ~60 h in adults (CIS 68481191; the
+    # same sentence gives ~30 h in children, a demographics matter, not this node).
+    # Wikipedia's drugbox prints 53 h, outside the label value, so the label wins and
+    # the wiki figure is flagged. (Entry written and judged by mistral-5-flash.)
+    "drug:ethosuximide/half_life": _wiki(
+        "ethosuximide", "Elimination half-life | 53 hours", llm="mistral-5-flash"),
+    # Etomidate's stored T1/2 is the French RCP's terminal ~3-5 h (CIS 63444171), which
+    # Wikipedia's own body text agrees with (elimination 2.9-5.3 h). Wikipedia's drugbox
+    # prints "75 minutes" (the redistribution/metabolism half-time), outside the label
+    # range, so the label wins and the drugbox figure is flagged. (Entry written and
+    # judged by mistral-5-flash.)
+    "drug:etomidate/half_life": _wiki(
+        "etomidate", "Elimination half-life | 75 minutes", llm="mistral-5-flash"),
+    # Ondansetron's stored T1/2 is the French RCP's terminal ~3 h (CIS 60530882; the same
+    # RCP allows up to 5 h in the elderly, a demographics matter). Wikipedia's drugbox
+    # prints 5.7 h, outside the label value, so the label wins and the wiki figure is
+    # flagged. (Entry written and judged by mistral-5-flash.)
+    "drug:ondansetron/half_life": _wiki(
+        "ondansetron", "Elimination half-life | 5.7 hours", llm="mistral-5-flash"),
+    # Carbidopa's stored T1/2 is the dailymed label's full observed range 0.7-4 h (the
+    # same line gives the average as 1.6-2 h). Wikipedia's drugbox prints a bare 2 h,
+    # inside the label range but without its spread; per the dataset's rule that an
+    # encompassing range still flags the narrower claim (the spread is information about
+    # reliability), the wiki figure is flagged. (Entry written and judged by
+    # mistral-5-flash.)
+    "drug:carbidopa/half_life": _wiki(
+        "carbidopa", "Elimination half-life | 2 hours", llm="mistral-5-flash"),
+    # Entacapone's stored T1/2 is the dailymed label's full observed range 0.3-4.5 h (the
+    # same line gives the average as 0.8-1 h). Two sources sit inside that range but
+    # report narrower values: Wikipedia's drugbox (0.4-0.7 h) and the French RCP's
+    # beta-phase 30 min (CIS 65562898), which measures a specific elimination phase
+    # rather than the overall half-life. Both are flagged so the UI states the spread
+    # discrepancy. (Entry written and judged by mistral-5-flash.)
+    "drug:entacapone/half_life": [
+        _wiki("entacapone", "Elimination half-life | 0.4–0.7 hours",
+              llm="mistral-5-flash"),
+        _bdpm_rcp("65562898",
+                  "Environ 92 % de la dose est éliminée lors de la phase β avec une "
+                  "demi-vie d’élimination courte de 30 minutes.",
+                  llm="mistral-5-flash"),
+    ],
+    # Pentazocine's stored T1/2 is the dailymed label's range 1.5-10 h (the same line
+    # gives the mean as 3.6 h). Wikipedia's drugbox prints 2-3 h, inside the label range
+    # but far narrower; the spread discrepancy is flagged per the dataset's rule.
+    # (Entry written and judged by mistral-5-flash.)
+    "drug:pentazocine/half_life": _wiki(
+        "pentazocine", "Elimination half-life | 2 to 3 hours", llm="mistral-5-flash"),
+    # Lormetazepam's stored T1/2 is the French RCP's terminal-phase 13.6 h (CIS 60186584;
+    # the same RCP describes a biphasic elimination of 2-2.5 h then ~10 h, and a
+    # glucuronide metabolite with its own T1/2). Wikipedia's drugbox prints 10-12 h,
+    # outside the label's terminal value, so the label wins and the wiki figure is
+    # flagged. (Entry written and judged by mistral-5-flash.)
+    "drug:lormetazepam/half_life": _wiki(
+        "lormetazepam", "Elimination half-life | 10–12 hours", llm="mistral-5-flash"),
+    # Propofol is genuinely multiphasic: the French RCP (CIS 62286195) gives a
+    # distribution half-life of 2-4 min and a beta-phase elimination of 30-60 min, while
+    # Wikipedia's drugbox prints 1.5-31 h and its body text says 2-24 h. The stored value
+    # is the RCP's beta-phase (the phase that governs clinical offset after infusion);
+    # both wiki figures are flagged so the UI shows how phase-dependent this drug's
+    # half-life is. (Entry written and judged by mistral-5-flash.)
+    "drug:propofol/half_life": [
+        _wiki("propofol", "Elimination half-life | 1.5–31 hours",
+              llm="mistral-5-flash"),
+        _wiki("propofol",
+              "The half-life of elimination of propofol has been estimated to be between "
+              "2 and 24 hours.", llm="mistral-5-flash"),
+    ],
+    # Retroactive flags (user rule: an encompassing range still flags the narrower
+    # claim, because the spread is information about reliability). The stored values
+    # below are label ranges that encompass the wiki figure; the wiki figure is quoted
+    # as the denier. (Entries written and judged by mistral-5-flash.)
+    # Atropine: stored BDPM 2-5 h (CIS 63358772) encompasses wiki's bare 2 h.
+    "drug:atropine/half_life": _wiki(
+        "atropine", "Elimination half-life | 2 hours", llm="mistral-5-flash"),
+    # Naloxone: stored BDPM 1-2 h (CIS 62968616) encompasses wiki's 1-1.5 h.
+    "drug:naloxone/half_life": _wiki(
+        "naloxone", "Elimination half-life | 1–1.5 h", llm="mistral-5-flash"),
+    # Tramadol: stored BDPM 5-7 h in healthy volunteers (CIS 60477650) encompasses
+    # wiki's 6.3 h. (The same RCP's 12 h is a hepatic-impairment conditional, not a
+    # denier.)
+    "drug:tramadol/half_life": _wiki(
+        "tramadol", "Elimination half-life | 6.3 ± 1.4 h", llm="mistral-5-flash"),
+    # Phenobarbital: stored BDPM 50-140 h in adults (CIS 61475588) encompasses wiki's
+    # 53-118 h.
+    "drug:phenobarbital/half_life": _wiki(
+        "phenobarbital", "Elimination half-life | 53–118 hours", llm="mistral-5-flash"),
+    # Primidone: stored BDPM interval 4-22 h (CIS 65201684) encompasses wiki's 5-18 h.
+    # The wiki drugbox line also lists phenobarbital and PEMA values (metabolites, not
+    # this node); the full line is quoted verbatim as it appears on the page.
+    "drug:primidone/half_life": _wiki(
+        "primidone",
+        "Elimination half-life | Primidone: 5-18 h, Phenobarbital: 75-120 h, PEMA: 16 h "
+        "Time to reach steady state: Primidone: 2-3 days, Phenobarbital&PEMA 1-4weeks",
+        llm="mistral-5-flash"),
+    # Multiphasic drugs (user rule: flag these like propofol). The stored value picks one
+    # phase; the denier quote names the other phase, so the UI shows how phase-dependent
+    # the half-life is. (Entries written and judged by mistral-5-flash.)
+    # Ketamine: stored Stahl beta-phase 2.5 h (p.413). The same Stahl line states the
+    # alpha phase (10-15 min), a ~10x shorter distribution half-life; the quote is the
+    # denier because it names the phase the stored value does not use.
+    "drug:ketamine/half_life": _book(
+        "stahl", 413,
+        "Plasma half-life: alpha: 10–15 minutes; beta: 2.5 hours; 1–3 hours "
+        "intramuscular; 2.5–3 hours orally; 12 hours norketamine",
+        llm="mistral-5-flash"),
+    # Methaqualone: stored wiki drugbox second phase 20-60 h. The same drugbox line
+    # states the first phase (10-40 h); the quote is the denier because it names the
+    # phase the stored value does not use.
+    "drug:methaqualone/half_life": _wiki(
+        "methaqualone", "Elimination half-life | Biphasic (10–40; 20–60 hours)",
+        llm="mistral-5-flash"),
+    # Trazodone: stored Stahl second phase 5-9 h (p.841). Wikipedia's body text gives
+    # the elimination (second) phase as 4.1-14.6 h and the distribution (first) phase as
+    # 3-6 h, a genuinely different range from Stahl's for the same phase.
+    "drug:trazodone/half_life": _wiki(
+        "trazodone",
+        "The elimination of trazodone is biphasic: the first phase's half-life "
+        "(distribution) is 3 to 6 hours, and the following phase's half-life "
+        "(elimination) is 4.1 to 14.6 hours.",
+        llm="mistral-5-flash"),
 }
