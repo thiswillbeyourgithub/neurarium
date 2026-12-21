@@ -12781,8 +12781,8 @@
         "unknown": 0
       },
       "drug_bindings": {
-        "total": 2075,
-        "verified": 1867,
+        "total": 2077,
+        "verified": 1869,
         "uncertain": 191,
         "sourced": 0,
         "llm": 0,
@@ -12791,13 +12791,13 @@
         "unknown": 0
       },
       "drug_binding_action": {
-        "total": 1704,
+        "total": 1706,
         "verified": 1314,
         "uncertain": 121,
         "sourced": 0,
         "llm": 132,
-        "nosource": 137,
-        "missing": 269,
+        "nosource": 139,
+        "missing": 271,
         "unknown": 584
       },
       "drug_nbn": {
@@ -13372,23 +13372,23 @@
       }
     },
     "nodes": {
-      "total": 13647,
-      "verified": 12766,
+      "total": 13651,
+      "verified": 12768,
       "uncertain": 466,
       "sourced": 1,
       "llm": 250,
-      "nosource": 164,
-      "missing": 414,
+      "nosource": 166,
+      "missing": 416,
       "unknown": 594,
-      "backed": 13233,
+      "backed": 13235,
       "pct_backed": 97
     },
     "ki_coverage": {
-      "bindings_total": 2056,
-      "bindings_with_ki": 1709,
+      "bindings_total": 2058,
+      "bindings_with_ki": 1712,
       "pct_bindings_with_ki": 83,
-      "drugs_total": 326,
-      "drugs_without_ki": 100,
+      "drugs_total": 327,
+      "drugs_without_ki": 99,
       "drugs_without_ki_ids": [
         "acamprosate",
         "alfentanil",
@@ -13443,7 +13443,6 @@
         "meprobamate",
         "methaqualone",
         "methohexital",
-        "metopimazine",
         "niaprazine",
         "nimetazepam",
         "nitrous_oxide",
