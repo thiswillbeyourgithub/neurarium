@@ -115,11 +115,11 @@ def apply(worklist: dict, judged: dict, drugs: list[dict], pages: PageGate,
     counts = {"drug_originator": 0, "drug_originator_country": 0, "now": 0}
     offered = worklist.get("drugs") or {}
     for drug in drugs:
-        for k in FIELDS:
-            drug.pop(k, None)
         j = (judged.get("drugs") or {}).get(drug["id"])
         if not j:
             continue
+        for k in FIELDS:
+            drug.pop(k, None)
         cand = _pick((offered.get(drug["id"]) or {}).get("candidates") or [], j)
         name = j.get("name")
         if not (cand and isinstance(name, str) and name and name in cand["line"]
