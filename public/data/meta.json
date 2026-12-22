@@ -11959,6 +11959,7 @@
         "bupr_norphine": "https://fr.wikipedia.org/w/index.php?oldid=240038495",
         "bupropion": "https://fr.wikipedia.org/w/index.php?oldid=239783038",
         "c_nobamate": "https://fr.wikipedia.org/w/index.php?oldid=237044204",
+        "carpipramine": "https://fr.wikipedia.org/w/index.php?oldid=239633661",
         "chlorpromazine": "https://fr.wikipedia.org/w/index.php?oldid=238870626",
         "citalopram": "https://fr.wikipedia.org/w/index.php?oldid=238839313",
         "clobazam": "https://fr.wikipedia.org/w/index.php?oldid=237941620",
@@ -12871,8 +12872,8 @@
         "unknown": 0
       },
       "drug_withdrawals": {
-        "total": 31,
-        "verified": 31,
+        "total": 32,
+        "verified": 32,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13372,15 +13373,15 @@
       }
     },
     "nodes": {
-      "total": 13652,
-      "verified": 12768,
+      "total": 13653,
+      "verified": 12769,
       "uncertain": 467,
       "sourced": 1,
       "llm": 250,
       "nosource": 166,
       "missing": 416,
       "unknown": 594,
-      "backed": 13236,
+      "backed": 13237,
       "pct_backed": 97
     },
     "ki_coverage": {

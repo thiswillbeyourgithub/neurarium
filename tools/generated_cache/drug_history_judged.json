@@ -8,8 +8,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1989,
-   "qid": "1877f8c6"
+   "qid": "1877f8c6",
+   "year": 1989
   },
   "withdrawals": []
  },
@@ -18,8 +18,8 @@
    "agency": null,
    "country": "eu",
    "index": 0,
-   "year": 2009,
-   "qid": "859b27c8"
+   "qid": "859b27c8",
+   "year": 2009
   },
   "withdrawals": []
  },
@@ -27,21 +27,31 @@
   "approval": null,
   "withdrawals": []
  },
+ "almotriptan": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "6a66ea67",
+   "year": 2000
+  },
+  "withdrawals": []
+ },
  "alpidem": {
   "approval": {
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1991,
-   "qid": "ca42dd3b"
+   "qid": "ca42dd3b",
+   "year": 1991
   },
   "withdrawals": [
    {
     "country": "fr",
     "index": 1,
+    "qid": "7b6f915c",
     "reason": "liver",
-    "year": 1993,
-    "qid": "7b6f915c"
+    "year": 1993
    }
   ]
  },
@@ -50,8 +60,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1981,
-   "qid": "2e72fcdf"
+   "qid": "2e72fcdf",
+   "year": 1981
   },
   "withdrawals": []
  },
@@ -60,8 +70,8 @@
    "agency": "fda",
    "country": "us",
    "index": 5,
-   "year": 1966,
-   "qid": "990a3e42"
+   "qid": "990a3e42",
+   "year": 1966
   },
   "withdrawals": []
  },
@@ -74,8 +84,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 1961,
-   "qid": "c6089a3e"
+   "qid": "c6089a3e",
+   "year": 1961
   },
   "withdrawals": []
  },
@@ -84,8 +94,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1923,
-   "qid": "ed8f1ede"
+   "qid": "ed8f1ede",
+   "year": 1923
   },
   "withdrawals": []
  },
@@ -94,8 +104,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1980,
-   "qid": "2ab156ea"
+   "qid": "2ab156ea",
+   "year": 1980
   },
   "withdrawals": []
  },
@@ -104,8 +114,18 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1932,
-   "qid": "83df2aaa"
+   "qid": "83df2aaa",
+   "year": 1932
+  },
+  "withdrawals": []
+ },
+ "aprepitant": {
+  "approval": {
+   "agency": "fda",
+   "country": "us",
+   "index": 1,
+   "qid": "cd3aebd2",
+   "year": 2003
   },
   "withdrawals": []
  },
@@ -114,8 +134,8 @@
    "agency": "fda",
    "country": "us",
    "index": 2,
-   "year": 2002,
-   "qid": "dd872ab4"
+   "qid": "dd872ab4",
+   "year": 2002
   },
   "withdrawals": []
  },
@@ -124,8 +144,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 2007,
-   "qid": "9b08f3d0"
+   "qid": "9b08f3d0",
+   "year": 2007
   },
   "withdrawals": []
  },
@@ -134,8 +154,18 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2009,
-   "qid": "7cf85e2e"
+   "qid": "7cf85e2e",
+   "year": 2009
+  },
+  "withdrawals": []
+ },
+ "atogepant": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "852c4c72",
+   "year": 2021
   },
   "withdrawals": []
  },
@@ -144,16 +174,16 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2002,
-   "qid": "1a7445a9"
+   "qid": "1a7445a9",
+   "year": 2002
   },
   "withdrawals": [
    {
     "country": "fr",
     "index": 4,
+    "qid": "40b0354c",
     "reason": "unstated",
-    "year": 2012,
-    "qid": "40b0354c"
+    "year": 2012
    }
   ]
  },
@@ -166,8 +196,8 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1971,
-   "qid": "9f7f5826"
+   "qid": "9f7f5826",
+   "year": 1971
   },
   "withdrawals": []
  },
@@ -176,8 +206,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1966,
-   "qid": "c43e32ce"
+   "qid": "c43e32ce",
+   "year": 1966
   },
   "withdrawals": []
  },
@@ -186,8 +216,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1954,
-   "qid": "b506266a"
+   "qid": "b506266a",
+   "year": 1954
   },
   "withdrawals": []
  },
@@ -196,8 +226,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 1966,
-   "qid": "7255afa4"
+   "qid": "7255afa4",
+   "year": 1966
   },
   "withdrawals": []
  },
@@ -206,8 +236,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1959,
-   "qid": "b7ad0181"
+   "qid": "b7ad0181",
+   "year": 1959
   },
   "withdrawals": []
  },
@@ -216,8 +246,8 @@
    "agency": null,
    "country": "jp",
    "index": 0,
-   "year": 2008,
-   "qid": "bf377e27"
+   "qid": "bf377e27",
+   "year": 2008
   },
   "withdrawals": []
  },
@@ -226,8 +256,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2019,
-   "qid": "5b4b3243"
+   "qid": "5b4b3243",
+   "year": 2019
   },
   "withdrawals": []
  },
@@ -236,16 +266,16 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2019,
-   "qid": "f588ab99"
+   "qid": "f588ab99",
+   "year": 2019
   },
   "withdrawals": [
    {
     "country": "us",
     "index": 0,
+    "qid": "f588ab99",
     "reason": "unstated",
-    "year": 2025,
-    "qid": "f588ab99"
+    "year": 2025
    }
   ]
  },
@@ -254,8 +284,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2015,
-   "qid": "1cc8542d"
+   "qid": "1cc8542d",
+   "year": 2015
   },
   "withdrawals": []
  },
@@ -264,8 +294,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 2016,
-   "qid": "44471ae8"
+   "qid": "44471ae8",
+   "year": 2016
   },
   "withdrawals": []
  },
@@ -274,8 +304,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1974,
-   "qid": "18d3ae09"
+   "qid": "18d3ae09",
+   "year": 1974
   },
   "withdrawals": []
  },
@@ -284,8 +314,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1975,
-   "qid": "d025da91"
+   "qid": "d025da91",
+   "year": 1975
   },
   "withdrawals": []
  },
@@ -302,8 +332,8 @@
    "agency": null,
    "country": "uk",
    "index": 1,
-   "year": 1977,
-   "qid": "c6670747"
+   "qid": "c6670747",
+   "year": 1977
   },
   "withdrawals": []
  },
@@ -312,8 +342,8 @@
    "agency": "fda",
    "country": "us",
    "index": 2,
-   "year": 1985,
-   "qid": "9cfc99c5"
+   "qid": "9cfc99c5",
+   "year": 1985
   },
   "withdrawals": []
  },
@@ -322,8 +352,18 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1986,
-   "qid": "0d8df5bd"
+   "qid": "0d8df5bd",
+   "year": 1986
+  },
+  "withdrawals": []
+ },
+ "butorphanol": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "2484be09",
+   "year": 1979
   },
   "withdrawals": []
  },
@@ -332,8 +372,8 @@
    "agency": null,
    "country": "nl",
    "index": 1,
-   "year": 1992,
-   "qid": "e3005931"
+   "qid": "e3005931",
+   "year": 1992
   },
   "withdrawals": []
  },
@@ -346,8 +386,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 2018,
-   "qid": "cfdcd730"
+   "qid": "cfdcd730",
+   "year": 2018
   },
   "withdrawals": []
  },
@@ -360,8 +400,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1962,
-   "qid": "0717c139"
+   "qid": "0717c139",
+   "year": 1962
   },
   "withdrawals": []
  },
@@ -370,8 +410,48 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2015,
-   "qid": "6e586059"
+   "qid": "6e586059",
+   "year": 2015
+  },
+  "withdrawals": []
+ },
+ "carisoprodol": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "4812ca00",
+   "year": 1959
+  },
+  "withdrawals": [
+   {
+    "country": "eu",
+    "index": 1,
+    "qid": "790b0380",
+    "reason": "unstated",
+    "year": 2008
+   }
+  ]
+ },
+ "carpipramine": {
+  "approval": null,
+  "withdrawals": [
+   {
+    "country": "fr",
+    "index": 0,
+    "qid": "d2dd4b7e",
+    "reason": "cardiac",
+    "year": 2014
+   }
+  ]
+ },
+ "cenobamate": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "fa2e8f4a",
+   "year": 2019
   },
   "withdrawals": []
  },
@@ -384,8 +464,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1960,
-   "qid": "f5a53040"
+   "qid": "f5a53040",
+   "year": 1960
   },
   "withdrawals": []
  },
@@ -394,8 +474,8 @@
    "agency": null,
    "country": null,
    "index": 3,
-   "year": 1952,
-   "qid": "48d19a06"
+   "qid": "48d19a06",
+   "year": 1952
   },
   "withdrawals": []
  },
@@ -404,8 +484,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1959,
-   "qid": "b158de01"
+   "qid": "b158de01",
+   "year": 1959
   },
   "withdrawals": []
  },
@@ -414,8 +494,8 @@
    "agency": null,
    "country": "dk",
    "index": 1,
-   "year": 1989,
-   "qid": "ec4ae87c"
+   "qid": "ec4ae87c",
+   "year": 1989
   },
   "withdrawals": []
  },
@@ -424,8 +504,8 @@
    "agency": null,
    "country": "au",
    "index": 0,
-   "year": 1970,
-   "qid": "432cebd1"
+   "qid": "432cebd1",
+   "year": 1970
   },
   "withdrawals": []
  },
@@ -434,8 +514,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1970,
-   "qid": "35b9ea8e"
+   "qid": "35b9ea8e",
+   "year": 1970
   },
   "withdrawals": []
  },
@@ -444,8 +524,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1975,
-   "qid": "fb1a8336"
+   "qid": "fb1a8336",
+   "year": 1975
   },
   "withdrawals": []
  },
@@ -454,8 +534,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1966,
-   "qid": "1cd40e09"
+   "qid": "1cd40e09",
+   "year": 1966
   },
   "withdrawals": []
  },
@@ -464,8 +544,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1967,
-   "qid": "5976ebc5"
+   "qid": "5976ebc5",
+   "year": 1967
   },
   "withdrawals": []
  },
@@ -474,8 +554,8 @@
    "agency": null,
    "country": null,
    "index": 3,
-   "year": 1971,
-   "qid": "4e279aed"
+   "qid": "4e279aed",
+   "year": 1971
   },
   "withdrawals": []
  },
@@ -492,13 +572,27 @@
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1972,
-   "qid": "0f67afdf"
+   "qid": "0f67afdf",
+   "year": 1972
   },
+  "withdrawals": []
+ },
+ "cyclizine": {
+  "approval": null,
   "withdrawals": []
  },
  "cyclobarbital": {
   "approval": null,
+  "withdrawals": []
+ },
+ "cyclobenzaprine": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "fde74ca5",
+   "year": 1977
+  },
   "withdrawals": []
  },
  "cyproheptadine": {
@@ -506,9 +600,13 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1961,
-   "qid": "b8068a26"
+   "qid": "b8068a26",
+   "year": 1961
   },
+  "withdrawals": []
+ },
+ "dantrolene": {
+  "approval": null,
   "withdrawals": []
  },
  "daridorexant": {
@@ -516,8 +614,18 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2022,
-   "qid": "337a60c2"
+   "qid": "337a60c2",
+   "year": 2022
+  },
+  "withdrawals": []
+ },
+ "desflurane": {
+  "approval": {
+   "agency": "fda",
+   "country": "us",
+   "index": 0,
+   "qid": "f873ec6c",
+   "year": 1992
   },
   "withdrawals": []
  },
@@ -530,8 +638,8 @@
    "agency": "fda",
    "country": "us",
    "index": 3,
-   "year": 2008,
-   "qid": "eb6b316c"
+   "qid": "eb6b316c",
+   "year": 2008
   },
   "withdrawals": []
  },
@@ -540,8 +648,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 2017,
-   "qid": "00d2f760"
+   "qid": "00d2f760",
+   "year": 2017
   },
   "withdrawals": []
  },
@@ -550,8 +658,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 1999,
-   "qid": "8e447f67"
+   "qid": "8e447f67",
+   "year": 1999
   },
   "withdrawals": []
  },
@@ -560,8 +668,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 2022,
-   "qid": "454e00d4"
+   "qid": "454e00d4",
+   "year": 2022
   },
   "withdrawals": []
  },
@@ -570,8 +678,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2010,
-   "qid": "de7a70ed"
+   "qid": "de7a70ed",
+   "year": 2010
   },
   "withdrawals": []
  },
@@ -580,8 +688,18 @@
    "agency": null,
    "country": null,
    "index": 3,
-   "year": 1963,
-   "qid": "813a4b0b"
+   "qid": "813a4b0b",
+   "year": 1963
+  },
+  "withdrawals": []
+ },
+ "dihydrocodeine": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "1bde2449",
+   "year": 1911
   },
   "withdrawals": []
  },
@@ -590,8 +708,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 1946,
-   "qid": "5d17a090"
+   "qid": "5d17a090",
+   "year": 1946
   },
   "withdrawals": []
  },
@@ -608,8 +726,8 @@
    "agency": null,
    "country": "ch",
    "index": 1,
-   "year": 1979,
-   "qid": "08afc14f"
+   "qid": "08afc14f",
+   "year": 1979
   },
   "withdrawals": []
  },
@@ -618,8 +736,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 1996,
-   "qid": "e2cab466"
+   "qid": "e2cab466",
+   "year": 1996
   },
   "withdrawals": []
  },
@@ -628,8 +746,8 @@
    "agency": null,
    "country": "uk",
    "index": 0,
-   "year": 1969,
-   "qid": "5b823e44"
+   "qid": "5b823e44",
+   "year": 1969
   },
   "withdrawals": []
  },
@@ -638,8 +756,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1969,
-   "qid": "77741f2d"
+   "qid": "77741f2d",
+   "year": 1969
   },
   "withdrawals": []
  },
@@ -652,8 +770,18 @@
    "agency": "fda",
    "country": "us",
    "index": 2,
-   "year": 2004,
-   "qid": "f1165a7f"
+   "qid": "f1165a7f",
+   "year": 2004
+  },
+  "withdrawals": []
+ },
+ "eletriptan": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "d23536d2",
+   "year": 2002
   },
   "withdrawals": []
  },
@@ -662,8 +790,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1926,
-   "qid": "c49c4ff5"
+   "qid": "c49c4ff5",
+   "year": 1926
   },
   "withdrawals": []
  },
@@ -672,8 +800,18 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 2018,
-   "qid": "8971d297"
+   "qid": "8971d297",
+   "year": 2018
+  },
+  "withdrawals": []
+ },
+ "ergotamine": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "337dd40c",
+   "year": 1921
   },
   "withdrawals": []
  },
@@ -682,8 +820,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 2002,
-   "qid": "c23d7c1e"
+   "qid": "c23d7c1e",
+   "year": 2002
   },
   "withdrawals": []
  },
@@ -692,8 +830,18 @@
    "agency": null,
    "country": "de",
    "index": 2,
-   "year": 1997,
-   "qid": "bb4b14b7"
+   "qid": "bb4b14b7",
+   "year": 1997
+  },
+  "withdrawals": []
+ },
+ "eslicarbazepine_acetate": {
+  "approval": {
+   "agency": null,
+   "country": "eu",
+   "index": 0,
+   "qid": "115b725c",
+   "year": 2009
   },
   "withdrawals": []
  },
@@ -702,8 +850,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2004,
-   "qid": "bf07ee42"
+   "qid": "bf07ee42",
+   "year": 2004
   },
   "withdrawals": []
  },
@@ -716,8 +864,18 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1960,
-   "qid": "7f062631"
+   "qid": "7f062631",
+   "year": 1960
+  },
+  "withdrawals": []
+ },
+ "etifoxine": {
+  "approval": {
+   "agency": null,
+   "country": "fr",
+   "index": 1,
+   "qid": "57753159",
+   "year": 1979
   },
   "withdrawals": []
  },
@@ -726,8 +884,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1972,
-   "qid": "0a1374d9"
+   "qid": "0a1374d9",
+   "year": 1972
   },
   "withdrawals": []
  },
@@ -736,30 +894,30 @@
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1963,
-   "qid": "7777b553"
+   "qid": "7777b553",
+   "year": 1963
   },
   "withdrawals": [
    {
     "country": "us",
     "index": 1,
+    "qid": "fa8f434c",
     "reason": "cardiac",
-    "year": 1997,
-    "qid": "fa8f434c"
+    "year": 1997
    },
    {
     "country": "fr",
     "index": 9,
+    "qid": "97b1a5bb",
     "reason": "cardiac",
-    "year": 1997,
-    "qid": "97b1a5bb"
+    "year": 1997
    },
    {
     "country": "in",
     "index": 4,
+    "qid": "244b5749",
     "reason": "unstated",
-    "year": 1998,
-    "qid": "244b5749"
+    "year": 1998
    }
   ]
  },
@@ -768,8 +926,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1968,
-   "qid": "c486ccc1"
+   "qid": "c486ccc1",
+   "year": 1968
   },
   "withdrawals": []
  },
@@ -778,8 +936,8 @@
    "agency": "fda",
    "country": "us",
    "index": 5,
-   "year": 2015,
-   "qid": "9173af8f"
+   "qid": "9173af8f",
+   "year": 2015
   },
   "withdrawals": []
  },
@@ -788,8 +946,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1987,
-   "qid": "b0524e39"
+   "qid": "b0524e39",
+   "year": 1987
   },
   "withdrawals": []
  },
@@ -802,8 +960,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1972,
-   "qid": "839d92a4"
+   "qid": "839d92a4",
+   "year": 1972
   },
   "withdrawals": []
  },
@@ -812,8 +970,8 @@
    "agency": null,
    "country": null,
    "index": 4,
-   "year": 1986,
-   "qid": "b92548d5"
+   "qid": "b92548d5",
+   "year": 1986
   },
   "withdrawals": []
  },
@@ -822,8 +980,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1965,
-   "qid": "9562321b"
+   "qid": "9562321b",
+   "year": 1965
   },
   "withdrawals": []
  },
@@ -832,8 +990,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 1959,
-   "qid": "e1716124"
+   "qid": "e1716124",
+   "year": 1959
   },
   "withdrawals": []
  },
@@ -842,8 +1000,38 @@
    "agency": null,
    "country": "ch",
    "index": 0,
-   "year": 1983,
-   "qid": "aa35b15a"
+   "qid": "aa35b15a",
+   "year": 1983
+  },
+  "withdrawals": []
+ },
+ "fosaprepitant": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "a97fe95e",
+   "year": 2008
+  },
+  "withdrawals": []
+ },
+ "fosphenytoin": {
+  "approval": {
+   "agency": "fda",
+   "country": "us",
+   "index": 0,
+   "qid": "e844e39c",
+   "year": 1996
+  },
+  "withdrawals": []
+ },
+ "frovatriptan": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "b5b014e8",
+   "year": 2001
   },
   "withdrawals": []
  },
@@ -852,8 +1040,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1964,
-   "qid": "36727043"
+   "qid": "36727043",
+   "year": 1964
   },
   "withdrawals": []
  },
@@ -862,8 +1050,18 @@
    "agency": null,
    "country": "uk",
    "index": 0,
-   "year": 1993,
-   "qid": "fca7991b"
+   "qid": "fca7991b",
+   "year": 1993
+  },
+  "withdrawals": []
+ },
+ "ganaxolone": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "ba152832",
+   "year": 2022
   },
   "withdrawals": []
  },
@@ -876,8 +1074,8 @@
    "agency": null,
    "country": "uk",
    "index": 0,
-   "year": 1991,
-   "qid": "820967b2"
+   "qid": "820967b2",
+   "year": 1991
   },
   "withdrawals": []
  },
@@ -886,8 +1084,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 1986,
-   "qid": "b675f059"
+   "qid": "b675f059",
+   "year": 1986
   },
   "withdrawals": []
  },
@@ -896,8 +1094,8 @@
    "agency": null,
    "country": "be",
    "index": 0,
-   "year": 1959,
-   "qid": "1d1368c7"
+   "qid": "1d1368c7",
+   "year": 1959
   },
   "withdrawals": []
  },
@@ -906,16 +1104,16 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1898,
-   "qid": "881bdc9c"
+   "qid": "881bdc9c",
+   "year": 1898
   },
   "withdrawals": [
    {
     "country": "us",
     "index": 1,
+    "qid": "ba265ecd",
     "reason": "unstated",
-    "year": 1924,
-    "qid": "ba265ecd"
+    "year": 1924
    }
   ]
  },
@@ -924,8 +1122,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1926,
-   "qid": "7cb01f73"
+   "qid": "7cb01f73",
+   "year": 1926
   },
   "withdrawals": []
  },
@@ -934,8 +1132,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1956,
-   "qid": "6102aeee"
+   "qid": "6102aeee",
+   "year": 1956
   },
   "withdrawals": []
  },
@@ -945,9 +1143,9 @@
    {
     "country": "fr",
     "index": 1,
+    "qid": "58952762",
     "reason": "unstated",
-    "year": 1966,
-    "qid": "58952762"
+    "year": 1966
    }
   ]
  },
@@ -956,8 +1154,8 @@
    "agency": "fda",
    "country": "us",
    "index": 2,
-   "year": 2009,
-   "qid": "b8aa2c8c"
+   "qid": "b8aa2c8c",
+   "year": 2009
   },
   "withdrawals": []
  },
@@ -966,8 +1164,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1957,
-   "qid": "69311b92"
+   "qid": "69311b92",
+   "year": 1957
   },
   "withdrawals": []
  },
@@ -976,18 +1174,58 @@
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1983,
-   "qid": "9e8acb2d"
+   "qid": "9e8acb2d",
+   "year": 1983
   },
-  "withdrawals": []
+  "withdrawals": [
+   {
+    "country": "fr",
+    "index": 4,
+    "qid": "47f4d321",
+    "reason": "blood",
+    "year": 1985
+   }
+  ]
+ },
+ "iproniazid": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 1,
+   "qid": "6fd18004",
+   "year": 1958
+  },
+  "withdrawals": [
+   {
+    "country": "most_markets",
+    "index": 2,
+    "qid": "41d8aedd",
+    "reason": "liver",
+    "year": 1961
+   },
+   {
+    "country": "ca",
+    "index": 3,
+    "qid": "0d23a3f6",
+    "reason": "safety",
+    "year": 1964
+   },
+   {
+    "country": "fr",
+    "index": 0,
+    "qid": "6bf59385",
+    "reason": "liver",
+    "year": 2015
+   }
+  ]
  },
  "isoflurane": {
   "approval": {
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1979,
-   "qid": "570b7797"
+   "qid": "570b7797",
+   "year": 1979
   },
   "withdrawals": []
  },
@@ -996,8 +1234,8 @@
    "agency": null,
    "country": "jp",
    "index": 0,
-   "year": 2013,
-   "qid": "7a7d4839"
+   "qid": "7a7d4839",
+   "year": 2013
   },
   "withdrawals": []
  },
@@ -1006,8 +1244,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1970,
-   "qid": "5e78fc16"
+   "qid": "5e78fc16",
+   "year": 1970
   },
   "withdrawals": []
  },
@@ -1016,8 +1254,8 @@
    "agency": null,
    "country": "eu",
    "index": 2,
-   "year": 2008,
-   "qid": "d8d7cf07"
+   "qid": "d8d7cf07",
+   "year": 2008
   },
   "withdrawals": []
  },
@@ -1026,18 +1264,36 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1990,
-   "qid": "dc52fa61"
+   "qid": "dc52fa61",
+   "year": 1990
   },
   "withdrawals": []
+ },
+ "lasmiditan": {
+  "approval": {
+   "agency": "fda",
+   "country": "us",
+   "index": 2,
+   "qid": "b2902d5c",
+   "year": 2019
+  },
+  "withdrawals": [
+   {
+    "country": "us",
+    "index": 1,
+    "qid": "e0831d7a",
+    "reason": "unstated",
+    "year": 2026
+   }
+  ]
  },
  "lemborexant": {
   "approval": {
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2019,
-   "qid": "1489b388"
+   "qid": "1489b388",
+   "year": 2019
   },
   "withdrawals": []
  },
@@ -1046,8 +1302,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1999,
-   "qid": "e8414d64"
+   "qid": "e8414d64",
+   "year": 1999
   },
   "withdrawals": []
  },
@@ -1056,8 +1312,8 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1970,
-   "qid": "f4ebe1b8"
+   "qid": "f4ebe1b8",
+   "year": 1970
   },
   "withdrawals": []
  },
@@ -1066,8 +1322,8 @@
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1957,
-   "qid": "eed467ac"
+   "qid": "eed467ac",
+   "year": 1957
   },
   "withdrawals": []
  },
@@ -1076,8 +1332,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 2013,
-   "qid": "59b14057"
+   "qid": "59b14057",
+   "year": 2013
   },
   "withdrawals": []
  },
@@ -1086,8 +1342,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 2007,
-   "qid": "7afb1a49"
+   "qid": "7afb1a49",
+   "year": 2007
   },
   "withdrawals": []
  },
@@ -1104,8 +1360,8 @@
    "agency": null,
    "country": "uk",
    "index": 1,
-   "year": 1992,
-   "qid": "8ce1aec1"
+   "qid": "8ce1aec1",
+   "year": 1992
   },
   "withdrawals": []
  },
@@ -1118,22 +1374,30 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1977,
-   "qid": "f28187c6"
+   "qid": "f28187c6",
+   "year": 1977
   },
   "withdrawals": []
  },
  "lormetazepam": {
   "approval": null,
-  "withdrawals": []
+  "withdrawals": [
+   {
+    "country": "fr",
+    "index": 0,
+    "qid": "44276ce9",
+    "reason": "unstated",
+    "year": 2020
+   }
+  ]
  },
  "loxapine": {
   "approval": {
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1978,
-   "qid": "5adcf3ab"
+   "qid": "5adcf3ab",
+   "year": 1978
   },
   "withdrawals": []
  },
@@ -1142,8 +1406,8 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1947,
-   "qid": "03b3e360"
+   "qid": "03b3e360",
+   "year": 1947
   },
   "withdrawals": []
  },
@@ -1152,8 +1416,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2019,
-   "qid": "df1f6396"
+   "qid": "df1f6396",
+   "year": 2019
   },
   "withdrawals": []
  },
@@ -1162,8 +1426,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2010,
-   "qid": "3547a2ee"
+   "qid": "3547a2ee",
+   "year": 2010
   },
   "withdrawals": []
  },
@@ -1172,8 +1436,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1974,
-   "qid": "59d0a668"
+   "qid": "59d0a668",
+   "year": 1974
   },
   "withdrawals": []
  },
@@ -1186,33 +1450,33 @@
    "agency": null,
    "country": "de",
    "index": 0,
-   "year": 1989,
-   "qid": "bcd109e5"
+   "qid": "bcd109e5",
+   "year": 1989
   },
   "withdrawals": []
  },
  "meprobamate": {
   "approval": {
    "agency": null,
-   "country": null,
+   "country": "us",
    "index": 0,
-   "year": 1955,
-   "qid": "fbf8320f"
+   "qid": "fbf8320f",
+   "year": 1955
   },
   "withdrawals": [
    {
     "country": "eu",
     "index": 1,
+    "qid": "939a62bb",
     "reason": "safety",
-    "year": 2012,
-    "qid": "939a62bb"
+    "year": 2012
    },
    {
     "country": "ca",
     "index": 1,
+    "qid": "939a62bb",
     "reason": "unstated",
-    "year": 2013,
-    "qid": "939a62bb"
+    "year": 2013
    }
   ]
  },
@@ -1222,9 +1486,9 @@
    {
     "country": "us",
     "index": 0,
+    "qid": "4e45ec18",
     "reason": "cardiac",
-    "year": 2004,
-    "qid": "4e45ec18"
+    "year": 2004
    }
   ]
  },
@@ -1237,8 +1501,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1938,
-   "qid": "95f1aa62"
+   "qid": "95f1aa62",
+   "year": 1938
   },
   "withdrawals": []
  },
@@ -1248,9 +1512,9 @@
    {
     "country": "us",
     "index": 1,
+    "qid": "715d44bd",
     "reason": "unstated",
-    "year": 1983,
-    "qid": "715d44bd"
+    "year": 1983
    }
   ]
  },
@@ -1259,8 +1523,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2001,
-   "qid": "c09982e2"
+   "qid": "c09982e2",
+   "year": 2001
   },
   "withdrawals": []
  },
@@ -1269,18 +1533,36 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1955,
-   "qid": "017a658b"
+   "qid": "017a658b",
+   "year": 1955
   },
   "withdrawals": []
+ },
+ "methysergide": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "7a06d8fe",
+   "year": 1959
+  },
+  "withdrawals": [
+   {
+    "country": "us",
+    "index": 1,
+    "qid": "cc21d66e",
+    "reason": "unstated",
+    "year": 2002
+   }
+  ]
  },
  "metoclopramide": {
   "approval": {
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1964,
-   "qid": "d5f54bae"
+   "qid": "d5f54bae",
+   "year": 1964
   },
   "withdrawals": []
  },
@@ -1289,8 +1571,8 @@
    "agency": null,
    "country": "de",
    "index": 0,
-   "year": 1975,
-   "qid": "38bc2e42"
+   "qid": "38bc2e42",
+   "year": 1975
   },
   "withdrawals": []
  },
@@ -1299,8 +1581,8 @@
    "agency": null,
    "country": "fr",
    "index": 1,
-   "year": 1986,
-   "qid": "84bd88e1"
+   "qid": "84bd88e1",
+   "year": 1986
   },
   "withdrawals": []
  },
@@ -1309,8 +1591,18 @@
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1996,
-   "qid": "c6f4dbeb"
+   "qid": "c6f4dbeb",
+   "year": 1996
+  },
+  "withdrawals": []
+ },
+ "mirogabalin": {
+  "approval": {
+   "agency": null,
+   "country": "jp",
+   "index": 0,
+   "qid": "a9888620",
+   "year": 2019
   },
   "withdrawals": []
  },
@@ -1319,8 +1611,8 @@
    "agency": null,
    "country": "nl",
    "index": 0,
-   "year": 1994,
-   "qid": "f34066af"
+   "qid": "f34066af",
+   "year": 1994
   },
   "withdrawals": []
  },
@@ -1329,8 +1621,8 @@
    "agency": null,
    "country": "se",
    "index": 3,
-   "year": 1989,
-   "qid": "99da293a"
+   "qid": "99da293a",
+   "year": 1989
   },
   "withdrawals": []
  },
@@ -1339,8 +1631,8 @@
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1994,
-   "qid": "f8680c0b"
+   "qid": "f8680c0b",
+   "year": 1994
   },
   "withdrawals": []
  },
@@ -1349,8 +1641,8 @@
    "agency": null,
    "country": "us",
    "index": 1,
-   "year": 1974,
-   "qid": "ee2eeb1d"
+   "qid": "ee2eeb1d",
+   "year": 1974
   },
   "withdrawals": []
  },
@@ -1359,8 +1651,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1817,
-   "qid": "4c1e730a"
+   "qid": "4c1e730a",
+   "year": 1817
   },
   "withdrawals": []
  },
@@ -1369,26 +1661,36 @@
    "agency": "health_canada",
    "country": "ca",
    "index": 0,
-   "year": 1981,
-   "qid": "4599d3ec"
+   "qid": "4599d3ec",
+   "year": 1981
   },
   "withdrawals": [
    {
     "country": "us",
     "index": 1,
+    "qid": "069c1c02",
     "reason": "commercial",
-    "year": 1989,
-    "qid": "069c1c02"
+    "year": 1989
    }
   ]
+ },
+ "nalbuphine": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 2,
+   "qid": "fa80513d",
+   "year": 1978
+  },
+  "withdrawals": []
  },
  "nalmefene": {
   "approval": {
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1995,
-   "qid": "9d0810b4"
+   "qid": "9d0810b4",
+   "year": 1995
   },
   "withdrawals": []
  },
@@ -1397,8 +1699,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1971,
-   "qid": "85951234"
+   "qid": "85951234",
+   "year": 1971
   },
   "withdrawals": []
  },
@@ -1407,8 +1709,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 1984,
-   "qid": "266ce96c"
+   "qid": "266ce96c",
+   "year": 1984
   },
   "withdrawals": []
  },
@@ -1417,8 +1719,18 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2014,
-   "qid": "fed90076"
+   "qid": "fed90076",
+   "year": 2014
+  },
+  "withdrawals": []
+ },
+ "naratriptan": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "42f38684",
+   "year": 1997
   },
   "withdrawals": []
  },
@@ -1427,23 +1739,23 @@
    "agency": null,
    "country": "us",
    "index": 4,
-   "year": 1994,
-   "qid": "7de5efc6"
+   "qid": "7de5efc6",
+   "year": 1994
   },
   "withdrawals": [
    {
     "country": "most_markets",
     "index": 0,
+    "qid": "d6bf7d93",
     "reason": "liver",
-    "year": 2004,
-    "qid": "d6bf7d93"
+    "year": 2004
    },
    {
     "country": "ca",
     "index": 7,
+    "qid": "70e2cdaa",
     "reason": "unstated",
-    "year": 2003,
-    "qid": "70e2cdaa"
+    "year": 2003
    }
   ]
  },
@@ -1452,8 +1764,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1965,
-   "qid": "5ad2cfdf"
+   "qid": "5ad2cfdf",
+   "year": 1965
   },
   "withdrawals": []
  },
@@ -1466,8 +1778,8 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1963,
-   "qid": "96d50795"
+   "qid": "96d50795",
+   "year": 1963
   },
   "withdrawals": []
  },
@@ -1476,8 +1788,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1996,
-   "qid": "e52dfc03"
+   "qid": "e52dfc03",
+   "year": 1996
   },
   "withdrawals": []
  },
@@ -1486,8 +1798,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2021,
-   "qid": "5db7f94b"
+   "qid": "5db7f94b",
+   "year": 2021
   },
   "withdrawals": []
  },
@@ -1496,8 +1808,18 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1990,
-   "qid": "edb3ba40"
+   "qid": "edb3ba40",
+   "year": 1990
+  },
+  "withdrawals": []
+ },
+ "opicapone": {
+  "approval": {
+   "agency": null,
+   "country": "eu",
+   "index": 2,
+   "qid": "b557a8e8",
+   "year": 2016
   },
   "withdrawals": []
  },
@@ -1506,8 +1828,22 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1961,
-   "qid": "6d851353"
+   "qid": "6d851353",
+   "year": 1961
+  },
+  "withdrawals": []
+ },
+ "opium": {
+  "approval": null,
+  "withdrawals": []
+ },
+ "orphenadrine": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "4a77214b",
+   "year": 1957
   },
   "withdrawals": []
  },
@@ -1516,8 +1852,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1964,
-   "qid": "b29309ce"
+   "qid": "b29309ce",
+   "year": 1964
   },
   "withdrawals": []
  },
@@ -1526,8 +1862,8 @@
    "agency": null,
    "country": "dk",
    "index": 0,
-   "year": 1990,
-   "qid": "42ab4bb2"
+   "qid": "42ab4bb2",
+   "year": 1990
   },
   "withdrawals": []
  },
@@ -1535,14 +1871,28 @@
   "approval": null,
   "withdrawals": []
  },
+ "oxymorphone": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 1,
+   "qid": "a2b0f8b0",
+   "year": 1959
+  },
+  "withdrawals": []
+ },
  "paliperidone": {
   "approval": {
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 2006,
-   "qid": "b6513457"
+   "qid": "b6513457",
+   "year": 2006
   },
+  "withdrawals": []
+ },
+ "palonosetron": {
+  "approval": null,
   "withdrawals": []
  },
  "pargyline": {
@@ -1550,8 +1900,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1963,
-   "qid": "272a3a1a"
+   "qid": "272a3a1a",
+   "year": 1963
   },
   "withdrawals": []
  },
@@ -1560,8 +1910,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1992,
-   "qid": "c9089286"
+   "qid": "c9089286",
+   "year": 1992
   },
   "withdrawals": []
  },
@@ -1570,8 +1920,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1964,
-   "qid": "51163017"
+   "qid": "51163017",
+   "year": 1964
   },
   "withdrawals": []
  },
@@ -1584,8 +1934,8 @@
    "agency": null,
    "country": "eu",
    "index": 1,
-   "year": 2012,
-   "qid": "b2388828"
+   "qid": "b2388828",
+   "year": 2012
   },
   "withdrawals": []
  },
@@ -1594,8 +1944,8 @@
    "agency": null,
    "country": "jp",
    "index": 0,
-   "year": 2001,
-   "qid": "7ace7384"
+   "qid": "7ace7384",
+   "year": 2001
   },
   "withdrawals": []
  },
@@ -1604,8 +1954,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1943,
-   "qid": "61e098b0"
+   "qid": "61e098b0",
+   "year": 1943
   },
   "withdrawals": []
  },
@@ -1626,16 +1976,16 @@
    "agency": "fda",
    "country": "us",
    "index": 2,
-   "year": 1959,
-   "qid": "01d8e382"
+   "qid": "01d8e382",
+   "year": 1959
   },
   "withdrawals": [
    {
     "country": "uk",
     "index": 1,
+    "qid": "f70e92d9",
     "reason": "unstated",
-    "year": 2000,
-    "qid": "f70e92d9"
+    "year": 2000
    }
   ]
  },
@@ -1644,8 +1994,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2012,
-   "qid": "110d1933"
+   "qid": "110d1933",
+   "year": 2012
   },
   "withdrawals": []
  },
@@ -1654,9 +2004,13 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 1953,
-   "qid": "f9193ab7"
+   "qid": "f9193ab7",
+   "year": 1953
   },
+  "withdrawals": []
+ },
+ "physostigmine": {
+  "approval": null,
   "withdrawals": []
  },
  "pimavanserin": {
@@ -1664,8 +2018,8 @@
    "agency": "fda",
    "country": "us",
    "index": 2,
-   "year": 2016,
-   "qid": "0c74ff6c"
+   "qid": "0c74ff6c",
+   "year": 2016
   },
   "withdrawals": []
  },
@@ -1674,8 +2028,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 1985,
-   "qid": "6974543d"
+   "qid": "6974543d",
+   "year": 1985
   },
   "withdrawals": []
  },
@@ -1684,8 +2038,8 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1980,
-   "qid": "7141c833"
+   "qid": "7141c833",
+   "year": 1980
   },
   "withdrawals": []
  },
@@ -1694,8 +2048,8 @@
    "agency": "ema",
    "country": "eu",
    "index": 1,
-   "year": 2016,
-   "qid": "1ebbf668"
+   "qid": "1ebbf668",
+   "year": 2016
   },
   "withdrawals": []
  },
@@ -1704,8 +2058,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1997,
-   "qid": "6a98dde5"
+   "qid": "6a98dde5",
+   "year": 1997
   },
   "withdrawals": []
  },
@@ -1714,8 +2068,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2004,
-   "qid": "5feca1fb"
+   "qid": "5feca1fb",
+   "year": 2004
   },
   "withdrawals": []
  },
@@ -1728,8 +2082,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1956,
-   "qid": "153d7b80"
+   "qid": "153d7b80",
+   "year": 1956
   },
   "withdrawals": []
  },
@@ -1738,8 +2092,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1951,
-   "qid": "ff36e76b"
+   "qid": "ff36e76b",
+   "year": 1951
   },
   "withdrawals": []
  },
@@ -1748,8 +2102,8 @@
    "agency": null,
    "country": "uk",
    "index": 0,
-   "year": 1986,
-   "qid": "e7f81416"
+   "qid": "e7f81416",
+   "year": 1986
   },
   "withdrawals": []
  },
@@ -1758,8 +2112,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1964,
-   "qid": "4310494e"
+   "qid": "4310494e",
+   "year": 1964
   },
   "withdrawals": []
  },
@@ -1768,8 +2122,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1966,
-   "qid": "3eb86ec2"
+   "qid": "3eb86ec2",
+   "year": 1966
   },
   "withdrawals": []
  },
@@ -1782,8 +2136,8 @@
    "agency": null,
    "country": "au",
    "index": 0,
-   "year": 2023,
-   "qid": "29458f98"
+   "qid": "29458f98",
+   "year": 2023
   },
   "withdrawals": []
  },
@@ -1792,8 +2146,8 @@
    "agency": "fda",
    "country": "us",
    "index": 6,
-   "year": 1997,
-   "qid": "9482023f"
+   "qid": "9482023f",
+   "year": 1997
   },
   "withdrawals": []
  },
@@ -1802,8 +2156,8 @@
    "agency": null,
    "country": "us",
    "index": 1,
-   "year": 2005,
-   "qid": "3b7e0a27"
+   "qid": "3b7e0a27",
+   "year": 2005
   },
   "withdrawals": []
  },
@@ -1812,8 +2166,8 @@
    "agency": "ema",
    "country": "eu",
    "index": 1,
-   "year": 2005,
-   "qid": "eca64018"
+   "qid": "eca64018",
+   "year": 2005
   },
   "withdrawals": []
  },
@@ -1822,8 +2176,28 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1997,
-   "qid": "b5aa3dee"
+   "qid": "b5aa3dee",
+   "year": 1997
+  },
+  "withdrawals": []
+ },
+ "remifentanil": {
+  "approval": {
+   "agency": "fda",
+   "country": "us",
+   "index": 0,
+   "qid": "bb004474",
+   "year": 1996
+  },
+  "withdrawals": []
+ },
+ "remimazolam": {
+  "approval": {
+   "agency": null,
+   "country": "us",
+   "index": 0,
+   "qid": "f84a37ce",
+   "year": 2020
   },
   "withdrawals": []
  },
@@ -1832,8 +2206,18 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1954,
-   "qid": "249c4c9d"
+   "qid": "249c4c9d",
+   "year": 1954
+  },
+  "withdrawals": []
+ },
+ "riluzole": {
+  "approval": {
+   "agency": null,
+   "country": "eu",
+   "index": 0,
+   "qid": "cd8ced5e",
+   "year": 1996
   },
   "withdrawals": []
  },
@@ -1842,8 +2226,8 @@
    "agency": "fda",
    "country": "us",
    "index": 3,
-   "year": 2020,
-   "qid": "f55c475f"
+   "qid": "f55c475f",
+   "year": 2020
   },
   "withdrawals": []
  },
@@ -1852,23 +2236,23 @@
    "agency": null,
    "country": "eu",
    "index": 1,
-   "year": 2006,
-   "qid": "ff472f09"
+   "qid": "ff472f09",
+   "year": 2006
   },
   "withdrawals": [
    {
     "country": "worldwide",
     "index": 0,
+    "qid": "606e4392",
     "reason": "psychiatric",
-    "year": 2008,
-    "qid": "606e4392"
+    "year": 2008
    },
    {
     "country": "eu",
     "index": 9,
+    "qid": "fbcdb1de",
     "reason": "safety",
-    "year": 2008,
-    "qid": "fbcdb1de"
+    "year": 2008
    }
   ]
  },
@@ -1877,8 +2261,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 1993,
-   "qid": "4c49b0b1"
+   "qid": "4c49b0b1",
+   "year": 1993
   },
   "withdrawals": []
  },
@@ -1887,8 +2271,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1998,
-   "qid": "926d82f5"
+   "qid": "926d82f5",
+   "year": 1998
   },
   "withdrawals": []
  },
@@ -1897,8 +2281,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1997,
-   "qid": "d6ec4130"
+   "qid": "d6ec4130",
+   "year": 1997
   },
   "withdrawals": []
  },
@@ -1907,8 +2291,18 @@
    "agency": "ema",
    "country": "eu",
    "index": 1,
-   "year": 2006,
-   "qid": "513c7fc4"
+   "qid": "513c7fc4",
+   "year": 2006
+  },
+  "withdrawals": []
+ },
+ "rufinamide": {
+  "approval": {
+   "agency": "fda",
+   "country": "us",
+   "index": 0,
+   "qid": "7e0b88c1",
+   "year": 2008
   },
   "withdrawals": []
  },
@@ -1917,8 +2311,8 @@
    "agency": null,
    "country": "eu",
    "index": 0,
-   "year": 2015,
-   "qid": "6b0956c4"
+   "qid": "6b0956c4",
+   "year": 2015
   },
   "withdrawals": []
  },
@@ -1935,8 +2329,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1977,
-   "qid": "ad4f1040"
+   "qid": "ad4f1040",
+   "year": 1977
   },
   "withdrawals": []
  },
@@ -1945,8 +2339,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 2021,
-   "qid": "63df2f02"
+   "qid": "63df2f02",
+   "year": 2021
   },
   "withdrawals": []
  },
@@ -1963,72 +2357,72 @@
    "agency": "fda",
    "country": "us",
    "index": 4,
-   "year": 1997,
-   "qid": "1a25d65a"
+   "qid": "1a25d65a",
+   "year": 1997
   },
   "withdrawals": [
    {
     "country": "most_markets",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    },
    {
     "country": "us",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    },
    {
     "country": "eu",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    },
    {
     "country": "uk",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    },
    {
     "country": "ca",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    },
    {
     "country": "au",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    },
    {
     "country": "nz",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    },
    {
     "country": "cn",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    },
    {
     "country": "in",
     "index": 2,
+    "qid": "b4a62355",
     "reason": "cardiac",
-    "year": 2010,
-    "qid": "b4a62355"
+    "year": 2010
    }
   ]
  },
@@ -2037,8 +2431,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 1998,
-   "qid": "baac1bca"
+   "qid": "baac1bca",
+   "year": 1998
   },
   "withdrawals": []
  },
@@ -2047,8 +2441,8 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1964,
-   "qid": "1fe8fbb2"
+   "qid": "1fe8fbb2",
+   "year": 1964
   },
   "withdrawals": []
  },
@@ -2057,8 +2451,18 @@
    "agency": null,
    "country": "us",
    "index": 2,
-   "year": 2019,
-   "qid": "ca56289f"
+   "qid": "ca56289f",
+   "year": 2019
+  },
+  "withdrawals": []
+ },
+ "stiripentol": {
+  "approval": {
+   "agency": "ema",
+   "country": "eu",
+   "index": 0,
+   "qid": "ea2c5e10",
+   "year": 2007
   },
   "withdrawals": []
  },
@@ -2071,8 +2475,8 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1991,
-   "qid": "9a57d59f"
+   "qid": "9a57d59f",
+   "year": 1991
   },
   "withdrawals": []
  },
@@ -2081,8 +2485,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 2014,
-   "qid": "05940947"
+   "qid": "05940947",
+   "year": 2014
   },
   "withdrawals": []
  },
@@ -2091,8 +2495,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 2008,
-   "qid": "80d8382f"
+   "qid": "80d8382f",
+   "year": 2008
   },
   "withdrawals": []
  },
@@ -2101,8 +2505,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 2014,
-   "qid": "cd7ef28f"
+   "qid": "cd7ef28f",
+   "year": 2014
   },
   "withdrawals": []
  },
@@ -2115,8 +2519,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 2008,
-   "qid": "bda829dc"
+   "qid": "bda829dc",
+   "year": 2008
   },
   "withdrawals": []
  },
@@ -2137,8 +2541,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1967,
-   "qid": "5593e761"
+   "qid": "5593e761",
+   "year": 1967
   },
   "withdrawals": []
  },
@@ -2147,8 +2551,8 @@
    "agency": null,
    "country": "us",
    "index": 1,
-   "year": 1997,
-   "qid": "b61cef23"
+   "qid": "b61cef23",
+   "year": 1997
   },
   "withdrawals": []
  },
@@ -2157,8 +2561,8 @@
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1983,
-   "qid": "871e3a85"
+   "qid": "871e3a85",
+   "year": 1983
   },
   "withdrawals": []
  },
@@ -2167,8 +2571,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1996,
-   "qid": "824809fa"
+   "qid": "824809fa",
+   "year": 1996
   },
   "withdrawals": []
  },
@@ -2177,8 +2581,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1997,
-   "qid": "30c41376"
+   "qid": "30c41376",
+   "year": 1997
   },
   "withdrawals": []
  },
@@ -2187,8 +2591,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1996,
-   "qid": "f93ee4be"
+   "qid": "f93ee4be",
+   "year": 1996
   },
   "withdrawals": []
  },
@@ -2197,8 +2601,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1977,
-   "qid": "ae105f3b"
+   "qid": "ae105f3b",
+   "year": 1977
   },
   "withdrawals": []
  },
@@ -2207,8 +2611,8 @@
    "agency": null,
    "country": "uk",
    "index": 0,
-   "year": 1960,
-   "qid": "ba213fb9"
+   "qid": "ba213fb9",
+   "year": 1960
   },
   "withdrawals": []
  },
@@ -2217,8 +2621,8 @@
    "agency": null,
    "country": "it",
    "index": 1,
-   "year": 1972,
-   "qid": "9b7fdd69"
+   "qid": "9b7fdd69",
+   "year": 1972
   },
   "withdrawals": []
  },
@@ -2227,8 +2631,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1959,
-   "qid": "c268c75a"
+   "qid": "c268c75a",
+   "year": 1959
   },
   "withdrawals": []
  },
@@ -2237,8 +2641,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 1949,
-   "qid": "091544c7"
+   "qid": "091544c7",
+   "year": 1949
   },
   "withdrawals": []
  },
@@ -2251,8 +2655,28 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1966,
-   "qid": "5b59349e"
+   "qid": "5b59349e",
+   "year": 1966
+  },
+  "withdrawals": []
+ },
+ "tropisetron": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "167d894a",
+   "year": 1992
+  },
+  "withdrawals": []
+ },
+ "ubrogepant": {
+  "approval": {
+   "agency": "fda",
+   "country": "us",
+   "index": 0,
+   "qid": "462aad1d",
+   "year": 2019
   },
   "withdrawals": []
  },
@@ -2261,8 +2685,8 @@
    "agency": "fda",
    "country": "us",
    "index": 0,
-   "year": 2017,
-   "qid": "a2acf082"
+   "qid": "a2acf082",
+   "year": 2017
   },
   "withdrawals": []
  },
@@ -2271,8 +2695,8 @@
    "agency": null,
    "country": "fr",
    "index": 0,
-   "year": 1967,
-   "qid": "6d05fee7"
+   "qid": "6d05fee7",
+   "year": 1967
   },
   "withdrawals": []
  },
@@ -2281,8 +2705,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 2006,
-   "qid": "11b950f9"
+   "qid": "11b950f9",
+   "year": 2006
   },
   "withdrawals": []
  },
@@ -2291,8 +2715,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1993,
-   "qid": "43e5560c"
+   "qid": "43e5560c",
+   "year": 1993
   },
   "withdrawals": []
  },
@@ -2301,8 +2725,8 @@
    "agency": null,
    "country": "uk",
    "index": 0,
-   "year": 1989,
-   "qid": "fd1f3de4"
+   "qid": "fd1f3de4",
+   "year": 1989
   },
   "withdrawals": []
  },
@@ -2311,8 +2735,8 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2011,
-   "qid": "aae987bd"
+   "qid": "aae987bd",
+   "year": 2011
   },
   "withdrawals": []
  },
@@ -2321,16 +2745,16 @@
    "agency": null,
    "country": "uk",
    "index": 5,
-   "year": 1974,
-   "qid": "57b8c187"
+   "qid": "57b8c187",
+   "year": 1974
   },
   "withdrawals": [
    {
     "country": "worldwide",
     "index": 3,
+    "qid": "f792b459",
     "reason": "commercial",
-    "year": 2002,
-    "qid": "f792b459"
+    "year": 2002
    }
   ]
  },
@@ -2339,8 +2763,8 @@
    "agency": "fda",
    "country": "us",
    "index": 1,
-   "year": 2013,
-   "qid": "e0dcd77b"
+   "qid": "e0dcd77b",
+   "year": 2013
   },
   "withdrawals": []
  },
@@ -2349,8 +2773,18 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 1999,
-   "qid": "24608339"
+   "qid": "24608339",
+   "year": 1999
+  },
+  "withdrawals": []
+ },
+ "ziconotide": {
+  "approval": {
+   "agency": "fda",
+   "country": "us",
+   "index": 0,
+   "qid": "25a7aab3",
+   "year": 2004
   },
   "withdrawals": []
  },
@@ -2359,8 +2793,18 @@
    "agency": null,
    "country": "se",
    "index": 1,
-   "year": 1998,
-   "qid": "595ade3e"
+   "qid": "595ade3e",
+   "year": 1998
+  },
+  "withdrawals": []
+ },
+ "zolmitriptan": {
+  "approval": {
+   "agency": null,
+   "country": null,
+   "index": 0,
+   "qid": "b489abc0",
+   "year": 1997
   },
   "withdrawals": []
  },
@@ -2373,8 +2817,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1989,
-   "qid": "2bb9b913"
+   "qid": "2bb9b913",
+   "year": 1989
   },
   "withdrawals": []
  },
@@ -2383,8 +2827,8 @@
    "agency": null,
    "country": null,
    "index": 0,
-   "year": 1986,
-   "qid": "40447550"
+   "qid": "40447550",
+   "year": 1986
   },
   "withdrawals": []
  },
@@ -2397,8 +2841,8 @@
    "agency": null,
    "country": null,
    "index": 1,
-   "year": 1978,
-   "qid": "a2ebb934"
+   "qid": "a2ebb934",
+   "year": 1978
   },
   "withdrawals": []
  },
@@ -2407,403 +2851,9 @@
    "agency": null,
    "country": "us",
    "index": 0,
-   "year": 2023,
-   "qid": "c7d99bf6"
+   "qid": "c7d99bf6",
+   "year": 2023
   },
   "withdrawals": []
- },
- "iproniazid": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 1,
-   "year": 1958,
-   "qid": "6fd18004"
-  },
-  "withdrawals": []
- },
- "etifoxine": {
-  "approval": {
-   "agency": null,
-   "country": "fr",
-   "index": 1,
-   "year": 1979,
-   "qid": "57753159"
-  },
-  "withdrawals": []
- },
- "eslicarbazepine_acetate": {
-  "approval": {
-   "agency": null,
-   "country": "eu",
-   "index": 0,
-   "year": 2009,
-   "qid": "115b725c"
-  },
-  "withdrawals": []
- },
- "stiripentol": {
-  "approval": {
-   "agency": "ema",
-   "country": "eu",
-   "index": 0,
-   "year": 2007,
-   "qid": "ea2c5e10"
-  },
-  "withdrawals": []
- },
- "opium": {
-  "approval": null,
-  "withdrawals": []
- },
- "tropisetron": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 1992,
-   "qid": "167d894a"
-  },
-  "withdrawals": []
- },
- "palonosetron": {
-  "approval": null,
-  "withdrawals": []
- },
- "cyclizine": {
-  "approval": null,
-  "withdrawals": []
- },
- "remimazolam": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 2020,
-   "qid": "f84a37ce"
-  },
-  "withdrawals": []
- },
- "desflurane": {
-  "approval": {
-   "agency": "fda",
-   "country": "us",
-   "index": 0,
-   "year": 1992,
-   "qid": "f873ec6c"
-  },
-  "withdrawals": []
- },
- "remifentanil": {
-  "approval": {
-   "agency": "fda",
-   "country": "us",
-   "index": 0,
-   "year": 1996,
-   "qid": "bb004474"
-  },
-  "withdrawals": []
- },
- "oxymorphone": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 1,
-   "year": 1959,
-   "qid": "a2b0f8b0"
-  },
-  "withdrawals": []
- },
- "dihydrocodeine": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 1911,
-   "qid": "1bde2449"
-  },
-  "withdrawals": []
- },
- "nalbuphine": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 2,
-   "year": 1978,
-   "qid": "fa80513d"
-  },
-  "withdrawals": []
- },
- "butorphanol": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 1979,
-   "qid": "2484be09"
-  },
-  "withdrawals": []
- },
- "cyclobenzaprine": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 1977,
-   "qid": "fde74ca5"
-  },
-  "withdrawals": []
- },
- "orphenadrine": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 1957,
-   "qid": "4a77214b"
-  },
-  "withdrawals": []
- },
- "carisoprodol": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 1959,
-   "qid": "4812ca00"
-  },
-  "withdrawals": [
-   {
-    "country": "eu",
-    "index": 1,
-    "reason": "unstated",
-    "year": 2008,
-    "qid": "790b0380"
-   }
-  ]
- },
- "opicapone": {
-  "approval": {
-   "agency": null,
-   "country": "eu",
-   "index": 2,
-   "year": 2016,
-   "qid": "b557a8e8"
-  },
-  "withdrawals": []
- },
- "cenobamate": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 2019,
-   "qid": "fa2e8f4a"
-  },
-  "withdrawals": []
- },
- "rufinamide": {
-  "approval": {
-   "agency": "fda",
-   "country": "us",
-   "index": 0,
-   "year": 2008,
-   "qid": "7e0b88c1"
-  },
-  "withdrawals": []
- },
- "fosphenytoin": {
-  "approval": {
-   "agency": "fda",
-   "country": "us",
-   "index": 0,
-   "year": 1996,
-   "qid": "e844e39c"
-  },
-  "withdrawals": []
- },
- "ganaxolone": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 2022,
-   "qid": "ba152832"
-  },
-  "withdrawals": []
- },
- "riluzole": {
-  "approval": {
-   "agency": null,
-   "country": "eu",
-   "index": 0,
-   "year": 1996,
-   "qid": "cd8ced5e"
-  },
-  "withdrawals": []
- },
- "physostigmine": {
-  "approval": null,
-  "withdrawals": []
- },
- "mirogabalin": {
-  "approval": {
-   "agency": null,
-   "country": "jp",
-   "index": 0,
-   "year": 2019,
-   "qid": "a9888620"
-  },
-  "withdrawals": []
- },
- "ziconotide": {
-  "approval": {
-   "agency": "fda",
-   "country": "us",
-   "index": 0,
-   "year": 2004,
-   "qid": "25a7aab3"
-  },
-  "withdrawals": []
- },
- "aprepitant": {
-  "approval": {
-   "agency": "fda",
-   "country": "us",
-   "index": 1,
-   "year": 2003,
-   "qid": "cd3aebd2"
-  },
-  "withdrawals": []
- },
- "fosaprepitant": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 2008,
-   "qid": "a97fe95e"
-  },
-  "withdrawals": []
- },
- "dantrolene": {
-  "approval": null,
-  "withdrawals": []
- },
- "zolmitriptan": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 1997,
-   "qid": "b489abc0"
-  },
-  "withdrawals": []
- },
- "eletriptan": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 2002,
-   "qid": "d23536d2"
-  },
-  "withdrawals": []
- },
- "naratriptan": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 1997,
-   "qid": "42f38684"
-  },
-  "withdrawals": []
- },
- "almotriptan": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 2000,
-   "qid": "6a66ea67"
-  },
-  "withdrawals": []
- },
- "frovatriptan": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 2001,
-   "qid": "b5b014e8"
-  },
-  "withdrawals": []
- },
- "lasmiditan": {
-  "approval": {
-   "agency": "fda",
-   "country": "us",
-   "index": 2,
-   "year": 2019,
-   "qid": "b2902d5c"
-  },
-  "withdrawals": [
-   {
-    "country": "us",
-    "index": 1,
-    "reason": "unstated",
-    "year": 2026,
-    "qid": "e0831d7a"
-   }
-  ]
- },
- "ubrogepant": {
-  "approval": {
-   "agency": "fda",
-   "country": "us",
-   "index": 0,
-   "year": 2019,
-   "qid": "462aad1d"
-  },
-  "withdrawals": []
- },
- "atogepant": {
-  "approval": {
-   "agency": null,
-   "country": "us",
-   "index": 0,
-   "year": 2021,
-   "qid": "852c4c72"
-  },
-  "withdrawals": []
- },
- "ergotamine": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 1921,
-   "qid": "337dd40c"
-  },
-  "withdrawals": []
- },
- "methysergide": {
-  "approval": {
-   "agency": null,
-   "country": null,
-   "index": 0,
-   "year": 1959,
-   "qid": "7a06d8fe"
-  },
-  "withdrawals": [
-   {
-    "country": "us",
-    "index": 1,
-    "reason": "unstated",
-    "year": 2002,
-    "qid": "cc21d66e"
-   }
-  ]
  }
 }
