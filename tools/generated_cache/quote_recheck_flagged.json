@@ -1,14 +1,40 @@
 [
  {
-  "qid": "q_d4ec69c73c9b",
+  "qid": "q_0a2c6f580049",
   "corpus": "papers",
-  "page": "humpel1982",
+  "page": "smith1979",
   "heading": null,
   "present": true,
   "supports": false,
-  "quote": "Lormetazepam t is a new benzodiazepine, which has been shown to be a potent night-time sedative, with excellent tolerance [1-3] in doses up to 3 mg.",
+  "quote": "The mean bioavailability of prazepam in tablet form relative to the drug in solution was 86 _+ 20% (assuming the same proportion of the prazepam dose was dealkylated, whether the drug was given as a tablet or in solution).",
   "claims": [
-   "drug:lormetazepam/sleep[sedation] | Drug Lormetazepam: daytime sleepiness / sedation."
+   "drug:prazepam/bioavailability[oral] | The oral bioavailability of drug Prazepam is 86%."
+  ],
+  "note": ""
+ },
+ {
+  "qid": "q_22b4deaf7aa8",
+  "corpus": "europepmc",
+  "page": "2871150",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "The mean relative bioavailability for the tablets was approximately 70% with respect to the syrup.",
+  "claims": [
+   "drug:alimemazine/bioavailability[oral] | The oral bioavailability of drug Alimemazine is 70%."
+  ],
+  "note": ""
+ },
+ {
+  "qid": "q_7ea22989ee0b",
+  "corpus": "bdpm_rcp",
+  "page": "66801066",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Des cas d'agranulocytose ont été décrits avec l'alimémazine. L’apparition d’une fièvre, d’une angine ou d’une autre infection doit conduire à un examen médical et le contrôle de l’hémogramme. Le traitement par alimémazine doit être immédiatement interrompu en cas de neutropénie ou granulopénie.",
+  "claims": [
+   "drug:alimemazine/workup[blood_count:during] | The French label (RCP) of drug Alimemazine asks for a check of blood count during treatment."
   ],
   "note": ""
  }

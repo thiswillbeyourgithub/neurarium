@@ -12150,6 +12150,7 @@
       "page_kind": "product",
       "page_url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/{page}/extrait",
       "page_urls": {
+        "60227166": "https://www.ema.europa.eu/fr/documents/product-information/ozawade-epar-product-information_fr.pdf",
         "60316362": "https://www.ema.europa.eu/fr/documents/product-information/brintellix-epar-product-information_fr.pdf",
         "61025114": "https://www.ema.europa.eu/fr/documents/product-information/ontozry-epar-product-information_fr.pdf",
         "61501691": "https://www.ema.europa.eu/fr/documents/product-information/diacomit-epar-product-information_fr.pdf",
@@ -13064,8 +13065,8 @@
         "unknown": 0
       },
       "drug_seizure_threshold": {
-        "total": 127,
-        "verified": 127,
+        "total": 129,
+        "verified": 129,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13375,15 +13376,15 @@
       }
     },
     "nodes": {
-      "total": 13657,
-      "verified": 12773,
+      "total": 13659,
+      "verified": 12775,
       "uncertain": 467,
       "sourced": 1,
       "llm": 250,
       "nosource": 166,
       "missing": 416,
       "unknown": 594,
-      "backed": 13241,
+      "backed": 13243,
       "pct_backed": 97
     },
     "ki_coverage": {

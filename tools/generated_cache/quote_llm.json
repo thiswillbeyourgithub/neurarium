@@ -4226,6 +4226,9 @@
 "q_38eb28bfffaa": {
 "receptor:glycine/classification[sign]": "opus"
 },
+"q_38f0c26b42a6": {
+"drug:milnacipran/seizure_threshold[possibly_lowers]": "mistral-5-flash"
+},
 "q_38f705f8edbd": {
 "drug:methylfolate_l/brands[Deplin]": "sonnet"
 },
@@ -15458,6 +15461,9 @@
 "q_cc564c343651": {
 "drug:zuranolone/bindings[gaba_a:modulator]": "sonnet",
 "drug:zuranolone/categories": "sonnet"
+},
+"q_cc5e1c704453": {
+"drug:pitolisant/seizure_threshold[possibly_lowers]": "mistral-5-flash"
 },
 "q_cc600a8a9aea": {
 "drug:rimonabant/categories": "opus"

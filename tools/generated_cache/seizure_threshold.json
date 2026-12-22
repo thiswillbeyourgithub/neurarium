@@ -976,6 +976,19 @@
     ]
    }
   ],
+  "milnacipran": [
+   {
+    "effect": "possibly_lowers",
+    "sources": [
+     {
+      "corpus": "bdpm_rcp",
+      "page": "60068034",
+      "provenance": "verified",
+      "quote": "Chez les patients atteints d'épilepsie ou ayant des antécédents d'épilepsie : Le milnacipran doit être utilisé avec prudence et doit être interrompu chez tout patient présentant des convulsions."
+     }
+    ]
+   }
+  ],
   "nitrazepam": [
    {
     "effect": "withdrawal",
@@ -1172,6 +1185,19 @@
       "page": "62000861",
       "provenance": "verified",
       "quote": "chez les épileptiques en raison de la possibilité d'abaissement du seuil épileptogène; la survenue de crises convulsives impose l'arrêt du traitement;"
+     }
+    ]
+   }
+  ],
+  "pitolisant": [
+   {
+    "effect": "possibly_lowers",
+    "sources": [
+     {
+      "corpus": "bdpm_rcp",
+      "page": "60227166",
+      "provenance": "verified",
+      "quote": "Des convulsions ont été rapportées à des doses élevées dans des modèles animaux (voir rubrique 5.3). Dans les études cliniques, un cas d’aggravation d'épilepsie a été rapporté chez un patient épileptique. Il convient d’être prudent chez les patients souffrant d'épilepsie sévère."
      }
     ]
    }
