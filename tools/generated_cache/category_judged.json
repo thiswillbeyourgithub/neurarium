@@ -1,790 +1,791 @@
 {
- "amantadine": [
-  {
-   "index": 8,
-   "qid": "95ec3ee8"
-  }
- ],
- "amobarbital": [
-  {
-   "index": 19,
-   "qid": "9d444d3b"
-  }
- ],
- "azacyclonol": [
-  {
-   "index": 1,
-   "qid": "0f71f5f0"
-  }
- ],
- "baclofen": [
-  {
-   "index": 6,
-   "qid": "d29a1f8c"
-  }
- ],
- "caffeine": [
-  {
-   "index": 2,
-   "qid": "0d9b16b0"
-  },
-  {
-   "index": 3,
-   "qid": "31b76942"
-  }
- ],
- "calcium_carbimide": [
-  {
-   "index": 4,
-   "qid": "5d4255ef"
-  }
- ],
- "cocaine": [
-  {
-   "index": 8,
-   "qid": "0b299139"
-  },
-  {
-   "index": 40,
-   "qid": "bc4bca0b"
-  }
- ],
- "cyclobarbital": null,
- "dmt": [
-  {
-   "index": 3,
-   "qid": "2d33b64b"
-  }
- ],
- "domperidone": [
-  {
-   "index": 2,
-   "qid": "71a7235d"
-  }
- ],
- "doxylamine": [
-  {
-   "index": 1,
-   "qid": "5330339f"
-  },
-  {
-   "index": 8,
-   "qid": "9d55a333"
-  }
- ],
- "glutethimide": [
-  {
-   "index": 0,
-   "qid": "1ee7b313"
-  }
- ],
- "ketamine": [
-  {
-   "index": 8,
-   "qid": "8b86a34b"
-  }
- ],
- "ketanserin": [
-  {
-   "index": 0,
-   "qid": "679c8fb8"
-  }
- ],
- "lsd": [
-  {
-   "index": 7,
-   "qid": "67409673"
-  }
- ],
- "mdma": [
-  {
-   "index": 5,
-   "qid": "5b5ab03e"
-  }
- ],
- "melatonin": [
-  {
-   "index": 16,
-   "qid": "cf99bdf6"
-  }
- ],
- "mesoridazine": [
-  {
-   "index": 0,
-   "qid": "e647e62a"
-  }
- ],
- "methamphetamine": [
-  {
-   "index": 4,
-   "qid": "692fd418"
-  }
- ],
- "methaqualone": [
-  {
-   "index": 0,
-   "qid": "fd63a9e8"
-  },
-  {
-   "index": 11,
-   "qid": "a3fb6c93"
-  }
- ],
- "naloxone": [
-  {
-   "index": 2,
-   "qid": "224be189"
-  },
-  {
-   "index": 3,
-   "qid": "7b639b83"
-  }
- ],
- "naltrexonebupropion": null,
- "nicotine": [
-  {
-   "index": 5,
-   "qid": "473d1efb"
-  }
- ],
- "ondansetron": [
-  {
-   "index": 0,
-   "qid": "5c020aae"
-  }
- ],
- "perampanel": [
-  {
-   "index": 0,
-   "qid": "86d2a52e"
-  }
- ],
- "phenazepam": [
-  {
-   "index": 2,
-   "qid": "d15c8954"
-  },
-  {
-   "index": 3,
-   "qid": "c7322415"
-  }
- ],
- "phenobarbital": [
-  {
-   "index": 0,
-   "qid": "18d1b767"
-  },
-  {
-   "index": 9,
-   "qid": "cc0d372e"
-  }
- ],
- "pramipexole": [
-  {
-   "index": 0,
-   "qid": "eb9e9abd"
-  }
- ],
- "pregabalin": [
-  {
-   "index": 2,
-   "qid": "ed4c3a6c"
-  }
- ],
- "prochlorperazine": [
-  {
-   "index": 0,
-   "qid": "e647e62a"
-  }
- ],
- "prothipendyl": [
-  {
-   "index": 3,
-   "qid": "fa55fd67"
-  }
- ],
- "ramelteon": [
-  {
-   "index": 2,
-   "qid": "a982728f"
-  }
- ],
- "reboxetine": [
-  {
-   "index": 4,
-   "qid": "2f143591"
-  }
- ],
- "ropinirole": [
-  {
-   "index": 5,
-   "qid": "bdbef0c9"
-  }
- ],
- "rotigotine": [
-  {
-   "index": 1,
-   "qid": "cbe88ed5"
-  }
- ],
- "rubidium_chloride": null,
- "serdexmethylphenidate": null,
- "tasimelteon": null,
- "thc": [
-  {
-   "index": 3,
-   "qid": "48adda33"
-  }
- ],
- "tizanidine": [
-  {
-   "index": 0,
-   "qid": "600cb121"
-  }
- ],
- "topiramate": [
-  {
-   "index": 1,
-   "qid": "070da5a3"
-  }
- ],
- "tropatepine": [
-  {
-   "index": 1,
-   "qid": "6f6fd4c8"
-  }
- ],
- "xanomeline": null,
- "reserpine": [
-  {
-   "index": 0,
-   "qid": "9f4e5e3d"
-  }
- ],
- "ethanol": [
-  {
-   "index": 13,
-   "qid": "56d69940"
-  }
- ],
- "apomorphine": [
-  {
-   "index": 1,
-   "qid": "c91b0704"
-  }
- ],
- "bromocriptine": [
-  {
-   "index": 0,
-   "qid": "c51263c9"
-  }
- ],
- "cabergoline": [
-  {
-   "index": 6,
-   "qid": "c4264fa5"
-  }
- ],
- "rasagiline": [
-  {
-   "index": 0,
-   "qid": "72734e26"
-  }
- ],
- "safinamide": [
-  {
-   "index": 0,
-   "qid": "67dadcb9"
-  }
- ],
- "sevoflurane": [
-  {
-   "index": 0,
-   "qid": "8a8058c2"
-  }
- ],
- "ethosuximide": [
-  {
-   "index": 2,
-   "qid": "49a3f36f"
-  }
- ],
- "lacosamide": [
-  {
-   "index": 1,
-   "qid": "d7cd3b48"
-  }
- ],
- "brivaracetam": [
-  {
-   "index": 1,
-   "qid": "93fe84a4"
-  }
- ],
- "pizotifen": [
-  {
-   "index": 1,
-   "qid": "d74562d1"
-  }
- ],
- "tiapride": [
-  {
-   "index": 6,
-   "qid": "1e07daff"
-  }
- ],
- "meprobamate": [
-  {
-   "index": 0,
-   "qid": "655f7134"
-  }
- ],
- "pentobarbital": [
-  {
-   "index": 4,
-   "qid": "d388dcf9"
-  }
- ],
- "tofisopam": [
-  {
-   "index": 1,
-   "qid": "1b036df2"
-  }
- ],
- "furosemide": [
-  {
-   "index": 1,
-   "qid": "1a034823"
-  }
- ],
- "bumetanide": [
-  {
-   "index": 11,
-   "qid": "6976d7a2"
-  }
- ],
- "cannabidiol": [
-  {
-   "index": 0,
-   "qid": "6c6f5e45"
-  }
- ],
- "cannabinol": [
-  {
-   "index": 3,
-   "qid": "9345a40a"
-  }
- ],
- "nabilone": [
-  {
-   "index": 4,
-   "qid": "45b08e76"
-  }
- ],
- "rimonabant": [
-  {
-   "index": 1,
-   "qid": "3f300b46"
-  }
- ],
- "periciazine": [
-  {
-   "index": 0,
-   "qid": "e647e62a"
-  }
- ],
- "penfluridol": [
-  {
-   "index": 1,
-   "qid": "34897703"
-  }
- ],
- "carpipramine": [
-  {
-   "index": 1,
-   "qid": "79c6e226"
-  },
-  {
-   "index": 2,
-   "qid": "0cb0ec0f"
-  }
- ],
- "iproniazid": [
-  {
-   "index": 1,
-   "qid": "66f1e92d"
-  }
- ],
- "etifoxine": [
-  {
-   "index": 1,
-   "qid": "8a412f06"
-  }
- ],
- "nordazepam": [
-  {
-   "index": 1,
-   "qid": "ed2dbd68"
-  },
-  {
-   "index": 3,
-   "qid": "91989ad3"
-  }
- ],
- "piribedil": [
-  {
-   "index": 5,
-   "qid": "c8866b28"
-  }
- ],
- "eslicarbazepine_acetate": [
-  {
-   "index": 1,
-   "qid": "d86a27b0"
-  }
- ],
- "valpromide": [
-  {
-   "index": 5,
-   "qid": "3d58ebf4"
-  }
- ],
- "oxetorone": [
-  {
-   "index": 1,
-   "qid": "44ad68a4"
-  }
- ],
- "stiripentol": [
-  {
-   "index": 1,
-   "qid": "f92650e9"
-  }
- ],
- "opium": [
-  {
-   "index": 3,
-   "qid": "655f0549"
-  }
- ],
- "droperidol": [
-  {
-   "index": 0,
-   "qid": "e647e62a"
-  },
-  {
-   "index": 2,
-   "qid": "cb57e634"
-  }
- ],
- "palonosetron": [
-  {
-   "index": 1,
-   "qid": "dd54aff2"
-  },
-  {
-   "index": 9,
-   "qid": "05de936b"
-  }
- ],
- "tropisetron": [
-  {
-   "index": 1,
-   "qid": "406c2506"
-  }
- ],
- "metopimazine": [
-  {
-   "index": 1,
-   "qid": "cf6f9458"
-  }
- ],
- "alizapride": [
-  {
-   "index": 1,
-   "qid": "13afe961"
-  }
- ],
- "cyclizine": [
-  {
-   "index": 13,
-   "qid": "247260d1"
-  },
-  {
-   "index": 14,
-   "qid": "e6b3dd06"
-  }
- ],
- "chlorphenamine": [
-  {
-   "index": 1,
-   "qid": "eb8d43dc"
-  },
-  {
-   "index": 4,
-   "qid": "55c67097"
-  }
- ],
- "remimazolam": [
-  {
-   "index": 2,
-   "qid": "aa8e289d"
-  }
- ],
- "methohexital": [
-  {
-   "index": 2,
-   "qid": "22d6d45e"
-  }
- ],
- "desflurane": [
-  {
-   "index": 1,
-   "qid": "381a729b"
-  },
-  {
-   "index": 2,
-   "qid": "f873ec6c"
-  }
- ],
- "remifentanil": [
-  {
-   "index": 0,
-   "qid": "75c357c9"
-  },
-  {
-   "index": 2,
-   "qid": "27242d12"
-  }
- ],
- "sufentanil": [
-  {
-   "index": 1,
-   "qid": "56071caf"
-  }
- ],
- "alfentanil": [
-  {
-   "index": 0,
-   "qid": "75c357c9"
-  },
-  {
-   "index": 3,
-   "qid": "992b12c2"
-  }
- ],
- "oxymorphone": [
-  {
-   "index": 0,
-   "qid": "75c357c9"
-  },
-  {
-   "index": 6,
-   "qid": "27516398"
-  }
- ],
- "levomethadone": [
-  {
-   "index": 1,
-   "qid": "1a2df773"
-  }
- ],
- "dihydrocodeine": [
-  {
-   "index": 5,
-   "qid": "85432850"
-  }
- ],
- "nalbuphine": [
-  {
-   "index": 2,
-   "qid": "5c887c25"
-  }
- ],
- "butorphanol": [
-  {
-   "index": 2,
-   "qid": "e11c0245"
-  }
- ],
- "cyclobenzaprine": [
-  {
-   "index": 3,
-   "qid": "a2b1933b"
-  }
- ],
- "orphenadrine": [
-  {
-   "index": 1,
-   "qid": "8e601b8e"
-  },
-  {
-   "index": 2,
-   "qid": "e24349e3"
-  }
- ],
- "carisoprodol": [
-  {
-   "index": 0,
-   "qid": "b0059757"
-  }
- ],
- "tolperisone": [
-  {
-   "index": 3,
-   "qid": "a0811130"
-  }
- ],
- "thiocolchicoside": [
-  {
-   "index": 1,
-   "qid": "e32c15cd"
-  }
- ],
- "opicapone": [
-  {
-   "index": 1,
-   "qid": "1d4a9c0d"
-  }
- ],
- "cenobamate": [
-  {
-   "index": 0,
-   "qid": "9c77466b"
-  }
- ],
- "rufinamide": [
-  {
-   "index": 1,
-   "qid": "539c1019"
-  }
- ],
- "felbamate": [
-  {
-   "index": 5,
-   "qid": "25868ca4"
-  }
- ],
- "fosphenytoin": [
-  {
-   "index": 2,
-   "qid": "e0f49c83"
-  },
-  {
-   "index": 4,
-   "qid": "9b339985"
-  }
- ],
- "ganaxolone": [
-  {
-   "index": 6,
-   "qid": "d115a16c"
-  },
-  {
-   "index": 11,
-   "qid": "d9428b57"
-  }
- ],
- "aprepitant": [
-  {
-   "index": 0,
-   "qid": "727b3931"
-  },
-  {
-   "index": 2,
-   "qid": "659b5277"
-  }
- ],
- "fosaprepitant": [
-  {
-   "index": 0,
-   "qid": "bc29280a"
-  },
-  {
-   "index": 2,
-   "qid": "15ea6061"
-  }
- ],
- "dantrolene": [
-  {
-   "index": 0,
-   "qid": "b0059757"
-  }
- ],
- "zolmitriptan": [
-  {
-   "index": 0,
-   "qid": "0dc2c9ee"
-  }
- ],
- "eletriptan": [
-  {
-   "index": 0,
-   "qid": "d998cdb4"
-  }
- ],
- "naratriptan": [
-  {
-   "index": 0,
-   "qid": "0dc2c9ee"
-  }
- ],
- "almotriptan": [
-  {
-   "index": 0,
-   "qid": "97a535ac"
-  }
- ],
- "frovatriptan": [
-  {
-   "index": 2,
-   "qid": "e9d709fc"
-  }
- ],
- "lasmiditan": [
-  {
-   "index": 0,
-   "qid": "676cffeb"
-  }
- ],
- "ubrogepant": [
-  {
-   "index": 1,
-   "qid": "50e145e3"
-  }
- ],
- "atogepant": [
-  {
-   "index": 1,
-   "qid": "1bf6186b"
-  }
- ],
- "ergotamine": [
-  {
-   "index": 3,
-   "qid": "aa201626"
-  }
- ],
- "dihydroergotamine": [
-  {
-   "index": 2,
-   "qid": "6b9a3844"
-  }
- ],
- "methysergide": [
-  {
-   "index": 0,
-   "qid": "997e0bee"
-  },
-  {
-   "index": 2,
-   "qid": "298d935e"
-  }
- ],
- "gbl": [
-  {
-   "index": 10,
-   "qid": "d3eb73a9"
-  }
- ]
+  "amantadine": [
+    {
+      "index": 8,
+      "qid": "95ec3ee8"
+    }
+  ],
+  "amobarbital": [
+    {
+      "index": 19,
+      "qid": "9d444d3b"
+    }
+  ],
+  "azacyclonol": [
+    {
+      "index": 1,
+      "qid": "0f71f5f0"
+    }
+  ],
+  "baclofen": [
+    {
+      "index": 6,
+      "qid": "d29a1f8c"
+    }
+  ],
+  "caffeine": [
+    {
+      "index": 2,
+      "qid": "0d9b16b0"
+    },
+    {
+      "index": 3,
+      "qid": "31b76942"
+    }
+  ],
+  "calcium_carbimide": [
+    {
+      "index": 4,
+      "qid": "5d4255ef"
+    }
+  ],
+  "cocaine": [
+    {
+      "index": 8,
+      "qid": "0b299139"
+    },
+    {
+      "index": 40,
+      "qid": "bc4bca0b"
+    }
+  ],
+  "cyclobarbital": null,
+  "dmt": [
+    {
+      "index": 3,
+      "qid": "2d33b64b"
+    }
+  ],
+  "domperidone": [
+    {
+      "index": 2,
+      "qid": "71a7235d"
+    }
+  ],
+  "doxylamine": [
+    {
+      "index": 1,
+      "qid": "5330339f"
+    },
+    {
+      "index": 8,
+      "qid": "9d55a333"
+    }
+  ],
+  "glutethimide": [
+    {
+      "index": 0,
+      "qid": "1ee7b313"
+    }
+  ],
+  "ketamine": [
+    {
+      "index": 8,
+      "qid": "8b86a34b"
+    }
+  ],
+  "ketanserin": [
+    {
+      "index": 0,
+      "qid": "679c8fb8"
+    }
+  ],
+  "lsd": [
+    {
+      "index": 7,
+      "qid": "67409673"
+    }
+  ],
+  "mdma": [
+    {
+      "index": 5,
+      "qid": "5b5ab03e"
+    }
+  ],
+  "melatonin": [
+    {
+      "index": 16,
+      "qid": "cf99bdf6"
+    }
+  ],
+  "mesoridazine": [
+    {
+      "index": 0,
+      "qid": "e647e62a"
+    }
+  ],
+  "methamphetamine": [
+    {
+      "index": 4,
+      "qid": "692fd418"
+    }
+  ],
+  "methaqualone": [
+    {
+      "index": 0,
+      "qid": "fd63a9e8"
+    },
+    {
+      "index": 11,
+      "qid": "a3fb6c93"
+    }
+  ],
+  "naloxone": [
+    {
+      "index": 2,
+      "qid": "224be189"
+    },
+    {
+      "index": 3,
+      "qid": "7b639b83"
+    }
+  ],
+  "naltrexonebupropion": null,
+  "nicotine": [
+    {
+      "index": 5,
+      "qid": "473d1efb"
+    }
+  ],
+  "ondansetron": [
+    {
+      "index": 0,
+      "qid": "5c020aae"
+    }
+  ],
+  "perampanel": [
+    {
+      "index": 0,
+      "qid": "86d2a52e"
+    }
+  ],
+  "phenazepam": [
+    {
+      "index": 2,
+      "qid": "d15c8954"
+    },
+    {
+      "index": 3,
+      "qid": "c7322415"
+    }
+  ],
+  "phenobarbital": [
+    {
+      "index": 0,
+      "qid": "18d1b767"
+    },
+    {
+      "index": 9,
+      "qid": "cc0d372e"
+    }
+  ],
+  "pramipexole": [
+    {
+      "index": 0,
+      "qid": "eb9e9abd"
+    }
+  ],
+  "pregabalin": [
+    {
+      "index": 2,
+      "qid": "ed4c3a6c"
+    }
+  ],
+  "prochlorperazine": [
+    {
+      "index": 0,
+      "qid": "e647e62a"
+    }
+  ],
+  "prothipendyl": [
+    {
+      "index": 3,
+      "qid": "fa55fd67"
+    }
+  ],
+  "ramelteon": [
+    {
+      "index": 2,
+      "qid": "a982728f"
+    }
+  ],
+  "reboxetine": [
+    {
+      "index": 4,
+      "qid": "2f143591"
+    }
+  ],
+  "ropinirole": [
+    {
+      "index": 5,
+      "qid": "bdbef0c9"
+    }
+  ],
+  "rotigotine": [
+    {
+      "index": 1,
+      "qid": "cbe88ed5"
+    }
+  ],
+  "rubidium_chloride": null,
+  "serdexmethylphenidate": null,
+  "tasimelteon": null,
+  "thc": [
+    {
+      "index": 3,
+      "qid": "48adda33"
+    }
+  ],
+  "tizanidine": [
+    {
+      "index": 0,
+      "qid": "600cb121"
+    }
+  ],
+  "topiramate": [
+    {
+      "index": 1,
+      "qid": "070da5a3"
+    }
+  ],
+  "tropatepine": [
+    {
+      "index": 1,
+      "qid": "6f6fd4c8"
+    }
+  ],
+  "xanomeline": null,
+  "reserpine": [
+    {
+      "index": 0,
+      "qid": "9f4e5e3d"
+    }
+  ],
+  "ethanol": [
+    {
+      "index": 13,
+      "qid": "56d69940"
+    }
+  ],
+  "apomorphine": [
+    {
+      "index": 1,
+      "qid": "c91b0704"
+    }
+  ],
+  "bromocriptine": [
+    {
+      "index": 0,
+      "qid": "c51263c9"
+    }
+  ],
+  "cabergoline": [
+    {
+      "index": 6,
+      "qid": "c4264fa5"
+    }
+  ],
+  "rasagiline": [
+    {
+      "index": 0,
+      "qid": "72734e26"
+    }
+  ],
+  "safinamide": [
+    {
+      "index": 0,
+      "qid": "67dadcb9"
+    }
+  ],
+  "sevoflurane": [
+    {
+      "index": 0,
+      "qid": "8a8058c2"
+    }
+  ],
+  "ethosuximide": [
+    {
+      "index": 2,
+      "qid": "49a3f36f"
+    }
+  ],
+  "lacosamide": [
+    {
+      "index": 1,
+      "qid": "d7cd3b48"
+    }
+  ],
+  "brivaracetam": [
+    {
+      "index": 1,
+      "qid": "93fe84a4"
+    }
+  ],
+  "pizotifen": [
+    {
+      "index": 1,
+      "qid": "d74562d1"
+    }
+  ],
+  "tiapride": [
+    {
+      "index": 6,
+      "qid": "1e07daff"
+    }
+  ],
+  "meprobamate": [
+    {
+      "index": 0,
+      "qid": "655f7134"
+    }
+  ],
+  "pentobarbital": [
+    {
+      "index": 4,
+      "qid": "d388dcf9"
+    }
+  ],
+  "tofisopam": [
+    {
+      "index": 1,
+      "qid": "1b036df2"
+    }
+  ],
+  "furosemide": [
+    {
+      "index": 1,
+      "qid": "1a034823"
+    }
+  ],
+  "bumetanide": [
+    {
+      "index": 11,
+      "qid": "6976d7a2"
+    }
+  ],
+  "cannabidiol": [
+    {
+      "index": 0,
+      "qid": "6c6f5e45"
+    }
+  ],
+  "cannabinol": [
+    {
+      "index": 3,
+      "qid": "9345a40a"
+    }
+  ],
+  "nabilone": [
+    {
+      "index": 4,
+      "qid": "45b08e76"
+    }
+  ],
+  "rimonabant": [
+    {
+      "index": 1,
+      "qid": "3f300b46"
+    }
+  ],
+  "periciazine": [
+    {
+      "index": 0,
+      "qid": "e647e62a"
+    }
+  ],
+  "penfluridol": [
+    {
+      "index": 1,
+      "qid": "34897703"
+    }
+  ],
+  "carpipramine": [
+    {
+      "index": 1,
+      "qid": "79c6e226"
+    },
+    {
+      "index": 2,
+      "qid": "0cb0ec0f"
+    }
+  ],
+  "iproniazid": [
+    {
+      "index": 1,
+      "qid": "66f1e92d"
+    }
+  ],
+  "etifoxine": [
+    {
+      "index": 1,
+      "qid": "8a412f06"
+    }
+  ],
+  "nordazepam": [
+    {
+      "index": 1,
+      "qid": "ed2dbd68"
+    },
+    {
+      "index": 3,
+      "qid": "91989ad3"
+    }
+  ],
+  "piribedil": [
+    {
+      "index": 5,
+      "qid": "c8866b28"
+    }
+  ],
+  "eslicarbazepine_acetate": [
+    {
+      "index": 1,
+      "qid": "d86a27b0"
+    }
+  ],
+  "valpromide": [
+    {
+      "index": 5,
+      "qid": "3d58ebf4"
+    }
+  ],
+  "oxetorone": [
+    {
+      "index": 1,
+      "qid": "44ad68a4"
+    }
+  ],
+  "stiripentol": [
+    {
+      "index": 1,
+      "qid": "f92650e9"
+    }
+  ],
+  "opium": [
+    {
+      "index": 3,
+      "qid": "655f0549"
+    }
+  ],
+  "droperidol": [
+    {
+      "index": 0,
+      "qid": "e647e62a"
+    },
+    {
+      "index": 2,
+      "qid": "cb57e634"
+    }
+  ],
+  "palonosetron": [
+    {
+      "index": 1,
+      "qid": "dd54aff2"
+    },
+    {
+      "index": 9,
+      "qid": "05de936b"
+    }
+  ],
+  "tropisetron": [
+    {
+      "index": 1,
+      "qid": "406c2506"
+    }
+  ],
+  "metopimazine": [
+    {
+      "index": 1,
+      "qid": "cf6f9458"
+    }
+  ],
+  "alizapride": [
+    {
+      "index": 1,
+      "qid": "13afe961"
+    }
+  ],
+  "cyclizine": [
+    {
+      "index": 13,
+      "qid": "247260d1"
+    },
+    {
+      "index": 14,
+      "qid": "e6b3dd06"
+    }
+  ],
+  "chlorphenamine": [
+    {
+      "index": 1,
+      "qid": "eb8d43dc"
+    },
+    {
+      "index": 4,
+      "qid": "55c67097"
+    }
+  ],
+  "remimazolam": [
+    {
+      "index": 2,
+      "qid": "aa8e289d"
+    }
+  ],
+  "methohexital": [
+    {
+      "index": 2,
+      "qid": "22d6d45e"
+    }
+  ],
+  "desflurane": [
+    {
+      "index": 1,
+      "qid": "381a729b"
+    },
+    {
+      "index": 2,
+      "qid": "f873ec6c"
+    }
+  ],
+  "remifentanil": [
+    {
+      "index": 0,
+      "qid": "75c357c9"
+    },
+    {
+      "index": 2,
+      "qid": "27242d12"
+    }
+  ],
+  "sufentanil": [
+    {
+      "index": 1,
+      "qid": "56071caf"
+    }
+  ],
+  "alfentanil": [
+    {
+      "index": 0,
+      "qid": "75c357c9"
+    },
+    {
+      "index": 3,
+      "qid": "992b12c2"
+    }
+  ],
+  "oxymorphone": [
+    {
+      "index": 0,
+      "qid": "75c357c9"
+    },
+    {
+      "index": 6,
+      "qid": "27516398"
+    }
+  ],
+  "levomethadone": [
+    {
+      "index": 1,
+      "qid": "1a2df773"
+    }
+  ],
+  "dihydrocodeine": [
+    {
+      "index": 5,
+      "qid": "85432850"
+    }
+  ],
+  "nalbuphine": [
+    {
+      "index": 2,
+      "qid": "5c887c25"
+    }
+  ],
+  "butorphanol": [
+    {
+      "index": 2,
+      "qid": "e11c0245"
+    }
+  ],
+  "cyclobenzaprine": [
+    {
+      "index": 3,
+      "qid": "a2b1933b"
+    }
+  ],
+  "orphenadrine": [
+    {
+      "index": 1,
+      "qid": "8e601b8e"
+    },
+    {
+      "index": 2,
+      "qid": "e24349e3"
+    }
+  ],
+  "carisoprodol": [
+    {
+      "index": 0,
+      "qid": "b0059757"
+    }
+  ],
+  "tolperisone": [
+    {
+      "index": 3,
+      "qid": "a0811130"
+    }
+  ],
+  "thiocolchicoside": [
+    {
+      "index": 1,
+      "qid": "e32c15cd"
+    }
+  ],
+  "opicapone": [
+    {
+      "index": 1,
+      "qid": "1d4a9c0d"
+    }
+  ],
+  "cenobamate": [
+    {
+      "index": 0,
+      "qid": "9c77466b"
+    }
+  ],
+  "rufinamide": [
+    {
+      "index": 1,
+      "qid": "539c1019"
+    }
+  ],
+  "felbamate": [
+    {
+      "index": 5,
+      "qid": "25868ca4"
+    }
+  ],
+  "fosphenytoin": [
+    {
+      "index": 2,
+      "qid": "e0f49c83"
+    },
+    {
+      "index": 4,
+      "qid": "9b339985"
+    }
+  ],
+  "ganaxolone": [
+    {
+      "index": 6,
+      "qid": "d115a16c"
+    },
+    {
+      "index": 11,
+      "qid": "d9428b57"
+    }
+  ],
+  "aprepitant": [
+    {
+      "index": 0,
+      "qid": "727b3931"
+    },
+    {
+      "index": 2,
+      "qid": "659b5277"
+    }
+  ],
+  "fosaprepitant": [
+    {
+      "index": 0,
+      "qid": "bc29280a"
+    },
+    {
+      "index": 2,
+      "qid": "15ea6061"
+    }
+  ],
+  "dantrolene": [
+    {
+      "index": 0,
+      "qid": "b0059757"
+    }
+  ],
+  "zolmitriptan": [
+    {
+      "index": 0,
+      "qid": "0dc2c9ee"
+    }
+  ],
+  "eletriptan": [
+    {
+      "index": 0,
+      "qid": "d998cdb4"
+    }
+  ],
+  "naratriptan": [
+    {
+      "index": 0,
+      "qid": "0dc2c9ee"
+    }
+  ],
+  "almotriptan": [
+    {
+      "index": 0,
+      "qid": "97a535ac"
+    }
+  ],
+  "frovatriptan": [
+    {
+      "index": 2,
+      "qid": "e9d709fc"
+    }
+  ],
+  "lasmiditan": [
+    {
+      "index": 0,
+      "qid": "676cffeb"
+    }
+  ],
+  "ubrogepant": [
+    {
+      "index": 1,
+      "qid": "50e145e3"
+    }
+  ],
+  "atogepant": [
+    {
+      "index": 1,
+      "qid": "1bf6186b"
+    }
+  ],
+  "ergotamine": [
+    {
+      "index": 3,
+      "qid": "aa201626"
+    }
+  ],
+  "dihydroergotamine": [
+    {
+      "index": 2,
+      "qid": "6b9a3844"
+    }
+  ],
+  "methysergide": [
+    {
+      "index": 0,
+      "qid": "997e0bee"
+    },
+    {
+      "index": 2,
+      "qid": "298d935e"
+    }
+  ],
+  "gbl": [
+    {
+      "index": 10,
+      "qid": "d3eb73a9"
+    }
+  ],
+  "nefopam": null
 }
