@@ -4261,12 +4261,5 @@
       "qid": "e38a2d0a"
     }
   ],
-  "bromazepam": [
-    {
-      "n": 1,
-      "enzyme": "cyp1a2",
-      "role": "substrate",
-      "qid": "20533566"
-    }
-  ]
+  "bromazepam": []
 }

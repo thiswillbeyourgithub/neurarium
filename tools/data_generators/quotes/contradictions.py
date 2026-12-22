@@ -154,6 +154,17 @@ CONTRADICTIONS: dict[str, dict[str, Any] | list[dict[str, Any]]] = {
     # sentences after it report a dose-dependent rise of CYP2D6 substrates in humans.
     "drug:sertraline/enzymes[cyp2d6:inhibitor]/strength": _wiki(
         "sertraline", "Sertraline is a moderate inhibitor of CYP2D6 and CYP2B6 in vitro"),
+    # AGNP Table 1 lists CYP3A4 as a bromazepam substrate. Wikipedia cites Oda Manami's
+    # 2003 team at Oita Medical University, which found itraconazole (a known CYP3A4
+    # inhibitor) did not affect bromazepam's metabolism, concluding CYP3A4 "was not the
+    # responsible enzyme." Two graded sources, opposite verdicts on one isoform.
+    # (Entry written and judged by mistral-5-flash.)
+    "drug:bromazepam/enzymes[cyp3a4:substrate]": _wiki(
+        "bromazepam",
+        "In 2003, a team led by Oda Manami at Oita Medical University reported that "
+        "CYP3A4 , a member of the Cytochrome P450 family, was not the responsible enzyme "
+        "since itraconazole , a known inhibitor of CYP3A4, did not affect its metabolism.",
+        llm="mistral-5-flash"),
 
     # --- receptor classification attributes a corpus states otherwise. The sourcing
     # pass never rewrites data to match a source, so these were reported as conflicts

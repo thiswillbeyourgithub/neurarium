@@ -485,21 +485,6 @@
    "strength": "minor"
   }
  ],
- "bromazepam": [
-  {
-   "enzyme": "cyp1a2",
-   "role": "substrate",
-   "sources": [
-    {
-     "corpus": "wikipedia_pharm",
-     "llm": "opus",
-     "page": "bromazepam",
-     "provenance": "verified",
-     "quote": "In 1995, J. van Harten at the Solvay Pharmaceutical Department of Clinical Pharmacology in Weesp reported that fluvoxamine , which is a potent inhibitor of CYP1A2, a less potent CYP3A4 inhibitor, and a negligible inhibitor of CYP2D6 , does inhibit its metabolism."
-    }
-   ]
-  }
- ],
  "buprenorphine": [
   {
    "enzyme": "cyp2c8",
