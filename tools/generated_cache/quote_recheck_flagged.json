@@ -1,40 +1,27 @@
 [
  {
-  "qid": "q_0a2c6f580049",
-  "corpus": "papers",
-  "page": "smith1979",
+  "qid": "q_1b70f187a83e",
+  "corpus": "wikipedia_pharm",
+  "page": "tolperisone",
   "heading": null,
   "present": true,
   "supports": false,
-  "quote": "The mean bioavailability of prazepam in tablet form relative to the drug in solution was 86 _+ 20% (assuming the same proportion of the prazepam dose was dealkylated, whether the drug was given as a tablet or in solution).",
+  "quote": "Elimination half-life | 1st phase: 2 hrs 2nd phase: 12 hrs",
   "claims": [
-   "drug:prazepam/bioavailability[oral] | The oral bioavailability of drug Prazepam is 86%."
+   "drug:tolperisone/half_life | Drug Tolperisone has an elimination half-life of 12.0 hours."
   ],
   "note": ""
  },
  {
-  "qid": "q_22b4deaf7aa8",
-  "corpus": "europepmc",
-  "page": "2871150",
+  "qid": "q_8496e2891e3d",
+  "corpus": "wikipedia_pharm",
+  "page": "flunarizine",
   "heading": null,
   "present": true,
   "supports": false,
-  "quote": "The mean relative bioavailability for the tablets was approximately 70% with respect to the syrup.",
+  "quote": "Elimination half life varies widely between individuals and is about 5 to 15 hours after a single dose, and 18 to 19 days on average when given daily.",
   "claims": [
-   "drug:alimemazine/bioavailability[oral] | The oral bioavailability of drug Alimemazine is 70%."
-  ],
-  "note": ""
- },
- {
-  "qid": "q_7ea22989ee0b",
-  "corpus": "bdpm_rcp",
-  "page": "66801066",
-  "heading": null,
-  "present": true,
-  "supports": false,
-  "quote": "Des cas d'agranulocytose ont été décrits avec l'alimémazine. L’apparition d’une fièvre, d’une angine ou d’une autre infection doit conduire à un examen médical et le contrôle de l’hémogramme. Le traitement par alimémazine doit être immédiatement interrompu en cas de neutropénie ou granulopénie.",
-  "claims": [
-   "drug:alimemazine/workup[blood_count:during] | The French label (RCP) of drug Alimemazine asks for a check of blood count during treatment."
+   "drug:flunarizine/half_life | Drug Flunarizine has an elimination half-life of 432.0-456.0 hours."
   ],
   "note": ""
  }

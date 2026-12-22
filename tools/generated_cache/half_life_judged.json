@@ -783,5 +783,279 @@
   "qid": "31043f80",
   "hours": 20.0
  },
- "iproniazid": null
+ "iproniazid": null,
+ "2cb": {
+  "hours": 1.2,
+  "index": 1,
+  "qid": "bb1a912c",
+  "hours_max": 2.5
+ },
+ "amobarbital": {
+  "hours": 8,
+  "index": 0,
+  "qid": "ca714c2a",
+  "hours_max": 42
+ },
+ "baclofen": {
+  "hours": 3,
+  "index": 4,
+  "qid": "b7700e9d",
+  "hours_max": 4
+ },
+ "benperidol": {
+  "hours": 8,
+  "index": 1,
+  "qid": "a77828ef"
+ },
+ "betahistine": {
+  "hours": 3,
+  "index": 1,
+  "qid": "5d30bd3b",
+  "hours_max": 4
+ },
+ "biperiden": {
+  "hours": 18.4,
+  "index": 1,
+  "qid": "0d05f3ed"
+ },
+ "brotizolam": {
+  "hours": 4.4,
+  "index": 1,
+  "qid": "a229e726"
+ },
+ "chlorprothixene": {
+  "hours": 8,
+  "index": 0,
+  "qid": "a9545a50",
+  "hours_max": 12
+ },
+ "clomethiazole": {
+  "hours": 3.6,
+  "index": 0,
+  "qid": "ef95d150",
+  "hours_max": 5
+ },
+ "codeine": {
+  "hours": 3,
+  "index": 2,
+  "qid": "1496632a"
+ },
+ "ephedrine": {
+  "hours": 6,
+  "index": 1,
+  "qid": "3615999f"
+ },
+ "erenumab": {
+  "hours": 672,
+  "index": 1,
+  "qid": "251ef13e"
+ },
+ "ethanol": null,
+ "fenfluramine": {
+  "hours": 13,
+  "index": 1,
+  "qid": "292b0443",
+  "hours_max": 30
+ },
+ "flunarizine": null,
+ "fosaprepitant": null,
+ "glutethimide": {
+  "hours": 8,
+  "index": 0,
+  "qid": "a9545a50",
+  "hours_max": 12
+ },
+ "granisetron": {
+  "hours": 9,
+  "index": 1,
+  "qid": "eb13bcec"
+ },
+ "heroin": null,
+ "hydromorphone": {
+  "hours": 2.3,
+  "index": 3,
+  "qid": "6ce74c14"
+ },
+ "ibogaine": {
+  "hours": 7,
+  "index": 2,
+  "qid": "5e88fa73"
+ },
+ "isoflurane": {
+  "hours": 0.167,
+  "index": 0,
+  "qid": "095aa75a"
+ },
+ "istradefylline": {
+  "hours": 64,
+  "index": 0,
+  "qid": "9bf7e3d5",
+  "hours_max": 69
+ },
+ "levodopa": {
+  "hours": 0.75,
+  "index": 1,
+  "qid": "2f8c6dd3",
+  "hours_max": 1.5
+ },
+ "meclizine": {
+  "hours": 5,
+  "index": 1,
+  "qid": "941172ff",
+  "hours_max": 6
+ },
+ "melperone": {
+  "hours": 3,
+  "index": 0,
+  "qid": "0daea9c9",
+  "hours_max": 4
+ },
+ "mesoridazine": {
+  "hours": 24,
+  "index": 0,
+  "qid": "a5b7fd48",
+  "hours_max": 48
+ },
+ "methaqualone": {
+  "hours": 20,
+  "index": 0,
+  "qid": "37558901",
+  "hours_max": 60
+ },
+ "morphine": {
+  "hours": 2,
+  "index": 2,
+  "qid": "832bb427"
+ },
+ "niaprazine": {
+  "hours": 4.5,
+  "index": 0,
+  "qid": "258de573"
+ },
+ "nimetazepam": {
+  "hours": 8,
+  "index": 1,
+  "qid": "ede1750e",
+  "hours_max": 26.5
+ },
+ "nitrazepam": {
+  "hours": 15,
+  "index": 1,
+  "qid": "2d6b9fb2",
+  "hours_max": 38
+ },
+ "nordazepam": {
+  "hours": 36,
+  "index": 1,
+  "qid": "35798b27",
+  "hours_max": 200
+ },
+ "opipramol": {
+  "hours": 6,
+  "index": 1,
+  "qid": "45377536",
+  "hours_max": 11
+ },
+ "pentobarbital": {
+  "hours": 15,
+  "index": 0,
+  "qid": "026da459",
+  "hours_max": 48
+ },
+ "pethidine": {
+  "hours": 2.5,
+  "index": 0,
+  "qid": "b3ec4514",
+  "hours_max": 4
+ },
+ "phenazepam": {
+  "hours": 6,
+  "index": 0,
+  "qid": "2d6fc94f",
+  "hours_max": 18
+ },
+ "phentermine": {
+  "hours": 20,
+  "index": 1,
+  "qid": "76aed980",
+  "hours_max": 25
+ },
+ "phenytoin": {
+  "hours": 22,
+  "index": 2,
+  "qid": "65d50dbc"
+ },
+ "pizotifen": {
+  "hours": 23,
+  "index": 1,
+  "qid": "ea153a27"
+ },
+ "prochlorperazine": {
+  "hours": 4,
+  "index": 0,
+  "qid": "36359b5a",
+  "hours_max": 8
+ },
+ "promethazine": {
+  "hours": 10,
+  "index": 1,
+  "qid": "e8f5b0c1",
+  "hours_max": 15
+ },
+ "pseudoephedrine": {
+  "hours": 5.4,
+  "index": 1,
+  "qid": "5509c527"
+ },
+ "psilocybin": null,
+ "rizatriptan": {
+  "hours": 2,
+  "index": 0,
+  "qid": "4fecc6ca",
+  "hours_max": 3
+ },
+ "scopolamine": {
+  "hours": 5,
+  "index": 1,
+  "qid": "4f8ba44f"
+ },
+ "secobarbital": {
+  "hours": 15,
+  "index": 0,
+  "qid": "b0a78027",
+  "hours_max": 40
+ },
+ "sevoflurane": {
+  "hours": 15,
+  "index": 0,
+  "qid": "b02409de",
+  "hours_max": 23
+ },
+ "sibutramine": {
+  "hours": 1,
+  "index": 1,
+  "qid": "d7930d9b"
+ },
+ "sumatriptan": {
+  "hours": 2.5,
+  "index": 1,
+  "qid": "40fb51ca"
+ },
+ "thiopental": {
+  "hours": 5.5,
+  "index": 0,
+  "qid": "da91cbe0",
+  "hours_max": 26
+ },
+ "tofisopam": {
+  "hours": 3,
+  "index": 0,
+  "qid": "204b2716"
+ },
+ "tolperisone": null,
+ "zimelidine": {
+  "hours": 8.4,
+  "index": 0,
+  "qid": "5a2d1323"
+ }
 }
