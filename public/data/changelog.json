@@ -1,6 +1,27 @@
 {
   "versions": [
     {
+      "version": "3.208.7",
+      "date": "2026-12-20",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Drug data: 48 new elimination half-lives from LLM-judged extraction (amnesic subagent as first judge, mistral-5-flash as second), each quote verified on its page and confirmed by the second model: baclofen 3-4 h (BDPM), codeine 3 h (BDPM), morphine 2 h (DailyMed), phenytoin 22 h (DailyMed), hydromorphone 2.3 h (DailyMed), promethazine 10-15 h (BDPM), granisetron 9 h (BDPM), and 41 more across Wikipedia, BDPM, DailyMed and held-paper sources",
+          "commits": [
+            "e9382bb2",
+            "932815ac"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "Duration applier (apply_tmax.py, shared by apply_half_life.py): null entries in judged files (explicit rejections) are now skipped silently instead of crashing with AttributeError",
+          "commits": [
+            "e9382bb2"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.6",
       "date": "2026-12-20",
       "entries": [
