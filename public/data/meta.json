@@ -12325,6 +12325,7 @@
         "8684263": "https://doi.org/10.1016/0024-3205(96)00262-7",
         "8797238": "https://doi.org/10.1016/0925-4927(96)02809-0",
         "8799530": "https://doi.org/10.1046/j.1365-2125.1996.35220.x",
+        "8983937": "https://doi.org/10.1007/bf03190249",
         "9067327": "https://doi.org/10.1016/s0022-3565(24)36535-8",
         "9133571": "https://doi.org/10.1002/(sici)1096-9861(19970512)381:3<320::aid-cne5>3.0.co;2-4",
         "9330975": "https://doi.org/10.1016/s0197-4580(97)00037-7",
@@ -12349,6 +12350,7 @@
         "koechlin1962": "https://doi.org/10.1016/S0022-3565(25)26381-9",
         "monti2011": "https://doi.org/10.1016/j.smrv.2010.11.003",
         "nandi2011": "https://doi.org/10.1055/s-0031-1296171",
+        "potgieter2002": "https://doi.org/10.1055/s-0031-1299910",
         "viau1973": "https://doi.org/10.3109/00498257309151546",
         "watson2010": "https://doi.org/10.1016/j.jsmc.2010.08.003",
         "wichniak2017": "https://doi.org/10.1007/s11920-017-0816-4",
@@ -12842,8 +12844,8 @@
         "unknown": 0
       },
       "drug_tmax": {
-        "total": 205,
-        "verified": 205,
+        "total": 206,
+        "verified": 206,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13052,8 +13054,8 @@
         "unknown": 0
       },
       "drug_sleep": {
-        "total": 51,
-        "verified": 44,
+        "total": 54,
+        "verified": 47,
         "uncertain": 7,
         "sourced": 0,
         "llm": 0,
@@ -13373,15 +13375,15 @@
       }
     },
     "nodes": {
-      "total": 13653,
-      "verified": 12769,
+      "total": 13657,
+      "verified": 12773,
       "uncertain": 467,
       "sourced": 1,
       "llm": 250,
       "nosource": 166,
       "missing": 416,
       "unknown": 594,
-      "backed": 13237,
+      "backed": 13241,
       "pct_backed": 97
     },
     "ki_coverage": {

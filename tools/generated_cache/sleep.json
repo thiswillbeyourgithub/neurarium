@@ -145,6 +145,19 @@
     ]
    }
   ],
+  "cyamemazine": [
+   {
+    "effect": "sedation",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "alarcan2022",
+      "provenance": "verified",
+      "quote": "Summary Cyamemazine is the most prescribed antipsychotic drug in France, often in combination with another antipsychotic, for its sedative and anxiolytic component."
+     }
+    ]
+   }
+  ],
   "diphenhydramine": [
    {
     "effect": "sedation",
@@ -436,6 +449,30 @@
       "page": "wichniak2017",
       "provenance": "verified",
       "quote": "In a study which has compared the effects of vortioxetine and paroxetine to the placebo in a group of 24 healthy male volunteers, it has been shown that the vortioxetine dose of 20 and 40 mg similarly to the paroxetine dose of 20 mg suppresses REM sleep by increasing REM sleep latency and diminishing duration of REM sleep."
+     }
+    ]
+   }
+  ],
+  "pipamperone": [
+   {
+    "effect": "sedation",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "potgieter2002",
+      "provenance": "verified",
+      "quote": "The most frequently reported adverse drug reactions of pipamperone include depression, dry mouth, drowsiness, insomnia, headache and central nervous system effects."
+     }
+    ]
+   },
+   {
+    "effect": "sleep_disruption",
+    "sources": [
+     {
+      "corpus": "papers",
+      "page": "potgieter2002",
+      "provenance": "verified",
+      "quote": "The most frequently reported adverse drug reactions of pipamperone include depression, dry mouth, drowsiness, insomnia, headache and central nervous system effects."
      }
     ]
    }

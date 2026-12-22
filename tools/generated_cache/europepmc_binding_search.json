@@ -5943,5 +5943,43 @@
   "query": "ABSTRACT:\"Zuclopenthixol\" AND (ABSTRACT:\"5-HT6\" OR ABSTRACT:\"5ht6\" OR ABSTRACT:\"serotonin 6\" OR ABSTRACT:\"HTR6\") AND (agonist OR antagonist OR \"inverse agonist\" OR inhibitor OR blocker OR modulator OR releaser) AND SRC:MED AND HAS_ABSTRACT:y",
   "read": [],
   "searched": "2026-10-12"
+ },
+ "drug:carpipramine/bindings[d2]": {
+  "hits": 1,
+  "query": "ABSTRACT:\"Carpipramine\" AND (ABSTRACT:\"D2\" OR ABSTRACT:\"DRD2\") AND (agonist OR antagonist OR \"inverse agonist\" OR inhibitor OR blocker OR modulator OR releaser) AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [
+   "15519367"
+  ],
+  "searched": "2026-12-22"
+ },
+ "drug:carpipramine/bindings[d3]": {
+  "hits": 0,
+  "query": "ABSTRACT:\"Carpipramine\" AND (ABSTRACT:\"D3\" OR ABSTRACT:\"DRD3\") AND (agonist OR antagonist OR \"inverse agonist\" OR inhibitor OR blocker OR modulator OR releaser) AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-22"
+ },
+ "drug:nefopam/bindings[5ht2a]": {
+  "hits": 0,
+  "query": "ABSTRACT:\"Nefopam\" AND (ABSTRACT:\"5-HT2A\" OR ABSTRACT:\"5ht2a\" OR ABSTRACT:\"serotonin 2A\" OR ABSTRACT:\"HTR2A\") AND (agonist OR antagonist OR \"inverse agonist\" OR inhibitor OR blocker OR modulator OR releaser) AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-22"
+ },
+ "drug:nefopam/bindings[5ht2b]": {
+  "hits": 0,
+  "query": "ABSTRACT:\"Nefopam\" AND (ABSTRACT:\"5-HT2B\" OR ABSTRACT:\"5ht2b\" OR ABSTRACT:\"serotonin 2B\" OR ABSTRACT:\"HTR2B\") AND (agonist OR antagonist OR \"inverse agonist\" OR inhibitor OR blocker OR modulator OR releaser) AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-22"
+ },
+ "drug:nefopam/bindings[5ht2c]": {
+  "hits": 0,
+  "query": "ABSTRACT:\"Nefopam\" AND (ABSTRACT:\"5-HT2C\" OR ABSTRACT:\"5ht2c\" OR ABSTRACT:\"serotonin 2C\" OR ABSTRACT:\"HTR2C\") AND (agonist OR antagonist OR \"inverse agonist\" OR inhibitor OR blocker OR modulator OR releaser) AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-22"
+ },
+ "drug:piribedil/bindings[alpha1d]": {
+  "hits": 0,
+  "query": "ABSTRACT:\"Piribedil\" AND (ABSTRACT:\"alpha1d\" OR ABSTRACT:\"ADRA1D\") AND (agonist OR antagonist OR \"inverse agonist\" OR inhibitor OR blocker OR modulator OR releaser) AND SRC:MED AND HAS_ABSTRACT:y",
+  "read": [],
+  "searched": "2026-12-22"
  }
 }

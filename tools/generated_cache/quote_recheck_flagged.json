@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "qid": "q_d4ec69c73c9b",
+  "corpus": "papers",
+  "page": "humpel1982",
+  "heading": null,
+  "present": true,
+  "supports": false,
+  "quote": "Lormetazepam t is a new benzodiazepine, which has been shown to be a potent night-time sedative, with excellent tolerance [1-3] in doses up to 3 mg.",
+  "claims": [
+   "drug:lormetazepam/sleep[sedation] | Drug Lormetazepam: daytime sleepiness / sedation."
+  ],
+  "note": ""
+ }
+]
