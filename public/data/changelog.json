@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.208.6",
+      "date": "2026-12-20",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Drug data: 2 seizure-threshold gap fills from French RCP labels, each quote judged by mistral-5-flash as second model: pitolisant (possibly_lowers, BDPM RCP) and milnacipran (possibly_lowers, BDPM RCP)",
+          "commits": [
+            "360c8c5d"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.5",
       "date": "2026-12-20",
       "entries": [
