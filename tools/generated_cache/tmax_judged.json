@@ -1116,5 +1116,58 @@
   "index": 2,
   "qid": "115cb482",
   "hours": 1.0
- }
+ },
+ "amisulpride": null,
+ "atropine": null,
+ "carbidopa": {
+  "index": 0,
+  "hours": 2.5,
+  "qid": "0b8cca4c",
+  "hours_max": 3.4
+ },
+ "chlordiazepoxide": null,
+ "clorazepate": null,
+ "cocaine": null,
+ "cyclobenzaprine": null,
+ "dmt": null,
+ "ethosuximide": {
+  "index": 0,
+  "hours": 3,
+  "qid": "99a222a2",
+  "hours_max": 7
+ },
+ "fentanyl": {
+  "index": 0,
+  "hours": 0.5,
+  "qid": "74b1b96f",
+  "hours_max": 1
+ },
+ "flibanserin": null,
+ "fluphenazine": null,
+ "fosaprepitant": null,
+ "nefazodone": null,
+ "nicotine": {
+  "index": 0,
+  "hours": 0.217,
+  "qid": "301e575b"
+ },
+ "opicapone": null,
+ "oxcarbazepine": null,
+ "palonosetron": {
+  "index": 0,
+  "hours": 4,
+  "qid": "26117480",
+  "hours_max": 5
+ },
+ "pipothiazine": null,
+ "psilocybin": null,
+ "serdexmethylphenidate": null,
+ "tetrabenazine": null,
+ "trihexyphenidyl": null,
+ "viloxazine": {
+  "index": 0,
+  "hours": 5,
+  "qid": "af5033dc"
+ },
+ "xanomeline": null
 }

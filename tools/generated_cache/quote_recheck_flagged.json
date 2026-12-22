@@ -1,27 +1,27 @@
 [
  {
-  "qid": "q_1b70f187a83e",
-  "corpus": "wikipedia_pharm",
-  "page": "tolperisone",
+  "qid": "q_0fe37bac02b3",
+  "corpus": "dailymed",
+  "page": "3819daf3-e935-2c53-c527-e1d57922f394",
   "heading": null,
   "present": true,
   "supports": false,
-  "quote": "Elimination half-life | 1st phase: 2 hrs 2nd phase: 12 hrs",
+  "quote": "and prolonged median Tmax to 1.5, 0.9, 1.8 hours from 0.8 hours under fasted conditions, respectively.",
   "claims": [
-   "drug:tolperisone/half_life | Drug Tolperisone has an elimination half-life of 12.0 hours."
+   "drug:flibanserin/tmax | Drug Flibanserin reaches its peak plasma concentration 0.8 hours after a dose."
   ],
   "note": ""
  },
  {
-  "qid": "q_8496e2891e3d",
+  "qid": "q_c728e2813f50",
   "corpus": "wikipedia_pharm",
-  "page": "flunarizine",
+  "page": "dimethyltryptamine",
   "heading": null,
   "present": true,
   "supports": false,
-  "quote": "Elimination half life varies widely between individuals and is about 5 to 15 hours after a single dose, and 18 to 19 days on average when given daily.",
+  "quote": "When taken orally mixed in an ayahuasca decoction or in freeze-dried ayahuasca gel caps , DMT T max is considerably delayed to 1.8 hours on average, and 1.5 to 2 hours, respectively.",
   "claims": [
-   "drug:flunarizine/half_life | Drug Flunarizine has an elimination half-life of 432.0-456.0 hours."
+   "drug:dmt/tmax | Drug DMT reaches its peak plasma concentration 1.8 hours after a dose."
   ],
   "note": ""
  }

@@ -1247,6 +1247,9 @@
 "drug:nefazodone/bindings[alpha1c:antagonist]": "sonnet",
 "drug:nefazodone/bindings[alpha1d:antagonist]": "sonnet"
 },
+"q_11602917b569": {
+"drug:ethosuximide/tmax": "mistral-5-flash"
+},
 "q_116587d29b69": {
 "drug:desvenlafaxine/formulations[xr]/release": "opus"
 },
@@ -2932,6 +2935,9 @@
 "drug:guanfacine/workup[blood_pressure:before]": "opus",
 "drug:guanfacine/workup[heart_rate:before]": "opus",
 "drug:guanfacine/workup[weight:before]": "opus"
+},
+"q_26ec585b9f3c": {
+"drug:palonosetron/tmax": "mistral-5-flash"
 },
 "q_26fa03d2f7ba": {
 "drug:baclofen/excretion[route:renal]": "opus"
@@ -6312,6 +6318,9 @@
 "receptor:alpha1b/effects[agonism:vasoconstriction]": "opus",
 "receptor:alpha1d/effects[agonism:vasoconstriction]": "opus"
 },
+"q_547bbad298c5": {
+"drug:carbidopa/tmax": "mistral-5-flash"
+},
 "q_548323235dfd": {
 "drug:paroxetine/brands[Paxil]": "sonnet"
 },
@@ -6328,6 +6337,9 @@
 "q_54cb47a6fb62": {
 "drug:phenobarbital/food_interactions[alcohol_avoid]": "opus",
 "drug:phenobarbital/food_interactions[alcohol_potentiates]": "opus"
+},
+"q_54ce1dd729c6": {
+"drug:nicotine/tmax": "mistral-5-flash"
 },
 "q_54ea498f74b1": {
 "drug:doxepin/bindings[5ht2a:antagonist]": "sonnet",
@@ -14346,6 +14358,9 @@
 "q_bc19fa6ad704": {
 "drug:mianserin/food_interactions[alcohol_avoid]": "opus"
 },
+"q_bc4f7cf90490": {
+"drug:viloxazine/tmax": "mistral-5-flash"
+},
 "q_bc5dbe642b90": {
 "drug:heroin/excretion[route:renal]": "opus"
 },
@@ -18781,6 +18796,9 @@
 "receptor:alpha1a/effects[antagonism:sleep_promotion]": "opus",
 "receptor:alpha1b/effects[antagonism:sleep_promotion]": "opus",
 "receptor:alpha1d/effects[antagonism:sleep_promotion]": "opus"
+},
+"q_f7976e19dbd9": {
+"drug:fentanyl/tmax": "mistral-5-flash"
 },
 "q_f79c77e2e10c": {
 "receptor:ampa/classification[synaptic]": "opus"
