@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.208.8",
+      "date": "2026-12-20",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Drug data: 6 new time-to-peak (Tmax) values from LLM-judged extraction (amnesic subagent as first judge, mistral-5-flash as second): carbidopa 2.5-3.4 h (DailyMed), ethosuximide 3-7 h (BDPM), fentanyl 0.5-1 h (DailyMed), nicotine 0.217 h (BDPM), palonosetron 4-5 h (DailyMed), viloxazine 5 h (Wikipedia); 17 candidates rejected for non-oral route, metabolite-not-parent, or not-a-Tmax value, 2 more rejected by the second model (flibanserin food-effect fragment, DMT ayahuasca-combination value)",
+          "commits": [
+            "d5a433c5"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.7",
       "date": "2026-12-20",
       "entries": [
