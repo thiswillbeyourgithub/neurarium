@@ -13071,8 +13071,8 @@
         "unknown": 0
       },
       "drug_enzymes": {
-        "total": 616,
-        "verified": 613,
+        "total": 617,
+        "verified": 614,
         "uncertain": 3,
         "sourced": 0,
         "llm": 0,
@@ -13372,15 +13372,15 @@
       }
     },
     "nodes": {
-      "total": 13651,
-      "verified": 12768,
+      "total": 13652,
+      "verified": 12769,
       "uncertain": 466,
       "sourced": 1,
       "llm": 250,
       "nosource": 166,
       "missing": 416,
       "unknown": 594,
-      "backed": 13235,
+      "backed": 13236,
       "pct_backed": 97
     },
     "ki_coverage": {
