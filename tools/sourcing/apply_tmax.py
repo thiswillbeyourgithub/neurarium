@@ -146,6 +146,9 @@ def apply_judged(judged: dict, offered: dict, drugs: list[dict], field: str,
         if (owned and owned(drug)) or F.placed(drug, field):
             skipped.append(did)
             continue
+        if rec is None or not isinstance(rec, dict):
+            # Explicitly judged as rejected (null or non-dict sentinel): skip silently.
+            continue
         entry = offered.get(did)
         if not entry:
             reject(did, "the fetcher offers no candidate for this drug")
