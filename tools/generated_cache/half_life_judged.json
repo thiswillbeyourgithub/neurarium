@@ -1,787 +1,787 @@
 {
-  "alpidem": {
-    "hours": 19,
-    "index": 0,
-    "qid": "0ceaf69f"
-  },
-  "amantadine": {
-    "hours": 10,
-    "hours_max": 31,
-    "index": 0,
-    "qid": "8de96f73"
-  },
-  "apomorphine": {
-    "hours": 0.5,
-    "hours_max": 1,
-    "index": 1,
-    "qid": "3b56316e"
-  },
-  "bromocriptine": {
-    "hours": 12,
-    "hours_max": 14,
-    "index": 0,
-    "qid": "6ee3cf85"
-  },
-  "cabergoline": {
-    "hours": 63,
-    "hours_max": 69,
-    "index": 0,
-    "qid": "c5d44c25"
-  },
-  "caffeine": {
-    "hours": 3,
-    "hours_max": 7,
-    "index": 0,
-    "qid": "0a59dabf"
-  },
-  "cannabidiol": {
-    "hours": 56,
-    "hours_max": 61,
-    "index": 3,
-    "qid": "3ef7c457"
-  },
-  "cannabinol": {
-    "hours": 32,
-    "index": 0,
-    "qid": "96de087b"
-  },
-  "chloral_hydrate": {
-    "hours": 8,
-    "hours_max": 10,
-    "index": 0,
-    "qid": "332ae534"
-  },
-  "cocaine": {
-    "hours": 0.7,
-    "hours_max": 1.5,
-    "index": 2,
-    "qid": "55b97e2d"
-  },
-  "cyproheptadine": {
-    "hours": 8.6,
-    "index": 1,
-    "qid": "9d75da5d"
-  },
-  "cytisine": {
-    "hours": 4.8,
-    "index": 0,
-    "qid": "f4a21c6f"
-  },
-  "desflurane": {
-    "hours": 0.136,
-    "index": 0,
-    "qid": "a61feb4c"
-  },
-  "dimenhydrinate": {
-    "hours": 5,
-    "hours_max": 6,
-    "index": 1,
-    "qid": "9313c978"
-  },
-  "dmt": {
-    "hours": 0.083,
-    "hours_max": 0.317,
-    "index": 0,
-    "qid": "ac745764"
-  },
-  "domperidone": {
-    "hours": 7,
-    "hours_max": 9,
-    "index": 1,
-    "qid": "ca994c95"
-  },
-  "doxylamine": {
-    "hours": 10,
-    "hours_max": 12,
-    "index": 3,
-    "qid": "f4dfa462"
-  },
-  "fentanyl": {
-    "index": 3,
-    "hours": 3,
-    "hours_max": 12.5,
-    "qid": "45588297"
-  },
-  "flupenthixol": {
-    "hours": 35,
-    "index": 0,
-    "qid": "53b956bd"
-  },
-  "furosemide": {
-    "hours": 2,
-    "index": 2,
-    "qid": "8e1d4b04"
-  },
-  "guanfacine": {
-    "hours": 17,
-    "index": 1,
-    "qid": "84ee7019"
-  },
-  "imipramine": {
-    "hours": 20,
-    "index": 0,
-    "qid": "80685047"
-  },
-  "isocarboxazid": {
-    "hours": 1.5,
-    "hours_max": 4,
-    "index": 0,
-    "qid": "3f35abf7"
-  },
-  "ketanserin": {
-    "hours": 10,
-    "hours_max": 29,
-    "index": 1,
-    "qid": "c5d94c83"
-  },
-  "lisdexamfetamine": {
-    "hours": 1,
-    "index": 5,
-    "qid": "6325a60c"
-  },
-  "lsd": {
-    "hours": 3,
-    "hours_max": 4.3,
-    "index": 0,
-    "qid": "7071d9be"
-  },
-  "mdma": {
-    "hours": 8,
-    "hours_max": 9,
-    "index": 0,
-    "qid": "86086044"
-  },
-  "melatonin": {
-    "hours": 0.333,
-    "hours_max": 0.833,
-    "index": 0,
-    "qid": "04cd69e9"
-  },
-  "mescaline": {
-    "hours": 2.6,
-    "hours_max": 5.3,
-    "index": 0,
-    "qid": "7cbe5d0f"
-  },
-  "methadone": {
-    "hours": 15,
-    "hours_max": 60,
-    "index": 2,
-    "qid": "e3128548"
-  },
-  "methamphetamine": {
-    "hours": 9,
-    "hours_max": 12,
-    "index": 1,
-    "qid": "dacb9406"
-  },
-  "nicotine": {
-    "hours": 1,
-    "hours_max": 2,
-    "index": 0,
-    "qid": "b315369a"
-  },
-  "perospirone": {
-    "hours": 1.9,
-    "hours_max": 2.5,
-    "index": 0,
-    "qid": "d8c9caa1"
-  },
-  "phencyclidine": {
-    "hours": 7,
-    "hours_max": 46,
-    "index": 0,
-    "qid": "132ea7a4"
-  },
-  "phenelzine": {
-    "hours": 11.6,
-    "index": 1,
-    "qid": "1d04c192"
-  },
-  "pipothiazine": {
-    "hours": 360,
-    "index": 0,
-    "qid": "a5b13030"
-  },
-  "pramipexole": {
-    "hours": 8,
-    "hours_max": 12,
-    "index": 0,
-    "qid": "a9545a50"
-  },
-  "rasagiline": {
-    "hours": 3,
-    "index": 0,
-    "qid": "204b2716"
-  },
-  "ropinirole": {
-    "hours": 5,
-    "hours_max": 6,
-    "index": 0,
-    "qid": "94e053eb"
-  },
-  "rotigotine": {
-    "hours": 5,
-    "hours_max": 7,
-    "index": 0,
-    "qid": "3973df2a"
-  },
-  "safinamide": {
-    "hours": 20,
-    "hours_max": 30,
-    "index": 1,
-    "qid": "7c17b604"
-  },
-  "salvinorin_a": {
-    "hours": 0.833,
-    "index": 0,
-    "qid": "d51b0c26"
-  },
-  "tetrabenazine": {
-    "hours": 10,
-    "index": 0,
-    "qid": "25ffe828"
-  },
-  "thc": {
-    "hours": 20,
-    "hours_max": 30,
-    "index": 3,
-    "qid": "0459693f"
-  },
-  "thioridazine": {
-    "hours": 21,
-    "hours_max": 24,
-    "index": 0,
-    "qid": "bf45266a"
-  },
-  "tranylcypromine": {
-    "hours": 2.5,
-    "index": 0,
-    "qid": "55064ee2"
-  },
-  "valbenazine": {
-    "hours": 15,
-    "hours_max": 22,
-    "index": 1,
-    "qid": "918f83e3"
-  },
-  "vigabatrin": {
-    "hours": 5,
-    "hours_max": 8,
-    "index": 0,
-    "qid": "70f850ac"
-  },
-  "zotepine": {
-    "hours": 13.7,
-    "hours_max": 15.9,
-    "index": 0,
-    "qid": "8f21ee73"
-  },
-  "zuranolone": {
-    "hours": 16,
-    "hours_max": 23,
-    "index": 1,
-    "qid": "966cfda6"
-  },
-  "bumetanide": {
-    "index": 1,
-    "hours": 1.5,
-    "qid": "fd2b6098"
-  },
-  "tizanidine": {
-    "index": 2,
-    "hours": 2.5,
-    "qid": "0dbe57e9"
-  },
-  "flurazepam": {
-    "index": 0,
-    "hours": 2.3,
-    "qid": "217004f5"
-  },
-  "lumateperone": {
-    "index": 0,
-    "hours": 18,
-    "qid": "7130ada7"
-  },
-  "oxycodone": {
-    "index": 0,
-    "hours": 2,
-    "hours_max": 3,
-    "qid": "1800a711"
-  },
-  "clorazepate": {
-    "hours": 40,
-    "hours_max": 50,
-    "index": 2,
-    "qid": "c966f88b"
-  },
-  "prazepam": {
-    "hours": 30,
-    "hours_max": 150,
-    "index": 2,
-    "qid": "aa158293"
-  },
-  "etifoxine": {
-    "hours": 6,
-    "index": 1,
-    "qid": "95ecd7b0"
-  },
-  "nefopam": {
-    "hours": 3,
-    "hours_max": 8,
-    "index": 1,
-    "qid": "c30eca38"
-  },
-  "piribedil": {
-    "hours": 1.7,
-    "hours_max": 6.9,
-    "index": 0,
-    "qid": "f770d8a5"
-  },
-  "oxetorone": {
-    "hours": 24,
-    "index": 0,
-    "qid": "2e8cc713"
-  },
-  "droperidol": {
-    "hours": 2.3,
-    "index": 0,
-    "qid": "2c2cea6f"
-  },
-  "palonosetron": {
-    "hours": 40,
-    "hours_max": 50,
-    "index": 0,
-    "qid": "1fbaf572"
-  },
-  "tropisetron": {
-    "hours": 6,
-    "hours_max": 8,
-    "index": 0,
-    "qid": "69dd7303"
-  },
-  "metopimazine": {
-    "hours": 4.5,
-    "index": 1,
-    "qid": "c027f495"
-  },
-  "alizapride": {
-    "hours": 3,
-    "index": 1,
-    "qid": "553bb48c"
-  },
-  "cyclizine": {
-    "hours": 20,
-    "index": 0,
-    "qid": "80685047"
-  },
-  "chlorphenamine": {
-    "hours": 13.9,
-    "hours_max": 43.4,
-    "index": 0,
-    "qid": "06abcfc6"
-  },
-  "remimazolam": {
-    "hours": 0.75,
-    "hours_max": 1.167,
-    "index": 0,
-    "qid": "b78394ae"
-  },
-  "remifentanil": {
-    "hours": 0.05,
-    "hours_max": 0.167,
-    "index": 3,
-    "qid": "7d050beb"
-  },
-  "sufentanil": {
-    "hours": 13.067,
-    "index": 1,
-    "qid": "10ae0cef"
-  },
-  "alfentanil": {
-    "hours": 1.383,
-    "hours_max": 3.717,
-    "index": 2,
-    "qid": "a56008c3"
-  },
-  "oxymorphone": {
-    "hours": 10,
-    "hours_max": 12,
-    "index": 0,
-    "qid": "b831040b"
-  },
-  "levomethadone": {
-    "hours": 18,
-    "index": 0,
-    "qid": "a56bd26b"
-  },
-  "dihydrocodeine": {
-    "hours": 4,
-    "index": 1,
-    "qid": "69782553"
-  },
-  "nalbuphine": {
-    "hours": 5,
-    "index": 0,
-    "qid": "2de5bfc0"
-  },
-  "butorphanol": {
-    "hours": 4,
-    "hours_max": 7,
-    "index": 0,
-    "qid": "f3007744"
-  },
-  "cyclobenzaprine": {
-    "hours": 18,
-    "index": 1,
-    "qid": "2bea512a"
-  },
-  "orphenadrine": {
-    "hours": 13,
-    "hours_max": 20,
-    "index": 0,
-    "qid": "b8d4d5bb"
-  },
-  "carisoprodol": {
-    "index": 0,
-    "qid": "ff9ab042",
-    "hours": 2.5
-  },
-  "thiocolchicoside": {
-    "index": 0,
-    "qid": "94e053eb",
-    "hours": 5,
-    "hours_max": 6
-  },
-  "opicapone": {
-    "index": 2,
-    "qid": "b251ff14",
-    "hours": 0.7,
-    "hours_max": 3.2
-  },
-  "cenobamate": {
-    "index": 1,
-    "qid": "1910b144",
-    "hours": 50,
-    "hours_max": 60
-  },
-  "rufinamide": {
-    "index": 1,
-    "qid": "625865b0",
-    "hours": 6,
-    "hours_max": 10
-  },
-  "felbamate": {
-    "index": 1,
-    "qid": "f41b7b1a",
-    "hours": 20,
-    "hours_max": 23
-  },
-  "fosphenytoin": {
-    "index": 1,
-    "hours": 0.25,
-    "qid": "a2a5a089"
-  },
-  "riluzole": {
-    "index": 1,
-    "hours": 9,
-    "hours_max": 15,
-    "qid": "6a4c846b"
-  },
-  "ziconotide": {
-    "index": 0,
-    "hours": 2.9,
-    "hours_max": 6.5,
-    "qid": "09011bf8"
-  },
-  "aprepitant": {
-    "hours": 9,
-    "hours_max": 13,
-    "index": 0,
-    "qid": "ecb40438"
-  },
-  "dantrolene": {
-    "hours": 8.7,
-    "index": 0,
-    "qid": "3553b60f"
-  },
-  "zolmitriptan": {
-    "hours": 3,
-    "index": 2,
-    "qid": "2f80f2f8"
-  },
-  "eletriptan": {
-    "hours": 4,
-    "index": 0,
-    "qid": "f68a9835"
-  },
-  "naratriptan": {
-    "hours": 6,
-    "index": 1,
-    "qid": "daa8837a"
-  },
-  "almotriptan": {
-    "hours": 3,
-    "hours_max": 4,
-    "index": 2,
-    "qid": "a96bf6c7"
-  },
-  "frovatriptan": {
-    "hours": 26,
-    "index": 2,
-    "qid": "968f4c13"
-  },
-  "lasmiditan": {
-    "hours": 5.7,
-    "index": 0,
-    "qid": "3b61fa82"
-  },
-  "ubrogepant": {
-    "hours": 5,
-    "hours_max": 7,
-    "index": 1,
-    "qid": "8c42ac4d"
-  },
-  "ergotamine": {
-    "hours": 2,
-    "index": 0,
-    "qid": "6ef88f81"
-  },
-  "dihydroergotamine": {
-    "hours": 10,
-    "index": 1,
-    "qid": "4342277a"
-  },
-  "tropatepine": {
-    "index": 3,
-    "hours": 40,
-    "qid": "adb084fb"
-  },
-  "stiripentol": {
-    "hours": 4.5,
-    "hours_max": 13,
-    "index": 0,
-    "qid": "319c722b"
-  },
-  "rimonabant": {
-    "hours": 144,
-    "hours_max": 216,
-    "index": 0,
-    "qid": "f4b74336"
-  },
-  "indalpine": {
-    "index": 1,
-    "hours": 10.4,
-    "qid": "1926333a"
-  },
-  "pipamperone": {
-    "hours": 22,
-    "index": 1,
-    "qid": "498c8f87"
-  },
-  "levomepromazine": {
-    "index": 1,
-    "qid": "3fbbda31",
-    "hours": 15,
-    "hours_max": 80
-  },
-  "methohexital": {
-    "index": 0,
-    "qid": "5076da6a",
-    "hours": 0.093
-  },
-  "nabilone": {
-    "index": 0,
-    "qid": "e86616b5",
-    "hours": 2
-  },
-  "atropine": {
-    "index": 4,
-    "qid": "f58c772c",
-    "hours": 2,
-    "hours_max": 5
-  },
-  "brivaracetam": {
-    "index": 1,
-    "qid": "956f20fb",
-    "hours": 9
-  },
-  "carbidopa": {
-    "index": 3,
-    "qid": "620189e2",
-    "hours": 0.7,
-    "hours_max": 4
-  },
-  "clobazam": {
-    "index": 3,
-    "qid": "4f7d15a3",
-    "hours": 36,
-    "hours_max": 42
-  },
-  "clotiazepam": {
-    "index": 2,
-    "qid": "e0a2afe5",
-    "hours": 4
-  },
-  "deutetrabenazine": {
-    "index": 1,
-    "qid": "1ef5229a",
-    "hours": 9,
-    "hours_max": 11
-  },
-  "dextromethorphanbupropion": {
-    "index": 0,
-    "qid": "01a3c9fd",
-    "hours": 22
-  },
-  "dextromethorphanquinidine": {
-    "index": 0,
-    "qid": "19f577f6",
-    "hours": 13
-  },
-  "eslicarbazepine_acetate": {
-    "index": 3,
-    "qid": "105aea2a",
-    "hours": 10,
-    "hours_max": 20
-  },
-  "ethosuximide": {
-    "index": 1,
-    "qid": "16a950af",
-    "hours": 60
-  },
-  "etomidate": {
-    "index": 5,
-    "qid": "cfa05c6a",
-    "hours": 3,
-    "hours_max": 5
-  },
-  "lacosamide": {
-    "index": 6,
-    "qid": "9b08f18a",
-    "hours": 13
-  },
-  "methylfolate_l": {
-    "index": 0,
-    "qid": "fdfbaff8",
-    "hours": 3
-  },
-  "metoclopramide": {
-    "index": 1,
-    "qid": "cfa20331",
-    "hours": 5,
-    "hours_max": 6
-  },
-  "naloxone": {
-    "index": 2,
-    "qid": "979aa522",
-    "hours": 1,
-    "hours_max": 2
-  },
-  "ondansetron": {
-    "index": 1,
-    "qid": "f0de8513",
-    "hours": 3
-  },
-  "perampanel": {
-    "index": 3,
-    "qid": "f125a673",
-    "hours": 105
-  },
-  "phenobarbital": {
-    "index": 1,
-    "qid": "d52f0dfd",
-    "hours": 50,
-    "hours_max": 140
-  },
-  "phenterminetopiramate": {
-    "index": 0,
-    "qid": "1448f2d9",
-    "hours": 20
-  },
-  "pitolisant": {
-    "index": 3,
-    "qid": "42500cb1",
-    "hours": 10,
-    "hours_max": 12
-  },
-  "primidone": {
-    "index": 1,
-    "qid": "bc7e5feb",
-    "hours": 4,
-    "hours_max": 22
-  },
-  "tapentadol": {
-    "index": 2,
-    "qid": "1a9987ae",
-    "hours": 4
-  },
-  "tolcapone": {
-    "index": 3,
-    "qid": "1b08d192",
-    "hours": 2,
-    "hours_max": 3
-  },
-  "tramadol": {
-    "index": 3,
-    "qid": "58ee861a",
-    "hours": 5,
-    "hours_max": 7
-  },
-  "yohimbine": {
-    "index": 1,
-    "qid": "ab8cab8f",
-    "hours": 0.25,
-    "hours_max": 2.5
-  },
-  "entacapone": {
-    "index": 4,
-    "qid": "15cb5764",
-    "hours": 0.3,
-    "hours_max": 4.5
-  },
-  "pentazocine": {
-    "index": 1,
-    "qid": "e06ae257",
-    "hours": 1.5,
-    "hours_max": 10
-  },
-  "lormetazepam": {
-    "index": 4,
-    "qid": "193bdf6a",
-    "hours": 13.6
-  },
-  "propofol": {
-    "index": 3,
-    "qid": "eb4c666b",
-    "hours": 0.5,
-    "hours_max": 1
-  },
-  "alimemazine": {
-    "index": 2,
-    "qid": "fb87b442",
-    "hours": 4.78
-  },
-  "tiapride": {
-    "index": 0,
-    "qid": "36565838",
-    "hours": 2.9,
-    "hours_max": 3.6
-  },
-  "loprazolam": {
-    "index": 2,
-    "qid": "292ffc3f",
-    "hours": 8.0
-  },
-  "meprobamate": {
-    "index": 0,
-    "qid": "3f82d037",
-    "hours": 10.0
-  },
-  "bromazepam": {
-    "index": 1,
-    "qid": "31043f80",
-    "hours": 20.0
-  },
-  "iproniazid": null
+ "alpidem": {
+  "hours": 19,
+  "index": 0,
+  "qid": "0ceaf69f"
+ },
+ "amantadine": {
+  "hours": 10,
+  "hours_max": 31,
+  "index": 0,
+  "qid": "8de96f73"
+ },
+ "apomorphine": {
+  "hours": 0.5,
+  "hours_max": 1,
+  "index": 1,
+  "qid": "3b56316e"
+ },
+ "bromocriptine": {
+  "hours": 12,
+  "hours_max": 14,
+  "index": 0,
+  "qid": "6ee3cf85"
+ },
+ "cabergoline": {
+  "hours": 63,
+  "hours_max": 69,
+  "index": 0,
+  "qid": "c5d44c25"
+ },
+ "caffeine": {
+  "hours": 3,
+  "hours_max": 7,
+  "index": 0,
+  "qid": "0a59dabf"
+ },
+ "cannabidiol": {
+  "hours": 56,
+  "hours_max": 61,
+  "index": 3,
+  "qid": "3ef7c457"
+ },
+ "cannabinol": {
+  "hours": 32,
+  "index": 0,
+  "qid": "96de087b"
+ },
+ "chloral_hydrate": {
+  "hours": 8,
+  "hours_max": 10,
+  "index": 0,
+  "qid": "332ae534"
+ },
+ "cocaine": {
+  "hours": 0.7,
+  "hours_max": 1.5,
+  "index": 2,
+  "qid": "55b97e2d"
+ },
+ "cyproheptadine": {
+  "hours": 8.6,
+  "index": 1,
+  "qid": "9d75da5d"
+ },
+ "cytisine": {
+  "hours": 4.8,
+  "index": 0,
+  "qid": "f4a21c6f"
+ },
+ "desflurane": {
+  "hours": 0.136,
+  "index": 0,
+  "qid": "a61feb4c"
+ },
+ "dimenhydrinate": {
+  "hours": 5,
+  "hours_max": 6,
+  "index": 1,
+  "qid": "9313c978"
+ },
+ "dmt": {
+  "hours": 0.083,
+  "hours_max": 0.317,
+  "index": 0,
+  "qid": "ac745764"
+ },
+ "domperidone": {
+  "hours": 7,
+  "hours_max": 9,
+  "index": 1,
+  "qid": "ca994c95"
+ },
+ "doxylamine": {
+  "hours": 10,
+  "hours_max": 12,
+  "index": 3,
+  "qid": "f4dfa462"
+ },
+ "fentanyl": {
+  "index": 3,
+  "hours": 3,
+  "hours_max": 12.5,
+  "qid": "45588297"
+ },
+ "flupenthixol": {
+  "hours": 35,
+  "index": 0,
+  "qid": "53b956bd"
+ },
+ "furosemide": {
+  "hours": 2,
+  "index": 2,
+  "qid": "8e1d4b04"
+ },
+ "guanfacine": {
+  "hours": 17,
+  "index": 1,
+  "qid": "84ee7019"
+ },
+ "imipramine": {
+  "hours": 20,
+  "index": 0,
+  "qid": "80685047"
+ },
+ "isocarboxazid": {
+  "hours": 1.5,
+  "hours_max": 4,
+  "index": 0,
+  "qid": "3f35abf7"
+ },
+ "ketanserin": {
+  "hours": 10,
+  "hours_max": 29,
+  "index": 1,
+  "qid": "c5d94c83"
+ },
+ "lisdexamfetamine": {
+  "hours": 1,
+  "index": 5,
+  "qid": "6325a60c"
+ },
+ "lsd": {
+  "hours": 3,
+  "hours_max": 4.3,
+  "index": 0,
+  "qid": "7071d9be"
+ },
+ "mdma": {
+  "hours": 8,
+  "hours_max": 9,
+  "index": 0,
+  "qid": "86086044"
+ },
+ "melatonin": {
+  "hours": 0.333,
+  "hours_max": 0.833,
+  "index": 0,
+  "qid": "04cd69e9"
+ },
+ "mescaline": {
+  "hours": 2.6,
+  "hours_max": 5.3,
+  "index": 0,
+  "qid": "7cbe5d0f"
+ },
+ "methadone": {
+  "hours": 15,
+  "hours_max": 60,
+  "index": 2,
+  "qid": "e3128548"
+ },
+ "methamphetamine": {
+  "hours": 9,
+  "hours_max": 12,
+  "index": 1,
+  "qid": "dacb9406"
+ },
+ "nicotine": {
+  "hours": 1,
+  "hours_max": 2,
+  "index": 0,
+  "qid": "b315369a"
+ },
+ "perospirone": {
+  "hours": 1.9,
+  "hours_max": 2.5,
+  "index": 0,
+  "qid": "d8c9caa1"
+ },
+ "phencyclidine": {
+  "hours": 7,
+  "hours_max": 46,
+  "index": 0,
+  "qid": "132ea7a4"
+ },
+ "phenelzine": {
+  "hours": 11.6,
+  "index": 1,
+  "qid": "1d04c192"
+ },
+ "pipothiazine": {
+  "hours": 360,
+  "index": 0,
+  "qid": "a5b13030"
+ },
+ "pramipexole": {
+  "hours": 8,
+  "hours_max": 12,
+  "index": 0,
+  "qid": "a9545a50"
+ },
+ "rasagiline": {
+  "hours": 3,
+  "index": 0,
+  "qid": "204b2716"
+ },
+ "ropinirole": {
+  "hours": 5,
+  "hours_max": 6,
+  "index": 0,
+  "qid": "94e053eb"
+ },
+ "rotigotine": {
+  "hours": 5,
+  "hours_max": 7,
+  "index": 0,
+  "qid": "3973df2a"
+ },
+ "safinamide": {
+  "hours": 20,
+  "hours_max": 30,
+  "index": 1,
+  "qid": "7c17b604"
+ },
+ "salvinorin_a": {
+  "hours": 0.833,
+  "index": 0,
+  "qid": "d51b0c26"
+ },
+ "tetrabenazine": {
+  "hours": 10,
+  "index": 0,
+  "qid": "25ffe828"
+ },
+ "thc": {
+  "hours": 20,
+  "hours_max": 30,
+  "index": 3,
+  "qid": "0459693f"
+ },
+ "thioridazine": {
+  "hours": 21,
+  "hours_max": 24,
+  "index": 0,
+  "qid": "bf45266a"
+ },
+ "tranylcypromine": {
+  "hours": 2.5,
+  "index": 0,
+  "qid": "55064ee2"
+ },
+ "valbenazine": {
+  "hours": 15,
+  "hours_max": 22,
+  "index": 1,
+  "qid": "918f83e3"
+ },
+ "vigabatrin": {
+  "hours": 5,
+  "hours_max": 8,
+  "index": 0,
+  "qid": "70f850ac"
+ },
+ "zotepine": {
+  "hours": 13.7,
+  "hours_max": 15.9,
+  "index": 0,
+  "qid": "8f21ee73"
+ },
+ "zuranolone": {
+  "hours": 16,
+  "hours_max": 23,
+  "index": 1,
+  "qid": "966cfda6"
+ },
+ "bumetanide": {
+  "index": 1,
+  "hours": 1.5,
+  "qid": "fd2b6098"
+ },
+ "tizanidine": {
+  "index": 2,
+  "hours": 2.5,
+  "qid": "0dbe57e9"
+ },
+ "flurazepam": {
+  "index": 0,
+  "hours": 2.3,
+  "qid": "217004f5"
+ },
+ "lumateperone": {
+  "index": 0,
+  "hours": 18,
+  "qid": "7130ada7"
+ },
+ "oxycodone": {
+  "index": 0,
+  "hours": 2,
+  "hours_max": 3,
+  "qid": "1800a711"
+ },
+ "clorazepate": {
+  "hours": 40,
+  "hours_max": 50,
+  "index": 2,
+  "qid": "c966f88b"
+ },
+ "prazepam": {
+  "hours": 30,
+  "hours_max": 150,
+  "index": 2,
+  "qid": "aa158293"
+ },
+ "etifoxine": {
+  "hours": 6,
+  "index": 1,
+  "qid": "95ecd7b0"
+ },
+ "nefopam": {
+  "hours": 3,
+  "hours_max": 8,
+  "index": 1,
+  "qid": "c30eca38"
+ },
+ "piribedil": {
+  "hours": 1.7,
+  "hours_max": 6.9,
+  "index": 0,
+  "qid": "f770d8a5"
+ },
+ "oxetorone": {
+  "hours": 24,
+  "index": 0,
+  "qid": "2e8cc713"
+ },
+ "droperidol": {
+  "hours": 2.3,
+  "index": 0,
+  "qid": "2c2cea6f"
+ },
+ "palonosetron": {
+  "hours": 40,
+  "hours_max": 50,
+  "index": 0,
+  "qid": "1fbaf572"
+ },
+ "tropisetron": {
+  "hours": 6,
+  "hours_max": 8,
+  "index": 0,
+  "qid": "69dd7303"
+ },
+ "metopimazine": {
+  "hours": 4.5,
+  "index": 1,
+  "qid": "c027f495"
+ },
+ "alizapride": {
+  "hours": 3,
+  "index": 1,
+  "qid": "553bb48c"
+ },
+ "cyclizine": {
+  "hours": 20,
+  "index": 0,
+  "qid": "80685047"
+ },
+ "chlorphenamine": {
+  "hours": 13.9,
+  "hours_max": 43.4,
+  "index": 0,
+  "qid": "06abcfc6"
+ },
+ "remimazolam": {
+  "hours": 0.75,
+  "hours_max": 1.167,
+  "index": 0,
+  "qid": "b78394ae"
+ },
+ "remifentanil": {
+  "hours": 0.05,
+  "hours_max": 0.167,
+  "index": 3,
+  "qid": "7d050beb"
+ },
+ "sufentanil": {
+  "hours": 13.067,
+  "index": 1,
+  "qid": "10ae0cef"
+ },
+ "alfentanil": {
+  "hours": 1.383,
+  "hours_max": 3.717,
+  "index": 2,
+  "qid": "a56008c3"
+ },
+ "oxymorphone": {
+  "hours": 10,
+  "hours_max": 12,
+  "index": 0,
+  "qid": "b831040b"
+ },
+ "levomethadone": {
+  "hours": 18,
+  "index": 0,
+  "qid": "a56bd26b"
+ },
+ "dihydrocodeine": {
+  "hours": 4,
+  "index": 1,
+  "qid": "69782553"
+ },
+ "nalbuphine": {
+  "hours": 5,
+  "index": 0,
+  "qid": "2de5bfc0"
+ },
+ "butorphanol": {
+  "hours": 4,
+  "hours_max": 7,
+  "index": 0,
+  "qid": "f3007744"
+ },
+ "cyclobenzaprine": {
+  "hours": 18,
+  "index": 1,
+  "qid": "2bea512a"
+ },
+ "orphenadrine": {
+  "hours": 13,
+  "hours_max": 20,
+  "index": 0,
+  "qid": "b8d4d5bb"
+ },
+ "carisoprodol": {
+  "index": 0,
+  "qid": "ff9ab042",
+  "hours": 2.5
+ },
+ "thiocolchicoside": {
+  "index": 0,
+  "qid": "94e053eb",
+  "hours": 5,
+  "hours_max": 6
+ },
+ "opicapone": {
+  "index": 2,
+  "qid": "b251ff14",
+  "hours": 0.7,
+  "hours_max": 3.2
+ },
+ "cenobamate": {
+  "index": 1,
+  "qid": "1910b144",
+  "hours": 50,
+  "hours_max": 60
+ },
+ "rufinamide": {
+  "index": 1,
+  "qid": "625865b0",
+  "hours": 6,
+  "hours_max": 10
+ },
+ "felbamate": {
+  "index": 1,
+  "qid": "f41b7b1a",
+  "hours": 20,
+  "hours_max": 23
+ },
+ "fosphenytoin": {
+  "index": 1,
+  "hours": 0.25,
+  "qid": "a2a5a089"
+ },
+ "riluzole": {
+  "index": 1,
+  "hours": 9,
+  "hours_max": 15,
+  "qid": "6a4c846b"
+ },
+ "ziconotide": {
+  "index": 0,
+  "hours": 2.9,
+  "hours_max": 6.5,
+  "qid": "09011bf8"
+ },
+ "aprepitant": {
+  "hours": 9,
+  "hours_max": 13,
+  "index": 0,
+  "qid": "ecb40438"
+ },
+ "dantrolene": {
+  "hours": 8.7,
+  "index": 0,
+  "qid": "3553b60f"
+ },
+ "zolmitriptan": {
+  "hours": 3,
+  "index": 2,
+  "qid": "2f80f2f8"
+ },
+ "eletriptan": {
+  "hours": 4,
+  "index": 0,
+  "qid": "f68a9835"
+ },
+ "naratriptan": {
+  "hours": 6,
+  "index": 1,
+  "qid": "daa8837a"
+ },
+ "almotriptan": {
+  "hours": 3,
+  "hours_max": 4,
+  "index": 2,
+  "qid": "a96bf6c7"
+ },
+ "frovatriptan": {
+  "hours": 26,
+  "index": 2,
+  "qid": "968f4c13"
+ },
+ "lasmiditan": {
+  "hours": 5.7,
+  "index": 0,
+  "qid": "3b61fa82"
+ },
+ "ubrogepant": {
+  "hours": 5,
+  "hours_max": 7,
+  "index": 1,
+  "qid": "8c42ac4d"
+ },
+ "ergotamine": {
+  "hours": 2,
+  "index": 0,
+  "qid": "6ef88f81"
+ },
+ "dihydroergotamine": {
+  "hours": 10,
+  "index": 1,
+  "qid": "4342277a"
+ },
+ "tropatepine": {
+  "index": 3,
+  "hours": 40,
+  "qid": "adb084fb"
+ },
+ "stiripentol": {
+  "hours": 4.5,
+  "hours_max": 13,
+  "index": 0,
+  "qid": "319c722b"
+ },
+ "rimonabant": {
+  "hours": 144,
+  "hours_max": 216,
+  "index": 0,
+  "qid": "f4b74336"
+ },
+ "indalpine": {
+  "index": 1,
+  "hours": 10.4,
+  "qid": "1926333a"
+ },
+ "pipamperone": {
+  "hours": 22,
+  "index": 1,
+  "qid": "498c8f87"
+ },
+ "levomepromazine": {
+  "index": 1,
+  "qid": "3fbbda31",
+  "hours": 15,
+  "hours_max": 80
+ },
+ "methohexital": {
+  "index": 0,
+  "qid": "5076da6a",
+  "hours": 0.093
+ },
+ "nabilone": {
+  "index": 0,
+  "qid": "e86616b5",
+  "hours": 2
+ },
+ "atropine": {
+  "index": 4,
+  "qid": "f58c772c",
+  "hours": 2,
+  "hours_max": 5
+ },
+ "brivaracetam": {
+  "index": 1,
+  "qid": "956f20fb",
+  "hours": 9
+ },
+ "carbidopa": {
+  "index": 3,
+  "qid": "620189e2",
+  "hours": 0.7,
+  "hours_max": 4
+ },
+ "clobazam": {
+  "index": 3,
+  "qid": "4f7d15a3",
+  "hours": 36,
+  "hours_max": 42
+ },
+ "clotiazepam": {
+  "index": 2,
+  "qid": "e0a2afe5",
+  "hours": 4
+ },
+ "deutetrabenazine": {
+  "index": 1,
+  "qid": "1ef5229a",
+  "hours": 9,
+  "hours_max": 11
+ },
+ "dextromethorphanbupropion": {
+  "index": 0,
+  "qid": "01a3c9fd",
+  "hours": 22
+ },
+ "dextromethorphanquinidine": {
+  "index": 0,
+  "qid": "19f577f6",
+  "hours": 13
+ },
+ "eslicarbazepine_acetate": {
+  "index": 3,
+  "qid": "105aea2a",
+  "hours": 10,
+  "hours_max": 20
+ },
+ "ethosuximide": {
+  "index": 1,
+  "qid": "16a950af",
+  "hours": 60
+ },
+ "etomidate": {
+  "index": 5,
+  "qid": "cfa05c6a",
+  "hours": 3,
+  "hours_max": 5
+ },
+ "lacosamide": {
+  "index": 6,
+  "qid": "9b08f18a",
+  "hours": 13
+ },
+ "methylfolate_l": {
+  "index": 0,
+  "qid": "fdfbaff8",
+  "hours": 3
+ },
+ "metoclopramide": {
+  "index": 1,
+  "qid": "cfa20331",
+  "hours": 5,
+  "hours_max": 6
+ },
+ "naloxone": {
+  "index": 2,
+  "qid": "979aa522",
+  "hours": 1,
+  "hours_max": 2
+ },
+ "ondansetron": {
+  "index": 1,
+  "qid": "f0de8513",
+  "hours": 3
+ },
+ "perampanel": {
+  "index": 3,
+  "qid": "f125a673",
+  "hours": 105
+ },
+ "phenobarbital": {
+  "index": 1,
+  "qid": "d52f0dfd",
+  "hours": 50,
+  "hours_max": 140
+ },
+ "phenterminetopiramate": {
+  "index": 0,
+  "qid": "1448f2d9",
+  "hours": 20
+ },
+ "pitolisant": {
+  "index": 3,
+  "qid": "42500cb1",
+  "hours": 10,
+  "hours_max": 12
+ },
+ "primidone": {
+  "index": 1,
+  "qid": "bc7e5feb",
+  "hours": 4,
+  "hours_max": 22
+ },
+ "tapentadol": {
+  "index": 2,
+  "qid": "1a9987ae",
+  "hours": 4
+ },
+ "tolcapone": {
+  "index": 3,
+  "qid": "1b08d192",
+  "hours": 2,
+  "hours_max": 3
+ },
+ "tramadol": {
+  "index": 3,
+  "qid": "58ee861a",
+  "hours": 5,
+  "hours_max": 7
+ },
+ "yohimbine": {
+  "index": 1,
+  "qid": "ab8cab8f",
+  "hours": 0.25,
+  "hours_max": 2.5
+ },
+ "entacapone": {
+  "index": 4,
+  "qid": "15cb5764",
+  "hours": 0.3,
+  "hours_max": 4.5
+ },
+ "pentazocine": {
+  "index": 1,
+  "qid": "e06ae257",
+  "hours": 1.5,
+  "hours_max": 10
+ },
+ "lormetazepam": {
+  "index": 4,
+  "qid": "193bdf6a",
+  "hours": 13.6
+ },
+ "propofol": {
+  "index": 3,
+  "qid": "eb4c666b",
+  "hours": 0.5,
+  "hours_max": 1
+ },
+ "alimemazine": {
+  "index": 2,
+  "qid": "fb87b442",
+  "hours": 4.78
+ },
+ "tiapride": {
+  "index": 0,
+  "qid": "36565838",
+  "hours": 2.9,
+  "hours_max": 3.6
+ },
+ "loprazolam": {
+  "index": 2,
+  "qid": "292ffc3f",
+  "hours": 8.0
+ },
+ "meprobamate": {
+  "index": 0,
+  "qid": "3f82d037",
+  "hours": 10.0
+ },
+ "bromazepam": {
+  "index": 1,
+  "qid": "31043f80",
+  "hours": 20.0
+ },
+ "iproniazid": null
 }

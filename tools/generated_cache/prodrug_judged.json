@@ -1,88 +1,88 @@
 {
-  "psilocybin": {
-    "index": 1,
-    "metabolite": "Psilocin",
-    "drug_id": null,
-    "qid": "0cc4d484"
-  },
-  "lisdexamfetamine": {
-    "index": 2,
-    "metabolite": "Dextroamphetamine",
-    "drug_id": "amphetamine_d",
-    "qid": "dd448256"
-  },
-  "serdexmethylphenidate": {
-    "index": 0,
-    "metabolite": "Dexmethylphenidate",
-    "drug_id": "methylphenidate_d",
-    "qid": "a977c0d0"
-  },
-  "clorazepate": {
-    "index": 0,
-    "metabolite": "Desmethyldiazepam (nordazepam)",
-    "drug_id": null,
-    "qid": "3baa6922"
-  },
-  "prazepam": {
-    "index": 1,
-    "metabolite": "Desmethyldiazepam (nordazepam)",
-    "drug_id": null,
-    "qid": "2917ed67"
-  },
-  "codeine": {
-    "index": 1,
-    "metabolite": "Morphine",
-    "drug_id": "morphine",
-    "qid": "96d8d28c"
-  },
-  "heroin": {
-    "index": 0,
-    "metabolite": "Morphine",
-    "drug_id": "morphine",
-    "qid": "eeff46bc"
-  },
-  "levodopa": {
-    "index": 2,
-    "metabolite": "Dopamine",
-    "drug_id": null,
-    "qid": "d6623974"
-  },
-  "oxcarbazepine": {
-    "index": 0,
-    "metabolite": "Licarbazepine",
-    "drug_id": null,
-    "qid": "98e134ec"
-  },
-  "loflazepate": {
-    "index": 0,
-    "metabolite": "N-desalkylflurazepam (descarboxyloflazepate)",
-    "drug_id": null,
-    "qid": "58a44231"
-  },
-  "sibutramine": {
-    "index": 0,
-    "metabolite": "Desmethylsibutramine",
-    "drug_id": null,
-    "qid": "2bada7fb"
-  },
-  "fosphenytoin": {
-    "index": 0,
-    "metabolite": "Phenytoin",
-    "drug_id": "phenytoin",
-    "qid": "f03ab9bd"
-  },
-  "fosaprepitant": {
-    "index": 0,
-    "metabolite": "Aprepitant",
-    "drug_id": "aprepitant",
-    "qid": "49c8561a"
-  },
-  "gbl": {
-    "index": 1,
-    "metabolite": "GHB (gamma-hydroxybutyrate)",
-    "drug_id": "sodium_oxybate",
-    "qid": "b16457fb"
-  },
-  "valpromide": null,
-  "meprobamate": null
+ "psilocybin": {
+  "index": 1,
+  "metabolite": "Psilocin",
+  "drug_id": null,
+  "qid": "0cc4d484"
+ },
+ "lisdexamfetamine": {
+  "index": 2,
+  "metabolite": "Dextroamphetamine",
+  "drug_id": "amphetamine_d",
+  "qid": "dd448256"
+ },
+ "serdexmethylphenidate": {
+  "index": 0,
+  "metabolite": "Dexmethylphenidate",
+  "drug_id": "methylphenidate_d",
+  "qid": "a977c0d0"
+ },
+ "clorazepate": {
+  "index": 0,
+  "metabolite": "Desmethyldiazepam (nordazepam)",
+  "drug_id": null,
+  "qid": "3baa6922"
+ },
+ "prazepam": {
+  "index": 1,
+  "metabolite": "Desmethyldiazepam (nordazepam)",
+  "drug_id": null,
+  "qid": "2917ed67"
+ },
+ "codeine": {
+  "index": 1,
+  "metabolite": "Morphine",
+  "drug_id": "morphine",
+  "qid": "96d8d28c"
+ },
+ "heroin": {
+  "index": 0,
+  "metabolite": "Morphine",
+  "drug_id": "morphine",
+  "qid": "eeff46bc"
+ },
+ "levodopa": {
+  "index": 2,
+  "metabolite": "Dopamine",
+  "drug_id": null,
+  "qid": "d6623974"
+ },
+ "oxcarbazepine": {
+  "index": 0,
+  "metabolite": "Licarbazepine",
+  "drug_id": null,
+  "qid": "98e134ec"
+ },
+ "loflazepate": {
+  "index": 0,
+  "metabolite": "N-desalkylflurazepam (descarboxyloflazepate)",
+  "drug_id": null,
+  "qid": "58a44231"
+ },
+ "sibutramine": {
+  "index": 0,
+  "metabolite": "Desmethylsibutramine",
+  "drug_id": null,
+  "qid": "2bada7fb"
+ },
+ "fosphenytoin": {
+  "index": 0,
+  "metabolite": "Phenytoin",
+  "drug_id": "phenytoin",
+  "qid": "f03ab9bd"
+ },
+ "fosaprepitant": {
+  "index": 0,
+  "metabolite": "Aprepitant",
+  "drug_id": "aprepitant",
+  "qid": "49c8561a"
+ },
+ "gbl": {
+  "index": 1,
+  "metabolite": "GHB (gamma-hydroxybutyrate)",
+  "drug_id": "sodium_oxybate",
+  "qid": "b16457fb"
+ },
+ "valpromide": null,
+ "meprobamate": null
 }
