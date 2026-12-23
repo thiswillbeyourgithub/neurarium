@@ -3881,6 +3881,9 @@
 "q_3425e70ab15a": {
 "drug:zonisamide/excretion[route:fecal]": "opus"
 },
+"q_34279938ed6a": {
+"drug:mirogabalin/categories": "mistral-5-flash"
+},
 "q_3427e426dfeb": {
 "drug:cyclobenzaprine/categories": "opus"
 },
@@ -5381,6 +5384,9 @@
 },
 "q_47907ee5dba4": {
 "drug:lisdexamfetamine/brands[Elvanse]": "sonnet"
+},
+"q_4793e0b62b1a": {
+"drug:mirogabalin/categories": "mistral-5-flash"
 },
 "q_47bbcf6fa29a": {
 "drug:naltrexone/brands[Revia]": "sonnet"
@@ -17230,6 +17236,9 @@
 "q_e3931ec47c64": {
 "drug:cocaine/excretion[unchanged:urine]": "opus",
 "drug:cocaine/half_life": "opus"
+},
+"q_e395f872f81d": {
+"drug:mirogabalin/categories": "mistral-5-flash"
 },
 "q_e3a1b1ac191c": {
 "drug:olanzapine/nbn": "sonnet"

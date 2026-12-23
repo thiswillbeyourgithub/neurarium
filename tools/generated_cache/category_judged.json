@@ -787,5 +787,22 @@
    "qid": "d3eb73a9"
   }
  ],
- "nefopam": null
+ "nefopam": null,
+ "mirogabalin": [
+  {
+   "index": 0,
+   "qid": "0be633fa"
+  },
+  {
+   "index": 2,
+   "qid": "25528bc5"
+  },
+  {
+   "index": 4,
+   "qid": "18058e34"
+  }
+ ],
+ "physostigmine": [],
+ "riluzole": [],
+ "ziconotide": []
 }
