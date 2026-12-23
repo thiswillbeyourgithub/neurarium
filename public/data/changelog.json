@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.208.10",
+      "date": "2026-12-23",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Drug data: DailyMed (corpus #14) added as an input to the CYP worklist (358 new candidate sentences across 96 drugs); cenobamate gains 4 confirmed enzyme strength tiers from its US label (UGT2B7 major, UGT2B4/CYP2C19/CYP3A4 minor), 2 previously llm-graded nodes upgraded to verified",
+          "commits": [
+            "cef7924"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.9",
       "date": "2026-12-23",
       "entries": [
