@@ -616,6 +616,36 @@ SOURCE_CORPORA: dict[str, dict] = {
         "page_kind": "cis",
         "page_url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/{page}/extrait",
     },
+    "bdpm_amm": {
+        # First-French-approval corpus #28: the same ANSM database as #16 / #24 / #27,
+        # read for the AMM date its products table (CIS_bdpm.txt) carries per product
+        # (kind drug_first_approval, the French counterpart of the Drugs@FDA fallback
+        # #18). AN HONESTY GATE shaped the claim: the table only holds currently
+        # registered products, so the earliest AMM among a drug's products is an UPPER
+        # BOUND ("authorised in France by this date at the latest"), not the molecule's
+        # first French approval (Teralithe's row says 1992, Gardenal's 1989, for
+        # molecules used since the 1950s; 6 of the 8 drugs whose French year another
+        # source knows disagree). tools/fetch/fetch_bdpm_amm.py joins each roster drug
+        # to its single-active products (the #16 join), takes the EARLIEST AMM date
+        # among them and writes one page per cited product (header + the denomination |
+        # AMM date line); the quote is that line, copied by code (`machine`), so no
+        # judge. tools/sourcing/apply_bdpm_amm.py publishes it as `or_earlier: true`
+        # and only onto an EMPTY approval (a bound never displaces another source's
+        # claim). A sibling corpus for the same reason as #24 / #27: one pages_dir
+        # keyed by the CIS. `page` = the product CIS.
+        # Licence: Licence Ouverte / Open Licence (Etalab), as #16.
+        "ref": "Base de données publique des médicaments (ANSM), products table",
+        "citation": "ANSM / Ministère de la Santé. Base de données publique des "
+                    "médicaments, products table (CIS_bdpm.txt) of the cited product, "
+                    "AMM date. base-donnees-publique.medicaments.gouv.fr (Licence "
+                    "Ouverte; CIS code pinned per citation).",
+        "url": "https://base-donnees-publique.medicaments.gouv.fr/",
+        "pages_dir": "data_sources/bdpm/pages_amm",
+        "machine": True,
+        "editable": True,
+        "page_kind": "cis",
+        "page_url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/{page}/extrait",
+    },
 }
 
 

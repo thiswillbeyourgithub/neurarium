@@ -105,6 +105,7 @@ CORPUS_DESC = {
     "europepmc":       ("Primary literature (Europe PMC abstracts)", "Claims only a study measures (e.g. brain half-life)"),
     "papers":          ("Full-text reviews (PDFs held by the author)", "Receptor effects on sleep stages (REM, slow-wave sleep)"),
     "drugsfda":        ("US regulator register (Drugs@FDA)", "First US approval, where no other source dates one"),
+    "bdpm_amm":        ("French regulator register (BDPM products table)", "French AMM upper bound (approved by this year at the latest), where no other source dates one"),
     "agnp_tdm":        ("Consensus guideline (AGNP TDM, 2026)", "Therapeutic range, alert level, CYP substrate cross-check"),
     "clinpgx":         ("Pharmacogenomic annotations (ClinPGx)", "Receptor & target gene variant associations"),
     "pubchem":         ("Chemistry database (PubChem computed properties)", "Drug lipophilicity (XLogP3), polar surface area"),

@@ -3,10 +3,14 @@
 Two node kinds hang off a drug here (see ``docs/DRUGS.md`` "Regulatory history"):
 
 * ``drug_first_approval``: ONE node per drug, ``first_approval = {year, country?,
-  agency?, national?}``, the earliest approval or introduction for medical use its
-  source states. ``national: true`` marks the earliest approval in ``country`` only (a
-  regulator's own register, Drugs@FDA corpus #18, knows nothing abroad), labelled
-  "First national approval" rather than "First approved".
+  agency?, national?, or_earlier?}``, the earliest approval or introduction for medical
+  use its source states. ``national: true`` marks the earliest approval in ``country``
+  only (a regulator's own register, Drugs@FDA corpus #18, knows nothing abroad), labelled
+  "First national approval" rather than "First approved". ``or_earlier: true`` marks an
+  UPPER BOUND instead of a point value (the BDPM products table #28 lists a French
+  product authorised by that date, but only currently registered products, so the
+  molecule may have been approved earlier): worded "<year> or earlier", and a bound
+  only ever fills an empty approval, never displaces another source's claim.
 * ``drug_withdrawals``: ONE node per withdrawal, ``withdrawals[] = {year, country,
   reason}``. A drug never withdrawn carries no node at all (absence is not a claim).
 
@@ -152,7 +156,10 @@ def drug_history(drug: dict[str, Any]) -> dict[str, Any]:
                 raise KeyError(f"Drug {did!r} first_approval {field} {fa[field]!r} unknown")
         if fa.get("national") not in (None, True) or (fa.get("national") and not fa.get("country")):
             raise ValueError(f"Drug {did!r} first_approval national must be true + a country")
-        out["first_approval"] = {k: fa[k] for k in ("year", "country", "agency", "national")
+        if fa.get("or_earlier") not in (None, True) or (fa.get("or_earlier") and not fa.get("country")):
+            raise ValueError(f"Drug {did!r} first_approval or_earlier must be true + a country")
+        out["first_approval"] = {k: fa[k] for k in ("year", "country", "agency", "national",
+                                                   "or_earlier")
                                  if fa.get(k) is not None}
         srcs = _quote_sources(drug.get("first_approval_sources"),
                               f"Drug {did!r} first_approval")
@@ -179,7 +186,14 @@ def drug_history(drug: dict[str, Any]) -> dict[str, Any]:
 def earliest_wins(new: dict[str, Any], current: dict[str, Any] | None) -> bool:
     """Whether first approval ``new`` should replace ``current``: an earlier dated
     approval proves the later one was not the first, whichever source states it. A tie
-    keeps ``current``, so the two appliers (Drugs@FDA vs Wikipedia) settle on the same
-    winner whatever order they run in: each only displaces the other when strictly
+    keeps ``current``, so the appliers (Drugs@FDA, BDPM AMM vs Wikipedia) settle on the
+    same winner whatever order they run in: each only displaces the other when strictly
     earlier."""
     return not current or new["year"] < current["year"]
+
+
+# The code-read national registers whose first_approval a judged pass must keep (each
+# knows one country alone, so its date is a national approval, never proven first
+# worldwide): Drugs@FDA #18 and the BDPM products table #28. ``apply_drug_history.py``
+# keeps such an approval unless its own judged pick is dated earlier.
+FALLBACK_CORPORA: tuple[str, ...] = ("drugsfda", "bdpm_amm")

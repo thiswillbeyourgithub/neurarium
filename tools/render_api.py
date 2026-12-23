@@ -271,14 +271,21 @@ class Renderer:
         if isinstance(v, dict):
             out = []
             att, sourced = self.attach(v)
+            # A first_approval carrying `or_earlier` is an upper bound, not a point
+            # value: word it into the year line (the viewer says "<year> or earlier"),
+            # never as a raw flag bullet.
+            bound = key == "first_approval" and v.get("or_earlier")
             for k, x in v.items():
-                if k in sourced:
+                if k in sourced or (bound and k == "or_earlier"):
                     continue
                 tags, nested = self.inline(v, att, k, depth + 1, key)
                 if self.is_ref(x):
                     out.append(f"{pad}- {k}: {self.source(x)}")
                 elif self.is_scalar(x):
-                    out.append(f"{pad}- {self.linked(k, k, key) or k}: {self.scalar(k, x, key)}"
+                    text = self.scalar(k, x, key)
+                    if bound and k == "year":
+                        text += " (or earlier: an upper bound, approved by this year at the latest)"
+                    out.append(f"{pad}- {self.linked(k, k, key) or k}: {text}"
                                f"{self.flag(k, x)}{tags}")
                 else:
                     out.append(f"{pad}- {self.linked(k, k, key) or k}:{tags}")

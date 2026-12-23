@@ -73,6 +73,7 @@ INDENT2 = Format(indent=2)
 # File name -> its format. Every committed cache must be listed (the test enforces it).
 FORMATS: dict[str, Format | Callable[[Any], str]] = {
     "agnp_tdm.json": DEFAULT,
+    "bdpm_amm.json": SORTED,
     "bdpm_labels.json": SORTED,
     "bdpm_rcp_labels.json": SORTED,
     "binding_directions_judged.json": DEFAULT,

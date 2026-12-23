@@ -327,7 +327,7 @@ export function collectNodes(data, deps, opts = {}) {
     }
     if (d.firstApproval) {
       push("drug_first_approval", d.name,
-        `${approvalLabel(d.firstApproval, t)} ${formatApproval(d.firstApproval)}`,
+        `${approvalLabel(d.firstApproval, t)} ${formatApproval(d.firstApproval, "", t)}`,
         d.firstApproval.provenance, go, { sources: d.firstApproval.sources },
         d.firstApproval.year);
     }

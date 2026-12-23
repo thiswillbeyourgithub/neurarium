@@ -1,0 +1,1892 @@
+{
+ "2cb": {
+  "status": "none"
+ },
+ "acamprosate": {
+  "cis": "63759295",
+  "date": "24/07/1987",
+  "quote": "AOTAL 333 mg, comprimé enrobé gastro-résistant | AMM 24/07/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "agomelatine": {
+  "cis": "67218369",
+  "date": "19/02/2009",
+  "quote": "VALDOXAN 25 mg, comprimé pelliculé | AMM 19/02/2009",
+  "status": "found",
+  "year": 2009
+ },
+ "alfentanil": {
+  "cis": "63670722",
+  "date": "20/01/1984",
+  "quote": "RAPIFEN 5 mg (0,5 mg/ml), solution injectable | AMM 20/01/1984",
+  "status": "found",
+  "year": 1984
+ },
+ "alimemazine": {
+  "cis": "66801066",
+  "date": "22/10/1986",
+  "quote": "THERALENE 5 mg, comprimé pelliculé sécable | AMM 22/10/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "alizapride": {
+  "cis": "68650684",
+  "date": "09/01/1979",
+  "quote": "PLITICAN, solution injectable | AMM 09/01/1979",
+  "status": "found",
+  "year": 1979
+ },
+ "almotriptan": {
+  "cis": "65840148",
+  "date": "11/12/2014",
+  "quote": "ALMOTRIPTAN SANDOZ 12,5 mg, comprimé pelliculé | AMM 11/12/2014",
+  "status": "found",
+  "year": 2014
+ },
+ "alpidem": {
+  "status": "none"
+ },
+ "alprazolam": {
+  "cis": "60647049",
+  "date": "15/06/1982",
+  "quote": "XANAX 0,50 mg, comprimé sécable | AMM 15/06/1982",
+  "status": "found",
+  "year": 1982
+ },
+ "amantadine": {
+  "cis": "67703803",
+  "date": "06/10/1987",
+  "quote": "MANTADIX 100 mg, capsule | AMM 06/10/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "amisulpride": {
+  "cis": "63697872",
+  "date": "20/01/1986",
+  "quote": "SOLIAN 200 mg/4 ml, solution injectable | AMM 20/01/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "amitriptyline": {
+  "cis": "68330257",
+  "date": "29/10/1986",
+  "quote": "LAROXYL 50 mg/2 ml, solution injectable | AMM 29/10/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "amobarbital": {
+  "status": "none"
+ },
+ "amoxapine": {
+  "cis": "61981016",
+  "date": "26/02/1979",
+  "quote": "DEFANYL 50 mg, comprimé | AMM 26/02/1979",
+  "status": "found",
+  "year": 1979
+ },
+ "amphetamine_d": {
+  "cis": "61746712",
+  "date": "14/05/2024",
+  "quote": "TENTIN 10 mg, comprimé | AMM 14/05/2024",
+  "status": "found",
+  "year": 2024
+ },
+ "amphetamine_dl": {
+  "status": "none"
+ },
+ "apomorphine": {
+  "cis": "64630264",
+  "date": "16/03/1995",
+  "quote": "APOKINON 30 mg/3 ml (1 %), solution injectable en stylo pré-rempli | AMM 16/03/1995",
+  "status": "found",
+  "year": 1995
+ },
+ "aprepitant": {
+  "cis": "60574505",
+  "date": "11/11/2003",
+  "quote": "EMEND 125 mg, gélule | AMM 11/11/2003",
+  "status": "found",
+  "year": 2003
+ },
+ "aripiprazole": {
+  "cis": "60599533",
+  "date": "04/06/2004",
+  "quote": "ABILIFY 5 mg, comprimé | AMM 04/06/2004",
+  "status": "found",
+  "year": 2004
+ },
+ "armodafinil": {
+  "status": "none"
+ },
+ "asenapine": {
+  "status": "none"
+ },
+ "atogepant": {
+  "cis": "67880725",
+  "date": "11/08/2023",
+  "quote": "AQUIPTA 10 mg, comprimé | AMM 11/08/2023",
+  "status": "found",
+  "year": 2023
+ },
+ "atomoxetine": {
+  "status": "none"
+ },
+ "atropine": {
+  "cis": "61001686",
+  "date": "23/05/1979",
+  "quote": "ATROPINE 1 POUR CENT FAURE, collyre en solution en récipient unidose | AMM 23/05/1979",
+  "status": "found",
+  "year": 1979
+ },
+ "azacyclonol": {
+  "status": "none"
+ },
+ "baclofen": {
+  "cis": "64073783",
+  "date": "05/04/1990",
+  "quote": "BACLOFENE ZENTIVA 10 mg, comprimé sécable | AMM 05/04/1990",
+  "status": "found",
+  "year": 1990
+ },
+ "benperidol": {
+  "status": "none"
+ },
+ "benserazide": {
+  "status": "none"
+ },
+ "benztropine": {
+  "status": "none"
+ },
+ "betahistine": {
+  "cis": "60887044",
+  "date": "19/02/1979",
+  "quote": "EXTOVYL, gélule | AMM 19/02/1979",
+  "status": "found",
+  "year": 1979
+ },
+ "biperiden": {
+  "cis": "66782153",
+  "date": "07/07/1997",
+  "quote": "AKINETON L.P. 4 mg, comprimé enrobé à libération prolongée | AMM 07/07/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "blonanserin": {
+  "status": "none"
+ },
+ "bremelanotide": {
+  "status": "none"
+ },
+ "brexanolone": {
+  "status": "none"
+ },
+ "brexpiprazole": {
+  "status": "none"
+ },
+ "brivaracetam": {
+  "cis": "60579228",
+  "date": "14/01/2016",
+  "quote": "BRIVIACT 10 mg/ml, solution injectable/pour perfusion | AMM 14/01/2016",
+  "status": "found",
+  "year": 2016
+ },
+ "bromazepam": {
+  "cis": "66796142",
+  "date": "06/05/1988",
+  "quote": "LEXOMIL 6 mg, comprimé quadrisécable | AMM 06/05/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "bromocriptine": {
+  "cis": "66729097",
+  "date": "26/06/1981",
+  "quote": "PARLODEL 10 mg, gélule | AMM 26/06/1981",
+  "status": "found",
+  "year": 1981
+ },
+ "bromperidol": {
+  "status": "none"
+ },
+ "brotizolam": {
+  "status": "none"
+ },
+ "bumetanide": {
+  "cis": "61834055",
+  "date": "14/03/1986",
+  "quote": "BURINEX 2 mg/4 ml IV, solution injectable en ampoule | AMM 14/03/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "buprenorphine": {
+  "cis": "62299972",
+  "date": "17/07/1984",
+  "quote": "TEMGESIC 0,3 mg/ml, solution injectable | AMM 17/07/1984",
+  "status": "found",
+  "year": 1984
+ },
+ "bupropion": {
+  "cis": "64556383",
+  "date": "03/08/2001",
+  "quote": "ZYBAN L.P. 150 mg, comprimé à libération prolongée | AMM 03/08/2001",
+  "status": "found",
+  "year": 2001
+ },
+ "buspirone": {
+  "cis": "61964472",
+  "date": "17/08/1998",
+  "quote": "BUSPIRONE VIATRIS 10 mg, comprimé sécable | AMM 17/08/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "butobarbital": {
+  "status": "none"
+ },
+ "butorphanol": {
+  "status": "none"
+ },
+ "cabergoline": {
+  "cis": "69671845",
+  "date": "13/03/1996",
+  "quote": "DOSTINEX 0,5 mg, comprimé | AMM 13/03/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "caffeine": {
+  "cis": "63158775",
+  "date": "11/01/1982",
+  "quote": "PERCUTAFEINE, gel | AMM 11/01/1982",
+  "status": "found",
+  "year": 1982
+ },
+ "calcium_carbimide": {
+  "status": "none"
+ },
+ "cannabidiol": {
+  "cis": "61680130",
+  "date": "19/09/2019",
+  "quote": "EPIDYOLEX 100 mg/mL, solution buvable | AMM 19/09/2019",
+  "status": "found",
+  "year": 2019
+ },
+ "cannabinol": {
+  "status": "none"
+ },
+ "caprylidene": {
+  "status": "none"
+ },
+ "carbamazepine": {
+  "cis": "63045724",
+  "date": "29/12/1987",
+  "quote": "TEGRETOL L.P. 200 mg, comprimé pelliculé sécable à libération prolongée | AMM 29/12/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "carbidopa": {
+  "status": "none"
+ },
+ "cariprazine": {
+  "status": "none"
+ },
+ "carisoprodol": {
+  "status": "none"
+ },
+ "carpipramine": {
+  "status": "none"
+ },
+ "cenobamate": {
+  "cis": "61025114",
+  "date": "26/03/2021",
+  "quote": "ONTOZRY 100 mg, comprimé pelliculé | AMM 26/03/2021",
+  "status": "found",
+  "year": 2021
+ },
+ "chloral_hydrate": {
+  "status": "none"
+ },
+ "chlordiazepoxide": {
+  "status": "none"
+ },
+ "chlorphenamine": {
+  "status": "none"
+ },
+ "chlorpromazine": {
+  "cis": "62184888",
+  "date": "12/10/1988",
+  "quote": "LARGACTIL 25 mg/5 ml, solution injectable en ampoule | AMM 12/10/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "chlorprothixene": {
+  "status": "none"
+ },
+ "citalopram": {
+  "cis": "69388669",
+  "date": "26/12/1994",
+  "quote": "SEROPRAM 20 mg, comprimé pelliculé sécable | AMM 26/12/1994",
+  "status": "found",
+  "year": 1994
+ },
+ "clobazam": {
+  "cis": "63470312",
+  "date": "03/12/1981",
+  "quote": "URBANYL 20 mg, comprimé | AMM 03/12/1981",
+  "status": "found",
+  "year": 1981
+ },
+ "clomethiazole": {
+  "status": "none"
+ },
+ "clomipramine": {
+  "cis": "61426025",
+  "date": "06/04/1981",
+  "quote": "ANAFRANIL 75 mg, comprimé pelliculé sécable | AMM 06/04/1981",
+  "status": "found",
+  "year": 1981
+ },
+ "clonazepam": {
+  "cis": "61496251",
+  "date": "01/12/1986",
+  "quote": "RIVOTRIL 2,5 mg/ml, solution buvable en goutte | AMM 01/12/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "clonidine": {
+  "cis": "64256681",
+  "date": "01/12/1986",
+  "quote": "CATAPRESSAN 0,15 mg/ml, solution injectable | AMM 01/12/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "clorazepate": {
+  "cis": "62416105",
+  "date": "27/07/1988",
+  "quote": "TRANXENE 20 mg/2 ml, lyophilisat et solution pour usage parentéral | AMM 27/07/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "clorgiline": {
+  "status": "none"
+ },
+ "clotiazepam": {
+  "cis": "65558647",
+  "date": "19/10/1982",
+  "quote": "VERATRAN 5 mg, comprimé | AMM 19/10/1982",
+  "status": "found",
+  "year": 1982
+ },
+ "clozapine": {
+  "cis": "62552920",
+  "date": "20/06/1991",
+  "quote": "LEPONEX 100 mg, comprimé sécable | AMM 20/06/1991",
+  "status": "found",
+  "year": 1991
+ },
+ "cocaine": {
+  "status": "none"
+ },
+ "codeine": {
+  "cis": "60811833",
+  "date": "30/10/1996",
+  "quote": "PADERYL 19,5 mg, comprimé enrobé | AMM 30/10/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "cyamemazine": {
+  "cis": "60271248",
+  "date": "29/10/1986",
+  "quote": "TERCIAN 100 mg, comprimé pelliculé sécable | AMM 29/10/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "cyclizine": {
+  "status": "none"
+ },
+ "cyclobarbital": {
+  "status": "none"
+ },
+ "cyclobenzaprine": {
+  "status": "none"
+ },
+ "cyproheptadine": {
+  "cis": "67231270",
+  "date": "16/12/1997",
+  "quote": "PERIACTINE 4 mg, comprimé | AMM 16/12/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "cytisine": {
+  "status": "none"
+ },
+ "dantrolene": {
+  "cis": "60385682",
+  "date": "29/06/1978",
+  "quote": "DANTRIUM 100 mg, gélule | AMM 29/06/1978",
+  "status": "found",
+  "year": 1978
+ },
+ "daridorexant": {
+  "cis": "67801165",
+  "date": "29/04/2022",
+  "quote": "QUVIVIQ 25 mg, comprimé pelliculé | AMM 29/04/2022",
+  "status": "found",
+  "year": 2022
+ },
+ "desflurane": {
+  "cis": "65421851",
+  "date": "24/12/1993",
+  "quote": "SUPRANE, liquide pour inhalation par vapeur | AMM 24/12/1993",
+  "status": "found",
+  "year": 1993
+ },
+ "desipramine": {
+  "status": "none"
+ },
+ "desvenlafaxine": {
+  "status": "none"
+ },
+ "deutetrabenazine": {
+  "status": "none"
+ },
+ "dexmedetomidine": {
+  "cis": "64634939",
+  "date": "16/09/2011",
+  "quote": "DEXDOR 100 microgrammes/ml, solution à diluer pour perfusion | AMM 16/09/2011",
+  "status": "found",
+  "year": 2011
+ },
+ "dextromethorphanbupropion": {
+  "status": "combo"
+ },
+ "dextromethorphanquinidine": {
+  "status": "combo"
+ },
+ "diazepam": {
+  "cis": "66023836",
+  "date": "28/01/1982",
+  "quote": "DIAZEPAM TEVA 5 mg, comprimé | AMM 28/01/1982",
+  "status": "found",
+  "year": 1982
+ },
+ "dihydrocodeine": {
+  "cis": "67482372",
+  "date": "31/01/1989",
+  "quote": "DICODIN L.P. 60 mg, comprimé à libération prolongée | AMM 31/01/1989",
+  "status": "found",
+  "year": 1989
+ },
+ "dihydroergotamine": {
+  "cis": "62455371",
+  "date": "02/06/1998",
+  "quote": "DIERGOSPRAY 4 mg/ml, solution pour pulvérisation nasale | AMM 02/06/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "dimenhydrinate": {
+  "cis": "60173964",
+  "date": "24/12/1984",
+  "quote": "NAUSICALM ADULTES 50 mg, gélule | AMM 24/12/1984",
+  "status": "found",
+  "year": 1984
+ },
+ "diphenhydramine": {
+  "status": "none"
+ },
+ "disulfiram": {
+  "cis": "61500746",
+  "date": "18/11/1997",
+  "quote": "ESPERAL 500 mg, comprimé | AMM 18/11/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "dmt": {
+  "status": "none"
+ },
+ "domperidone": {
+  "cis": "63679194",
+  "date": "10/03/1980",
+  "quote": "MOTILIUM 10 mg, comprimé pelliculé | AMM 10/03/1980",
+  "status": "found",
+  "year": 1980
+ },
+ "donepezil": {
+  "cis": "62650485",
+  "date": "03/09/1997",
+  "quote": "ARICEPT 10 mg, comprimé pelliculé | AMM 03/09/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "dothiepin": {
+  "status": "none"
+ },
+ "doxepin": {
+  "cis": "63046819",
+  "date": "30/04/1990",
+  "quote": "QUITAXON 10 mg, comprimé pelliculé sécable | AMM 30/04/1990",
+  "status": "found",
+  "year": 1990
+ },
+ "doxylamine": {
+  "cis": "67103299",
+  "date": "17/06/1987",
+  "quote": "DONORMYL 15 mg, comprimé effervescent sécable | AMM 17/06/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "droperidol": {
+  "cis": "60828455",
+  "date": "20/07/2012",
+  "quote": "DROPERIDOL ARROW 2,5 mg/1 ml, solution injectable (IV) | AMM 20/07/2012",
+  "status": "found",
+  "year": 2012
+ },
+ "duloxetine": {
+  "cis": "66852477",
+  "date": "17/12/2004",
+  "quote": "CYMBALTA 30 mg, gélule gastro-résistante | AMM 17/12/2004",
+  "status": "found",
+  "year": 2004
+ },
+ "eletriptan": {
+  "cis": "63476564",
+  "date": "10/10/2001",
+  "quote": "RELPAX 40 mg, comprimé pelliculé | AMM 10/10/2001",
+  "status": "found",
+  "year": 2001
+ },
+ "entacapone": {
+  "cis": "68826958",
+  "date": "22/09/1998",
+  "quote": "COMTAN 200 mg, comprimé pelliculé | AMM 22/09/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "ephedrine": {
+  "cis": "67705850",
+  "date": "21/04/2000",
+  "quote": "EPHEDRINE AGUETTANT 30mg/ml, solution injectable | AMM 21/04/2000",
+  "status": "found",
+  "year": 2000
+ },
+ "erenumab": {
+  "cis": "64453981",
+  "date": "26/07/2018",
+  "quote": "AIMOVIG 70 mg, solution injectable en stylo prérempli | AMM 26/07/2018",
+  "status": "found",
+  "year": 2018
+ },
+ "ergotamine": {
+  "status": "none"
+ },
+ "escitalopram": {
+  "cis": "60474889",
+  "date": "21/08/2002",
+  "quote": "SEROPLEX 15 mg, comprimé pelliculé sécable | AMM 21/08/2002",
+  "status": "found",
+  "year": 2002
+ },
+ "esketamine": {
+  "cis": "67355371",
+  "date": "18/12/2019",
+  "quote": "SPRAVATO 28 mg, solution pour pulvérisation nasale | AMM 18/12/2019",
+  "status": "found",
+  "year": 2019
+ },
+ "eslicarbazepine_acetate": {
+  "cis": "68829121",
+  "date": "21/04/2009",
+  "quote": "ZEBINIX 800 mg, comprimé | AMM 21/04/2009",
+  "status": "found",
+  "year": 2009
+ },
+ "estazolam": {
+  "cis": "69888457",
+  "date": "19/12/1977",
+  "quote": "NUCTALON 2 mg, comprimé | AMM 19/12/1977",
+  "status": "found",
+  "year": 1977
+ },
+ "eszopiclone": {
+  "cis": "61328015",
+  "date": "09/03/2020",
+  "quote": "NOXIBEN 3 mg, comprimé pelliculé | AMM 09/03/2020",
+  "status": "found",
+  "year": 2020
+ },
+ "ethanol": {
+  "status": "none"
+ },
+ "ethosuximide": {
+  "cis": "68481191",
+  "date": "27/07/1988",
+  "quote": "ZARONTIN 250 mg/5 ml, sirop | AMM 27/07/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "etifoxine": {
+  "cis": "63136857",
+  "date": "19/06/1979",
+  "quote": "STRESAM, gélule | AMM 19/06/1979",
+  "status": "found",
+  "year": 1979
+ },
+ "etomidate": {
+  "cis": "63444171",
+  "date": "26/02/1982",
+  "quote": "HYPNOMIDATE 2 mg/ml, solution injectable | AMM 26/02/1982",
+  "status": "found",
+  "year": 1982
+ },
+ "felbamate": {
+  "cis": "60223278",
+  "date": "16/05/1994",
+  "quote": "TALOXA 600 mg, comprimé | AMM 16/05/1994",
+  "status": "found",
+  "year": 1994
+ },
+ "fenfluramine": {
+  "cis": "62154820",
+  "date": "18/12/2020",
+  "quote": "FINTEPLA 2,2 mg/mL, solution buvable | AMM 18/12/2020",
+  "status": "found",
+  "year": 2020
+ },
+ "fentanyl": {
+  "cis": "64466174",
+  "date": "09/10/1992",
+  "quote": "FENTANYL VIATRIS 100 microgrammes/2 ml, solution injectable en ampoule | AMM 09/10/1992",
+  "status": "found",
+  "year": 1992
+ },
+ "flibanserin": {
+  "status": "none"
+ },
+ "flumazenil": {
+  "cis": "69473824",
+  "date": "17/11/2005",
+  "quote": "FLUMAZENIL VIATRIS 0,1 mg/ml, solution injectable | AMM 17/11/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "flunarizine": {
+  "cis": "61247136",
+  "date": "28/05/1985",
+  "quote": "SIBELIUM 10 mg, comprimé sécable | AMM 28/05/1985",
+  "status": "found",
+  "year": 1985
+ },
+ "flunitrazepam": {
+  "status": "none"
+ },
+ "fluoxetine": {
+  "cis": "61885224",
+  "date": "16/06/1988",
+  "quote": "PROZAC 20 mg, gélule | AMM 16/06/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "flupenthixol": {
+  "cis": "62571671",
+  "date": "17/06/1987",
+  "quote": "FLUANXOL 4 %, solution buvable | AMM 17/06/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "fluphenazine": {
+  "status": "none"
+ },
+ "flurazepam": {
+  "status": "none"
+ },
+ "fluspirilene": {
+  "status": "none"
+ },
+ "fluvoxamine": {
+  "cis": "65470567",
+  "date": "02/05/1984",
+  "quote": "FLOXYFRAL 50 mg, comprimé pelliculé sécable | AMM 02/05/1984",
+  "status": "found",
+  "year": 1984
+ },
+ "fosaprepitant": {
+  "status": "none"
+ },
+ "fosphenytoin": {
+  "cis": "60771794",
+  "date": "06/08/1998",
+  "quote": "PRODILANTIN 75 mg/mL, solution à diluer pour perfusion/solution injectable | AMM 06/08/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "frovatriptan": {
+  "cis": "60435263",
+  "date": "11/09/2001",
+  "quote": "TIGREAT 2,5 mg, comprimé pelliculé | AMM 11/09/2001",
+  "status": "found",
+  "year": 2001
+ },
+ "furosemide": {
+  "cis": "69304938",
+  "date": "05/04/1977",
+  "quote": "LASILIX FAIBLE 20 mg, comprimé | AMM 05/04/1977",
+  "status": "found",
+  "year": 1977
+ },
+ "gabapentin": {
+  "cis": "61022591",
+  "date": "12/10/1994",
+  "quote": "NEURONTIN 400 mg, gélule | AMM 12/10/1994",
+  "status": "found",
+  "year": 1994
+ },
+ "galantamine": {
+  "cis": "61601453",
+  "date": "06/10/2000",
+  "quote": "REMINYL 4 mg/mL, solution buvable | AMM 06/10/2000",
+  "status": "found",
+  "year": 2000
+ },
+ "ganaxolone": {
+  "status": "none"
+ },
+ "gbl": {
+  "status": "none"
+ },
+ "glutethimide": {
+  "status": "none"
+ },
+ "granisetron": {
+  "cis": "69000764",
+  "date": "12/04/1991",
+  "quote": "KYTRIL 3 mg/3 ml, solution injectable | AMM 12/04/1991",
+  "status": "found",
+  "year": 1991
+ },
+ "guanfacine": {
+  "status": "none"
+ },
+ "haloperidol": {
+  "cis": "61490049",
+  "date": "16/09/1986",
+  "quote": "HALDOL 1 mg, comprimé | AMM 16/09/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "heroin": {
+  "status": "none"
+ },
+ "hydromorphone": {
+  "cis": "63771924",
+  "date": "25/11/1998",
+  "quote": "SOPHIDONE L.P. 8 mg, gélule à libération prolongée | AMM 25/11/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "hydroxyzine": {
+  "cis": "61162294",
+  "date": "16/08/1988",
+  "quote": "ATARAX 2 mg/mL, sirop | AMM 16/08/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "ibogaine": {
+  "status": "none"
+ },
+ "iloperidone": {
+  "status": "none"
+ },
+ "imipramine": {
+  "cis": "67117128",
+  "date": "27/07/1988",
+  "quote": "TOFRANIL 25 mg, comprimé enrobé | AMM 27/07/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "indalpine": {
+  "status": "none"
+ },
+ "iproniazid": {
+  "cis": "61561635",
+  "date": "02/12/1991",
+  "quote": "MARSILID 50 mg, comprimé sécable | AMM 02/12/1991",
+  "status": "found",
+  "year": 1991
+ },
+ "isocarboxazid": {
+  "status": "none"
+ },
+ "isoflurane": {
+  "cis": "61070419",
+  "date": "31/03/1992",
+  "quote": "ISOFLURANE BELAMONT, liquide pour inhalation par vapeur | AMM 31/03/1992",
+  "status": "found",
+  "year": 1992
+ },
+ "istradefylline": {
+  "status": "none"
+ },
+ "ketamine": {
+  "cis": "62768665",
+  "date": "26/01/1988",
+  "quote": "KETAMINE PANPHARMA 10 mg/mL, solution injectable (I.V.-I.M.) | AMM 26/01/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "ketanserin": {
+  "status": "none"
+ },
+ "lacosamide": {
+  "cis": "62229123",
+  "date": "29/08/2008",
+  "quote": "VIMPAT 150 mg, comprimés pelliculés | AMM 29/08/2008",
+  "status": "found",
+  "year": 2008
+ },
+ "lamotrigine": {
+  "cis": "68080063",
+  "date": "02/05/1995",
+  "quote": "LAMICTAL 25 mg, comprimé dispersible ou à croquer | AMM 02/05/1995",
+  "status": "found",
+  "year": 1995
+ },
+ "lasmiditan": {
+  "status": "none"
+ },
+ "lemborexant": {
+  "status": "none"
+ },
+ "levetiracetam": {
+  "cis": "65586187",
+  "date": "29/09/2000",
+  "quote": "KEPPRA 250 mg, comprimé pelliculé | AMM 29/09/2000",
+  "status": "found",
+  "year": 2000
+ },
+ "levodopa": {
+  "status": "none"
+ },
+ "levomepromazine": {
+  "cis": "64026417",
+  "date": "18/08/1988",
+  "quote": "NOZINAN 25 mg/ml, solution injectable en ampoule (I.M.) | AMM 18/08/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "levomethadone": {
+  "status": "none"
+ },
+ "levomilnacipran": {
+  "status": "none"
+ },
+ "lisdexamfetamine": {
+  "cis": "64274416",
+  "date": "30/01/2025",
+  "quote": "XURTA 50 mg, gélule | AMM 30/01/2025",
+  "status": "found",
+  "year": 2025
+ },
+ "lithium": {
+  "cis": "62124478",
+  "date": "31/03/1992",
+  "quote": "TERALITHE 250 mg, comprimé sécable | AMM 31/03/1992",
+  "status": "found",
+  "year": 1992
+ },
+ "lofepramine": {
+  "status": "none"
+ },
+ "lofexidine": {
+  "status": "none"
+ },
+ "loflazepate": {
+  "cis": "68104411",
+  "date": "03/11/1980",
+  "quote": "VICTAN 2 mg, comprimé pelliculé sécable | AMM 03/11/1980",
+  "status": "found",
+  "year": 1980
+ },
+ "loprazolam": {
+  "cis": "69071035",
+  "date": "10/07/1981",
+  "quote": "HAVLANE, comprimé sécable | AMM 10/07/1981",
+  "status": "found",
+  "year": 1981
+ },
+ "lorazepam": {
+  "cis": "67917629",
+  "date": "27/10/1992",
+  "quote": "TEMESTA 1 mg, comprimé sécable | AMM 27/10/1992",
+  "status": "found",
+  "year": 1992
+ },
+ "lormetazepam": {
+  "cis": "60186584",
+  "date": "22/11/2013",
+  "quote": "LORMETAZEPAM ARROW 2 mg, comprimé sécable | AMM 22/11/2013",
+  "status": "found",
+  "year": 2013
+ },
+ "loxapine": {
+  "cis": "64162292",
+  "date": "08/08/1978",
+  "quote": "LOXAPAC 25 mg, comprimé pelliculé | AMM 08/08/1978",
+  "status": "found",
+  "year": 1978
+ },
+ "lsd": {
+  "status": "none"
+ },
+ "lumateperone": {
+  "status": "none"
+ },
+ "lurasidone": {
+  "status": "none"
+ },
+ "maprotiline": {
+  "cis": "67798274",
+  "date": "14/03/1977",
+  "quote": "LUDIOMIL 75 mg, comprimé pelliculé | AMM 14/03/1977",
+  "status": "found",
+  "year": 1977
+ },
+ "mdma": {
+  "status": "none"
+ },
+ "meclizine": {
+  "cis": "60456535",
+  "date": "20/05/1992",
+  "quote": "AGYRAX, comprimé sécable | AMM 20/05/1992",
+  "status": "found",
+  "year": 1992
+ },
+ "melatonin": {
+  "cis": "68578854",
+  "date": "29/06/2007",
+  "quote": "CIRCADIN 2 mg, comprimé à libération prolongée | AMM 29/06/2007",
+  "status": "found",
+  "year": 2007
+ },
+ "melperone": {
+  "status": "none"
+ },
+ "memantine": {
+  "cis": "61182432",
+  "date": "15/05/2002",
+  "quote": "EBIXA 5 mg/pression, solution buvable | AMM 15/05/2002",
+  "status": "found",
+  "year": 2002
+ },
+ "meprobamate": {
+  "status": "none"
+ },
+ "mescaline": {
+  "status": "none"
+ },
+ "mesoridazine": {
+  "status": "none"
+ },
+ "methadone": {
+  "cis": "61144346",
+  "date": "21/03/1995",
+  "quote": "METHADONE AP-HP 5 mg/3,75 ml, sirop en récipient unidose | AMM 21/03/1995",
+  "status": "found",
+  "year": 1995
+ },
+ "methamphetamine": {
+  "status": "none"
+ },
+ "methaqualone": {
+  "status": "none"
+ },
+ "methohexital": {
+  "status": "none"
+ },
+ "methylfolate_l": {
+  "status": "none"
+ },
+ "methylphenidate_d": {
+  "status": "none"
+ },
+ "methylphenidate_dl": {
+  "cis": "60059081",
+  "date": "31/07/1995",
+  "quote": "RITALINE 10 mg, comprimé sécable | AMM 31/07/1995",
+  "status": "found",
+  "year": 1995
+ },
+ "methysergide": {
+  "status": "none"
+ },
+ "metoclopramide": {
+  "cis": "63845762",
+  "date": "30/07/1987",
+  "quote": "PROKINYL L.P. 15 mg, gélule à libération prolongée | AMM 30/07/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "metopimazine": {
+  "cis": "69503737",
+  "date": "10/01/1977",
+  "quote": "VOGALENE 15 mg, gélule | AMM 10/01/1977",
+  "status": "found",
+  "year": 1977
+ },
+ "mianserin": {
+  "cis": "61179297",
+  "date": "29/10/1991",
+  "quote": "MIANSERINE VIATRIS 10 mg, comprimé pelliculé | AMM 29/10/1991",
+  "status": "found",
+  "year": 1991
+ },
+ "midazolam": {
+  "cis": "63736019",
+  "date": "09/08/2000",
+  "quote": "MIDAZOLAM VIATRIS 5 mg/ml, solution injectable ou rectale | AMM 09/08/2000",
+  "status": "found",
+  "year": 2000
+ },
+ "milnacipran": {
+  "cis": "60430095",
+  "date": "27/05/2011",
+  "quote": "MILNACIPRAN ARROW 25 mg, gélule | AMM 27/05/2011",
+  "status": "found",
+  "year": 2011
+ },
+ "mirogabalin": {
+  "status": "none"
+ },
+ "mirtazapine": {
+  "cis": "65124914",
+  "date": "28/08/1997",
+  "quote": "NORSET 15 mg, comprimé pelliculé | AMM 28/08/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "moclobemide": {
+  "cis": "62439997",
+  "date": "12/09/1990",
+  "quote": "MOCLAMINE 150 mg, comprimé pelliculé sécable | AMM 12/09/1990",
+  "status": "found",
+  "year": 1990
+ },
+ "modafinil": {
+  "cis": "66805883",
+  "date": "24/06/1992",
+  "quote": "MODIODAL 100 mg, comprimé | AMM 24/06/1992",
+  "status": "found",
+  "year": 1992
+ },
+ "molindone": {
+  "status": "none"
+ },
+ "morphine": {
+  "cis": "60576901",
+  "date": "02/05/1986",
+  "quote": "MOSCONTIN 60 mg, comprimé enrobé à libération prolongée | AMM 02/05/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "nabilone": {
+  "status": "none"
+ },
+ "nalbuphine": {
+  "cis": "61214830",
+  "date": "14/12/2001",
+  "quote": "NALBUPHINE RENAUDIN 20 mg/2 mL, solution injectable | AMM 14/12/2001",
+  "status": "found",
+  "year": 2001
+ },
+ "nalmefene": {
+  "cis": "63957761",
+  "date": "25/02/2013",
+  "quote": "SELINCRO 18 mg, comprimé pelliculé | AMM 25/02/2013",
+  "status": "found",
+  "year": 2013
+ },
+ "naloxone": {
+  "cis": "64117646",
+  "date": "24/10/1977",
+  "quote": "NARCAN 0,4 mg/1 ml, solution injectable en ampoule | AMM 24/10/1977",
+  "status": "found",
+  "year": 1977
+ },
+ "naltrexone": {
+  "cis": "60370919",
+  "date": "05/01/2005",
+  "quote": "NALTREXONE VIATRIS 50 mg, comprimé pelliculé sécable | AMM 05/01/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "naltrexonebupropion": {
+  "status": "combo"
+ },
+ "naratriptan": {
+  "cis": "67586588",
+  "date": "03/09/1997",
+  "quote": "NARAMIG 2,5 mg, comprimé pelliculé | AMM 03/09/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "nefazodone": {
+  "status": "none"
+ },
+ "nefopam": {
+  "cis": "62580656",
+  "date": "03/11/1980",
+  "quote": "ACUPAN 20 mg/2 mL, solution injectable | AMM 03/11/1980",
+  "status": "found",
+  "year": 1980
+ },
+ "niaprazine": {
+  "status": "none"
+ },
+ "nicotine": {
+  "cis": "62877102",
+  "date": "19/07/1985",
+  "quote": "NICORETTE 2 mg SANS SUCRE, gomme à mâcher médicamenteuse édulcorée au sorbitol | AMM 19/07/1985",
+  "status": "found",
+  "year": 1985
+ },
+ "nimetazepam": {
+  "status": "none"
+ },
+ "nitrazepam": {
+  "cis": "66205536",
+  "date": "22/10/1986",
+  "quote": "MOGADON 5 mg, comprimé sécable | AMM 22/10/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "nitrous_oxide": {
+  "status": "none"
+ },
+ "nordazepam": {
+  "status": "none"
+ },
+ "nortriptyline": {
+  "status": "none"
+ },
+ "olanzapine": {
+  "cis": "60456154",
+  "date": "27/09/1996",
+  "quote": "ZYPREXA 5 mg, comprimé enrobé | AMM 27/09/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "olanzapinesamidorphan": {
+  "status": "combo"
+ },
+ "ondansetron": {
+  "cis": "60530882",
+  "date": "05/03/1990",
+  "quote": "ZOPHREN 4 mg, comprimé pelliculé | AMM 05/03/1990",
+  "status": "found",
+  "year": 1990
+ },
+ "opicapone": {
+  "cis": "62847721",
+  "date": "24/06/2016",
+  "quote": "ONGENTYS 50 mg, gélule | AMM 24/06/2016",
+  "status": "found",
+  "year": 2016
+ },
+ "opipramol": {
+  "status": "none"
+ },
+ "opium": {
+  "status": "none"
+ },
+ "orphenadrine": {
+  "status": "none"
+ },
+ "oxazepam": {
+  "cis": "60351986",
+  "date": "22/10/1986",
+  "quote": "SERESTA 50 mg, comprimé sécable | AMM 22/10/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "oxcarbazepine": {
+  "cis": "61556061",
+  "date": "19/01/2000",
+  "quote": "TRILEPTAL 300 mg, comprimé pelliculé | AMM 19/01/2000",
+  "status": "found",
+  "year": 2000
+ },
+ "oxetorone": {
+  "cis": "69768949",
+  "date": "06/09/1994",
+  "quote": "NOCERTONE 60 mg, comprimé pelliculé sécable | AMM 06/09/1994",
+  "status": "found",
+  "year": 1994
+ },
+ "oxycodone": {
+  "cis": "61200108",
+  "date": "11/07/2000",
+  "quote": "OXYCONTIN LP 10 mg, comprimé pelliculé à libération prolongée | AMM 11/07/2000",
+  "status": "found",
+  "year": 2000
+ },
+ "oxymorphone": {
+  "status": "none"
+ },
+ "paliperidone": {
+  "cis": "60713079",
+  "date": "04/03/2011",
+  "quote": "XEPLION 75 mg, suspension injectable à libération prolongée | AMM 04/03/2011",
+  "status": "found",
+  "year": 2011
+ },
+ "palonosetron": {
+  "cis": "61794949",
+  "date": "22/03/2005",
+  "quote": "ALOXI 250 microgrammes, solution injectable | AMM 22/03/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "pargyline": {
+  "status": "none"
+ },
+ "paroxetine": {
+  "cis": "60160707",
+  "date": "24/06/1992",
+  "quote": "DEROXAT 20 mg, comprimé pelliculé sécable | AMM 24/06/1992",
+  "status": "found",
+  "year": 1992
+ },
+ "penfluridol": {
+  "status": "none"
+ },
+ "pentazocine": {
+  "status": "none"
+ },
+ "pentobarbital": {
+  "status": "none"
+ },
+ "perampanel": {
+  "cis": "61849146",
+  "date": "23/07/2012",
+  "quote": "FYCOMPA 12 mg, comprimé pelliculé | AMM 23/07/2012",
+  "status": "found",
+  "year": 2012
+ },
+ "perazine": {
+  "status": "none"
+ },
+ "periciazine": {
+  "cis": "61713477",
+  "date": "27/09/1990",
+  "quote": "NEULEPTIL 25 mg, comprimé pelliculé sécable | AMM 27/09/1990",
+  "status": "found",
+  "year": 1990
+ },
+ "perospirone": {
+  "status": "none"
+ },
+ "perphenazine": {
+  "status": "none"
+ },
+ "pethidine": {
+  "status": "none"
+ },
+ "phenazepam": {
+  "status": "none"
+ },
+ "phencyclidine": {
+  "status": "none"
+ },
+ "phenelzine": {
+  "status": "none"
+ },
+ "phenobarbital": {
+  "cis": "61475588",
+  "date": "10/11/1989",
+  "quote": "GARDENAL 100 mg, comprimé | AMM 10/11/1989",
+  "status": "found",
+  "year": 1989
+ },
+ "phentermine": {
+  "status": "none"
+ },
+ "phenterminetopiramate": {
+  "status": "combo"
+ },
+ "phenytoin": {
+  "cis": "66303560",
+  "date": "06/05/1988",
+  "quote": "DI-HYDAN 100 mg, comprimé sécable | AMM 06/05/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "physostigmine": {
+  "status": "none"
+ },
+ "pimavanserin": {
+  "status": "none"
+ },
+ "pimozide": {
+  "cis": "60625647",
+  "date": "19/10/1989",
+  "quote": "ORAP 4 mg, comprimé | AMM 19/10/1989",
+  "status": "found",
+  "year": 1989
+ },
+ "pipamperone": {
+  "cis": "69537173",
+  "date": "01/10/1986",
+  "quote": "DIPIPERON 40 mg, comprimé sécable | AMM 01/10/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "pipothiazine": {
+  "cis": "62000861",
+  "date": "26/09/1988",
+  "quote": "PIPORTIL L4 25 mg/ml, solution injectable en ampoule (I.M.) | AMM 26/09/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "piribedil": {
+  "cis": "61598530",
+  "date": "01/10/1990",
+  "quote": "TRIVASTAL 50 mg L.P., comprimé enrobé à libération prolongée | AMM 01/10/1990",
+  "status": "found",
+  "year": 1990
+ },
+ "pitolisant": {
+  "cis": "61666846",
+  "date": "31/03/2016",
+  "quote": "WAKIX 18 mg, comprimé pelliculé | AMM 31/03/2016",
+  "status": "found",
+  "year": 2016
+ },
+ "pizotifen": {
+  "cis": "65458611",
+  "date": "06/09/1994",
+  "quote": "SANMIGRAN 0,50 mg, comprimé enrobé | AMM 06/09/1994",
+  "status": "found",
+  "year": 1994
+ },
+ "pramipexole": {
+  "cis": "66881233",
+  "date": "14/10/1997",
+  "quote": "SIFROL 0,7 mg, comprimé | AMM 14/10/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "prazepam": {
+  "cis": "69434084",
+  "date": "10/01/1983",
+  "quote": "LYSANXIA 40 mg, comprimé sécable | AMM 10/01/1983",
+  "status": "found",
+  "year": 1983
+ },
+ "prazosin": {
+  "cis": "68403965",
+  "date": "22/06/1988",
+  "quote": "ALPRESS L.P. 5 mg, comprimé osmotique à libération prolongée | AMM 22/06/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "pregabalin": {
+  "cis": "60018088",
+  "date": "06/07/2004",
+  "quote": "LYRICA 300 mg, gélule | AMM 06/07/2004",
+  "status": "found",
+  "year": 2004
+ },
+ "primidone": {
+  "cis": "65201684",
+  "date": "27/07/1988",
+  "quote": "MYSOLINE 250 mg, comprimé sécable | AMM 27/07/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "prochlorperazine": {
+  "status": "none"
+ },
+ "promethazine": {
+  "cis": "68921769",
+  "date": "08/08/1997",
+  "quote": "PHENERGAN 2 %, crème | AMM 08/08/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "propofol": {
+  "cis": "60616445",
+  "date": "08/07/1996",
+  "quote": "DIPRIVAN 10 mg/mL, émulsion injectable en seringue pré-remplie | AMM 08/07/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "propranolol": {
+  "cis": "67954061",
+  "date": "22/07/1985",
+  "quote": "PROPRANOLOL TEVA 40 mg, comprimé sécable | AMM 22/07/1985",
+  "status": "found",
+  "year": 1985
+ },
+ "prothipendyl": {
+  "status": "none"
+ },
+ "protriptyline": {
+  "status": "none"
+ },
+ "pseudoephedrine": {
+  "status": "none"
+ },
+ "psilocybin": {
+  "status": "none"
+ },
+ "quazepam": {
+  "status": "none"
+ },
+ "quetiapine": {
+  "cis": "64296341",
+  "date": "23/11/2010",
+  "quote": "XEROQUEL LP 400 mg, comprimé à libération prolongée | AMM 23/11/2010",
+  "status": "found",
+  "year": 2010
+ },
+ "ramelteon": {
+  "status": "none"
+ },
+ "rasagiline": {
+  "cis": "62722988",
+  "date": "21/02/2005",
+  "quote": "AZILECT 1 mg, comprimé | AMM 21/02/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "reboxetine": {
+  "status": "none"
+ },
+ "remifentanil": {
+  "cis": "64569231",
+  "date": "06/12/1996",
+  "quote": "ULTIVA 2 mg, poudre pour solution injectable ou pour perfusion | AMM 06/12/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "remimazolam": {
+  "status": "none"
+ },
+ "reserpine": {
+  "status": "none"
+ },
+ "riluzole": {
+  "cis": "66292199",
+  "date": "10/06/1996",
+  "quote": "RILUTEK 50 mg, comprimé pelliculé | AMM 10/06/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "rimegepant": {
+  "cis": "65899221",
+  "date": "25/04/2022",
+  "quote": "VYDURA 75 mg, lyophilisat oral | AMM 25/04/2022",
+  "status": "found",
+  "year": 2022
+ },
+ "rimonabant": {
+  "status": "none"
+ },
+ "risperidone": {
+  "cis": "60260497",
+  "date": "02/05/1995",
+  "quote": "RISPERDAL 2 mg, comprimé pelliculé | AMM 02/05/1995",
+  "status": "found",
+  "year": 1995
+ },
+ "rivastigmine": {
+  "cis": "64708108",
+  "date": "12/05/1998",
+  "quote": "EXELON 4,5 mg, gélule | AMM 12/05/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "rizatriptan": {
+  "cis": "64983766",
+  "date": "17/08/1998",
+  "quote": "MAXALT 10 mg, comprimé | AMM 17/08/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "ropinirole": {
+  "cis": "61497951",
+  "date": "08/07/1996",
+  "quote": "REQUIP 0,25 mg, comprimé pelliculé | AMM 08/07/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "rotigotine": {
+  "cis": "60200500",
+  "date": "15/02/2006",
+  "quote": "NEUPRO 6 mg/24 h, dispositif transdermique | AMM 15/02/2006",
+  "status": "found",
+  "year": 2006
+ },
+ "rubidium_chloride": {
+  "status": "none"
+ },
+ "rufinamide": {
+  "cis": "65037644",
+  "date": "16/01/2007",
+  "quote": "INOVELON 200 mg, comprimé pelliculé | AMM 16/01/2007",
+  "status": "found",
+  "year": 2007
+ },
+ "safinamide": {
+  "cis": "61882445",
+  "date": "24/02/2015",
+  "quote": "XADAGO 50 mg, comprimé pelliculé | AMM 24/02/2015",
+  "status": "found",
+  "year": 2015
+ },
+ "salvinorin_a": {
+  "status": "none"
+ },
+ "scopolamine": {
+  "cis": "63958849",
+  "date": "24/06/1985",
+  "quote": "SCOPODERM TTS 1 mg/72 heures, dispositif transdermique | AMM 24/06/1985",
+  "status": "found",
+  "year": 1985
+ },
+ "secobarbital": {
+  "status": "none"
+ },
+ "selegiline": {
+  "cis": "60498751",
+  "date": "04/12/1987",
+  "quote": "DEPRENYL 5 mg, comprimé sécable | AMM 04/12/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "serdexmethylphenidate": {
+  "status": "none"
+ },
+ "sertindole": {
+  "status": "none"
+ },
+ "sertraline": {
+  "cis": "60683198",
+  "date": "16/01/1996",
+  "quote": "ZOLOFT 50 mg, gélule | AMM 16/01/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "sevoflurane": {
+  "cis": "67329056",
+  "date": "20/10/2005",
+  "quote": "SEVOFLURANE BAXTER 1 ml/ml, liquide pour inhalation par vapeur | AMM 20/10/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "sibutramine": {
+  "status": "none"
+ },
+ "sildenafil": {
+  "cis": "63593884",
+  "date": "14/09/1998",
+  "quote": "VIAGRA 50 mg, comprimé pelliculé | AMM 14/09/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "sodium_oxybate": {
+  "cis": "60913012",
+  "date": "13/10/2005",
+  "quote": "XYREM 500 mg/mL, solution buvable | AMM 13/10/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "solriamfetol": {
+  "cis": "64617815",
+  "date": "16/01/2020",
+  "quote": "SUNOSI 150 mg, comprimé pelliculé | AMM 16/01/2020",
+  "status": "found",
+  "year": 2020
+ },
+ "stiripentol": {
+  "cis": "61501691",
+  "date": "04/01/2007",
+  "quote": "DIACOMIT 250 mg, poudre pour suspension buvable en sachet | AMM 04/01/2007",
+  "status": "found",
+  "year": 2007
+ },
+ "sufentanil": {
+  "cis": "65565218",
+  "date": "09/09/1991",
+  "quote": "SUFENTA 250 microgrammes/5 ml, solution injectable (I.V. ou péridurale) en ampoule | AMM 09/09/1991",
+  "status": "found",
+  "year": 1991
+ },
+ "sulfonmethane": {
+  "status": "none"
+ },
+ "sulpiride": {
+  "cis": "62344129",
+  "date": "01/07/1987",
+  "quote": "DOGMATIL 50 mg, gélule | AMM 01/07/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "sumatriptan": {
+  "cis": "69485328",
+  "date": "17/11/1992",
+  "quote": "IMIGRANE 6 mg/0,5 ml, solution injectable pour voie sous-cutanée en seringue pré-remplie | AMM 17/11/1992",
+  "status": "found",
+  "year": 1992
+ },
+ "suvorexant": {
+  "status": "none"
+ },
+ "tapentadol": {
+  "status": "none"
+ },
+ "tasimelteon": {
+  "status": "none"
+ },
+ "temazepam": {
+  "status": "none"
+ },
+ "tetrabenazine": {
+  "cis": "62463044",
+  "date": "28/07/2005",
+  "quote": "XENAZINE 25 mg, comprimé sécable | AMM 28/07/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "thc": {
+  "status": "none"
+ },
+ "thiocolchicoside": {
+  "cis": "65617572",
+  "date": "01/07/1991",
+  "quote": "MIOREL 4 mg, gélule | AMM 01/07/1991",
+  "status": "found",
+  "year": 1991
+ },
+ "thiopental": {
+  "status": "none"
+ },
+ "thioridazine": {
+  "status": "none"
+ },
+ "thiothixene": {
+  "status": "none"
+ },
+ "tiagabine": {
+  "cis": "60058517",
+  "date": "14/06/1996",
+  "quote": "GABITRIL 10 mg, comprimé pelliculé | AMM 14/06/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "tianeptine": {
+  "cis": "65411280",
+  "date": "06/02/1987",
+  "quote": "STABLON 12,5 mg, comprimé enrobé | AMM 06/02/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "tiapride": {
+  "cis": "67890598",
+  "date": "27/07/1988",
+  "quote": "TIAPRIDAL 100 mg, comprimé sécable | AMM 27/07/1988",
+  "status": "found",
+  "year": 1988
+ },
+ "tizanidine": {
+  "status": "none"
+ },
+ "tofisopam": {
+  "status": "none"
+ },
+ "tolcapone": {
+  "cis": "67077388",
+  "date": "27/08/1997",
+  "quote": "TASMAR 100 mg, comprimé pelliculé | AMM 27/08/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "tolperisone": {
+  "status": "none"
+ },
+ "topiramate": {
+  "cis": "65109823",
+  "date": "08/07/1996",
+  "quote": "EPITOMAX 200 mg, comprimé pelliculé | AMM 08/07/1996",
+  "status": "found",
+  "year": 1996
+ },
+ "tramadol": {
+  "cis": "62355702",
+  "date": "27/07/1995",
+  "quote": "TOPALGIC 100 mg/2 ml, solution injectable en ampoule | AMM 27/07/1995",
+  "status": "found",
+  "year": 1995
+ },
+ "tranylcypromine": {
+  "status": "none"
+ },
+ "trazodone": {
+  "status": "none"
+ },
+ "triazolam": {
+  "status": "none"
+ },
+ "trifluoperazine": {
+  "status": "none"
+ },
+ "trihexyphenidyl": {
+  "cis": "66377201",
+  "date": "02/09/1987",
+  "quote": "TRIHEXY 2 mg RICHARD, comprimé | AMM 02/09/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "triiodothyronine": {
+  "status": "none"
+ },
+ "trimipramine": {
+  "cis": "63344192",
+  "date": "19/10/1989",
+  "quote": "SURMONTIL 25 mg, comprimé | AMM 19/10/1989",
+  "status": "found",
+  "year": 1989
+ },
+ "tropatepine": {
+  "cis": "63531498",
+  "date": "22/10/1986",
+  "quote": "LEPTICUR 10 mg/2 ml, solution injectable | AMM 22/10/1986",
+  "status": "found",
+  "year": 1986
+ },
+ "tropisetron": {
+  "status": "none"
+ },
+ "ubrogepant": {
+  "status": "none"
+ },
+ "valbenazine": {
+  "status": "none"
+ },
+ "valproate": {
+  "cis": "68206925",
+  "date": "15/06/1982",
+  "quote": "DEPAKINE 400 mg/4 mL, préparation injectable pour voie I.V. | AMM 15/06/1982",
+  "status": "found",
+  "year": 1982
+ },
+ "valpromide": {
+  "cis": "63737879",
+  "date": "10/01/1977",
+  "quote": "DEPAMIDE 300 mg, comprimé pelliculé gastro-résistant | AMM 10/01/1977",
+  "status": "found",
+  "year": 1977
+ },
+ "varenicline": {
+  "cis": "60442838",
+  "date": "26/09/2006",
+  "quote": "CHAMPIX 1 mg, comprimé pelliculé | AMM 26/09/2006",
+  "status": "found",
+  "year": 2006
+ },
+ "venlafaxine": {
+  "cis": "61403425",
+  "date": "15/04/1998",
+  "quote": "EFFEXOR L.P. 75 mg, gélule à libération prolongée | AMM 15/04/1998",
+  "status": "found",
+  "year": 1998
+ },
+ "vigabatrin": {
+  "cis": "61139833",
+  "date": "25/04/1990",
+  "quote": "SABRIL 500 mg, comprimé pelliculé | AMM 25/04/1990",
+  "status": "found",
+  "year": 1990
+ },
+ "vilazodone": {
+  "status": "none"
+ },
+ "viloxazine": {
+  "status": "none"
+ },
+ "vortioxetine": {
+  "cis": "60316362",
+  "date": "18/12/2013",
+  "quote": "BRINTELLIX 20 mg, comprimé pelliculé | AMM 18/12/2013",
+  "status": "found",
+  "year": 2013
+ },
+ "xanomeline": {
+  "status": "none"
+ },
+ "xenon": {
+  "status": "none"
+ },
+ "yohimbine": {
+  "cis": "69816276",
+  "date": "28/03/2000",
+  "quote": "YOCORAL 5 mg, comprimé | AMM 28/03/2000",
+  "status": "found",
+  "year": 2000
+ },
+ "zaleplon": {
+  "status": "none"
+ },
+ "ziconotide": {
+  "cis": "66495139",
+  "date": "21/02/2005",
+  "quote": "PRIALT 100 microgrammes/ml, solution pour perfusion | AMM 21/02/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "zimelidine": {
+  "status": "none"
+ },
+ "ziprasidone": {
+  "status": "none"
+ },
+ "zolmitriptan": {
+  "cis": "68232350",
+  "date": "28/08/1997",
+  "quote": "ZOMIG 2,5 mg, comprimé pelliculé | AMM 28/08/1997",
+  "status": "found",
+  "year": 1997
+ },
+ "zolpidem": {
+  "cis": "63179285",
+  "date": "09/06/1987",
+  "quote": "STILNOX 10 mg, comprimé pelliculé sécable | AMM 09/06/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "zonisamide": {
+  "cis": "61088036",
+  "date": "10/03/2005",
+  "quote": "ZONEGRAN 25 mg, gélule | AMM 10/03/2005",
+  "status": "found",
+  "year": 2005
+ },
+ "zopiclone": {
+  "cis": "68508795",
+  "date": "10/12/1984",
+  "quote": "IMOVANE 7,5 mg, comprimé pelliculé sécable | AMM 10/12/1984",
+  "status": "found",
+  "year": 1984
+ },
+ "zotepine": {
+  "status": "none"
+ },
+ "zuclopenthixol": {
+  "cis": "60209937",
+  "date": "23/04/1987",
+  "quote": "CLOPIXOL 2 POUR CENT, solution buvable en gouttes | AMM 23/04/1987",
+  "status": "found",
+  "year": 1987
+ },
+ "zuranolone": {
+  "status": "none"
+ }
+}

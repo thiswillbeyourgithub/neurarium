@@ -860,6 +860,8 @@ window.__I18N_MESSAGES__.fr = {
   "drug.firstApprovalTip": "La plus ancienne autorisation ou mise sur le marché à usage médical que sa source mentionne (une année, plus le pays ou l'agence quand la source les nomme).",
   "drug.firstNationalApproval": "Première autorisation nationale",
   "drug.firstNationalApprovalTip": "La plus ancienne autorisation que le régulateur de ce pays recense (ici le registre de la FDA, Drugs@FDA). Pas forcément la première au monde : le médicament a pu être autorisé plus tôt ailleurs.",
+  "drug.orEarlier": "{year} ou avant",
+  "drug.firstApprovalBoundTip": "Une borne supérieure, pas l'année de la première autorisation : la base ANSM recense un produit français autorisé (AMM) à cette date au plus tard, et ne liste que les produits actuellement enregistrés ; la molécule a pu être autorisée en France plus tôt. À lire comme : autorisée en France au plus tard cette année-là.",
   "drug.withdrawn": "Retiré",
   "drug.withdrawnGroup": "{year} : {reason},",
   "drug.originator": "Laboratoire d'origine",

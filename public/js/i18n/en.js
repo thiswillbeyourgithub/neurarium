@@ -862,6 +862,8 @@ window.__I18N_MESSAGES__.en = {
   "drug.firstApprovalTip": "The earliest approval or introduction for medical use its source states (a year, plus the country or agency when the source names one).",
   "drug.firstNationalApproval": "First national approval",
   "drug.firstNationalApprovalTip": "The earliest approval its country's own regulator lists (here the FDA's register, Drugs@FDA). Not necessarily the first anywhere: the drug may have been approved abroad earlier.",
+  "drug.orEarlier": "{year} or earlier",
+  "drug.firstApprovalBoundTip": "An upper bound, not the first approval year: the ANSM products table lists a French product authorised (AMM) by this date, and it only holds currently registered products, so the molecule may have been approved in France earlier. Read as: approved in France by this year at the latest.",
   "drug.withdrawn": "Withdrawn",
   "drug.withdrawnGroup": "{year}: {reason},",
   "drug.originator": "Originator",

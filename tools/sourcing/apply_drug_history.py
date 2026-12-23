@@ -26,9 +26,10 @@ Every gate is re-derived here, never trusted from the judged file:
 
 A drug's picks land all or nothing per node: a bad approval drops only the approval, a
 bad withdrawal only that withdrawal. Sole writer of ``withdrawals`` and of a Wikipedia
-``first_approval`` / ``first_approval_sources`` (a Drugs@FDA one, written by
-``apply_drugsfda.py`` as the fallback, is kept unless a judged approval dated earlier
-replaces it: ``history.earliest_wins``, the rule ``apply_drugsfda.py`` also applies), and
+``first_approval`` / ``first_approval_sources`` (a code-read national-register one,
+written by ``apply_drugsfda.py`` or ``apply_bdpm_amm.py`` as the fallback, is kept
+unless a judged approval dated earlier replaces it: ``history.earliest_wins``, the rule
+the fallback appliers also apply), and
 idempotent: a judged drug's history is replaced from the current judged file; a drug
 absent from it is left untouched.
 
@@ -150,25 +151,28 @@ def apply(judged: dict, offered: dict, drugs: list[dict],
             rejected.append(f"{did}: the fetcher offers no candidate for this drug")
             continue
         rec = rec or {}
-        # A Drugs@FDA approval (apply_drugsfda.py) stays unless this pass now has an
+        # A code-read national-register approval (apply_drugsfda.py,
+        # apply_bdpm_amm.py: history.FALLBACK_CORPORA) stays unless this pass now has an
         # approval of its own dated earlier (an earlier date proves the later one wrong).
-        fda_kept = ((drug["first_approval"], drug["first_approval_sources"])
-                    if any(s.get("corpus") == "drugsfda"
-                           for s in drug.get("first_approval_sources") or []) else None)
+        fallback_kept = ((drug["first_approval"], drug["first_approval_sources"])
+                         if any(s.get("corpus") in history.FALLBACK_CORPORA
+                                for s in drug.get("first_approval_sources") or []) else None)
         for key in ("first_approval", "first_approval_sources", "withdrawals"):
             drug.pop(key, None)
         if rec.get("approval"):
             got, why = gate_approval(rec["approval"], cands, gate)
             if not got:
                 rejected.append(f"{did} approval: {why}")
-            elif fda_kept and history.earliest_wins(fda_kept[0], got["value"]):
+            elif fallback_kept and history.earliest_wins(fallback_kept[0], got["value"]):
+                kept_corpus = next(s["corpus"] for s in fallback_kept[1]
+                                   if s.get("corpus") in history.FALLBACK_CORPORA)
                 rejected.append(f"{did} approval: {got['value']['year']} is later than "
-                                f"the Drugs@FDA {fda_kept[0]['year']} (earliest wins)")
+                                f"the {kept_corpus} {fallback_kept[0]['year']} (earliest wins)")
             else:
                 drug["first_approval"] = got["value"]
                 drug["first_approval_sources"] = got["sources"]
-        if fda_kept and "first_approval" not in drug:
-            drug["first_approval"], drug["first_approval_sources"] = fda_kept
+        if fallback_kept and "first_approval" not in drug:
+            drug["first_approval"], drug["first_approval_sources"] = fallback_kept
         kept = []
         for w in rec.get("withdrawals") or []:
             got, why = gate_withdrawal(w, cands, gate)

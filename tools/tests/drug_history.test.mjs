@@ -55,6 +55,14 @@ test("formatApproval puts the elapsed years right after the year", () => {
   assert.equal(formatApproval(fa, "32 years ago"), "1994 (32 years ago), United States (FDA)");
 });
 
+test("formatApproval words an orEarlier bound and drops the elapsed years", () => {
+  const t = (k, p) => (p ? `${k}:${p.year}` : k);
+  const fa = { year: 1992, countryLabel: "France", agencyLabel: "ANSM", orEarlier: true };
+  assert.equal(formatApproval(fa, "", t), "drug.orEarlier:1992, France (ANSM)");
+  // Elapsed years would understate a bound ("34 years ago" reads as exact), so they go.
+  assert.equal(formatApproval(fa, "34 years ago", t), "drug.orEarlier:1992, France (ANSM)");
+});
+
 test("a holder row names every holder, then its market", () => {
   assert.equal(formatHolder({ names: ["CHEPLAPHARM"], marketLabel: "United States" }),
     "CHEPLAPHARM (United States)");

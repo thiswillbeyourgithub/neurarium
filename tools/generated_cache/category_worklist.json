@@ -60,65 +60,6 @@
     }
    ]
   },
-  "mirogabalin": {
-   "name": "Mirogabalin",
-   "categories": [
-    "other"
-   ],
-   "labels": [
-    "Other"
-   ],
-   "candidates": [
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mirogabalin",
-     "line": "Drug class | Gabapentinoid ; Analgesic",
-     "qid": "0be633fa"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mirogabalin",
-     "line": "IUPAC name (1 R ,5 S ,6 S )-6-(aminomethyl)-3-ethyl-bicyclo(3.2.0)hept-3-ene-6-acetic acid",
-     "qid": "dcc79a9e"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mirogabalin",
-     "line": "Mirogabalin (brand name Tarlige ; developmental code name DS-5565 ) is a gabapentinoid medication developed by Daiichi Sankyo .",
-     "qid": "25528bc5"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mirogabalin",
-     "line": "Gabapentin and pregabalin are also members of this class.",
-     "qid": "053bada8"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mirogabalin",
-     "line": "As a gabapentinoid, mirogabalin binds to the α 2 δ subunit of voltage-gated calcium channel ( 1 and 2 ), but with significantly higher potency than pregabalin.",
-     "qid": "18058e34"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mirogabalin",
-     "line": "It has shown promising results in Phase II clinical trials for the treatment of diabetic peripheral neuropathic pain .",
-     "qid": "20be5348"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mirogabalin",
-     "line": "In Japan, the company submitted a marketing application for treatment of peripheral neuropathic pain.",
-     "qid": "a75f755c"
-    },
-    {
-     "corpus": "wikipedia_pharm",
-     "page": "mirogabalin",
-     "line": "The medication was approved for neuropathic pain and postherpetic neuralgia in Japan in January 2019.",
-     "qid": "a9888620"
-    }
-   ]
-  },
   "naltrexonebupropion": {
    "name": "Naltrexone + Bupropion",
    "categories": [

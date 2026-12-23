@@ -79,6 +79,8 @@ export function resolveDrugFacts(d, v) {
     agencyLabel: fa.agency ? historyAgencies[fa.agency] || fa.agency : null,
     // The earliest approval in that one country (a regulator's own register).
     national: !!fa.national,
+    // An upper bound, not a point value: approved by this year at the latest.
+    orEarlier: !!fa.or_earlier,
     sources: mapSources(d.first_approval_sources),
     provenance: strongestGrade(d.first_approval_sources),
   } : null;

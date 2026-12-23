@@ -16,12 +16,15 @@ export function approvalLabel(fa, t) {
 }
 
 /** "1994, United States (FDA)" from a mapped `drug.firstApproval`, or with `elapsed`
- *  (see yearsAgo) "1994 (32 years ago), United States (FDA)". */
-export function formatApproval(fa, elapsed = "") {
-  const since = elapsed ? ` (${elapsed})` : "";
+ *  (see yearsAgo) "1994 (32 years ago), United States (FDA)". An `orEarlier` bound
+ *  reads "1992 or earlier, France (ANSM)" and carries no elapsed years (they would
+ *  understate it). */
+export function formatApproval(fa, elapsed = "", t = (k) => k) {
+  const year = fa.orEarlier ? t("drug.orEarlier", { year: fa.year }) : `${fa.year}`;
+  const since = elapsed && !fa.orEarlier ? ` (${elapsed})` : "";
   const where = fa.countryLabel ? `, ${fa.countryLabel}` : "";
   const agency = fa.agencyLabel ? ` (${fa.agencyLabel})` : "";
-  return `${fa.year}${since}${where}${agency}`;
+  return `${year}${since}${where}${agency}`;
 }
 
 /**
@@ -119,10 +122,10 @@ export function appendDrugHistory(facts, drug,
   }
   if (drug.firstApproval) {
     const fa = drug.firstApproval;
-    addFactRow(facts, approvalLabel(fa, t), formatApproval(fa, yearsAgo(fa.year, t)),
+    addFactRow(facts, approvalLabel(fa, t), formatApproval(fa, yearsAgo(fa.year, t), t),
       null, { pill: nodePill(fa) });
-    facts.lastChild.title = t(drug.firstApproval.national ? "drug.firstNationalApprovalTip"
-      : "drug.firstApprovalTip");
+    facts.lastChild.title = t(fa.orEarlier ? "drug.firstApprovalBoundTip"
+      : fa.national ? "drug.firstNationalApprovalTip" : "drug.firstApprovalTip");
     facts.lastChild.classList.add("fact-history");
   }
   for (const g of groupWithdrawals(drug.withdrawals, lang)) {

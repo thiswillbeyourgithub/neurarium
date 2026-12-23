@@ -203,14 +203,17 @@ def read_table(path: Path) -> list[list[str]]:
 
 
 def load_products(rows: list[list[str]]) -> dict[str, dict]:
-    """``CIS_bdpm.txt`` rows -> ``{cis: {denomination, form, route, status, marketed, holder}}``."""
+    """``CIS_bdpm.txt`` rows -> ``{cis: {denomination, form, route, status, marketed,
+    holder, amm}}``. ``amm`` is the AMM date as written (DD/MM/YYYY, sometimes empty),
+    read by ``fetch_bdpm_amm.py``."""
     out: dict[str, dict] = {}
     for r in rows:
         if len(r) < 7:
             continue
         out[r[0]] = {"cis": r[0], "denomination": r[1], "form": r[2], "route": r[3],
                      "status": r[4], "marketed": r[6] == "Commercialisée",
-                     "holder": r[10].strip() if len(r) > 10 else ""}
+                     "holder": r[10].strip() if len(r) > 10 else "",
+                     "amm": r[7] if len(r) > 7 else ""}
     return out
 
 
