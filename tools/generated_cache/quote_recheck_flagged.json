@@ -1,15 +1,1 @@
-[
- {
-  "qid": "q_26ec585b9f3c",
-  "corpus": "dailymed",
-  "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
-  "heading": null,
-  "present": true,
-  "supports": false,
-  "quote": "Upon single oral administration of AKYNZEO capsules to healthy subjects and patients, netupitant and palonosetron were measurable within 1 hour after administration and reached the maximum concentration (Cmax) in approximately 4 to 5 hours (Table 8).",
-  "claims": [
-   "drug:palonosetron/formulations[injection]/tmax | Drug Palonosetron (Injection formulation) reaches its peak plasma concentration 4.0-5.0 hours after a dose."
-  ],
-  "note": "Quote describes single ORAL administration of AKYNZEO capsules; the claim is for the injection formulation (IV Cmax at end of the 30-minute infusion per the same page)."
- }
-]
+[]

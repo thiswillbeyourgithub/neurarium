@@ -315,7 +315,8 @@
 "drug:amisulpride/excretion[unchanged:urine]": "opus"
 },
 "q_04bd2c684a20": {
-"drug:memantine/brands[Ebixa]": "sonnet"
+"drug:memantine/brands[Ebixa]": "sonnet",
+"drug:memantine/formulations[ir]/brands[Ebixa]": "mistral-5-flash"
 },
 "q_04bd8e6b683d": {
 "drug:maprotiline/half_life": "sonnet"
@@ -451,7 +452,8 @@
 "drug:donepezil/brands[Aricept]": "sonnet"
 },
 "q_0681795311d6": {
-"drug:zolmitriptan/brands[Zomig]": "opus"
+"drug:zolmitriptan/brands[Zomig]": "opus",
+"drug:zolmitriptan/formulations[ir]/brands[Zomig]": "mistral-5-flash"
 },
 "q_068f922c8dd1": {
 "drug:loflazepate/excretion[route:renal]": "opus"
@@ -1261,7 +1263,8 @@
 "drug:mianserin/workup[glycaemia:during]": "opus"
 },
 "q_116939ff7047": {
-"drug:nitrazepam/brands[Mogadon]": "sonnet"
+"drug:nitrazepam/brands[Mogadon]": "sonnet",
+"drug:nitrazepam/formulations[ir]/brands[Mogadon]": "mistral-5-flash"
 },
 "q_117b60180a76": {
 "drug:desipramine/bindings[m1:antagonist]": "sonnet",
@@ -1689,7 +1692,8 @@
 "metabolite:licarbazepine/bindings[nav:blocker]": "opus"
 },
 "q_174bc0d70f1f": {
-"drug:opicapone/brands[Ongentys]": "opus"
+"drug:opicapone/brands[Ongentys]": "opus",
+"drug:opicapone/formulations[ir]/brands[Ongentys]": "mistral-5-flash"
 },
 "q_1757d51ea706": {
 "drug:prothipendyl/bindings[h1:antagonist]": "sonnet"
@@ -1870,7 +1874,8 @@
 "drug:bupropion/excretion[route:renal]": "opus"
 },
 "q_19af300b9e15": {
-"drug:disulfiram/brands[Espéral]": "sonnet"
+"drug:disulfiram/brands[Espéral]": "sonnet",
+"drug:disulfiram/formulations[ir]/brands[Espéral]": "mistral-5-flash"
 },
 "q_19bf8e23e297": {
 "drug:clozapine/bindings[5ht3:antagonist]": "opus"
@@ -2416,7 +2421,8 @@
 "drug:droperidol/food_interactions[alcohol_avoid]": "opus"
 },
 "q_207ffa622972": {
-"drug:sulpiride/brands[Dogmatil]": "sonnet"
+"drug:sulpiride/brands[Dogmatil]": "sonnet",
+"drug:sulpiride/formulations[ir]/brands[Dogmatil]": "mistral-5-flash"
 },
 "q_20850fc1427a": {
 "projection:medulla->amygdala_R": "opus"
@@ -2516,7 +2522,8 @@
 "drug:zolpidem/seizure_threshold[withdrawal]": "opus"
 },
 "q_21ae7ca9a6cf": {
-"drug:biperiden/brands[Akineton]": "sonnet"
+"drug:biperiden/brands[Akineton]": "sonnet",
+"drug:biperiden/formulations[xr]/brands[Akineton]": "mistral-5-flash"
 },
 "q_21b7e1ab508d": {
 "drug:baclofen/food_interactions[alcohol_avoid]": "opus"
@@ -3204,7 +3211,8 @@
 "drug:thc/bioavailability[oral]": "opus"
 },
 "q_299915597827": {
-"drug:estazolam/brands[Nuctalon]": "sonnet"
+"drug:estazolam/brands[Nuctalon]": "sonnet",
+"drug:estazolam/formulations[ir]/brands[Nuctalon]": "mistral-5-flash"
 },
 "q_29d83108f198": {
 "drug:galantamine/brands[Réminyl]": "sonnet"
@@ -3237,7 +3245,8 @@
 "drug:tapentadol/half_life": "sonnet"
 },
 "q_2a4f22fefdf9": {
-"drug:dihydrocodeine/brands[Dicodin]": "opus"
+"drug:dihydrocodeine/brands[Dicodin]": "opus",
+"drug:dihydrocodeine/formulations[xr]/brands[Dicodin]": "mistral-5-flash"
 },
 "q_2a64d7ec4435": {
 "addon:drug:haloperidol": "opus"
@@ -3632,7 +3641,8 @@
 "drug:tolcapone/half_life": "mistral-5-flash"
 },
 "q_30fd51dcef97": {
-"drug:cyproheptadine/brands[Periactine]": "sonnet"
+"drug:cyproheptadine/brands[Periactine]": "sonnet",
+"drug:cyproheptadine/formulations[ir]/brands[Periactine]": "mistral-5-flash"
 },
 "q_311afedeb7a3": {
 "drug:levomilnacipran/bindings[sert:reuptake_inhibitor]": "sonnet"
@@ -3795,7 +3805,8 @@
 "drug:cyamemazine/categories": "sonnet"
 },
 "q_3329cbe055f4": {
-"drug:loprazolam/brands[Havlane]": "sonnet"
+"drug:loprazolam/brands[Havlane]": "sonnet",
+"drug:loprazolam/formulations[ir]/brands[Havlane]": "mistral-5-flash"
 },
 "q_332d2975d807": {
 "drug:buspirone/nbn": "sonnet"
@@ -3952,7 +3963,8 @@
 "drug:safinamide/excretion[route:renal]": "opus"
 },
 "q_34d92d69eec2": {
-"drug:frovatriptan/brands[Tigreat]": "opus"
+"drug:frovatriptan/brands[Tigreat]": "opus",
+"drug:frovatriptan/formulations[ir]/brands[Tigreat]": "mistral-5-flash"
 },
 "q_34e1b80721ef": {
 "metabolite:6_hydroxybupropion/bindings[dat:reuptake_inhibitor]": "sonnet"
@@ -3990,7 +4002,8 @@
 "drug:lasmiditan/bindings[5ht1f:agonist]": "opus"
 },
 "q_3541c9678c90": {
-"drug:zolmitriptan/brands[Zomigoro]": "opus"
+"drug:zolmitriptan/brands[Zomigoro]": "opus",
+"drug:zolmitriptan/formulations[odt]/brands[Zomigoro]": "mistral-5-flash"
 },
 "q_354a2aee1678": {
 "drug:galantamine/categories": "sonnet"
@@ -4115,7 +4128,8 @@
 "drug:zonisamide/food_interactions[meal_no_effect]": "opus"
 },
 "q_36f25c90e416": {
-"drug:alimemazine/brands[Théralène]": "sonnet"
+"drug:alimemazine/brands[Théralène]": "sonnet",
+"drug:alimemazine/formulations[ir]/brands[Théralène]": "mistral-5-flash"
 },
 "q_36f27f2debfa": {
 "drug:ephedrine/first_approval": "opus"
@@ -5125,7 +5139,8 @@
 "drug:sildenafil/brands[Verventi]": "sonnet"
 },
 "q_445e92208c44": {
-"drug:perampanel/brands[Fycompa]": "sonnet"
+"drug:perampanel/brands[Fycompa]": "sonnet",
+"drug:perampanel/formulations[ir]/brands[Fycompa]": "mistral-5-flash"
 },
 "q_4461ad1bbb1c": {
 "drug:varenicline/food_interactions[meal_no_effect]": "opus"
@@ -5316,7 +5331,8 @@
 "drug:hydromorphone/half_life": "mistral-5-flash"
 },
 "q_46d082c1ab03": {
-"drug:lorazepam/brands[Témesta]": "sonnet"
+"drug:lorazepam/brands[Témesta]": "sonnet",
+"drug:lorazepam/formulations[ir]/brands[Témesta]": "mistral-5-flash"
 },
 "q_46dde5b0b480": {
 "drug:donepezil/food_interactions[meal_no_effect]": "opus"
@@ -5524,7 +5540,8 @@
 "drug:scopolamine/categories": "sonnet"
 },
 "q_49a54fcc5f93": {
-"drug:escitalopram/brands[Seroplex]": "sonnet"
+"drug:escitalopram/brands[Seroplex]": "sonnet",
+"drug:escitalopram/formulations[ir]/brands[Seroplex]": "mistral-5-flash"
 },
 "q_49aa87a3ba06": {
 "drug:methamphetamine/excretion[route:renal]": "opus"
@@ -5662,7 +5679,8 @@
 "drug:armodafinil/occupancy[dat:at_dose:65.2%@250mg]": "opus"
 },
 "q_4aea9317dd05": {
-"drug:valproate/brands[Dépakote]": "sonnet"
+"drug:valproate/brands[Dépakote]": "sonnet",
+"drug:valproate/formulations[dr]/brands[Dépakote]": "mistral-5-flash"
 },
 "q_4aedabcd05fe": {
 "receptor:5ht2a/effects[agonism:hallucinations]": "opus",
@@ -5868,7 +5886,8 @@
 "drug:buprenorphine/brands[Zubsolv (with naloxone)]": "sonnet"
 },
 "q_4e5eb4f2b624": {
-"drug:aprepitant/brands[Emend]": "opus"
+"drug:aprepitant/brands[Emend]": "opus",
+"drug:aprepitant/formulations[ir]/brands[Emend]": "mistral-5-flash"
 },
 "q_4e6ef74d3b91": {
 "drug:fenfluramine/seizure_threshold[raises]": "opus"
@@ -5883,7 +5902,8 @@
 "drug:naltrexone/tmax": "sonnet"
 },
 "q_4e7ee8fd9984": {
-"drug:loflazepate/brands[Victan]": "sonnet"
+"drug:loflazepate/brands[Victan]": "sonnet",
+"drug:loflazepate/formulations[ir]/brands[Victan]": "mistral-5-flash"
 },
 "q_4e8210026b51": {
 "drug:fenfluramine/seizure_threshold[withdrawal]": "opus"
@@ -6435,7 +6455,8 @@
 "drug:zolmitriptan/brands[Zomigon]": "opus"
 },
 "q_559a83a9796c": {
-"drug:prazepam/brands[Lysanxia]": "sonnet"
+"drug:prazepam/brands[Lysanxia]": "sonnet",
+"drug:prazepam/formulations[ir]/brands[Lysanxia]": "mistral-5-flash"
 },
 "q_55a2d1383edf": {
 "drug:midazolam/first_approval": "opus"
@@ -7012,7 +7033,8 @@
 "drug:sertindole/excretion[route:renal]": "opus"
 },
 "q_5eb0bf280aff": {
-"drug:paroxetine/brands[Deroxat]": "sonnet"
+"drug:paroxetine/brands[Deroxat]": "sonnet",
+"drug:paroxetine/formulations[ir]/brands[Deroxat]": "mistral-5-flash"
 },
 "q_5ebd64019872": {
 "receptor:ampa/classification[sign]": "opus"
@@ -8399,7 +8421,8 @@
 "drug:nefazodone/originator": "opus"
 },
 "q_702dc122c3de": {
-"drug:lisdexamfetamine/brands[XURTA]": "sonnet"
+"drug:lisdexamfetamine/brands[XURTA]": "sonnet",
+"drug:lisdexamfetamine/formulations[ir]/brands[XURTA]": "mistral-5-flash"
 },
 "q_7034389e20fd": {
 "drug:quetiapine/workup[weight:during]": "opus"
@@ -8411,7 +8434,8 @@
 "drug:apomorphine/half_life": "opus"
 },
 "q_70a9f9bc1915": {
-"drug:dantrolene/brands[Dantrium]": "opus"
+"drug:dantrolene/brands[Dantrium]": "opus",
+"drug:dantrolene/formulations[ir]/brands[Dantrium]": "mistral-5-flash"
 },
 "q_70b0296f4386": {
 "drug:ondansetron/formulations[ir]/tmax": "opus",
@@ -8499,7 +8523,8 @@
 "drug:lumateperone/food_interactions[meal_increases]": "opus"
 },
 "q_7173194a7720": {
-"drug:clobazam/brands[Urbanyl]": "sonnet"
+"drug:clobazam/brands[Urbanyl]": "sonnet",
+"drug:clobazam/formulations[ir]/brands[Urbanyl]": "mistral-5-flash"
 },
 "q_717dfb8de834": {
 "drug:galantamine/food_interactions[meal_decreases]": "opus",
@@ -8612,7 +8637,8 @@
 "drug:oxycodone/food_interactions[grapefruit_raises]": "opus"
 },
 "q_72819bd471d0": {
-"drug:tetrabenazine/brands[Xenazine]": "sonnet"
+"drug:tetrabenazine/brands[Xenazine]": "sonnet",
+"drug:tetrabenazine/formulations[ir]/brands[Xenazine]": "mistral-5-flash"
 },
 "q_72890ed4b565": {
 "drug:mianserin/food_interactions[alcohol_potentiates]": "opus"
@@ -8718,7 +8744,8 @@
 "drug:chlordiazepoxide/categories": "sonnet"
 },
 "q_7399222914c9": {
-"drug:riluzole/brands[Rilutek]": "opus"
+"drug:riluzole/brands[Rilutek]": "opus",
+"drug:riluzole/formulations[ir]/brands[Rilutek]": "mistral-5-flash"
 },
 "q_73a668c1592d": {
 "drug:alfentanil/food_interactions[alcohol_avoid]": "opus"
@@ -10128,7 +10155,8 @@
 "drug:methaqualone/categories": "opus"
 },
 "q_879488b83b74": {
-"drug:olanzapine/brands[Zypadhera]": "sonnet"
+"drug:olanzapine/brands[Zypadhera]": "sonnet",
+"drug:olanzapine/formulations[depot]/brands[Zypadhera]": "mistral-5-flash"
 },
 "q_879b19279296": {
 "drug:olanzapinesamidorphan/bindings[mu:antagonist]": "sonnet"
@@ -12009,7 +12037,8 @@
 "drug:benperidol/half_life": "mistral-5-flash"
 },
 "q_9d43247cdc80": {
-"drug:ziconotide/brands[Prialt]": "opus"
+"drug:ziconotide/brands[Prialt]": "opus",
+"drug:ziconotide/formulations[injection]/brands[Prialt]": "mistral-5-flash"
 },
 "q_9d4649b672d3": {
 "receptor:beta1/effects[antagonism:anxiolytic]": "opus"
@@ -12812,7 +12841,8 @@
 "metabolite:6_hydroxybupropion/bindings[net:reuptake_inhibitor]": "sonnet"
 },
 "q_a6f82053ca98": {
-"drug:esketamine/brands[Eskesia]": "sonnet"
+"drug:esketamine/brands[Eskesia]": "sonnet",
+"drug:esketamine/formulations[injection]/brands[Eskesia]": "mistral-5-flash"
 },
 "q_a702809812c3": {
 "drug:methamphetamine/brands[Pervitin]": "sonnet"
@@ -13267,7 +13297,8 @@
 "drug:maprotiline/food_interactions[alcohol_potentiates]": "opus"
 },
 "q_ada65639ad19": {
-"drug:cenobamate/brands[Ontozry]": "opus"
+"drug:cenobamate/brands[Ontozry]": "opus",
+"drug:cenobamate/formulations[ir]/brands[Ontozry]": "mistral-5-flash"
 },
 "q_ada8a8c35a7f": {
 "drug:isocarboxazid/bindings[mao_b:enzyme_inhibitor]": "sonnet",
@@ -14032,7 +14063,8 @@
 "drug:entacapone/half_life": "mistral-5-flash"
 },
 "q_b7cd218460c9": {
-"drug:baclofen/brands[Baclocur]": "sonnet"
+"drug:baclofen/brands[Baclocur]": "sonnet",
+"drug:baclofen/formulations[ir]/brands[Baclocur]": "mistral-5-flash"
 },
 "q_b7cef505b641": {
 "drug:galantamine/bindings[ache:enzyme_inhibitor]": "sonnet"
@@ -14236,7 +14268,8 @@
 "receptor:5ht1b/release_modulation[autoreceptor:-:presynaptic_terminal:serotonin:decrease]": "opus"
 },
 "q_ba8d958bdde3": {
-"drug:bromazepam/brands[Lexomil]": "sonnet"
+"drug:bromazepam/brands[Lexomil]": "sonnet",
+"drug:bromazepam/formulations[ir]/brands[Lexomil]": "mistral-5-flash"
 },
 "q_ba8efb87b92c": {
 "drug:thiopental/bindings[nachr_a4b2:antagonist]": "sonnet"
@@ -15160,7 +15193,8 @@
 "receptor:h1/effects[agonism:bronchoconstriction]": "opus"
 },
 "q_c65ef0526cdf": {
-"drug:clotiazepam/brands[Vératran]": "sonnet"
+"drug:clotiazepam/brands[Vératran]": "sonnet",
+"drug:clotiazepam/formulations[ir]/brands[Vératran]": "mistral-5-flash"
 },
 "q_c6649c2f9c98": {
 "drug:brexanolone/half_life": "sonnet"
@@ -16171,7 +16205,8 @@
 "drug:amitriptyline/food_interactions[st_johns_wort_lowers]": "opus"
 },
 "q_d48338c5e45f": {
-"drug:daridorexant/brands[Quviviq]": "sonnet"
+"drug:daridorexant/brands[Quviviq]": "sonnet",
+"drug:daridorexant/formulations[ir]/brands[Quviviq]": "mistral-5-flash"
 },
 "q_d48a889833c7": {
 "drug:vortioxetine/food_interactions[meal_no_effect]": "opus"
@@ -16618,7 +16653,8 @@
 "drug:carisoprodol/excretion[route:renal]": "opus"
 },
 "q_da6161cb9aad": {
-"drug:quetiapine/brands[Xeroquel]": "sonnet"
+"drug:quetiapine/brands[Xeroquel]": "sonnet",
+"drug:quetiapine/formulations[xr]/brands[Xeroquel]": "mistral-5-flash"
 },
 "q_da67003699ca": {
 "drug:brivaracetam/formulations[ir]/tmax": "opus",
@@ -18030,7 +18066,8 @@
 "drug:cabergoline/food_interactions[alcohol_avoid]": "opus"
 },
 "q_ed9ec43146fb": {
-"drug:remifentanil/brands[Ultiva]": "opus"
+"drug:remifentanil/brands[Ultiva]": "opus",
+"drug:remifentanil/formulations[injection]/brands[Ultiva]": "mistral-5-flash"
 },
 "q_eda2567dad4b": {
 "drug:zuclopenthixol/food_interactions[alcohol_potentiates]": "opus"

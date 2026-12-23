@@ -211,13 +211,47 @@ class BrandApplyTest(unittest.TestCase):
                           {"name": "Ghost", "quote": "GHOST", "cis": "3"}]},
                       "alimemazine": {"brands": [
                           {"name": "Theralene", "quote": "THERALENE", "cis": "2"}]}}
-            touched, added, present, misses = A.apply_bdpm(drugs, labels, pages)
-        self.assertEqual((touched, added, present, len(misses)), (1, 1, 1, 1))
+            touched, added, present, enriched, misses = A.apply_bdpm(drugs, labels, pages)
+        self.assertEqual((touched, added, present, enriched, len(misses)), (2, 1, 0, 1, 1))
         self.assertEqual(drugs[0]["brands"], [{
             "name": "Havlane", "region": "fr",
             "sources": [{"corpus": "bdpm", "page": "1", "quote": "HAVLANE",
                          "provenance": "verified", "extraction": "code"}]}])
-        self.assertEqual(len(drugs[1]["brands"]), 1)       # accent-folded duplicate
+        # the accent-folded duplicate is not skipped anymore: it gains the product source
+        self.assertEqual(drugs[1]["brands"], [{
+            "name": "Théralène", "region": "fr",
+            "sources": [{"corpus": "bdpm", "page": "2", "quote": "THERALENE",
+                         "provenance": "verified", "extraction": "code"}]}])
+
+    def test_bdpm_enrichment_is_idempotent_and_spares_formulations(self):
+        import tempfile
+        import apply_brand_names as A
+        wiki = {"corpus": "wikipedia_fr", "page": "pramipexole", "quote": "Sifrol"}
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = Path(tmp)
+            (pages / "1.md").write_text("# SIFROL 0,18 mg, comprimé\ncis: 1\n", "utf-8")
+            (pages / "2.md").write_text("# SIFROL LP 0,26 mg, comprimé à libération prolongée\ncis: 2\n", "utf-8")
+            drugs = [{"id": "pramipexole", "brands": [
+                          {"name": "Sifrol", "region": "eu", "sources": [wiki]}]},
+                     {"id": "ropinirole", "formulations": [
+                          {"release": "ir", "brands": [{"name": "Requip", "sources": []}]}]}]
+            labels = {"pramipexole": {"brands": [
+                          {"name": "Sifrol", "quote": "SIFROL", "cis": "1"},
+                          {"name": "Sifrol", "quote": "SIFROL LP", "cis": "2"}]},
+                      "ropinirole": {"brands": [
+                          {"name": "Requip", "quote": "REQUIP", "cis": "1"}]}}
+            # ropinirole's Requip sits on a formulation, so it is skipped as present
+            # before any gate runs; its page is never read
+            got = A.apply_bdpm(drugs, labels, pages)
+            self.assertEqual(got[:4], (1, 0, 1, 2))
+            brand = drugs[0]["brands"][0]
+            self.assertEqual(brand["region"], ["eu", "fr"])
+            self.assertEqual([s["page"] for s in brand["sources"]], ["pramipexole", "1", "2"])
+            self.assertEqual(drugs[1].get("brands"), None)      # nothing added at molecule level
+            self.assertEqual(drugs[1]["formulations"][0]["brands"][0]["sources"], [])
+            again = A.apply_bdpm(drugs, labels, pages)
+            self.assertEqual(again[:4], (0, 0, 3, 0))           # idempotent: all present
+            self.assertEqual(len(drugs[0]["brands"][0]["sources"]), 3)
 
     def test_a_brand_another_drug_holds_is_refused(self):
         # BDPM lists a ketamine product named after esketamine's Spravato: refused, as
@@ -232,8 +266,8 @@ class BrandApplyTest(unittest.TestCase):
                          {"release": "nasal", "brands": [{"name": "Spravato"}]}]}]
             labels = {"ketamine": {"brands": [{"name": "Spravato", "quote": "SPRAVATO",
                                                "cis": "1"}]}}
-            touched, added, present, misses = A.apply_bdpm(drugs, labels, pages)
-        self.assertEqual((touched, added), (0, 0))
+            touched, added, present, enriched, misses = A.apply_bdpm(drugs, labels, pages)
+        self.assertEqual((touched, added, present, enriched), (0, 0, 0, 0))
         self.assertEqual(misses, ["ketamine: 'Spravato' is esketamine's brand"])
         self.assertEqual(A.holders(drugs), {A.brand_key("Spravato"): "esketamine"})
 

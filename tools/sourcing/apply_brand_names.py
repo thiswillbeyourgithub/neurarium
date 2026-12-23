@@ -25,7 +25,8 @@ data_sources/wikipedia/pages_fr tree the fetch pass wrote).
 Usage (from the repo root): python tools/sourcing/apply_brand_names.py [--dry-run] [--bdpm]
 
 ``--bdpm`` instead adds the French brands corpus #16 (BDPM) reads off its product table:
-a code read, gated on the product's stored page, no LLM in the loop (see ``apply_bdpm``).
+a code read, gated on the product's stored page, no LLM in the loop (see ``apply_bdpm``);
+a name the drug already carries gains that product's source instead of being skipped.
 """
 import argparse
 import json
@@ -135,22 +136,31 @@ def apply_bdpm(drugs: list[dict], labels: dict, pages: Path = BDPM_PAGES):
     stripped of generics by ``lib.corpora.bdpm.brand_of``. Each is re-found on its product's
     stored header page (the denomination line), stamped ``extraction: "code"`` so no
     judge is needed, and tagged ``fr`` (every BDPM product is marketed in France).
-    Returns ``(drugs touched, brands added, skipped-present, misses)``.
+
+    A name the drug already carries at molecule level is not skipped: the BDPM
+    product source is ATTACHED to that brand (same page-header gate), which is what
+    lets ``code_brand_release`` read the brand's release off the product's
+    denomination and place it under a formulation. A name already on a formulation
+    is left alone (its release is settled; a different-release CIS could mis-cite).
+    Returns ``(drugs touched, brands added, skipped-present, enriched, misses)``.
     """
-    touched = added = present = 0
+    touched = added = present = enriched = 0
     misses = []
     held = holders(drugs)
     for d in drugs:
         brands = (labels.get(d["id"]) or {}).get("brands") or []
         existing = d.get("brands") or []
-        seen = {brand_key(b["name"]) for b in [*existing, *F.placed(d, "brands")]}
-        new_here = 0
+        placed_keys = {brand_key(b["name"]) for b in F.placed(d, "brands")}
+        by_key = {brand_key(b["name"]): b for b in existing}
+        seen = set(by_key) | placed_keys
+        added_here = enriched_here = 0
         for b in brands:
-            if brand_key(b["name"]) in seen:
+            key = brand_key(b["name"])
+            if key in placed_keys:
                 present += 1
                 continue
-            if held.get(brand_key(b["name"]), d["id"]) != d["id"]:
-                misses.append(f"{d['id']}: {b['name']!r} is {held[brand_key(b['name'])]}'s brand")
+            if held.get(key, d["id"]) != d["id"]:
+                misses.append(f"{d['id']}: {b['name']!r} is {held[key]}'s brand")
                 continue
             head = (read_page(pages, b['cis']) or "").split("\n", 1)[0]
             if normalize_for_match(b["quote"]) not in normalize_for_match(head):
@@ -158,13 +168,27 @@ def apply_bdpm(drugs: list[dict], labels: dict, pages: Path = BDPM_PAGES):
                 continue
             source = {"corpus": "bdpm", "page": b["cis"], "quote": b["quote"],
                       "provenance": "verified", "extraction": "code"}
+            if key in by_key:
+                brand = by_key[key]
+                if any(s.get("corpus") == "bdpm" and s.get("page") == b["cis"]
+                       for s in brand.get("sources") or []):
+                    present += 1
+                    continue
+                brand.setdefault("sources", []).append(source)
+                regions = brand_regions(brand.get("region"))
+                if "fr" not in regions:
+                    regions.append("fr")
+                    brand["region"] = regions[0] if len(regions) == 1 else regions
+                enriched += 1
+                enriched_here += 1
+                continue
             if add_brand(existing, seen, b["name"], "fr", source):
-                new_here += 1
-        if new_here:
+                added += 1
+                added_here += 1
+        if added_here or enriched_here:
             d["brands"] = existing
             touched += 1
-            added += new_here
-    return touched, added, present, misses
+    return touched, added, present, enriched, misses
 
 
 def report_merges(drugs: list[dict]) -> list[str]:
@@ -181,15 +205,16 @@ def main_bdpm(dry_run: bool) -> None:
         print(f"missing {BDPM_LABELS} or {BDPM_PAGES}; run tools/fetch/fetch_bdpm.py first.")
         return
     drugs = drugs_io.load_drugs()
-    touched, added, present, misses = apply_bdpm(drugs, load_json(BDPM_LABELS))
+    touched, added, present, enriched, misses = apply_bdpm(drugs, load_json(BDPM_LABELS))
     merged = report_merges(drugs)
-    print(f"applied {touched} drugs (+{added} fr brand nodes from BDPM); "
+    print(f"applied {touched} drugs (+{added} fr brand nodes from BDPM, "
+          f"{enriched} existing brands enriched with their BDPM product source); "
           f"skipped-present {present}, gated-out {len(misses)}")
     for line in misses:
         print("  [gated out]", line)
     if dry_run:
         print("dry-run: drugs_data.jsonl not written")
-    elif added or merged:
+    elif added or enriched or merged:
         drugs_io.save_drugs(drugs)
         print(f"wrote {drugs_io.DRUGS_PATH}")
 
