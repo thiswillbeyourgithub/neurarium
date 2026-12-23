@@ -1106,12 +1106,6 @@
   "hours": 2.25,
   "qid": "138f00ad"
  },
- "prazepam": {
-  "index": 0,
-  "hours": 4.0,
-  "hours_max": 6.0,
-  "qid": "97923a1a"
- },
  "thiocolchicoside": {
   "index": 2,
   "qid": "115cb482",
@@ -1153,12 +1147,6 @@
  },
  "opicapone": null,
  "oxcarbazepine": null,
- "palonosetron": {
-  "index": 0,
-  "hours": 4,
-  "qid": "26117480",
-  "hours_max": 5
- },
  "pipothiazine": null,
  "psilocybin": null,
  "serdexmethylphenidate": null,

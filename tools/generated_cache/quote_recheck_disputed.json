@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "qid": "q_b083ec67ee18",
+  "stamped": "opus",
+  "doubted_by": "mistral-5-flash",
+  "corpus": "bdpm",
+  "page": "60534076",
+  "present": true,
+  "supports": false,
+  "quote": "Le prazépam est entièrement métabolisé en desméthyldiazépam lors du premier passage hépatique, avec un pic sérique atteint en 4 à 6 heures.",
+  "claims": [
+   "drug:prazepam/formulations[ir]/tmax | Drug Prazepam (Immediate release formulation) reaches its peak plasma concentration 4.0-6.0 hours after a dose."
+  ],
+  "note": "The 4-6 h serum peak is that of the metabolite desmethyldiazepam, not of prazepam itself; the quote cannot back a prazepam tmax claim."
+ }
+]
