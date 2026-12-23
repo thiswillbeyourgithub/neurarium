@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.208.9",
+      "date": "2026-12-23",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Drug data: gabapentinoids reclassified from \"other\" to \"anticonvulsant\" (gabapentin, pregabalin, mirogabalin), matching what their own category sources already stated; mirogabalin gains 3 Wikipedia category sources (drug class \"Gabapentinoid\", lead sentence, mechanism sentence), judged by an amnesic subagent and rechecked by mistral-5-flash",
+          "commits": [
+            "e4bd886"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.8",
       "date": "2026-12-20",
       "entries": [
