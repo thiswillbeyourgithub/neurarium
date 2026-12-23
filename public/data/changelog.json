@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.208.11",
+      "date": "2026-12-23",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Drug data: 33 drugs with no dated approval gain a French AMM upper bound from the BDPM products table (new corpus #28 `bdpm_amm`), shown as \"First national approval: <year> or earlier\" because the table only holds currently registered products, so the date bounds the first French approval instead of stating it",
+          "commits": [
+            "b76a70bf"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.10",
       "date": "2026-12-23",
       "entries": [
