@@ -12855,8 +12855,8 @@
         "unknown": 0
       },
       "drug_tmax": {
-        "total": 212,
-        "verified": 212,
+        "total": 210,
+        "verified": 210,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -12865,8 +12865,8 @@
         "unknown": 0
       },
       "drug_formulations": {
-        "total": 224,
-        "verified": 224,
+        "total": 267,
+        "verified": 267,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13386,15 +13386,15 @@
       }
     },
     "nodes": {
-      "total": 13697,
-      "verified": 12816,
+      "total": 13738,
+      "verified": 12857,
       "uncertain": 467,
       "sourced": 1,
       "llm": 247,
       "nosource": 166,
       "missing": 413,
       "unknown": 594,
-      "backed": 13284,
+      "backed": 13325,
       "pct_backed": 97
     },
     "ki_coverage": {
