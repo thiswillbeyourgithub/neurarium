@@ -12876,6 +12876,16 @@
 "drug:sertindole/originator_country": "opus",
 "drug:vortioxetine/originator_country": "opus"
 },
+"q_a828f1fa7c09": {
+"drug:cenobamate/enzymes[cyp2c19:substrate]": "mistral-5-flash",
+"drug:cenobamate/enzymes[cyp2c19:substrate]/strength": "mistral-5-flash",
+"drug:cenobamate/enzymes[cyp3a4:substrate]": "mistral-5-flash",
+"drug:cenobamate/enzymes[cyp3a4:substrate]/strength": "mistral-5-flash",
+"drug:cenobamate/enzymes[ugt2b4:substrate]": "mistral-5-flash",
+"drug:cenobamate/enzymes[ugt2b4:substrate]/strength": "mistral-5-flash",
+"drug:cenobamate/enzymes[ugt2b7:substrate]": "mistral-5-flash",
+"drug:cenobamate/enzymes[ugt2b7:substrate]/strength": "mistral-5-flash"
+},
 "q_a835d6f811b9": {
 "receptor:nachr_a7/locations[amygdala]": "sonnet"
 },

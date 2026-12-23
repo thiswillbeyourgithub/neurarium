@@ -89,9 +89,11 @@ WORKLIST = os.path.join(CACHE, "cyp_worklist.json")
 JUDGED = os.path.join(CACHE, "cyp_judged.json")
 STRENGTH_JUDGED = os.path.join(CACHE, "cyp_strength_judged.json")
 OUT = {"stahl": os.path.join(CACHE, "drug_enzymes.json"),
-       "wikipedia_pharm": os.path.join(CACHE, "drug_enzymes_wikipedia.json")}
+       "wikipedia_pharm": os.path.join(CACHE, "drug_enzymes_wikipedia.json"),
+       "dailymed": os.path.join(CACHE, "drug_enzymes_dailymed.json")}
 PAGE_DIR = {"stahl": os.path.join(REPO, "data_sources", "books", "stahl", "pages"),
-            "wikipedia_pharm": os.path.join(REPO, "data_sources", "wikipedia", "pages")}
+            "wikipedia_pharm": os.path.join(REPO, "data_sources", "wikipedia", "pages"),
+            "dailymed": os.path.join(REPO, "data_sources", "dailymed", "pages")}
 
 
 def apply(work: dict, judged: dict, gate: PageGate, llm: str = "opus",

@@ -33,13 +33,17 @@ Each candidate carries the nearest preceding heading, because the same sentence 
 different things in different sections and the judge is given no other context (see
 CLAUDE.md, "Where a quote sits").
 
-Both corpora, one worklist, because they ask the judge the same question:
+Three corpora, one worklist, because they ask the judge the same question:
 
 * **Stahl** (corpus #1): the drug's ``Pharmacokinetics`` answer from the structured
   dump, split into bullets, each resolved to the page file that holds it verbatim.
 * **Wikipedia** (corpus #9): the stored English article, its drugbox ``Metabolism |``
   row plus every sentence of prose naming a modeled isoform. Reference-list lines are
   skipped: a cited paper's title states a role the article is not asserting here.
+* **DailyMed** (corpus #14): the stored US prescribing label's pharmacokinetics
+  sections, every sentence naming a modeled isoform. Labels often state the fraction
+  metabolized in words ("primarily", "mainly"), which is what the ``drug_enzyme_strength``
+  gap pass needs.
 
 Output: ``tools/generated_cache/cyp_worklist.json``, committed beside the judged file it
 feeds (like ``pk_worklist.json`` and ``brand_worklist.json``) so a reviewer can see what
@@ -57,9 +61,11 @@ from __future__ import annotations
 
 import argparse
 import collections
+import json
 import os
 import re
 import sys
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(os.path.dirname(HERE))
@@ -68,7 +74,7 @@ sys.path.insert(0, HERE)
 
 from lib.quote_match import normalize_for_match  # noqa: E402  (the quote gate's one normalizer)
 from lib import drugs_io  # noqa: E402
-from lib.page_file import read_page_file  # noqa: E402
+from lib.page_file import page_file, read_page_file  # noqa: E402
 from lib import worklist_io  # noqa: E402
 from fetch_cyp import (  # noqa: E402  (one definition of each shared rule)
     ENZYME_RE,
@@ -86,6 +92,22 @@ from lib.corpora.wikipedia import (  # noqa: E402
 )
 
 OUT = os.path.join(REPO, "tools", "generated_cache", "cyp_worklist.json")
+
+# Corpus #14 (DailyMed): the US prescribing label's pharmacokinetics sections, stored
+# by ``fetch_dailymed.py``. The label mapping says which setid was chosen per drug.
+DAILYMED_PAGES = Path(REPO) / "data_sources" / "dailymed" / "pages"
+DAILYMED_LABELS = Path(REPO) / "tools" / "generated_cache" / "dailymed_labels.json"
+_DAILYMED_LABELS_CACHE: dict | None = None
+
+
+def _dailymed_labels() -> dict:
+    """The drug-id -> label-entry map ``fetch_dailymed.py`` committed, cached."""
+    global _DAILYMED_LABELS_CACHE
+    if _DAILYMED_LABELS_CACHE is None:
+        _DAILYMED_LABELS_CACHE = (
+            json.loads(DAILYMED_LABELS.read_text(encoding="utf-8"))
+            if DAILYMED_LABELS.exists() else {})
+    return _DAILYMED_LABELS_CACHE
 
 # The vocabularies the judge must answer in, copied into the worklist so the prompt and
 # the applier cannot drift apart. Mirrors ENZYME_ROLES / ENZYME_STRENGTHS in
@@ -170,6 +192,46 @@ def wikipedia_candidates(path: str, slug: str) -> list[dict]:
     return out
 
 
+def dailymed_candidates(drug: dict) -> list[dict]:
+    """Every sentence of the drug's US label naming a modeled isoform.
+
+    Same offer-everything policy as ``wikipedia_candidates``: a negation, a victim
+    frame and a sentence about another molecule are all offered, because telling them
+    apart is what the judge is for. DailyMed pages carry no Markdown headings (they are
+    flat pharmacokinetics prose, one paragraph per line), so the heading is the label
+    title.
+    """
+    entry = _dailymed_labels().get(drug["id"])
+    if not entry:
+        return []
+    setid = entry.get("setid")
+    path = page_file(DAILYMED_PAGES, setid)
+    if not path or not path.exists():
+        return []
+    text = read_page_file(path)
+    if not text:
+        return []
+    normalized = normalize_for_match(text)
+    title = entry.get("title", "US label")
+    out, seen = [], set()
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or not ENZYME_RE.search(line):
+            continue
+        # DailyMed pages have no infobox rows and no reference lists to skip; every
+        # line is prose, so split it into sentences like the Wikipedia prose path.
+        for piece in SENTENCE_SPLIT.split(line):
+            piece = piece.strip()
+            if not piece or not ENZYME_RE.search(piece) or piece in seen:
+                continue
+            seen.add(piece)
+            if not _gated(piece, normalized):
+                continue
+            out.append({"corpus": "dailymed", "page": setid, "quote": piece,
+                        "heading": title})
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", default=OUT, help="worklist output path")
@@ -200,6 +262,11 @@ def main() -> int:
             cands += wikipedia_candidates(path, os.path.splitext(os.path.basename(path))[0])
         else:
             stats["drug: no stored Wikipedia article"] += 1
+        dm = dailymed_candidates(drug)
+        if dm:
+            cands += dm
+        else:
+            stats["drug: no stored DailyMed label"] += 1
         if not cands:
             stats["drug: no candidate names a modeled isoform"] += 1
             continue

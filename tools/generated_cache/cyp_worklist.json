@@ -54,6 +54,46 @@
      "page": "almotriptan",
      "qid": "c0518531",
      "quote": "Metabolism is mediated through the enzymes MAO-A and CYP3A4 and CYP2D6 oxidation."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+     "n": 2,
+     "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+     "qid": "0f32a83b",
+     "quote": "Co-administration of almotriptan and fluoxetine (60 mg daily for 8 days), a potent inhibitor of CYP2D6, had no effect on almotriptan clearance, but maximal concentrations of almotriptan were increased 18%."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+     "n": 3,
+     "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+     "qid": "5af80952",
+     "quote": "Co-administration of almotriptan and verapamil (120 mg sustained-release tablets twice daily for 7 days), an inhibitor of CYP3A4, resulted in a 20% increase in the area under the plasma concentration-time curve, and in a 24% increase in maximal plasma concentrations of almotriptan."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+     "n": 4,
+     "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+     "qid": "92e2991d",
+     "quote": "Ketoconazole and Other Potent CYP3A4 Inhibitors"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+     "n": 5,
+     "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+     "qid": "f6cc42db",
+     "quote": "Co-administration of almotriptan and ketoconazole, a potent CYP3A4 inhibitor, resulted in an approximately 60% increase in exposure of almotriptan."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ALMOTRIPTAN TABLET, FILM COATED [AJANTA PHARMA USA INC.]",
+     "n": 6,
+     "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+     "qid": "f306b151",
+     "quote": "Increased exposures to almotriptan may be expected when almotriptan is used with other potent CYP3A4 inhibitors."
     }
    ],
    "name": "Almotriptan"
@@ -91,6 +131,22 @@
      "page": "alprazolam",
      "qid": "c4d75879",
      "quote": "Alprazolam is metabolized in the liver, mostly by the cytochrome enzyme CYP3A4 ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ALPRAZOLAM TABLET [ACTAVIS PHARMA, INC.]",
+     "n": 4,
+     "page": "a23063c0-099a-4256-b95f-3a857bbf704b",
+     "qid": "8bf97449",
+     "quote": "Alprazolam is extensively metabolized in humans, primarily by cytochrome P450 3A4 (CYP3A4), to 2 major active metabolites in the plasma:"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ALPRAZOLAM TABLET [ACTAVIS PHARMA, INC.]",
+     "n": 5,
+     "page": "a23063c0-099a-4256-b95f-3a857bbf704b",
+     "qid": "90789f21",
+     "quote": "Most of the interactions that have been documented with alprazolam are with drugs that modulate CYP3A4 activity."
     }
    ],
    "name": "Alprazolam"
@@ -536,6 +592,54 @@
      "page": "asenapine",
      "qid": "b5082d8d",
      "quote": "Metabolism | hepatic (glucurinodation by UGT1A4 and oxidative metabolism by CYP1A2 )"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ASENAPINE TABLET [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 3,
+     "page": "16e1cc9f-7699-49ea-b179-acb65e162304",
+     "qid": "d8d730d1",
+     "quote": "Elimination of asenapine is primarily through direct glucuronidation by UGT1A4 and oxidative metabolism by cytochrome P450 isoenzymes (predominantly CYP1A2)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ASENAPINE TABLET [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 4,
+     "page": "16e1cc9f-7699-49ea-b179-acb65e162304",
+     "qid": "63119931",
+     "quote": "Direct glucuronidation by UGT1A4 and oxidative metabolism by cytochrome P450 isoenzymes (predominantly CYP1A2) are the primary metabolic pathways for asenapine."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ASENAPINE TABLET [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 5,
+     "page": "16e1cc9f-7699-49ea-b179-acb65e162304",
+     "qid": "6348198b",
+     "quote": "In vitro studies indicate that asenapine is a substrate for UGT1A4, CYP1A2 and to a lesser extent CYP3A4 and CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ASENAPINE TABLET [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 6,
+     "page": "16e1cc9f-7699-49ea-b179-acb65e162304",
+     "qid": "c4b923b9",
+     "quote": "Asenapine is a weak inhibitor of CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ASENAPINE TABLET [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 7,
+     "page": "16e1cc9f-7699-49ea-b179-acb65e162304",
+     "qid": "0dea14fa",
+     "quote": "Asenapine does not cause induction of CYP1A2 or CYP3A4 activities in cultured human hepatocytes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ASENAPINE TABLET [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 8,
+     "page": "16e1cc9f-7699-49ea-b179-acb65e162304",
+     "qid": "b0c70f4e",
+     "quote": "Asenapine enhances the inhibitory effects of paroxetine on its own metabolism by CYP2D6."
     }
    ],
    "name": "Asenapine"
@@ -993,6 +1097,70 @@
      "page": "brivaracetam",
      "qid": "d52e3096",
      "quote": "The FDA-approved drug label for brivaracetam states that patients who are CYPC19 poor metabolizers, or are taking medicines that inhibit CYP2C19, may require a dose reduction."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BRIVARACETAM TABLET, FILM COATED [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 5,
+     "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+     "qid": "4b8a442f",
+     "quote": "The hydroxylation pathway is mediated primarily by CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BRIVARACETAM TABLET, FILM COATED [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 6,
+     "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+     "qid": "dacf8010",
+     "quote": "In human subjects possessing genetic variations in CYP2C19, production of the hydroxy metabolite is decreased 2-fold or 10-fold, while the blood level of brivaracetam itself is increased by 22% or 42%, respectively, in individuals with one or both mutated alleles."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BRIVARACETAM TABLET, FILM COATED [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 7,
+     "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+     "qid": "5e691a68",
+     "quote": "CYP2C19 poor metabolizers and patients using inhibitors of CYP2C19 may require dose reduction."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BRIVARACETAM TABLET, FILM COATED [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 8,
+     "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+     "qid": "563d82e8",
+     "quote": "An additional hydroxy acid metabolite is created by hydrolysis of the amide moiety on the hydroxy metabolite or hydroxylation of the propyl side chain on the carboxylic acid metabolite (mainly by CYP2C9)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BRIVARACETAM TABLET, FILM COATED [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 9,
+     "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+     "qid": "9a0d291e",
+     "quote": "Brivaracetam did not inhibit CYP1A2, 2A6, 2B6, 2C8, 2C9, 2D6, or 3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BRIVARACETAM TABLET, FILM COATED [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 10,
+     "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+     "qid": "a54fd823",
+     "quote": "Brivaracetam weakly inhibited CYP2C19 and would not be expected to cause significant inhibition of CYP2C19 in humans."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BRIVARACETAM TABLET, FILM COATED [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 11,
+     "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+     "qid": "dec2daf4",
+     "quote": "Brivaracetam at concentrations up to10 μM caused little or no change of mRNA expression of CYP1A2, 2B6, 2C9, 2C19, 3A4, and epoxide hydrolase."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BRIVARACETAM TABLET, FILM COATED [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 12,
+     "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+     "qid": "c41b56f0",
+     "quote": "Co-administration with rifampin decreases brivaracetam plasma concentrations by 45%, an effect that is probably the result of CYP2C19 induction ["
     }
    ],
    "name": "Brivaracetam"
@@ -1017,6 +1185,35 @@
     }
    ],
    "name": "Bromazepam"
+  },
+  "bromocriptine": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "BROMOCRIPTINE MESYLATE CAPSULE [ZYDUS PHARMACEUTICALS USA INC.]",
+     "n": 0,
+     "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
+     "qid": "eed050eb",
+     "quote": "Inhibitors and/or potent substrates for CYP3A4 might inhibit the clearance of bromocriptine and lead to increased bromocriptine levels [see Drug Interactions (( 7 )]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BROMOCRIPTINE MESYLATE CAPSULE [ZYDUS PHARMACEUTICALS USA INC.]",
+     "n": 1,
+     "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
+     "qid": "299dcaf0",
+     "quote": "Bromocriptine is a CYP3A4 inhibitor with a calculated IC50 value of 1.69 μM.6 Given the low therapeutic bromocriptine concentrations in patients (C max =0.82 nM), a significant alteration of the metabolism of a second drug whose clearance is mediated by CYP3A4 is not be expected."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "BROMOCRIPTINE MESYLATE CAPSULE [ZYDUS PHARMACEUTICALS USA INC.]",
+     "n": 2,
+     "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
+     "qid": "0a4870d5",
+     "quote": "The concomitant use of erythromycin, a moderate CYP3A4 inhibitor, with bromocriptine mesylate was shown to increase the plasma levels of bromocriptine (mean AUC and C max values increased 3.7-fold and 4.6 -fold, respectively) [see Dosage and Administration ( 2.6 ) and Drug Interactions ( 7 )]."
+    }
+   ],
+   "name": "Bromocriptine"
   },
   "buprenorphine": {
    "candidates": [
@@ -1255,6 +1452,198 @@
      "page": "cannabidiol",
      "qid": "518fd2b0",
      "quote": "Work with human liver microsomes shows that cannabidiol inhibits CYP3A5 and CYP3A4 to some degree."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 1,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "9d25e3ad",
+     "quote": "Cannabidiol is metabolized in the liver and the gut (primarily in the liver) by CYP2C19 and CYP3A4 enzymes, and UGT1A7, UGT1A9, and UGT2B7 isoforms."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 2,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "09dce75f",
+     "quote": "Coadministration with clobazam in healthy subjects increased the cannabidiol active metabolite 7-OH-CBD mean C max by 73% and AUC by 47%; and increased the clobazam active metabolite, N-desmethylclobazam, a substrate of CYP2C19, C max and AUC by approximately 3-fold, with no effect on clobazam levels [see Drug Interactions ( 7.2 )]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 3,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "ef9fe6b9",
+     "quote": "Coadministration of EPIDIOLEX (12.5 mg/kg twice daily) with the P-gp and CYP3A4 substrate everolimus (5 mg) in healthy subjects led to an approximately 2.5-fold increase in everolimus mean C max and AUC [see Drug Interactions ( 7.2 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 4,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "0565f868",
+     "quote": "CYP3A4 and CYP2C19 Inhibitors"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 5,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "c01c9e0d",
+     "quote": "Coadministration of EPIDIOLEX with strong inhibitors of CYP3A4 or CYP2C19 had the following effects on exposure to cannabidiol and its metabolites."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 6,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "50acae6d",
+     "quote": "Itraconazole, a strong CYP3A4 inhibitor, increased exposure by <10% for cannabidiol and <20% for 7-OH-CBD and 7-COOH-CBD for both AUC and C max ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 7,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "c069b6ea",
+     "quote": "Although the effects of a strong CYP2C19 inhibitor fluconazole were slightly more marked, they are still considered not to be clinically meaningful (cannabidiol increased by 22% and 24% for AUC and C max , respectively;"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 8,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "1df32a0e",
+     "quote": "CYP3A4 and CYP2C19 Inducers"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 9,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "179d728d",
+     "quote": "Coadministration with rifampin, a strong CYP3A4 and CYP2C19 inducer, caused a decrease in cannabidiol exposure of 32% and 34% for AUC and C max [see Drug Interactions ( 7.1 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 10,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "a526309e",
+     "quote": "CYP1A2 Substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 11,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "340638aa",
+     "quote": "Coadministration of EPIDIOLEX (750 mg twice daily) with a single dose of caffeine (200 mg), a sensitive CYP1A2 substrate, showed increased caffeine exposure by 15% for C max and 95% for AUC compared to caffeine administered alone [see Drug Interactions ( 7.2 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 12,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "9382ce9b",
+     "quote": "CYP2B6 Substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 13,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "e99c91db",
+     "quote": "Coadministration of EPIDIOLEX (7.5 mg/kg twice daily) with a single dose of bupropion (150 mg), a CYP2B6 substrate, decreased bupropion exposure by 19% for C max and 20% for AUC compared to bupropion administered alone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 14,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "72d54cac",
+     "quote": "The C max and AUC of hydroxybupropion, an active metabolite formed by CYP2B6, was not altered."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 15,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "664e83c7",
+     "quote": "CYP2C9 Substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 16,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "6ceb9250",
+     "quote": "Coadministration of EPIDIOLEX (7.5 mg/kg twice daily) with a single dose of tolbutamide (500 mg), a moderately sensitive CYP2C9 substrate, did not result in changes in plasma exposures of tolbutamide compared to tolbutamide administered alone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 17,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "6547df42",
+     "quote": "CYP3A4 Substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 18,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "b32aec7a",
+     "quote": "Coadministration of EPIDIOLEX (750 mg twice daily) with a single dose of midazolam (2.5 mg), a sensitive CYP3A4 substrate, did not result in changes in plasma concentrations of midazolam compared to midazolam administered alone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 19,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "41724f36",
+     "quote": "UGT1A9 Substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 20,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "b84ccfe4",
+     "quote": "Coadministration of EPIDIOLEX (7.5 mg/kg twice daily) with a single dose of mycophenolate mofetil (1500 mg) increased mycophenolic acid, a UGT1A9 substrate, exposure by 16% for C max and 35% for AUC when compared to mycophenolate mofetil administered alone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 21,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "f4080b6d",
+     "quote": "UGT2B7 Substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 22,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "bcc0aeb8",
+     "quote": "Coadministration of EPIDIOLEX (7.5 mg/kg twice daily) with a single dose of zidovudine (300 mg), a UGT2B7 substrate, increased zidovudine exposure by 7% for C max and 19% for AUC compared to zidovudine administered alone, which is not expected to be clinically significant."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 23,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "2b41a435",
+     "quote": "Cannabidiol has the potential to inhibit CYP2B6 and CYP2C8, and to induce CYP2B6 at clinically relevant concentrations."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EPIDIOLEX (CANNABIDIOL) SOLUTION [JAZZ PHARMACEUTICALS, INC.]",
+     "n": 24,
+     "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+     "qid": "09378fe9",
+     "quote": "Cannabidiol does not inhibit the uridine 5'-diphospho-glucuronosyltransferase (UGT) enzymes UGT1A1, UGT1A3, UGT1A4, UGT1A6, or UGT2B17 isoforms."
     }
    ],
    "name": "Cannabidiol"
@@ -1332,6 +1721,27 @@
     }
    ],
    "name": "Carbamazepine"
+  },
+  "carbidopa": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "CARBIDOPA, LEVODOPA AND ENTACAPONE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 0,
+     "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+     "qid": "2371d06e",
+     "quote": "Drugs Metabolized via CYP2C9"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CARBIDOPA, LEVODOPA AND ENTACAPONE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 1,
+     "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+     "qid": "7f2bf189",
+     "quote": "Due to its affinity to CYP2C9 in vitro, entacapone may potentially interfere with medicinal products with metabolism dependent on this isoenzyme."
+    }
+   ],
+   "name": "Carbidopa"
   },
   "cariprazine": {
    "candidates": [
@@ -1440,6 +1850,54 @@
      "page": "cenobamate",
      "qid": "950b75e7",
      "quote": "The enzymes CYP2E1 , CYP2A6 , CYP2B6 , CYP2C19 and CYP3A4 play smaller roles in the drug's metabolism."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "XCOPRI TITRATION PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET, FILM COATED XCOPRI MAINTENANCE PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET [SK LIFE SCIENCE, INC.]",
+     "n": 5,
+     "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
+     "qid": "4c98cbe1",
+     "quote": "The primary metabolic pathways are by glucuronidation via UGT2B7 and to a lesser extent by UGT2B4, and by oxidation via CYP2E1, CYP2A6, CYP2B6, and to a lesser extent by CYP2C19 and CYP3A4/5."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "XCOPRI TITRATION PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET, FILM COATED XCOPRI MAINTENANCE PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET [SK LIFE SCIENCE, INC.]",
+     "n": 6,
+     "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
+     "qid": "885c810c",
+     "quote": "Multiple doses of concomitant XCOPRI 200 mg once daily decreased total bupropion (CYP2B6 substrate) mean C max and AUC by 23% and 39%, respectively, and decreased midazolam (CYP3A substrate) mean C max and AUC by 61% and 72%, respectively [see Drug Interactions ( 7.1 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "XCOPRI TITRATION PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET, FILM COATED XCOPRI MAINTENANCE PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET [SK LIFE SCIENCE, INC.]",
+     "n": 7,
+     "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
+     "qid": "b5c34ba1",
+     "quote": "Multiple doses of concomitant XCOPRI 200 mg once daily increased the omeprazole (CYP2C19 substrate) mean C max and AUC by 83% and 107%, respectively [see Drug Interactions ( 7.1 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "XCOPRI TITRATION PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET, FILM COATED XCOPRI MAINTENANCE PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET [SK LIFE SCIENCE, INC.]",
+     "n": 8,
+     "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
+     "qid": "5115af1b",
+     "quote": "No clinically significant differences in the pharmacokinetics of warfarin (CYP2C9 substrate) were observed when used concomitantly with cenobamate."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "XCOPRI TITRATION PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET, FILM COATED XCOPRI MAINTENANCE PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET [SK LIFE SCIENCE, INC.]",
+     "n": 9,
+     "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
+     "qid": "7515b83e",
+     "quote": "Cenobamate inhibits CYP2B6, CYP2C19, and CYP3A, but cenobamate does not inhibit CYP1A2, CYP2C8, CYP2C9, or CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "XCOPRI TITRATION PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET, FILM COATED XCOPRI MAINTENANCE PACK (CENOBAMATE) KIT XCOPRI (CENOBAMATE) TABLET [SK LIFE SCIENCE, INC.]",
+     "n": 10,
+     "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
+     "qid": "bb221add",
+     "quote": "Cenobamate induces CYP2B6, CYP2C8, and CYP3A4, but cenobamate does not induce CYP1A2, CYP2C9, or CYP2C19."
     }
    ],
    "name": "Cenobamate"
@@ -1580,6 +2038,150 @@
      "page": "citalopram",
      "qid": "aeac54a2",
      "quote": "Potent inhibitors of CYP2C19 and 3A4 might decrease citalopram clearance."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 5,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "0d05d231",
+     "quote": "In vitro studies using human liver microsomes indicated that CYP3A4 and CYP2C19 are the primary isozymes involved in the N-demethylation of citalopram."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 6,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "7097bafd",
+     "quote": "CYP2C19 poor metabolizers"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 7,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "191f1ce3",
+     "quote": "In CYP2C19 poor metabolizers, citalopram steady state C"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 8,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "31c7a72c",
+     "quote": "CYP2D6 poor metabolizers"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 9,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "2f58bac7",
+     "quote": "Citalopram steady state levels were not significantly different in poor metabolizers and extensive metabolizers of CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 10,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "d6d0c46f",
+     "quote": "In vitro enzyme inhibition data did not reveal an inhibitory effect of citalopram on CYP3A4, -2C9, or -2E1, but did suggest that it is a weak inhibitor of CYP1A2, -2D6, and -2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 11,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "0565f868",
+     "quote": "CYP3A4 and CYP2C19 Inhibitors"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 12,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "c3487cd9",
+     "quote": "Since CYP3A4 and CYP2C19 are the primary enzymes involved in the metabolism of citalopram, it is expected that potent inhibitors of CYP3A4 (e.g., ketoconazole, itraconazole, and macrolide antibiotics) and inhibitors of CYP2C19 (e.g., omeprazole, cimetidine) might decrease the clearance of citalopram."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 13,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "4b1be964",
+     "quote": "However, coadministration of citalopram and the potent CYP3A4 inhibitor ketoconazole did not significantly affect the pharmacokinetics of citalopram."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 14,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "f415eed4",
+     "quote": "20 mg/day is the maximum recommended citalopram dose in patients taking concomitant cimetidine or another CYP2C19 inhibitor, because of the risk of QT prolongation"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 15,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "73a83ef5",
+     "quote": "CYP2D6 Inhibitors"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 16,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "d08d060f",
+     "quote": "Coadministration of a drug that inhibits CYP2D6 with citalopram is unlikely to have clinically significant effects on citalopram metabolism, based on the study results in CYP2D6 poor metabolizers."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 17,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "9641852c",
+     "quote": "Combined administration of citalopram (40 mg/day for 21 days) and the CYP1A2 substrate theophylline (single dose of 300 mg) did not affect the pharmacokinetics of theophylline."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 18,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "6c197b66",
+     "quote": "Administration of 40 mg/day citalopram for 21 days did not affect the pharmacokinetics of warfarin, a CYP3A4 substrate."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 19,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "8860ba9a",
+     "quote": "Combined administration of citalopram (40 mg/day for 14 days) and carbamazepine (titrated to 400 mg/day for 35 days) did not significantly affect the pharmacokinetics of carbamazepine, a CYP3A4 substrate."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 20,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "24a93085",
+     "quote": "Combined administration of citalopram (titrated to 40 mg/day for 28 days) and the CYP3A4 substrate triazolam (single dose of 0.25 mg) did not significantly affect the pharmacokinetics of either citalopram or triazolam."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 21,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "96e0b401",
+     "quote": "In vitro studies suggest that citalopram is a relatively weak inhibitor of CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CITALOPRAM (CITALOPRAM HYDROBROMIDE) TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 22,
+     "page": "0109f365-bebd-4810-a56f-4451e10245db",
+     "qid": "1d27a35f",
+     "quote": "Coadministration of citalopram (40 mg/day for 10 days) with the TCA imipramine (single dose of 100 mg), a substrate for CYP2D6, did not significantly affect the plasma concentrations of imipramine or citalopram."
     }
    ],
    "name": "Citalopram"
@@ -1601,6 +2203,158 @@
      "page": "clobazam",
      "qid": "29533fa4",
      "quote": "N -desmethylclobazam is further metabolized and cleared through hydroxylation by the enzyme CYP2C19 ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 2,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "f6f07d2b",
+     "quote": "The major metabolic pathway of clobazam involves N-demethylation, primarily by CYP3A4 and to a lesser extent by CYP2C19 and CYP2B6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 3,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "8cddbcad",
+     "quote": "N-desmethylclobazam is extensively metabolized, mainly by CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 4,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "a2983ca0",
+     "quote": "The polymorphic CYP2C19 is the major contributor to the metabolism of the pharmacologically active N-desmethylclobazam [see Clinical Pharmacology ( 12.5 )]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 5,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "b033fee4",
+     "quote": "In CYP2C19 poor metabolizers, levels of N-desmethylclobazam were 5-fold higher in plasma and 2- to 3-fold higher in the urine than in CYP2C19 extensive metabolizers."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 6,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "a0f3338d",
+     "quote": "Clobazam did not inhibit CYP1A2, CYP2C8, CYP2C9, CYP2C19, CYP2D6, CYP3A4, UGT1A1, UGT1A4, UGT1A6, or UGT2B4 in vitro."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 7,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "8c1bf2f0",
+     "quote": "N-desmethylclobazam showed weak inhibition of CYP2C9, UGT1A4, UGT1A6 and UGT2B4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 8,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "1f79e70c",
+     "quote": "Clobazam and N-desmethylclobazam did not significantly increase CYP1A2 or CYP2C19 activities, but did induce CYP3A4 activity in a concentration-dependent manner."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 9,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "f200bd3b",
+     "quote": "Clobazam and N-desmethylclobazam also increased UGT1A1 mRNA but at concentrations much higher than therapeutic levels."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 10,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "bc740b2f",
+     "quote": "The potential for clobazam or N-desmethylclobazam to induce CYP2B6 and CYP2C8 has not been evaluated."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 11,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "471d23e4",
+     "quote": "The effect of repeated 40 mg once-daily doses of clobazam oral suspension on the pharmacokinetic profiles of single-dose dextromethorphan (CYP2D6 substrate), midazolam (CYP3A4 substrate), caffeine (CYP1A2 substrate), and tolbutamide (CYP2C9 substrate), was studied when these probe substrates were given as a drug cocktail (N=18)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 12,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "685fabbc",
+     "quote": "Clobazam increased AUC and C max of dextromethorphan by 90% and 59%, respectively, reflecting its inhibition of CYP2D6 in vivo."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 13,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "d470f22c",
+     "quote": "Drugs metabolized by CYP2D6 may require dose adjustment when used with clobazam oral suspension."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 14,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "166202ed",
+     "quote": "This level of induction does not call for dosage adjustment of drugs that are primarily metabolized by CYP3A4 when used concomitantly with clobazam oral suspension."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 15,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "8de8d8fe",
+     "quote": "Some hormonal contraceptives are metabolized by CYP3A4 and their effectiveness may be diminished when given with clobazam oral suspension [see Drug Interactions ( 7.3 )]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 16,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "f8164523",
+     "quote": "A population pharmacokinetic analysis indicated clobazam did not affect the exposure of valproic acid (a CYP2C9/2C19 substrate) or lamotrigine (a UGT substrate)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 17,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "f76e034d",
+     "quote": "Co-administration of ketoconazole (a strong CYP3A4 inhibitor) 400 mg once-daily for 5 days increased clobazam AUC by 54%, with an insignificant effect on clobazam C max ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 18,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "a07dbfd1",
+     "quote": "Strong (e.g., fluconazole, fluvoxamine, ticlopidine) and moderate (e.g., omeprazole) inhibitors of CYP2C19 may result in up to a 5-fold increase in exposure to N-desmethylclobazam, the active metabolite of clobazam, based on extrapolation from pharmacogenomic data [see Clinical Pharmacology ( 12.5 )]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 19,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "dca48b45",
+     "quote": "Dosage adjustment of clobazam oral suspension may be necessary when co-administered with strong or moderate CYP2C19 inhibitors [see Drug Interactions ( 7.4 )]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CLOBAZAM SUSPENSION [ASCEND LABORATORIES, LLC]",
+     "n": 20,
+     "page": "07e0ae51-cc71-427f-83cb-311b7fcc5993",
+     "qid": "7c1d9546",
+     "quote": "The effects of concomitant antiepileptic drugs that are CYP3A4 inducers (phenobarbital, phenytoin, and carbamazepine), CYP2C19 inducers (valproic acid, phenobarbital, phenytoin, and carbamazepine), and CYP2C19 inhibitors (felbamate and oxcarbazepine) were evaluated using data from clinical trials."
     }
    ],
    "name": "Clobazam"
@@ -1823,6 +2577,14 @@
      "page": "cocaine",
      "qid": "4e0bbe2b",
      "quote": "Metabolism | Liver , CYP3A4"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "NUMBRINO (COCAINE HYDROCHLORIDE NASAL) SOLUTION [OMNIVIUM PHARMACEUTICALS LLC.]",
+     "n": 1,
+     "page": "d724b5b4-6654-4bf5-9eed-e2c7943084ed",
+     "qid": "9a4a1541",
+     "quote": "Cocaine is N-demethylated by the CYP3A4 enzyme system to produce the active metabolite, norcocaine."
     }
    ],
    "name": "Cocaine"
@@ -2095,6 +2857,78 @@
      "page": 241,
      "qid": "ea427070",
      "quote": "Metabolized by CYP2D6, but deuteration means that, unlike tetrabenazine, CYP2D6 genotyping is not necessary"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 1,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "cd2ce19e",
+     "quote": "The clearance values (CL/F) of the α-HTBZ, and β-HTBZ metabolites of AUSTEDO are approximately 65 L/hour and 200 L/hour, respectively, for a 70 kg HD or TD patient with functional CYP2D6 metabolism in the fed state."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 2,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "117c6b82",
+     "quote": "In vitro experiments in human liver microsomes demonstrate that deutetrabenazine is extensively biotransformed, mainly by carbonyl reductase, to its major active metabolites, α-HTBZ and β-HTBZ, which are subsequently metabolized primarily by CYP2D6, with minor contributions of CYP1A2 and CYP3A4/5, to form several minor metabolites."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 3,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "900462c1",
+     "quote": "Poor CYP2D6 Metabolizers"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 4,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "ba3cd55c",
+     "quote": "Although the pharmacokinetics of deutetrabenazine and its metabolites have not been systematically evaluated in patients who do not express the drug metabolizing enzyme CYP2D6, it is likely that the exposure to α-HTBZ and β-HTBZ would be increased similarly to taking strong CYP2D6 inhibitors (approximately 3-fold) [see Dosage and Administration ( 2.4 ), Drug Interactions ( 7.1 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 5,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "73a83ef5",
+     "quote": "CYP2D6 Inhibitors"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 6,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "5e674327",
+     "quote": "In vitro studies indicate that the α-HTBZ and β-HTBZ metabolites of deutetrabenazine are substrates for CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 7,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "418459a9",
+     "quote": "The effect of CYP2D6 inhibition on the pharmacokinetics of deutetrabenazine and its metabolites was studied in 24 healthy subjects following a single 22.5 mg dose of deutetrabenazine given after 8 days of administration of the strong CYP2D6 inhibitor paroxetine 20 mg daily."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 8,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "7d69b5b8",
+     "quote": "The effect of moderate or weak CYP2D6 inhibitors such as duloxetine, terbinafine, amiodarone, or sertraline on the exposure of deutetrabenazine and its metabolites has not been evaluated."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AUSTEDO (DEUTETRABENAZINE) TABLET, COATED AUSTEDO (DEUTETRABENAZINE) KIT AUSTEDO XR (DEUTETRABENAZINE) TABLET, FILM COATED, EXTENDED RELEASE [TEVA NEUROSCIENCE, INC.]",
+     "n": 9,
+     "page": "7ea3c60a-45c7-44cc-afc2-d87fa53993c0",
+     "qid": "2c880484",
+     "quote": "In vitro studies showed that at clinically relevant concentrations, deutetrabenazine, and its active metabolites did not inhibit CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, and CYP3A4 enzymes, and did not induce CYP1A2, CYP2B6, and CYP3A4 enzymes."
     }
    ],
    "name": "Deutetrabenazine"
@@ -2446,6 +3280,54 @@
      "page": "donepezil",
      "qid": "834df1ef",
      "quote": "Metabolism | CYP2D6 , CYP3A4 , and glucuronidation . Four major metabolites, two of which are active."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "DONEPEZIL HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 2,
+     "page": "de96349a-5fee-4de9-921c-e453d44b3203",
+     "qid": "a067ad48",
+     "quote": "Donepezil is metabolized by CYP 450 isoenzymes 2D6 and 3A4 and undergoes glucuronidation."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "DONEPEZIL HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 3,
+     "page": "de96349a-5fee-4de9-921c-e453d44b3203",
+     "qid": "3fa8aaea",
+     "quote": "Examination of the effect of CYP2D6 genotype in Alzheimer’s patients showed differences in clearance values among CYP2D6 genotype subgroups."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "DONEPEZIL HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 4,
+     "page": "de96349a-5fee-4de9-921c-e453d44b3203",
+     "qid": "24fabbeb",
+     "quote": "in vivo clinical trials have investigated the effect of donepezil hydrochloride on the clearance of drugs metabolized by CYP 3A4 (e.g., cisapride, terfenadine) or by CYP 2D6 (e.g., imipramine)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "DONEPEZIL HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 5,
+     "page": "de96349a-5fee-4de9-921c-e453d44b3203",
+     "qid": "13847162",
+     "quote": "in vitro studies, donepezil shows little or no evidence of direct inhibition of CYP2B6, CYP2C8, and CYP2C19 at clinically relevant concentrations."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "DONEPEZIL HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 6,
+     "page": "de96349a-5fee-4de9-921c-e453d44b3203",
+     "qid": "11450198",
+     "quote": "Population pharmacokinetic analysis showed that in the presence of concomitant CYP2D6 inhibitors donepezil AUC was increased by approximately 17% to 20% in Alzheimer’s disease patients taking donepezil hydrochloride 10 mg and 23 mg."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "DONEPEZIL HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 7,
+     "page": "de96349a-5fee-4de9-921c-e453d44b3203",
+     "qid": "5bb7171b",
+     "quote": "This represented an average effect of weak, moderate, and strong CYP2D6 inhibitors."
     }
    ],
    "name": "Donepezil"
@@ -2748,6 +3630,22 @@
      "page": "entacapone",
      "qid": "6e7bdc48",
      "quote": "In theory, it could interact with MAO inhibitors , tricyclic antidepressants and noradrenaline reuptake inhibitors because they also increase catecholamine levels in the body, with drugs being metabolized by COMT (for example methyldopa , dobutamine , apomorphine , adrenaline , and isoprenaline ), with iron because it could form chelates , with substances binding to the same albumin site in the blood plasma (for example diazepam and ibuprofen ), and with drugs being metabolized by the liver enzyme CYP2C9 (for example warfarin )."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CARBIDOPA, LEVODOPA AND ENTACAPONE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 1,
+     "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+     "qid": "2371d06e",
+     "quote": "Drugs Metabolized via CYP2C9"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CARBIDOPA, LEVODOPA AND ENTACAPONE TABLET, FILM COATED [ALEMBIC PHARMACEUTICALS INC.]",
+     "n": 2,
+     "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+     "qid": "7f2bf189",
+     "quote": "Due to its affinity to CYP2C9 in vitro, entacapone may potentially interfere with medicinal products with metabolism dependent on this isoenzyme."
     }
    ],
    "name": "Entacapone"
@@ -2833,6 +3731,86 @@
      "page": "escitalopram",
      "qid": "0e3722cc",
      "quote": "Bupropion , a known strong CYP2D6 inhibitor, has been found to significantly increase citalopram plasma concentration and systemic exposure (peak levels increased by 30%, total exposure increased by 40%); as of April 2018 the interaction with escitalopram had not been studied, but some monographs warned of the potential interaction."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 10,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "8bbdc615",
+     "quote": "In vitro studies using human liver microsomes indicated that CYP3A4 and CYP2C19 are the primary isozymes involved in the N-demethylation of escitalopram."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 11,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "31dd4619",
+     "quote": "In vitro enzyme inhibition data did not reveal an inhibitory effect of escitalopram on CYP3A4, -1A2, -2C9, -2C19, and -2E1."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 12,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "0565f868",
+     "quote": "CYP3A4 and CYP2C19 Inhibitors"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 13,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "a53a5ede",
+     "quote": "In vitro studies indicated that CYP3A4 and -2C19 are the primary enzymes involved in the metabolism of escitalopram."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 14,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "4fb5b9f9",
+     "quote": "However, coadministration of escitalopram (20 mg) and ritonavir (600 mg), a potent inhibitor of CYP3A4, did not significantly affect the pharmacokinetics of escitalopram."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 15,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "f52c8b70",
+     "quote": "Combined administration of racemic citalopram (40 mg/day for 21 days) and the CYP1A2 substrate theophylline (single dose of 300 mg) did not affect the pharmacokinetics of theophylline."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 16,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "805e1900",
+     "quote": "Combined administration of racemic citalopram (40 mg) and ketoconazole (200 mg), a potent CYP3A4 inhibitor, decreased the C max and AUC of ketoconazole by 21% and 10%, respectively, and did not significantly affect the pharmacokinetics of citalopram."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 17,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "8b2def91",
+     "quote": "Combined administration of a single dose of ritonavir (600 mg), both a CYP3A4 substrate and a potent inhibitor of CYP3A4, and escitalopram (20 mg) did not affect the pharmacokinetics of either ritonavir or escitalopram."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 18,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "b9172219",
+     "quote": "Combined administration of racemic citalopram (titrated to 40 mg/day for 28 days) and the CYP3A4 substrate triazolam (single dose of 0.25 mg) did not significantly affect the pharmacokinetics of either citalopram or triazolam."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESCITALOPRAM (ESCITALOPRAM OXALATE) TABLET, FILM COATED [JUBILANT CADISTA PHARMACEUTICALS INC.]",
+     "n": 19,
+     "page": "2db02476-325f-ee47-a7e5-b5aed56c364c",
+     "qid": "6a5ad495",
+     "quote": "Administration of 40 mg/day racemic citalopram for 21 days did not affect the pharmacokinetics of warfarin, a CYP3A4 substrate."
     }
    ],
    "name": "Escitalopram"
@@ -2928,6 +3906,30 @@
      "page": "eszopiclone",
      "qid": "189c3534",
      "quote": "Cytochrome P450 (CYP) isozymes CYP3A4 and CYP2E1 are involved in the biotransformation of eszopiclone; thus, drugs that induce or inhibit these CYP isozymes may affect the metabolism of eszopiclone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESZOPICLONE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 4,
+     "page": "9dfe774a-2c7a-4e10-bedd-cde64ad28676",
+     "qid": "fd2ad0eb",
+     "quote": "In vitro studies have shown that CYP3A4 and CYP2E1 enzymes are involved in the metabolism of eszopiclone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESZOPICLONE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 5,
+     "page": "9dfe774a-2c7a-4e10-bedd-cde64ad28676",
+     "qid": "dedcdc54",
+     "quote": "Eszopiclone is metabolized by CYP3A4 and CYP2E1 via demethylation and oxidation."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ESZOPICLONE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 6,
+     "page": "9dfe774a-2c7a-4e10-bedd-cde64ad28676",
+     "qid": "c2f8b1ff",
+     "quote": "Coadministration of eszopiclone 3 mg to subjects receiving ketoconazole, a potent inhibitor of CYP3A4, 400 mg daily for 5 days, resulted in a 2.2-fold increase in exposure to eszopiclone."
     }
    ],
    "name": "Eszopiclone"
@@ -3009,6 +4011,142 @@
      "page": "flibanserin",
      "qid": "07baa507",
      "quote": "Metabolism | Extensive by liver (mainly by CYP3A4 and CYP2C19 )"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 2,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "1cf526e9",
+     "quote": "Flibanserin is primarily metabolized by CYP3A4 and, to a lesser extent, by CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 3,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "0fa33795",
+     "quote": "Based on in vitro and/or in vivo data, CYP1A2, CYP2B6, CYP2C8, CYP2C9, and CYP2D6 contribute minimally to the metabolism of flibanserin."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 4,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "58e3ff6b",
+     "quote": "Moderate CYP3A4/Moderate CYP2C9/Strong CYP2C19 Inhibitor (Fluconazole)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 5,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "bd08da59",
+     "quote": "Strong CYP3A4 Inhibitor (Ketoconazole)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 6,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "9a0e39fd",
+     "quote": "Strong CYP3A4 Inhibitor (Itraconazole)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 7,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "05cd7b64",
+     "quote": "The 200 mg itraconazole dose does not maximally inhibit the CYP3A4 enzyme [see Drug Interactions (7) ]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 8,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "c3c3462e",
+     "quote": "Moderate CYP3A4 Inhibitor (Grapefruit Juice)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 9,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "5d0b19ce",
+     "quote": "Weak CYP3A4 Inhibitor (Oral Contraceptives)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 10,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "dd9d0737",
+     "quote": "Strong CYP2D6 Inhibitor (Paroxetine)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 11,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "7f1d477a",
+     "quote": "Paroxetine is a strong CYP2D6 inhibitor."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 12,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "901691f1",
+     "quote": "Strong CYP3A4 Inducer (Rifampin)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 13,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "eb1a1716",
+     "quote": "Moderate CYP3A4 Inducer (Etravirine)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 14,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "c63a9c75",
+     "quote": "Steady state etravirine, a moderate CYP3A4 inducer, decreased flibanserin exposures by approximately 21% [see Drug Interactions (7) ] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 15,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "43614300",
+     "quote": "Itraconazole 200 mg itraconazole dose was not optimal for maximal inhibition of CYP3A4 enzyme."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 16,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "bf2f6a6c",
+     "quote": "Drugs Metabolized by CYP3A4 (Simvastatin)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 17,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "a8f5dec9",
+     "quote": "Flibanserin increased the AUC 0-inf of simvastatin, a substrate of CYP3A4, 1.3‑fold and Cmax by 1.2-fold."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ADDYI (FLIBANSERIN) TABLET, FILM COATED [SPROUT PHARMACEUTICALS, INC.]",
+     "n": 18,
+     "page": "3819daf3-e935-2c53-c527-e1d57922f394",
+     "qid": "acee55af",
+     "quote": "Drugs Metabolized by CYP2B6 (Bupropion)"
     }
    ],
    "name": "Flibanserin"
@@ -3278,6 +4416,120 @@
    ],
    "name": "Fluvoxamine"
   },
+  "fosaprepitant": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 0,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "4bafbfaa",
+     "quote": "In vitro studies using human liver microsomes indicate that aprepitant is metabolized primarily by CYP3A4 with minor metabolism by CYP1A2 and CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 1,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "e28dd73a",
+     "quote": "No metabolism by CYP2D6, CYP2C9, or CYP2E1 was detected."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 2,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "13ddd44f",
+     "quote": "Fosaprepitant, given as a single 150-mg dose, is a weak inhibitor of CYP3A4, with no evidence of inhibition or induction of CYP3A4 observed on Day 4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 3,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "1d304330",
+     "quote": "The weak inhibition of CYP3A4 continues for 2 days after single dose administration of fosaprepitant."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 4,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "cdf08616",
+     "quote": "Aprepitant is a substrate, an inhibitor, and an inducer of CYP3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 5,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "68403fdb",
+     "quote": "Aprepitant is also an inducer of CYP2C9."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 6,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "6547df42",
+     "quote": "CYP3A4 Substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 7,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "cbe1769d",
+     "quote": "CYP2C9 substrates (Warfarin, Tolbutamide):"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 8,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "862a872a",
+     "quote": "When a single 375-mg dose of oral aprepitant was administered on Day 9 of a 14-day regimen of 600 mg/day of rifampin, a strong CYP3A4 inducer, the AUC of aprepitant decreased approximately 11-fold and the mean terminal half-life decreased approximately 3-fold"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 9,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "4f22ea8b",
+     "quote": "When a single 125-mg dose of oral aprepitant was administered on Day 5 of a 10-day regimen of 400 mg/day of ketoconazole, a strong CYP3A4 inhibitor, the AUC of aprepitant increased approximately 5-fold and the mean terminal half-life of aprepitant increased approximately 3-fold"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOCINVEZ (FOSAPREPITANT DIMEGLUMINE) INJECTION [STERISCIENCE SPECIALTIES PRIVATE LIMITED]",
+     "n": 10,
+     "page": "18a60093-cec8-1b8c-e063-6394a90a8902",
+     "qid": "e482ecc2",
+     "quote": "In a study in 10 patients with mild to moderate hypertension, administration of 100 mg of fosaprepitant as an intravenous infusion with 120 mg of diltiazem, a moderate CYP3A4 inhibitor administered three times daily, resulted in a 1.5-fold increase in the aprepitant AUC and a 1.4-fold increase in the diltiazem AUC."
+    }
+   ],
+   "name": "Fosaprepitant"
+  },
+  "fosphenytoin": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "FOSPHENYTOIN SODIUM INJECTION, SOLUTION [GLENMARK PHARMACEUTICALS INC., USA]",
+     "n": 0,
+     "page": "bb38bc6a-99c7-4cda-b3f0-37f629d060cf",
+     "qid": "f6054dcb",
+     "quote": "Phenytoin derived from administration of fosphenytoin sodium is extensively metabolized in the liver by the cytochrome P450 enzyme CYP2C9 and to a lesser extent by CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "FOSPHENYTOIN SODIUM INJECTION, SOLUTION [GLENMARK PHARMACEUTICALS INC., USA]",
+     "n": 1,
+     "page": "bb38bc6a-99c7-4cda-b3f0-37f629d060cf",
+     "qid": "98986edf",
+     "quote": "Phenytoin derived from administration of fosphenytoin sodium is extensively metabolized in the liver by the cytochrome P450 enzyme CYP2C9 and to a lesser extent by CYP2C19 [see Drug Interactions (7.1 , 7.2 )] ."
+    }
+   ],
+   "name": "Fosphenytoin"
+  },
   "furosemide": {
    "candidates": [
     {
@@ -3364,6 +4616,134 @@
      "page": "galantamine",
      "qid": "e4a06e7f",
      "quote": "The CYP3A4 inhibitors ketoconazole and erythromycin increased the bioavailability of galantamine by 30% and 12%, respectively."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 9,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "d4121dc9",
+     "quote": "In vitro studies indicate that cytochrome CYP2D6 and CYP3A4 were the major cytochrome P450 isoenzymes involved in the metabolism of galantamine, and inhibitors of both pathways increase oral bioavailability of galantamine modestly."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 10,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "beca31ad",
+     "quote": "O-demethylation, mediated by CYP2D6 was greater in extensive metabolizers of CYP2D6 than in poor metabolizers."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 11,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "303aff68",
+     "quote": "In studies of oral 3 H-galantamine, unchanged galantamine and its glucuronide, accounted for most plasma radioactivity in poor and extensive CYP2D6 metabolizers."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 12,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "9bbe4028",
+     "quote": "CYP2D6 Poor Metabolizers"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 13,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "f6df0c11",
+     "quote": "Approximately 7% of the normal population has a genetic variation that leads to reduced levels of activity of CYP2D6 isozyme."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 14,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "b87ea8d4",
+     "quote": "After a single oral dose of 4 mg or 8 mg galantamine, CYP2D6 poor metabolizers demonstrated a similar C max and about 35% AUC ∞ increase of unchanged galantamine compared to extensive metabolizers."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 15,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "6976e43f",
+     "quote": "A total of 356 patients with Alzheimer’s disease enrolled in two Phase 3 studies were genotyped with respect to CYP2D6 (n=210 hetero-extensive metabolizers, 126 homo-extensive metabolizers, and 20 poor metabolizers)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 16,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "bebc0ecf",
+     "quote": "Based on in vitro studies, CYP2D6 and CYP3A4 were the major enzymes involved in the metabolism of galantamine."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 17,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "64045624",
+     "quote": "CYP2D6 was involved in the formation of O-desmethyl-galantamine, whereas CYP3A4 mediated the formation of galantamine-N-oxide."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 18,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "5dca5f1a",
+     "quote": "CYP3A4 Inhibitors:"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 19,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "f0e6307e",
+     "quote": "Ketoconazole, a strong inhibitor of CYP3A4 and an inhibitor of CYP2D6, when administered at a dose of 200 mg two times a day for 4 days, increased the AUC of galantamine by 30%."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 20,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "d50027a6",
+     "quote": "Erythromycin, a moderate inhibitor of CYP3A4, when administered at a dose of 500 mg four times a day for 4 days, affected the AUC of galantamine minimally (10% increase)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 21,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "f8ab918d",
+     "quote": "CYP2D6 Inhibitors:"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 22,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "81f7484e",
+     "quote": "A population pharmacokinetics analysis on a database of 852 patients with Alzheimer’s disease showed that the clearance of galantamine was reduced about 25 to 33% by the concurrent administration of amitriptyline (n=17), fluoxetine (n=48), fluvoxamine (n=14), and quinidine (n=7), all of which are known inhibitors of CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 23,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "e184a41c",
+     "quote": "Paroxetine, a strong inhibitor of CYP2D6, when administered at a dose of 20 mg/day for 16 days, increased the oral bioavailability of galantamine by about 40%."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "GALANTAMINE TABLET, FILM COATED [BRYANT RANCH PREPACK]",
+     "n": 24,
+     "page": "261889d3-41c8-4655-98f7-41317778e7a1",
+     "qid": "915a665f",
+     "quote": "In vitro studies show that galantamine did not inhibit the metabolic pathways catalyzed by CYP1A2, CYP2A6, CYP3A4, CYP4A, CYP2C, CYP2D6 or CYP2E1."
     }
    ],
    "name": "Galantamine"
@@ -3430,6 +4810,19 @@
     }
    ],
    "name": "Haloperidol"
+  },
+  "hydromorphone": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "HYDROMORPHONE HYDROCHLORIDE TABLET [REDPHARM DRUG]",
+     "n": 0,
+     "page": "59d88866-e1ba-9d97-e063-6394a90a7b27",
+     "qid": "24cd01f2",
+     "quote": "Hydromorphone is extensively metabolized via glucuronidation in the liver, with greater than 95% of the dose metabolized to hydromorphone-3-glucuronide along with minor amounts of 6-hydroxy reduction metabolites."
+    }
+   ],
+   "name": "Hydromorphone"
   },
   "hydroxyzine": {
    "candidates": [
@@ -3627,6 +5020,94 @@
      "page": "lacosamide",
      "qid": "0dc49179",
      "quote": "The major metabolic pathway of lacosamide is CYP2C9, CY2C19, and CYP3A4-mediated demethylation ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 1,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "c6068624",
+     "quote": "The CYP isoforms mainly responsible for the formation of the major metabolite (O-desmethyl) are CYP3A4, CYP2C9, and CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 2,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "0da68603",
+     "quote": "CYP2C19 Polymorphism"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 3,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "9075809f",
+     "quote": "There are no clinically relevant differences in the pharmacokinetics of lacosamide between CYP2C19 poor metabolizers and extensive metabolizers."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 4,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "21ea0f9a",
+     "quote": "In vitro metabolism studies indicate that lacosamide does not induce the enzyme activity of drug metabolizing cytochrome P450 isoforms CYP1A2, 2B6, 2C9, 2C19 and 3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 5,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "57fca003",
+     "quote": "Lacosamide did not inhibit CYP 1A1, 1A2, 2A6, 2B6, 2C8, 2C9, 2D6, 2E1, 3A4/5 at plasma concentrations observed in clinical studies."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 6,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "ed64f7db",
+     "quote": "In vitro data suggest that lacosamide has the potential to inhibit CYP2C19 at therapeutic concentrations."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 7,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "a6f54f14",
+     "quote": "Lacosamide is a substrate of CYP3A4, CYP2C9, and CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 8,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "cc190915",
+     "quote": "Patients with renal or hepatic impairment who are taking strong inhibitors of CYP3A4 and CYP2C9 may have increased exposure to lacosamide."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 9,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "d909d880",
+     "quote": "Omeprazole is a CYP2C19 substrate and inhibitor."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 10,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "aa129f48",
+     "quote": "The data indicated that lacosamide had little in vivo inhibitory or inducing effect on CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LACOSAMIDE SOLUTION [NOVADOZ PHARMACEUTICALS LLC]",
+     "n": 11,
+     "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+     "qid": "72030776",
+     "quote": "There was no effect of lacosamide (200 mg single dose or repeat doses of 400 mg/day given as 200 mg BID) on the pharmacokinetics of midazolam (single dose, 7.5 mg), indicating no inhibitory or inducing effects on CYP3A4."
     }
    ],
    "name": "Lacosamide"
@@ -3660,6 +5141,43 @@
    ],
    "name": "Lamotrigine"
   },
+  "lasmiditan": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "REYVOW (LASMIDITAN) TABLET [ELI LILLY AND COMPANY]",
+     "n": 0,
+     "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+     "qid": "b1e36719",
+     "quote": "MAO-A, MAO-B, flavin monooxygenase 3, CYP450 reductase, xanthine oxidase, alcohol dehydrogenase, aldehyde dehydrogenase, and aldo-keto reductases."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "REYVOW (LASMIDITAN) TABLET [ELI LILLY AND COMPANY]",
+     "n": 1,
+     "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+     "qid": "a3c71609",
+     "quote": "Lasmiditan is an in-vitro inhibitor of CYP2D6 but did not significantly inhibit the activity of other CYP450 enzymes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "REYVOW (LASMIDITAN) TABLET [ELI LILLY AND COMPANY]",
+     "n": 2,
+     "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+     "qid": "4bdf85ea",
+     "quote": "Modeling and simulation of the impact of lasmiditan on the exposure of dextromethorphan, a recognized sensitive CYP2D6 substrate, indicate that lasmiditan is unlikely to exert clinically significant inhibition of CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "REYVOW (LASMIDITAN) TABLET [ELI LILLY AND COMPANY]",
+     "n": 3,
+     "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+     "qid": "adfc2fe6",
+     "quote": "Daily dosing of lasmiditan did not alter the PK of midazolam, caffeine, or tolbutamide, which are substrates of CYP3A, CYP1A2, and CYP2C9, respectively."
+    }
+   ],
+   "name": "Lasmiditan"
+  },
   "lemborexant": {
    "candidates": [
     {
@@ -3688,6 +5206,27 @@
     }
    ],
    "name": "Lemborexant"
+  },
+  "levetiracetam": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "LEVETIRACETAM TABLET, FILM COATED [CARDINAL HEALTH 107, LLC]",
+     "n": 0,
+     "page": "0348fec4-d919-4307-ac90-35360819bc00",
+     "qid": "c4d655bf",
+     "quote": "Levetiracetam and its major metabolite, at concentrations well above C max levels achieved within the therapeutic dose range, are neither inhibitors of, nor high affinity substrates for, human liver cytochrome P450 isoforms, epoxide hydrolase or UDP-glucuronidation enzymes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LEVETIRACETAM TABLET, FILM COATED [CARDINAL HEALTH 107, LLC]",
+     "n": 1,
+     "page": "0348fec4-d919-4307-ac90-35360819bc00",
+     "qid": "369192c1",
+     "quote": "In addition, levetiracetam does not affect the in vitro glucuronidation of valproic acid."
+    }
+   ],
+   "name": "Levetiracetam"
   },
   "levomilnacipran": {
    "candidates": [
@@ -3994,6 +5533,30 @@
      "page": "lurasidone",
      "qid": "3344c22c",
      "quote": "Lurasidone is extensively metabolised by CYP3A4 leading to contraindication of both strong inhibitors as well as strong inducers of this enzyme, but has negligible affinity to other cytochrome P450 enzymes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LURASIDONE HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 7,
+     "page": "b94e9272-ed67-4af8-827a-4b8cc3b168a1",
+     "qid": "9f2c6653",
+     "quote": "Lurasidone hydrochloride is metabolized mainly via CYP3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LURASIDONE HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 8,
+     "page": "b94e9272-ed67-4af8-827a-4b8cc3b168a1",
+     "qid": "39d1127f",
+     "quote": "in vitro studies, lurasidone hydrochloride is not a substrate of CYP1A1, CYP1A2, CYP2A6, CYP4A11, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6 or CYP2E1 enzymes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "LURASIDONE HYDROCHLORIDE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 9,
+     "page": "b94e9272-ed67-4af8-827a-4b8cc3b168a1",
+     "qid": "040b5701",
+     "quote": "Because lurasidone hydrochloride is not a substrate for CYP1A2, smoking is not expected to have an effect on the pharmacokinetics of lurasidone hydrochloride."
     }
    ],
    "name": "Lurasidone"
@@ -4178,6 +5741,38 @@
      "page": "methadone",
      "qid": "ab28a8fb",
      "quote": "The main metabolic pathway involves N -demethylation by CYP3A4 in the liver and intestine to give 2-ethylidene-1,5-dimethyl-3,3-diphenylpyrrolidine (EDDP)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METHADONE HYDROCHLORIDE TABLET [AMERICAN HEALTH PACKAGING]",
+     "n": 4,
+     "page": "540edd43-165d-4257-b989-3bccc8f54afb",
+     "qid": "ab304386",
+     "quote": "Cytochrome P450 enzymes, primarily CYP3A4, CYP2B6, CYP2C19, CYP2C9 and CYP2D6, are responsible for conversion of methadone to EDDP and other inactive metabolites, which are excreted mainly in the urine."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METHADONE HYDROCHLORIDE TABLET [AMERICAN HEALTH PACKAGING]",
+     "n": 5,
+     "page": "540edd43-165d-4257-b989-3bccc8f54afb",
+     "qid": "130a097c",
+     "quote": "Methadone undergoes hepatic N-demethylation by cytochrome P450 (CYP) isoforms, principally CYP3A4, CYP2B6, CYP2C19, CYP2C9 and CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METHADONE HYDROCHLORIDE TABLET [AMERICAN HEALTH PACKAGING]",
+     "n": 6,
+     "page": "540edd43-165d-4257-b989-3bccc8f54afb",
+     "qid": "e36f81e5",
+     "quote": "Administration of methadone with other CYP3A4 inducers may result in withdrawal symptoms."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METHADONE HYDROCHLORIDE TABLET [AMERICAN HEALTH PACKAGING]",
+     "n": 7,
+     "page": "540edd43-165d-4257-b989-3bccc8f54afb",
+     "qid": "a8fd2751",
+     "quote": "Voriconazole can inhibit the activity of CYP3A4, CYP2C9, and CYP2C19."
     }
    ],
    "name": "Methadone"
@@ -4334,6 +5929,46 @@
      "page": "metoclopramide",
      "qid": "964af792",
      "quote": "CYP2D6 metabolizes metoclopramide, a reversible inhibitor, but not inactivator, of CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METOCLOPRAMIDE TABLET [APHENA PHARMA SOLUTIONS - TENNESSEE, LLC ]",
+     "n": 1,
+     "page": "595439ae-cf01-821c-e063-6294a90af16a",
+     "qid": "c8a56860",
+     "quote": "Monodeethylmetoclopramide, a major oxidative metabolite, is formed primarily by CYP2D6, an enzyme subject to genetic variability"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METOCLOPRAMIDE TABLET [APHENA PHARMA SOLUTIONS - TENNESSEE, LLC ]",
+     "n": 2,
+     "page": "595439ae-cf01-821c-e063-6294a90af16a",
+     "qid": "c974d2f7",
+     "quote": "Effect of Metoclopramide on CYP2D6 Substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METOCLOPRAMIDE TABLET [APHENA PHARMA SOLUTIONS - TENNESSEE, LLC ]",
+     "n": 3,
+     "page": "595439ae-cf01-821c-e063-6294a90af16a",
+     "qid": "4e98da65",
+     "quote": "in vitro studies suggest that metoclopramide can inhibit CYP2D6, metoclopramide is unlikely to interact with CYP2D6 substrates"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METOCLOPRAMIDE TABLET [APHENA PHARMA SOLUTIONS - TENNESSEE, LLC ]",
+     "n": 4,
+     "page": "595439ae-cf01-821c-e063-6294a90af16a",
+     "qid": "2669dfd6",
+     "quote": "Effect of CYP2D6 Inhibitors on Metoclopramide"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "METOCLOPRAMIDE TABLET [APHENA PHARMA SOLUTIONS - TENNESSEE, LLC ]",
+     "n": 5,
+     "page": "595439ae-cf01-821c-e063-6294a90af16a",
+     "qid": "88bb64ea",
+     "quote": "In healthy subjects, 20 mg of metoclopramide and 60 mg of fluoxetine (a strong CYP2D6 inhibitor) were administered, following prior exposure to 60 mg fluoxetine orally for 8 days."
     }
    ],
    "name": "Metoclopramide"
@@ -4405,6 +6040,46 @@
      "page": "mirtazapine",
      "qid": "87516304",
      "quote": "It is metabolized primarily in the liver by N-demethylation and hydroxylation via cytochrome P450 enzymes , CYP1A2 , CYP2D6 , CYP3A4 ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "MIRTAZAPINE TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+     "n": 4,
+     "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
+     "qid": "00d8e15d",
+     "quote": "In vitro data from human liver microsomes indicate that CYP2D6 and CYP1A2 are involved in the formation of the 8-hydroxy metabolite of mirtazapine, whereas CYP3A is considered to be responsible for the formation of the N-desmethyl and N-oxide metabolite."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "MIRTAZAPINE TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+     "n": 5,
+     "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
+     "qid": "7393ebc2",
+     "quote": "In healthy male subjects (n=12), when cimetidine, a weak inhibitor of CYP1A2, CYP2D6, and CYP3A4, given at 800 mg b.i.d. at steady state was coadministered with mirtazapine (30 mg daily) at steady state, the Area Under the Curve (AUC) of mirtazapine increased more than 50% [see Drug Interactions (7)]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "MIRTAZAPINE TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+     "n": 6,
+     "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
+     "qid": "26455d44",
+     "quote": "In healthy male Caucasian subjects (n=24), coadministration of the strong CYP3A4 inhibitor ketoconazole (200 mg b.i.d. for 6.5 days) increased the peak plasma levels and the AUC of a single 30 mg dose of mirtazapine by approximately 40% and 50%, respectively [see Drug Interactions (7) ]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "MIRTAZAPINE TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+     "n": 7,
+     "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
+     "qid": "4b7597d6",
+     "quote": "In healthy, CYP2D6 extensive metabolizer patients (n=32), amitriptyline (75 mg daily), at steady state, did not cause relevant changes to the pharmacokinetics of steady state mirtazapine (30 mg daily); mirtazapine also did not cause relevant changes to the pharmacokinetics of amitriptyline."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "MIRTAZAPINE TABLET, FILM COATED [A-S MEDICATION SOLUTIONS]",
+     "n": 8,
+     "page": "67e753ad-9919-416b-9e8f-aab0fa808066",
+     "qid": "083599a3",
+     "quote": "In healthy CYP2D6 extensive metabolizer subjects (n=24), mirtazapine (30 mg/day), at steady state, did not cause relevant changes in the pharmacokinetics of steady state paroxetine (40 mg/day), a CYP2D6 inhibitor."
     }
    ],
    "name": "Mirtazapine"
@@ -4591,6 +6266,35 @@
     }
    ],
    "name": "Morphine"
+  },
+  "nabilone": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "CESAMET (NABILONE) CAPSULE [BAUSCH HEALTH US LLC]",
+     "n": 0,
+     "page": "83c7ac15-ece9-47de-b83c-d575544fa449",
+     "qid": "579e4cec",
+     "quote": "In vitro P450 inhibition studies using human liver microsomes showed that nabilone did not significantly inhibit CYP1A2, 2A6, 2C19, 2D6, and 3A4 (using midazolam and nifedipine as substrates)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CESAMET (NABILONE) CAPSULE [BAUSCH HEALTH US LLC]",
+     "n": 1,
+     "page": "83c7ac15-ece9-47de-b83c-d575544fa449",
+     "qid": "3fb2eb1c",
+     "quote": "Nabilone had a weak inhibitory effect on CYP 2E1 and 3A4 (testosterone;"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "CESAMET (NABILONE) CAPSULE [BAUSCH HEALTH US LLC]",
+     "n": 2,
+     "page": "83c7ac15-ece9-47de-b83c-d575544fa449",
+     "qid": "f660254c",
+     "quote": "IC 50 > 50 µM) and had a moderate inhibitory effect on CYP2C8 and 2C9 (IC 50 > 10 µM)."
+    }
+   ],
+   "name": "Nabilone"
   },
   "nalbuphine": {
    "candidates": [
@@ -4818,6 +6522,22 @@
      "page": "olanzapine",
      "qid": "52f07027",
      "quote": "Olanzapine is metabolized by the cytochrome P450 (CYP) system; principally by isozyme 1A2 (CYP1A2) and to a lesser extent by CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "OLANZAPINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 6,
+     "page": "b7f27239-c22e-46d4-a313-50270cc19445",
+     "qid": "f491dfea",
+     "quote": "Direct glucuronidation and cytochrome P450 (CYP) mediated oxidation are the primary metabolic pathways for olanzapine."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "OLANZAPINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 7,
+     "page": "b7f27239-c22e-46d4-a313-50270cc19445",
+     "qid": "62c83917",
+     "quote": "CYP2D6 mediated oxidation appears to be a minor metabolic pathway in vivo, because the clearance of olanzapine is not reduced in subjects who are deficient in this enzyme."
     }
    ],
    "name": "Olanzapine"
@@ -4900,6 +6620,22 @@
      "page": "opicapone",
      "qid": "31c23aa3",
      "quote": "The metabolism of warfarin, a CYP2C9 substrate, is not measurably affected."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ONGENTYS (OPICAPONE) CAPSULE [AMNEAL PHARMACEUTICALS LLC]",
+     "n": 5,
+     "page": "a511a531-112e-43f8-a43f-5334b0efe979",
+     "qid": "1b010c39",
+     "quote": "Other metabolic pathways include glucuronidation, methylation (by COMT), reduction, and glutathione conjugation."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ONGENTYS (OPICAPONE) CAPSULE [AMNEAL PHARMACEUTICALS LLC]",
+     "n": 6,
+     "page": "a511a531-112e-43f8-a43f-5334b0efe979",
+     "qid": "40d85aa3",
+     "quote": "S-warfarin (index substrate of CYP2C9), R-Warfarin (substrate of CYP1A2 and CYP3A4), or repaglinide (index substrate of CYP2C8 and OATP1B1)."
     }
    ],
    "name": "Opicapone"
@@ -5121,6 +6857,35 @@
    ],
    "name": "Oxymorphone"
   },
+  "paliperidone": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "PALIPERIDONE TABLET, EXTENDED RELEASE [AJANTA PHARMA USA INC.]",
+     "n": 0,
+     "page": "71985eb4-07df-41c9-8b9a-85f39e92b7d0",
+     "qid": "0316a5b9",
+     "quote": "Although in vitro studies suggested a role for CYP2D6 and CYP3A4 in the metabolism of paliperidone, in vivo results indicate that these isozymes play a limited role in the overall elimination of paliperidone [see Drug Interactions ( 7 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PALIPERIDONE TABLET, EXTENDED RELEASE [AJANTA PHARMA USA INC.]",
+     "n": 1,
+     "page": "71985eb4-07df-41c9-8b9a-85f39e92b7d0",
+     "qid": "21756f9c",
+     "quote": "Population pharmacokinetic analyses found no difference in exposure or clearance of paliperidone between extensive metabolizers and poor metabolizers of CYP2D6 substrates."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PALIPERIDONE TABLET, EXTENDED RELEASE [AJANTA PHARMA USA INC.]",
+     "n": 2,
+     "page": "71985eb4-07df-41c9-8b9a-85f39e92b7d0",
+     "qid": "cc7bffd4",
+     "quote": "Based on in vitro studies utilizing human liver enzymes, paliperidone is not a substrate for CYP1A2; smoking should, therefore, not have an effect on the pharmacokinetics of paliperidone."
+    }
+   ],
+   "name": "Paliperidone"
+  },
   "palonosetron": {
    "candidates": [
     {
@@ -5138,6 +6903,166 @@
      "page": "palonosetron",
      "qid": "4f9a8f61",
      "quote": "40% of the substance are eliminated in the unchanged form, and a further 45–50% are metabolized by the liver enzyme CYP2D6 and to a lesser extent by CYP3A4 and CYP1A2 ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 2,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "cf888571",
+     "quote": "Metabolism is mediated primarily by CYP3A4 and to a lesser extent by CYP2C9 and CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 3,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "a42051de",
+     "quote": "In vitro metabolism studies have suggested that CYP2D6 and to a lesser extent CYP3A4 and CYP1A2 are involved in the metabolism of palonosetron."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 4,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "f2c2aee6",
+     "quote": "However, clinical pharmacokinetic parameters such as C max , AUC inf , CL, CL R , V z and t 1/2 are not significantly different between poor and extensive metabolizers of CYP2D6 substrates."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 5,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "907c7e9a",
+     "quote": "CYP3A4"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 6,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "ee9a09e0",
+     "quote": "In vitro studies have shown that netupitant and its metabolite M1 are inhibitors of CYP3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 7,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "637547e1",
+     "quote": "An in vivo study has confirmed that netupitant is a moderate inhibitor of CYP3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 8,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "5d91777c",
+     "quote": "In healthy subjects, the oral administration of a single AKYNZEO capsule with the CYP3A4 substrate dexamethasone (12 mg on day 1 followed by once-a-day administrations of 8 mg on days 2, 3, 4, 6, 8 and 10), increased the plasma concentrations of dexamethasone for 6 days (Table 12)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 9,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "e3c943f9",
+     "quote": "Effect of a Single Dose of Oral AKYNZEO (Day 1) on the Systemic Exposure of a Co-administered CYP3A4 Substrate (Dexamethasone) in Healthy Subjects"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 10,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "50b70af4",
+     "quote": "Effect of a Single 235 mg Dose of Intravenous Fosnetupitant (Day 1) on the Systemic Exposure of a Co-administered CYP3A4 Substrate (Dexamethasone) in Healthy Subjects"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 11,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "8ca3ed52",
+     "quote": "Systemic exposure to intravenously administered chemotherapeutic agents that are metabolized by CYP3A4 was higher when AKYNZEO capsules was co-administered in cancer patients than when palonosetron alone was co-administered (see Table 14)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 12,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "4f7512eb",
+     "quote": "Effect of a Single Dose of Oral AKYNZEO on the Systemic Exposure of Co-administered Chemotherapy Agents Metabolized by CYP3A4 in Patients with Cancer"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 13,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "0a81c2c0",
+     "quote": "Based on the in vitro studies, netupitant, and its metabolites are unlikely to have in vivo drug-drug interaction via inhibition of CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, and CYP2D6 at the clinical dose of oral AKYNZEO."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 14,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "050a124d",
+     "quote": "Netupitant and its metabolites, M1, M2 and M3, are not inducers of CYP1A2, CYP2B6, CYP2C9, CYP2C19 and CYP3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 15,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "3bbba874",
+     "quote": "vitro studies, palonosetron did not inhibit CYP1A2, CYP2A6, CYP2B6, CYP2C9, CYP2D6, CYP2E1 and CYP3A4/5 or induce CYP1A2, CYP2D6 or CYP3A4/5."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 16,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "f1e82aac",
+     "quote": "CYP2C19 was not investigated."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 17,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "ed3baace",
+     "quote": "Netupitant and palonosetron are CYP3A4 substrates."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 18,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "0f411260",
+     "quote": "Co-administration of strong CYP3A4 inhibitors, such as ketoconazole, or strong CYP3A4 inducers, such as rifampin, with a single oral administration of AKYNZEO capsules affects with clinical significance the exposure to netupitant but not to palonosetron (Table 15)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 19,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "993bd698",
+     "quote": "Change in Systemic Exposure to Netupitant and Palonosetrona When a Single Dose of AKYNZEO is Co‑Administered with Either a CYP3A4 Inhibitor or a CYP3A4 Inducer in Healthy Subjects"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 20,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "80058dcc",
+     "quote": "Strong CYP3A4 Inhibitor"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [PHARMACOSMOS THERAPEUTICS INC.]",
+     "n": 21,
+     "page": "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+     "qid": "4ce5f002",
+     "quote": "Strong CYP3A4 Inducer"
     }
    ],
    "name": "Palonosetron"
@@ -5249,6 +7174,86 @@
      "page": "perampanel",
      "qid": "fb2b11f0",
      "quote": "Its primary route of metabolism is by CYP3A4 ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 2,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "059f2f7f",
+     "quote": "The pharmacokinetics of perampanel are similar when used as monotherapy or as adjunctive therapy for the treatment of partial-onset seizures (in the absence of concomitant moderate or strong CYP3A4 inducers)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 3,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "a0e34127",
+     "quote": "Perampanel is extensively metabolized via primary oxidation and sequential glucuronidation."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 4,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "b46da670",
+     "quote": "Oxidative metabolism is primarily mediated by CYP3A4/5 and to a lesser extent by CYP1A2 and CYP2B6, based on results of in vitro studies using recombinant human CYPs and human liver microsomes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 5,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "8cb2ae27",
+     "quote": "In human liver microsomes, perampanel at a concentration of 30 μmol/L, about 10 fold the steady state C max at a 12 mg dose, had a weak inhibitory effect on CYP2C8, CYP3A4, UGT1A9, and UGT2B7."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 6,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "1b5de429",
+     "quote": "Perampanel did not inhibit CYP1A2, CYP2A6, CYP2B6, CYP2C9, CYP2C19, CYP2D6, CYP2E1, UGT1A1, UGT1A4, and UGT1A6 up to a concentration of 30 μmol/L."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 7,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "7faef0b1",
+     "quote": "Compared with positive controls (including phenobarbital and rifampin), perampanel was found to weakly induce CYP2B6 (30 μmol/L) and CYP3A4/5 (≥3 μmol/L) in cultured human hepatocytes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 8,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "7e7e252c",
+     "quote": "Perampanel also induced UGT1A1 (≥3 μmol/L) and UGT1A4 (30 μmol/L)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 9,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "9e56d432",
+     "quote": "Perampanel did not induce CYP1A2 at concentrations up to 30 μmol/L."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 10,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "2c95ee0e",
+     "quote": "Coadministration of single 1 mg dose of perampanel tablet with 400 mg once daily doses of ketoconazole, a strong CYP3A4 inhibitor, for 8 days in healthy subjects prolonged perampanel t 1/2 by 15% (67.8 vs."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERAMPANEL TABLET, FILM COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 11,
+     "page": "bc8f7cf2-c19c-4235-859f-9ff1dd21908e",
+     "qid": "89eb6bd3",
+     "quote": "Perampanel administered as 6 mg tablet once daily doses for 20 days decreased AUC 0-inf and C max of midazolam (a CYP3A4 substrate) by 13% and 15%, respectively, in healthy subjects."
     }
    ],
    "name": "Perampanel"
@@ -5265,6 +7270,27 @@
     }
    ],
    "name": "Perospirone"
+  },
+  "perphenazine": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "PERPHENAZINE TABLET, FILM COATED [PAR HEALTH USA, LLC]",
+     "n": 0,
+     "page": "5fbfe9da-26e8-4705-98f3-42acd3d7b439",
+     "qid": "56ffe632",
+     "quote": "Perphenazine is extensively metabolized in the liver to a number of metabolites by sulfoxidation, hydroxylation, dealkylation, and glucuronidation."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "PERPHENAZINE TABLET, FILM COATED [PAR HEALTH USA, LLC]",
+     "n": 1,
+     "page": "5fbfe9da-26e8-4705-98f3-42acd3d7b439",
+     "qid": "2166365a",
+     "quote": "The pharmacokinetics of perphenazine covary with the hydroxylation of debrisoquine which is mediated by cytochrome P450 2D6 (CYP 2D6) and thus is subject to genetic polymorphism—i.e., 7% to 10% of Caucasians and a low percentage of Asians have little or no activity and are called “poor metabolizers.” Poor metabolizers of CYP 2D6 will metabolize perphenazine more slowly and will experience higher concentrations compared with normal or “extensive” metabolizers."
+    }
+   ],
+   "name": "Perphenazine"
   },
   "pethidine": {
    "candidates": [
@@ -5346,6 +7372,22 @@
      "page": "phenytoin",
      "qid": "c527ab6a",
      "quote": "Phenytoin is an inducer of the CYP3A4 and CYP2C9 families of the P450 enzyme responsible for the liver's degradation of various drugs."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EXTENDED PHENYTOIN SODIUM (PHENYTOIN SODIUM) CAPSULE [REMEDYREPACK INC.]",
+     "n": 3,
+     "page": "363cd347-d25e-42b9-9ce7-30642f3cb353",
+     "qid": "cf1da798",
+     "quote": "Phenytoin is primarily metabolized by the hepatic cytochrome P450 enzyme CYP2C9 and to a lesser extent by CYP2C19."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "EXTENDED PHENYTOIN SODIUM (PHENYTOIN SODIUM) CAPSULE [REMEDYREPACK INC.]",
+     "n": 4,
+     "page": "363cd347-d25e-42b9-9ce7-30642f3cb353",
+     "qid": "b828f087",
+     "quote": "Unusually high levels result from liver disease, variant CYP2C9 and CYP2C19 alleles, or drug interactions which result in metabolic interference."
     }
    ],
    "name": "Phenytoin"
@@ -5803,6 +7845,14 @@
      "page": 706,
      "qid": "4a4ef769",
      "quote": "Metabolized in part by CYP3A4"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "QUAZEPAM TABLET [ATLAND PHARMACEUTICALS, LLC]",
+     "n": 1,
+     "page": "f7d63f3f-5303-48ab-bce2-35fd62c45799",
+     "qid": "a9d3c681",
+     "quote": "Bupropion (a CYP2B6 substrate):"
     }
    ],
    "name": "Quazepam"
@@ -6046,9 +8096,86 @@
      "page": "risperidone",
      "qid": "7eec5a35",
      "quote": "- CYP2D6 inhibitors, such as the SSRI medications fluoxetine and paroxetine, may increase plasma levels of risperidone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RISPERIDONE TABLET [REMEDYREPACK INC.]",
+     "n": 3,
+     "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+     "qid": "6289beca",
+     "quote": "The main metabolic pathway is through hydroxylation of risperidone to 9-hydroxyrisperidone by the enzyme, CYP 2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RISPERIDONE TABLET [REMEDYREPACK INC.]",
+     "n": 4,
+     "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+     "qid": "a0f5dc3a",
+     "quote": "CYP 2D6, also called debrisoquin hydroxylase, is the enzyme responsible for metabolism of many neuroleptics, antidepressants, antiarrhythmics, and other drugs."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RISPERIDONE TABLET [REMEDYREPACK INC.]",
+     "n": 5,
+     "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+     "qid": "9308c602",
+     "quote": "CYP 2D6 is subject to genetic polymorphism (about 6%-8% of Caucasians, and a very low percentage of Asians, have little or no activity and are \"poor metabolizers\") and to inhibition by a variety of substrates and some non-substrates, notably quinidine."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RISPERIDONE TABLET [REMEDYREPACK INC.]",
+     "n": 6,
+     "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+     "qid": "ffd55490",
+     "quote": "Extensive CYP 2D6 metabolizers convert risperidone rapidly into 9-hydroxyrisperidone, whereas poor CYP 2D6 metabolizers convert it much more slowly."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RISPERIDONE TABLET [REMEDYREPACK INC.]",
+     "n": 7,
+     "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+     "qid": "01b4755e",
+     "quote": "First, inhibitors of CYP 2D6 interfere with conversion of risperidone to 9-hydroxyrisperidone"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RISPERIDONE TABLET [REMEDYREPACK INC.]",
+     "n": 8,
+     "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+     "qid": "eb093412",
+     "quote": "It would also be possible for risperidone to interfere with metabolism of other drugs metabolized by CYP 2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RISPERIDONE TABLET [REMEDYREPACK INC.]",
+     "n": 9,
+     "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+     "qid": "6d3e4bef",
+     "quote": "In vitro studies indicate that risperidone is a relatively weak inhibitor of CYP 2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RISPERIDONE TABLET [REMEDYREPACK INC.]",
+     "n": 10,
+     "page": "3261e8cf-cc6e-4011-9246-aee623ad8971",
+     "qid": "4a1527b3",
+     "quote": "In drug interaction studies, risperidone did not significantly affect the pharmacokinetics of donepezil and galantamine, which are metabolized by CYP 2D6."
     }
    ],
    "name": "Risperidone"
+  },
+  "rivastigmine": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "RIVASTIGMINE TARTRATE CAPSULE [AMERICAN HEALTH PACKAGING]",
+     "n": 0,
+     "page": "52781229-ee82-43f9-a113-4419a611978d",
+     "qid": "74aa268b",
+     "quote": "CYP1A2, CYP2D6, CYP3A4/5, CYP2E1, CYP2C9, CYP2C8, CYP2C19, or CYP2B6."
+    }
+   ],
+   "name": "Rivastigmine"
   },
   "ropinirole": {
    "candidates": [
@@ -6083,9 +8210,147 @@
      "page": "ropinirole",
      "qid": "8db3cf5b",
      "quote": "At doses greater than 24 mg, CYP2D6 may be inhibited, although this has been tested only in vitro ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ROPINIROLE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 4,
+     "page": "cdc63b7a-062a-4519-a63e-e48a356f641c",
+     "qid": "230399be",
+     "quote": "In vitro studies indicate that the major cytochrome P450 enzyme involved in the metabolism of ropinirole is CYP1A2, an enzyme known to be induced by smoking and omeprazole and inhibited by, for example, fluvoxamine, mexiletine, and the older fluoroquinolones such as ciprofloxacin and norfloxacin."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ROPINIROLE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 5,
+     "page": "cdc63b7a-062a-4519-a63e-e48a356f641c",
+     "qid": "24c1f8f4",
+     "quote": "Administration of theophylline (300 mg twice daily), a substrate of CYP1A2, did not alter the steadystate pharmacokinetics of ropinirole (2 mg 3 times daily) in 12 patients with Parkinson’s disease."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ROPINIROLE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 6,
+     "page": "cdc63b7a-062a-4519-a63e-e48a356f641c",
+     "qid": "25387cd4",
+     "quote": "Coadministration of ciprofloxacin (500 mg twice daily), an inhibitor of CYP1A2, with ropinirole (2 mg 3 times daily) increased ropinirole AUC by 84% on average and Cmax by 60% (n = 12 patients)."
     }
    ],
    "name": "Ropinirole"
+  },
+  "rotigotine": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "NEUPRO (ROTIGOTINE) PATCH, EXTENDED RELEASE NEUPRO (ROTIGOTINE) KIT [UCB, INC.]",
+     "n": 0,
+     "page": "939e28c5-f3a9-42c0-9a2d-8d471d82a6e0",
+     "qid": "c78e13ac",
+     "quote": "Rotigotine, the 5-O-glucuronide and its desalkyl and monohydroxy metabolites were analyzed for interactions with the human CYP isoenzymes CYP1A2, CYP2C9, CYP2C19, CYP2D6, and CYP3A4"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "NEUPRO (ROTIGOTINE) PATCH, EXTENDED RELEASE NEUPRO (ROTIGOTINE) KIT [UCB, INC.]",
+     "n": 1,
+     "page": "939e28c5-f3a9-42c0-9a2d-8d471d82a6e0",
+     "qid": "47fc253d",
+     "quote": "Based on these results, no risk for inhibition of CYP1A2, CYP2C9, and CYP3A4 catalyzed metabolism of other drugs is predicted at therapeutic rotigotine concentrations."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "NEUPRO (ROTIGOTINE) PATCH, EXTENDED RELEASE NEUPRO (ROTIGOTINE) KIT [UCB, INC.]",
+     "n": 2,
+     "page": "939e28c5-f3a9-42c0-9a2d-8d471d82a6e0",
+     "qid": "2daa8735",
+     "quote": "There is a low risk of inhibition of CYP2C19 and CYP2D6 catalyzed metabolism of other drugs at therapeutic concentrations."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "NEUPRO (ROTIGOTINE) PATCH, EXTENDED RELEASE NEUPRO (ROTIGOTINE) KIT [UCB, INC.]",
+     "n": 3,
+     "page": "939e28c5-f3a9-42c0-9a2d-8d471d82a6e0",
+     "qid": "9a8423d1",
+     "quote": "in vitro , there was no indication for induction of CYP1A2, CYP2B6, CYP2C9, CYP2C19, and CYP3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "NEUPRO (ROTIGOTINE) PATCH, EXTENDED RELEASE NEUPRO (ROTIGOTINE) KIT [UCB, INC.]",
+     "n": 4,
+     "page": "939e28c5-f3a9-42c0-9a2d-8d471d82a6e0",
+     "qid": "7d5d4104",
+     "quote": "Rotigotine is metabolized by multiple sulfotransferases and two UDP-glucuronosyltransferases (UGT1A9 and UGT2B15)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "NEUPRO (ROTIGOTINE) PATCH, EXTENDED RELEASE NEUPRO (ROTIGOTINE) KIT [UCB, INC.]",
+     "n": 5,
+     "page": "939e28c5-f3a9-42c0-9a2d-8d471d82a6e0",
+     "qid": "a49f4442",
+     "quote": "Co-administration of rotigotine (up to 4 mg/24 hours) with cimetidine (400 mg twice daily), an inhibitor of CYP1A2, CYP2C19, CYP2D6, and CYP3A4, did not alter the steady-state pharmacokinetics of rotigotine in healthy subjects."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "NEUPRO (ROTIGOTINE) PATCH, EXTENDED RELEASE NEUPRO (ROTIGOTINE) KIT [UCB, INC.]",
+     "n": 6,
+     "page": "939e28c5-f3a9-42c0-9a2d-8d471d82a6e0",
+     "qid": "30fe0e22",
+     "quote": "Co-administration of the CYP2C19 selective inhibitor omeprazole (40 mg/day) had no effect on the steady-state pharmacokinetics of rotigotine (4 mg/24 hours)."
+    }
+   ],
+   "name": "Rotigotine"
+  },
+  "rufinamide": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "RUFINAMIDE SUSPENSION [BIONPHARMA INC.]",
+     "n": 0,
+     "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+     "qid": "bdeac3b8",
+     "quote": "Rufinamide is a weak inhibitor of CYP 2E1."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RUFINAMIDE SUSPENSION [BIONPHARMA INC.]",
+     "n": 1,
+     "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+     "qid": "386a0d9f",
+     "quote": "Rufinamide is a weak inducer of CYP 3A4 enzymes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RUFINAMIDE SUSPENSION [BIONPHARMA INC.]",
+     "n": 2,
+     "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+     "qid": "93e9558a",
+     "quote": "in vitro studies, rufinamide shows little or no inhibition of most cytochrome P450 enzymes at clinically relevant concentrations, with weak inhibition of CYP 2E1."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RUFINAMIDE SUSPENSION [BIONPHARMA INC.]",
+     "n": 3,
+     "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+     "qid": "93a86440",
+     "quote": "Drugs that are substrates of CYP 2E1 (e.g., chlorzoxazone) may have increased plasma levels in the presence of rufinamide, but this has not been studied."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RUFINAMIDE SUSPENSION [BIONPHARMA INC.]",
+     "n": 4,
+     "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+     "qid": "0df9ebe3",
+     "quote": "in vivo drug interaction studies with triazolam and oral contraceptives, rufinamide is a weak inducer of the CYP 3A4 enzyme and can decrease exposure of drugs that are substrates of CYP 3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "RUFINAMIDE SUSPENSION [BIONPHARMA INC.]",
+     "n": 5,
+     "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+     "qid": "04bfc9c0",
+     "quote": "max of triazolam, a CYP 3A4 substrate."
+    }
+   ],
+   "name": "Rufinamide"
   },
   "safinamide": {
    "candidates": [
@@ -6449,6 +8714,62 @@
      "page": "sertraline",
      "qid": "23f2ce89",
      "quote": "In contrast, CYP2B6 poor metabolizers have 1.6-fold higher levels of sertraline and intermediate metabolizers have 1.2-fold higher levels."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SERTRALINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 17,
+     "page": "7efc1dd5-8671-4bed-9c16-ef6b9f36afc4",
+     "qid": "3a0af073",
+     "quote": "Drugs Metabolized by CYP2D6"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SERTRALINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 18,
+     "page": "7efc1dd5-8671-4bed-9c16-ef6b9f36afc4",
+     "qid": "21e8ac02",
+     "quote": "Many antidepressant drugs (e.g., SSRIs, including sertraline hydrochloride, and most tricyclic antidepressant drugs) inhibit the biochemical activity of the drug metabolizing isozyme CYP2D6 (debrisoquin hydroxylase), and, thus, may increase the plasma concentrations of co-administered drugs that are metabolized by CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SERTRALINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 19,
+     "page": "7efc1dd5-8671-4bed-9c16-ef6b9f36afc4",
+     "qid": "b5e90b23",
+     "quote": "The drugs for which this potential interaction is of greatest concern are those metabolized primarily by CYP2D6 and that have a narrow therapeutic index (e.g., tricyclic antidepressant drugs and the Type 1C antiarrhythmics propafenone and flecainide)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SERTRALINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 20,
+     "page": "7efc1dd5-8671-4bed-9c16-ef6b9f36afc4",
+     "qid": "c7a2b204",
+     "quote": "The extent to which this interaction is an important clinical problem depends on the extent of the inhibition of CYP2D6 by the antidepressant and the therapeutic index of the co-administered drug."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SERTRALINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 21,
+     "page": "7efc1dd5-8671-4bed-9c16-ef6b9f36afc4",
+     "qid": "3336795d",
+     "quote": "Drugs Metabolized by CYP3A4"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SERTRALINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 22,
+     "page": "7efc1dd5-8671-4bed-9c16-ef6b9f36afc4",
+     "qid": "08ef977e",
+     "quote": "In three separate in vivo interaction studies, sertraline hydrochloride was co-administered with CYP3A4 substrates, terfenadine, carbamazepine, or cisapride under steady-state conditions."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SERTRALINE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 23,
+     "page": "7efc1dd5-8671-4bed-9c16-ef6b9f36afc4",
+     "qid": "ea9d8707",
+     "quote": "These data indicate that sertraline hydrochloride's extent of inhibition of CYP3A4 activity is not likely to be of clinical significance."
     }
    ],
    "name": "Sertraline"
@@ -6520,6 +8841,110 @@
      "page": "sildenafil",
      "qid": "6cd404ad",
      "quote": "Sildenafil is broken down in the liver by hepatic metabolism using cytochrome p450 enzymes, mainly CYP450 3A4 (major route), but also by CYP2C9 (minor route) hepatic isoenzymes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 3,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "4d326866",
+     "quote": "It is eliminated predominantly by hepatic metabolism (mainly CYP3A4) and is converted to an active metabolite with properties similar to the parent, sildenafil."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 4,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "81377da4",
+     "quote": "Sildenafil is cleared predominantly by the CYP3A4 (major route) and CYP2C9 (minor route) hepatic microsomal isoenzymes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 5,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "b6523e44",
+     "quote": "Sildenafil metabolism is principally mediated by CYP3A4 (major route) and CYP2C9 (minor route)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 6,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "6a2f91a6",
+     "quote": "The concomitant use of erythromycin or strong CYP3A4 inhibitors (e.g., saquinavir, ketoconazole, itraconazole) as well as the nonspecific CYP inhibitor, cimetidine, is associated with increased plasma levels of sildenafil [see Dosage and Administration (2.4)]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 7,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "1f5ebc2b",
+     "quote": "When a single 100 mg dose of sildenafil tablets were administered with erythromycin, a moderate CYP3A4 inhibitor, at steady state (500 mg bid for 5 days), there was a 160% increase in sildenafil C max and a 182% increase in sildenafil AUC."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 8,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "7c7fd015",
+     "quote": "In addition, in a study performed in healthy male volunteers, co-administration of the HIV protease inhibitor saquinavir, also a CYP3A4 inhibitor, at steady state (1200 mg tid) with sildenafil tablets (100 mg single dose) resulted in a 140% increase in sildenafil C max and a 210% increase in sildenafil AUC."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 9,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "04145445",
+     "quote": "A stronger CYP3A4 inhibitor such as ketoconazole or itraconazole could be expected to have greater effect than that seen with saquinavir."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 10,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "7fdcd962",
+     "quote": "Population pharmacokinetic data from patients in clinical trials also indicated a reduction in sildenafil clearance when it was co- administered with CYP3A4 inhibitors (such as ketoconazole, erythromycin, or cimetidine) [see Dosage and Administration (2.4) and Drug Interactions (7.4)]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 11,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "be0ec558",
+     "quote": "In a study of healthy male volunteers, co-administration of sildenafil at steady state (80 mg t.i.d.) with endothelin receptor antagonist bosentan (a moderate inducer of CYP3A4, CYP2C9 and possibly of CYP2C19) at steady state (125 mg b.i.d.) resulted in a 63% decrease of sildenafil AUC and a 55% decrease in sildenafil C max ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 12,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "b5d0a9bc",
+     "quote": "Concomitant administration of strong CYP3A4 inducers, such as rifampin, is expected to cause greater decreases in plasma levels of sildenafil."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 13,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "edbebd11",
+     "quote": "Pharmacokinetic data from patients in clinical trials showed no effect on sildenafil pharmacokinetics of CYP2C9 inhibitors (such as tolbutamide, warfarin), CYP2D6 inhibitors (such as selective serotonin reuptake inhibitors, tricyclic antidepressants), thiazide and related diuretics, ACE inhibitors, and calcium channel blockers."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 14,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "886a2cd0",
+     "quote": "No significant interactions were shown with tolbutamide (250 mg) or warfarin (40 mg), both of which are metabolized by CYP2C9."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "SILDENAFIL TABLET, FILM COATED [PREFERRED PHARMACEUTICALS, INC.]",
+     "n": 15,
+     "page": "174ef537-e3e6-42bd-a478-47b930ddc761",
+     "qid": "90813e38",
+     "quote": "In a study of healthy male volunteers, sildenafil (100 mg) did not affect the steady state pharmacokinetics of the HIV protease inhibitors, saquinavir and ritonavir, both of which are CYP3A4 substrates."
     }
    ],
    "name": "Sildenafil"
@@ -6658,6 +9083,22 @@
      "page": "tapentadol",
      "qid": "1e022b14",
      "quote": "Tapentadol is partially metabolized by the hepatic enzymes CYP2C9, CYP2C19, and CYP2D6 so it innately has interactions with drugs that enhance or repress the activity/expression of one or more of these enzymes, as well as with substrates of these enzymes (due to competition for the enzyme); some enzyme mediators/substrates require dosing adjustments to one or both medications."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TAPENTADOL HYDROCHLORIDE TABLET, FILM COATED [AVKARE]",
+     "n": 4,
+     "page": "5b769a76-5ca5-b2e9-e063-6394a90a1b1b",
+     "qid": "34af3d9a",
+     "quote": "Tapentadol is additionally metabolized to N-desmethyl tapentadol (13%) by CYP2C9 and CYP2C19 and to hydroxy tapentadol (2%) by CYP2D6, which are further metabolized by conjugation."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TAPENTADOL HYDROCHLORIDE TABLET, FILM COATED [AVKARE]",
+     "n": 5,
+     "page": "5b769a76-5ca5-b2e9-e063-6394a90a1b1b",
+     "qid": "8889b44e",
+     "quote": "Tapentadol is mainly metabolized by Phase 2 glucuronidation, a high capacity/low affinity system; therefore, clinically relevant interactions caused by Phase 2 metabolism are unlikely to occur."
     }
    ],
    "name": "Tapentadol"
@@ -6679,6 +9120,110 @@
      "page": "tasimelteon",
      "qid": "01955aba",
      "quote": "Metabolism | extensive liver, primarily CYP1A2 and CYP3A4 -mediated"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 2,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "919f8690",
+     "quote": "CYP1A2 and CYP3A4 are the major isozymes involved in the metabolism of tasimelteon."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 3,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "a3d1efac",
+     "quote": "Phenolic glucuronidation is the major phase II metabolic route."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 4,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "2531b6b5",
+     "quote": "Smokers (smoking is a moderate CYP1A2 inducer)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 5,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "5b24dad0",
+     "quote": "No potential drug interactions were identified in in vitro studies with CYP inducers or inhibitors of CYP1A1, CYP1A2, CYP2B6, CYP2C9/2C19, CYP2E1, CYP2D6, and transporters including P-glycoprotein, OATP1B1, OATP1B3, OCT2, OAT1, and OAT3."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 6,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "a3835982",
+     "quote": "Drugs that inhibit CYP1A2 and CYP3A4 are expected to alter the metabolism of tasimelteon."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 7,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "7086ccde",
+     "quote": "Fluvoxamine (strong CYP1A2 inhibitor): the AUC 0-inf and C max of tasimelteon increased by 7-fold and 2-fold, respectively, when coadministered with fluvoxamine 50 mg (after 6 days of fluvoxamine 50 mg per day) [see Drug Interactions ( 7.1 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 8,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "d29b8dc7",
+     "quote": "Ketoconazole (strong CYP3A4 inhibitor): tasimelteon exposure increased by approximately 50% when coadministered with ketoconazole 400 mg (after 5 days of ketoconazole 400 mg per day) [see Drug Interactions ( 7.2 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 9,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "b6f6f02e",
+     "quote": "Rifampin (strong CYP3A4 and moderate CYP2C19 inducer): the exposure of tasimelteon decreased by approximately 90% when coadministered with rifampin 600 mg (after 11 days of rifampin 600 mg per day)."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 10,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "c3eff739",
+     "quote": "Efficacy may be reduced when tasimelteon is used in combination with strong CYP3A4 inducers, such as rifampin [see Drug Interactions ( 7.2 )] ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 11,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "0b5c1c11",
+     "quote": "Midazolam (CYP3A4 substrate):"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 12,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "8fe3f405",
+     "quote": "This indicates there is no induction of CYP3A4 by tasimelteon at this dose."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 13,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "b471e9ab",
+     "quote": "Rosiglitazone (CYP2C8 substrate):"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TASIMELTEON CAPSULE, GELATIN COATED [TEVA PHARMACEUTICALS, INC.]",
+     "n": 14,
+     "page": "ce5a2fa3-ed54-422d-96c2-1821496eb32f",
+     "qid": "5f06b44b",
+     "quote": "This indicates that there is no induction of CYP2C8 by tasimelteon at this dose."
     }
    ],
    "name": "Tasimelteon"
@@ -6705,6 +9250,14 @@
      "page": "tetrabenazine",
      "qid": "bd7bd349",
      "quote": "Metabolism | Liver ( CYP2D6 -mediated)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TETRABENAZINE TABLET [OCEANSIDE PHARMACEUTICALS]",
+     "n": 1,
+     "page": "5867189c-17bd-4e70-a079-c4730f9950d1",
+     "qid": "12251a0c",
+     "quote": "After single oral doses ranging from 12.5 to 50 mg, plasma concentrations of tetrabenazine are generally below the limit of detection because of the rapid and extensive hepatic metabolism of tetrabenazine by carbonyl reductase to the active metabolites α-HTBZ and β-HTBZ. α-HTBZ and β-HTBZ are metabolized principally by CYP2D6."
     }
    ],
    "name": "Tetrabenazine"
@@ -6877,6 +9430,38 @@
      "page": "tizanidine",
      "qid": "63efd676",
      "quote": "Strong CYP3A4 inhibitors such as fluvoxamine and ciprofloxacin can increase tizanidine exposure by 10- to 33-fold, indicating the key involvement of CYP1A2 in the metabolism of the drug."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TIZANIDINE TABLET [DR. REDDY'S LABORATORIES LIMITED]",
+     "n": 7,
+     "page": "a42f3479-f2c2-8214-d547-c5cae9bfed1e",
+     "qid": "01dbd08f",
+     "quote": "The primary cytochrome P450 isoenzyme involved in tizanidine metabolism is CYP1A2."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TIZANIDINE TABLET [DR. REDDY'S LABORATORIES LIMITED]",
+     "n": 8,
+     "page": "a42f3479-f2c2-8214-d547-c5cae9bfed1e",
+     "qid": "39561ed1",
+     "quote": "CYP1A2 Inhibitors"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TIZANIDINE TABLET [DR. REDDY'S LABORATORIES LIMITED]",
+     "n": 9,
+     "page": "a42f3479-f2c2-8214-d547-c5cae9bfed1e",
+     "qid": "1087784f",
+     "quote": "The effects of coadministration of fluvoxamine or ciprofloxacin, both strong CYP1A2 inhibitors, on the pharmacokinetics of a single 4 mg dose of tizanidine hydrochloride was studied in 10 healthy subjects."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TIZANIDINE TABLET [DR. REDDY'S LABORATORIES LIMITED]",
+     "n": 10,
+     "page": "a42f3479-f2c2-8214-d547-c5cae9bfed1e",
+     "qid": "189a0c25",
+     "quote": "There have been no clinical studies evaluating the effects of other CYP1A2 inhibitors on tizanidine [see Drug Interactions (7.2)] ."
     }
    ],
    "name": "Tizanidine"
@@ -6948,6 +9533,30 @@
      "page": "topiramate",
      "qid": "60af4dc6",
      "quote": "The remainder is extensively metabolized by hydroxylation , hydrolysis , and glucuronidation ."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TOPIRAMATE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 3,
+     "page": "3f99b26b-79b9-4efb-aa2c-2868e1e126c8",
+     "qid": "432af083",
+     "quote": "The metabolites are formed via hydroxylation, hydrolysis, and glucuronidation."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TOPIRAMATE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 4,
+     "page": "3f99b26b-79b9-4efb-aa2c-2868e1e126c8",
+     "qid": "a28e8329",
+     "quote": "In vitro studies indicate that topiramate does not inhibit CYP1A2, CYP2A6, CYP2B6, CYP2C9, CYP2D6, CYP2E1, or CYP3A4/5 isozymes."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TOPIRAMATE TABLET, FILM COATED [REMEDYREPACK INC.]",
+     "n": 5,
+     "page": "3f99b26b-79b9-4efb-aa2c-2868e1e126c8",
+     "qid": "c6510605",
+     "quote": "In vitro studies indicate that topiramate is a mild inhibitor of CYP2C19 and a mild inducer of CYP3A4."
     }
    ],
    "name": "Topiramate"
@@ -7025,6 +9634,78 @@
      "page": "tramadol",
      "qid": "8450cb55",
      "quote": "Those with decreased CYP2D6 activity require a dose increase of 30% to achieve the same degree of pain relief as those with a normal level of CYP2D6 activity."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 9,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "34fea77b",
+     "quote": "Tramadol is extensively metabolized after oral administration by a number of pathways, including CYP2D6 and CYP3A4, as well as by conjugation of parent and metabolites."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 10,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "ca821a53",
+     "quote": "The major metabolic pathways appear to be N - and O -demethylation and glucuronidation or sulfation in the liver."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 11,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "8c5c7b93",
+     "quote": "Formation of M1 is dependent on CYP2D6 and as such is subject to inhibition, which may affect the therapeutic response [ Warnings and Precautions (5.6) ;"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 12,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "6843076a",
+     "quote": "Approximately 7% of the population has reduced activity of the CYP2D6 isoenzyme of cytochrome P-450."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 13,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "faa41f3e",
+     "quote": "Concomitant therapy with inhibitors of CYP2D6 such as fluoxetine, paroxetine and quinidine could result in significant drug interactions."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 14,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "186b1146",
+     "quote": "In vitro drug interaction studies in human liver microsomes indicate that inhibitors of CYP2D6 such as fluoxetine and its metabolite norfluoxetine, amitriptyline and quinidine inhibit the metabolism of tramadol to various degrees, suggesting that concomitant administration of these compounds could result in increases in tramadol concentrations and decreased concentrations of M1."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 15,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "7060d9ed",
+     "quote": "Poor / Extensive Metabolizers, CYP2D6"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 16,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "3b8b1576",
+     "quote": "The formation of the active metabolite, M1, is mediated by CYP2D6, a polymorphic enzyme."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "TRAMADOL HYDROCHLORIDE TABLET, FILM COATED [AUROBINDO PHARMA LIMITED]",
+     "n": 17,
+     "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+     "qid": "c8cb9dc9",
+     "quote": "Approximately 7% of the population has reduced activity of the CYP2D6 isoenzyme of cytochrome P450 metabolizing enzyme system."
     }
    ],
    "name": "Tramadol"
@@ -7298,6 +9979,118 @@
      "page": "ubrogepant",
      "qid": "9f0d8ae0",
      "quote": "Ubrogepant is contraindicated for co-administration with strong CYP3A4 inhibitors."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 1,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "983916cc",
+     "quote": "Ubrogepant is eliminated mainly through metabolism, primarily by CYP3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 2,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "c21ef54a",
+     "quote": "Ubrogepant is not an inhibitor of CYP1A2, 2B6, or 3A4."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 3,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "bbf24fb4",
+     "quote": "Ubrogepant is a weak inhibitor of CYP2C8, 2C9, 2D6, 2C19, MAO-A, and UGT1A1."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 4,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "7698d9c8",
+     "quote": "Ubrogepant is not an inducer of CYP1A2, 2B6, or 3A4 at clinically relevant concentrations."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 5,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "65aa0923",
+     "quote": "Dose adjustment for concomitant use of UBRELVY with inhibitors of BCRP and/or P-gp is recommended based on ADME and clinical interaction studies with CYP3A4/P-gp inhibitors that show the highest predicted potential increase in exposure of ubrogepant is not expected to be more than two-fold"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 6,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "3b2bac38",
+     "quote": "CYP3A4 Inhibitors"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 7,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "4516dce0",
+     "quote": "Co-administration of UBRELVY with ketoconazole, a strong CYP3A4 inhibitor, resulted in a 9.7-fold and 5.3-fold increase in AUC"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 8,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "947fc35c",
+     "quote": "Co-administration of UBRELVY with verapamil, a moderate CYP3A4 inhibitor, resulted in about 3.5-fold and 2.8-fold increase in AUC"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 9,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "0b350d2a",
+     "quote": "No dedicated drug interaction study was conducted to assess concomitant use with weak CYP3A4 inhibitors."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 10,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "f7b9e713",
+     "quote": "The conservative prediction of the maximal potential increase in ubrogepant exposure with weak CYP3A4 inhibitors is not expected to be more than 2-fold."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 11,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "e0623250",
+     "quote": "CYP3A4 Inducers"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 12,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "496d4b2f",
+     "quote": "Co-administration of UBRELVY with rifampin, a strong CYP3A4 inducer, resulted in an 80% reduction in ubrogepant exposure."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 13,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "261a4e16",
+     "quote": "No dedicated drug interaction studies were conducted to assess concomitant use with weak or moderate CYP3A4 inducers."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "UBRELVY (UBROGEPANT) TABLET [SPORTPHARM LLC]",
+     "n": 14,
+     "page": "36106b14-d410-4faf-a361-2871de8198c3",
+     "qid": "ca530c05",
+     "quote": "Dose adjustment for concomitant use of UBRELVY with weak or moderate CYP3A4 inducers is recommended based on a conservative prediction of 50% reduction in exposure of ubrogepant."
     }
    ],
    "name": "Ubrogepant"
@@ -7429,6 +10222,19 @@
    ],
    "name": "Venlafaxine"
   },
+  "vigabatrin": {
+   "candidates": [
+    {
+     "corpus": "dailymed",
+     "heading": "VIGABATRIN TABLET [EDENBRIDGE PHARMACEUTICALS LLC.]",
+     "n": 0,
+     "page": "93ba3894-fd97-4432-9f2d-e7050371e91f",
+     "qid": "d2c102c9",
+     "quote": "Vigabatrin induces CYP2C9, but does not induce other hepatic cytochrome P450 enzyme systems."
+    }
+   ],
+   "name": "Vigabatrin"
+  },
   "vilazodone": {
    "candidates": [
     {
@@ -7446,6 +10252,30 @@
      "page": "vilazodone",
      "qid": "afb6c0a7",
      "quote": "Metabolism | Liver via CYP3A4"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "VILAZODONE HYDROCHLORIDE TABLET [PREFERRED PHARMACEUTICALS INC.]",
+     "n": 2,
+     "page": "061efdcc-40ea-4647-8cc8-01cd1ccca68b",
+     "qid": "d93bcb7f",
+     "quote": "CYP3A4 is primarily responsible for its metabolism among CYP pathways, with minor contributions from CYP2C19 and CYP2D6."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "VILAZODONE HYDROCHLORIDE TABLET [PREFERRED PHARMACEUTICALS INC.]",
+     "n": 3,
+     "page": "061efdcc-40ea-4647-8cc8-01cd1ccca68b",
+     "qid": "90639191",
+     "quote": "In vitro studies indicate that vilazodone is unlikely to inhibit or induce the metabolism of substrates for CYP1A1, 1A2, 2A6, 2B6, 2C9, 2C19, 2D6, 2E1, 3A4 or 3A5, except for CYP2C8."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "VILAZODONE HYDROCHLORIDE TABLET [PREFERRED PHARMACEUTICALS INC.]",
+     "n": 4,
+     "page": "061efdcc-40ea-4647-8cc8-01cd1ccca68b",
+     "qid": "9e857233",
+     "quote": "The effect of vilazodone on CYP2C8 activity has not been tested in vivo ."
     }
    ],
    "name": "Vilazodone"
@@ -7685,6 +10515,62 @@
      "page": "xanomeline",
      "qid": "1e56c38a",
      "quote": "As a result, CYP2D6 polymorphisms are expected to affect the patient's exposure to xanomeline."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) CAPSULE, COATED PELLETS COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) KIT [E.R. SQUIBB & SONS, L.L.C.]",
+     "n": 3,
+     "page": "8f0e73bf-6025-44f6-ab64-0983322de0df",
+     "qid": "b5d09f37",
+     "quote": "Flavin monooxygenases (FMO1 and FMO3)"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) CAPSULE, COATED PELLETS COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) KIT [E.R. SQUIBB & SONS, L.L.C.]",
+     "n": 4,
+     "page": "8f0e73bf-6025-44f6-ab64-0983322de0df",
+     "qid": "0e0742ef",
+     "quote": "Drugs That Inhibit CYP2D6"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) CAPSULE, COATED PELLETS COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) KIT [E.R. SQUIBB & SONS, L.L.C.]",
+     "n": 5,
+     "page": "8f0e73bf-6025-44f6-ab64-0983322de0df",
+     "qid": "a6518403",
+     "quote": "CYP2D6 is a significant contributor to the metabolism of xanomeline."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) CAPSULE, COATED PELLETS COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) KIT [E.R. SQUIBB & SONS, L.L.C.]",
+     "n": 6,
+     "page": "8f0e73bf-6025-44f6-ab64-0983322de0df",
+     "qid": "345712c7",
+     "quote": "Drugs that are inhibitors of CYP2D6 may increase xanomeline concentrations in plasma [see"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) CAPSULE, COATED PELLETS COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) KIT [E.R. SQUIBB & SONS, L.L.C.]",
+     "n": 7,
+     "page": "8f0e73bf-6025-44f6-ab64-0983322de0df",
+     "qid": "43e4b0b9",
+     "quote": "Drugs That Are Substrates of CYP3A4"
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) CAPSULE, COATED PELLETS COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) KIT [E.R. SQUIBB & SONS, L.L.C.]",
+     "n": 8,
+     "page": "8f0e73bf-6025-44f6-ab64-0983322de0df",
+     "qid": "4141e1d9",
+     "quote": "In vitro data suggest that xanomeline does not inhibit CYP3A4 systemically, but it may transiently inhibit CYP3A4 locally in the intestine after dosing."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) CAPSULE, COATED PELLETS COBENFY (XANOMELINE AND TROSPIUM CHLORIDE) KIT [E.R. SQUIBB & SONS, L.L.C.]",
+     "n": 9,
+     "page": "8f0e73bf-6025-44f6-ab64-0983322de0df",
+     "qid": "67f031ac",
+     "quote": "COBENFY may increase plasma concentrations of coadministered CYP3A4 substrates [see"
     }
    ],
    "name": "Xanomeline"
@@ -7751,6 +10637,22 @@
      "page": "ziprasidone",
      "qid": "a9109931",
      "quote": "Medications that induce (e.g. carbamazepine ) or inhibit (e.g. ketoconazole ) CYP3A4 have been shown to decrease and increase, respectively, blood levels of ziprasidone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ZIPRASIDONE HYDROCHLORIDE (ZIPRASIDONE HCL) CAPSULE [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+     "n": 3,
+     "page": "b1f52226-4fb4-48bf-8bfd-0c9df6ca02fa",
+     "qid": "6f52406e",
+     "quote": "In vitro studies using human liver microsomes and recombinant enzymes indicate that CYP3A4 is the major CYP contributing to the oxidative metabolism of ziprasidone."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ZIPRASIDONE HYDROCHLORIDE (ZIPRASIDONE HCL) CAPSULE [GOLDEN STATE MEDICAL SUPPLY, INC.]",
+     "n": 4,
+     "page": "b1f52226-4fb4-48bf-8bfd-0c9df6ca02fa",
+     "qid": "353fcacc",
+     "quote": "CYP1A2 may contribute to a much lesser extent."
     }
    ],
    "name": "Ziprasidone"
@@ -7809,6 +10711,38 @@
      "page": "zolpidem",
      "qid": "04627792",
      "quote": "Cytochrome P450 inhibitors, particularly CYP3A4 and CYP1A2 inhibitors such as fluvoxamine , ciprofloxacin , and clarithromycin will increase the effects of a given dose of zolpidem."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ZOLPIDEM TARTRATE TABLET [A-S MEDICATION SOLUTIONS]",
+     "n": 4,
+     "page": "59cc61da-838e-4add-b2d6-42b2b283a000",
+     "qid": "039ea74a",
+     "quote": "Rifampin, a CYP3A4 inducer, significantly reduced the exposure to and the pharmacodynamic effects of zolpidem [see Drug Interactions ( 7.2 )]."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ZOLPIDEM TARTRATE TABLET [A-S MEDICATION SOLUTIONS]",
+     "n": 5,
+     "page": "59cc61da-838e-4add-b2d6-42b2b283a000",
+     "qid": "deca8d69",
+     "quote": "John's wort, a CYP3A4 inducer, may also decrease the blood levels of zolpidem."
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ZOLPIDEM TARTRATE TABLET [A-S MEDICATION SOLUTIONS]",
+     "n": 6,
+     "page": "59cc61da-838e-4add-b2d6-42b2b283a000",
+     "qid": "b81cd28b",
+     "quote": "A single-dose interaction study with zolpidem tartrate 5 mg and ketoconazole, a potent CYP3A4 inhibitor, given as 200 mg twice daily for 2 days increased C max of zolpidem (30%) and the total AUC of zolpidem (70%) compared to zolpidem alone and prolonged the elimination half-life (30%) along with an increase in the pharmacodynamic effects of zolpidem ["
+    },
+    {
+     "corpus": "dailymed",
+     "heading": "ZOLPIDEM TARTRATE TABLET [A-S MEDICATION SOLUTIONS]",
+     "n": 7,
+     "page": "59cc61da-838e-4add-b2d6-42b2b283a000",
+     "qid": "31206be6",
+     "quote": "Additionally, fluvoxamine (a strong inhibitor of CYP1A2 and a weak inhibitor of CYP3A4 and CYP2C9) and ciprofloxacin (a strong inhibitor of CYP1A2 and a moderate inhibitor of CYP3A4) are also likely to inhibit zolpidem's metabolic pathways, potentially leading to an increase in zolpidem exposure."
     }
    ],
    "name": "Zolpidem"

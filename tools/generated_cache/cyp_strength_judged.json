@@ -16,5 +16,35 @@
    "strength": "minor",
    "qid": "658c9e90"
   }
+ ],
+ "cenobamate": [
+  {
+   "enzyme": "ugt2b7",
+   "n": 5,
+   "role": "substrate",
+   "strength": "major",
+   "qid": "4c98cbe1"
+  },
+  {
+   "enzyme": "ugt2b4",
+   "n": 5,
+   "role": "substrate",
+   "strength": "minor",
+   "qid": "4c98cbe1"
+  },
+  {
+   "enzyme": "cyp2c19",
+   "n": 5,
+   "role": "substrate",
+   "strength": "minor",
+   "qid": "4c98cbe1"
+  },
+  {
+   "enzyme": "cyp3a4",
+   "n": 5,
+   "role": "substrate",
+   "strength": "minor",
+   "qid": "4c98cbe1"
+  }
  ]
 }
