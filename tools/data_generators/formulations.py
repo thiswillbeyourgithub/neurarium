@@ -133,6 +133,9 @@ _EXTENDED_NAME = re.compile(r"\s*EXTENDED\b")
 # A label covering several products (a kit, a title naming two products) says nothing
 # about which one a sentence of it describes.
 _KIT = re.compile(r"\bKIT\b", re.IGNORECASE)
+# Releases that cannot share a product with an oral dosage form word: a title naming
+# both covers two products ("AKYNZEO ... CAPSULE AKYNZEO ... INJECTION").
+_NON_ORAL = frozenset({"depot", "transdermal", "nasal", "injection"})
 
 
 def releases_in(text: str) -> list[str]:
@@ -180,9 +183,14 @@ def classify_label_title(title: str, routes=()) -> str | None:
     'sublingual'
     >>> classify_label_title("EXTENDED PHENYTOIN SODIUM (PHENYTOIN SODIUM) CAPSULE [X]")
     'xr'
+    >>> classify_label_title("AKYNZEO (NETUPITANT AND PALONOSETRON) CAPSULE "
+    ...                      "AKYNZEO (FOSNETUPITANT AND PALONOSETRON) INJECTION [X]") is None
+    True
     """
     body = re.sub(r"\[[^\]]*\]", " ", title or "")
     if _KIT.search(body):
+        return None
+    if IR_FORMS_EN.search(body) and _NON_ORAL.intersection(releases_in(body)):
         return None
     named = classify(body)
     if named:
