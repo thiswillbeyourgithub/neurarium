@@ -515,5 +515,8 @@
         "quote": "The drug can activate the serotonin 5-HT 2B receptor due to metabolism into methylergonovine and for this reason has been associated with cardiac valvulopathy ."
       }
     ]
+  },
+  "alpha_dihydrotetrabenazine": {
+    "bindings": []
   }
 }

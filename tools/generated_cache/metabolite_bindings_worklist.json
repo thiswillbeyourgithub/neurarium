@@ -408,6 +408,25 @@
     "pdsp_targets": []
   },
   {
+    "metabolite": "Cyamemazine sulfoxide",
+    "parents": [
+      "cyamemazine"
+    ],
+    "key": "cyamemazine_sulfoxide",
+    "wiki_title": "Cyamemazine",
+    "slug": "cyamemazine",
+    "own_article": false,
+    "found": true,
+    "from_parent": true,
+    "ki_bindings": [],
+    "unresolved_ki": [],
+    "action_candidates": [],
+    "pages": [
+      "cyamemazine"
+    ],
+    "pdsp_targets": []
+  },
+  {
     "metabolite": "Dehydroaripiprazole",
     "parents": [
       "aripiprazole"
@@ -462,6 +481,25 @@
     "pages": [
       "norclomipramine",
       "clomipramine"
+    ],
+    "pdsp_targets": []
+  },
+  {
+    "metabolite": "Desmethylnefopam",
+    "parents": [
+      "nefopam"
+    ],
+    "key": "desmethylnefopam",
+    "wiki_title": "Nefopam",
+    "slug": "nefopam",
+    "own_article": false,
+    "found": true,
+    "from_parent": true,
+    "ki_bindings": [],
+    "unresolved_ki": [],
+    "action_candidates": [],
+    "pages": [
+      "nefopam"
     ],
     "pdsp_targets": []
   },
@@ -750,6 +788,25 @@
     "pages": [
       "sodium_diethyldithiocarbamate",
       "disulfiram"
+    ],
+    "pdsp_targets": []
+  },
+  {
+    "metabolite": "Diethyletifoxine",
+    "parents": [
+      "etifoxine"
+    ],
+    "key": "diethyletifoxine",
+    "wiki_title": "Etifoxine",
+    "slug": "etifoxine",
+    "own_article": false,
+    "found": true,
+    "from_parent": true,
+    "ki_bindings": [],
+    "unresolved_ki": [],
+    "action_candidates": [],
+    "pages": [
+      "etifoxine"
     ],
     "pdsp_targets": []
   },
@@ -1407,6 +1464,25 @@
     ]
   },
   {
+    "metabolite": "Metopimazine acid",
+    "parents": [
+      "metopimazine"
+    ],
+    "key": "metopimazine_acid",
+    "wiki_title": "Metopimazine",
+    "slug": "metopimazine",
+    "own_article": false,
+    "found": true,
+    "from_parent": true,
+    "ki_bindings": [],
+    "unresolved_ki": [],
+    "action_candidates": [],
+    "pages": [
+      "metopimazine"
+    ],
+    "pdsp_targets": []
+  },
+  {
     "metabolite": "N-dealkylated samidorphan",
     "parents": [
       "olanzapinesamidorphan"
@@ -1465,6 +1541,25 @@
     "action_candidates": [],
     "pages": [
       "clobazam"
+    ],
+    "pdsp_targets": []
+  },
+  {
+    "metabolite": "N-desmethylcyamemazine",
+    "parents": [
+      "cyamemazine"
+    ],
+    "key": "n_desmethylcyamemazine",
+    "wiki_title": "Cyamemazine",
+    "slug": "cyamemazine",
+    "own_article": false,
+    "found": true,
+    "from_parent": true,
+    "ki_bindings": [],
+    "unresolved_ki": [],
+    "action_candidates": [],
+    "pages": [
+      "cyamemazine"
     ],
     "pdsp_targets": []
   },
