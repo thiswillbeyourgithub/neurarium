@@ -47,7 +47,9 @@ Output: ``tools/generated_cache/drug_enzymes.json`` (corpus #1) and
 ``drug_enzymes_wikipedia.json`` (corpus #9), the shape ``generate_data.py`` already
 reads, split by corpus because it merges them in that order and lets Stahl win a pair
 both state. This script is their **sole writer**: a re-run replaces them from the
-current judged file rather than accumulating.
+current judged file rather than accumulating. A re-run also keeps the inline ``llm``
+stamp each cited quote already carries (the model that judged that pick), so re-running
+with a different ``--llm`` re-stamps nothing; ``--llm`` only marks newly cited quotes.
 
 Usage (from the repo root):
     python tools/sourcing/apply_cyp_sources.py [--dry-run] [--verbose]
@@ -97,13 +99,18 @@ PAGE_DIR = {"stahl": os.path.join(REPO, "data_sources", "books", "stahl", "pages
 
 
 def apply(work: dict, judged: dict, gate: PageGate, llm: str = "opus",
-          strength_judged: dict | None = None) -> tuple[dict, "collections.Counter", list]:
+          strength_judged: dict | None = None,
+          kept_stamps: dict | None = None) -> tuple[dict, "collections.Counter", list]:
     """Run the gates over a judged file. Pure: `gate.text(corpus, page)` is the only IO.
 
     Returns the per-corpus caches, a tally, and one line per rejected row. Split out of
     ``main`` so the gates can be tested without the author-side corpora, which are
     gitignored and so absent from a clone. ``strength_judged`` is the optional tier pass
-    (see the module docstring), applied after the role pass it confirms.
+    (see the module docstring), applied after the role pass it confirms. ``kept_stamps``
+    maps ``(corpus, str(page), quote)`` to the ``llm`` stamp the committed caches already
+    carry for that quote (:func:`kept_stamps`); a re-derived row keeps that stamp (the
+    model that judged the pick) instead of being re-stamped with ``llm``, which only
+    marks quotes the caches do not cite yet.
     """
     vocab, drugs = work["vocabulary"], work["drugs"]
     out: dict[str, dict[str, list[dict]]] = {c: {} for c in OUT}
@@ -159,9 +166,12 @@ def apply(work: dict, judged: dict, gate: PageGate, llm: str = "opus",
         if strength:
             rec["strength"] = strength
         # Stamp the model that read the candidate list, so a reader can weigh the
-        # quote against what that model can do (see provenance.SOURCING_LLMS).
+        # quote against what that model can do (see provenance.SOURCING_LLMS). A quote
+        # the committed caches already cite keeps its stamp: re-running with another
+        # --llm must not re-attribute a judgment to a model that did not make it.
+        stamp = (kept_stamps or {}).get((corpus, str(page), quote)) or llm
         rec["sources"] = [{"corpus": corpus, "page": page, "quote": quote,
-                           "provenance": "verified", "llm": llm}]
+                           "provenance": "verified", "llm": stamp}]
         dedup = (corpus, drug_id, enzyme, role)
         kept = seen.get(dedup)
         if kept is not None:
@@ -217,6 +227,22 @@ def apply(work: dict, judged: dict, gate: PageGate, llm: str = "opus",
     return out, stats, rejected
 
 
+def kept_stamps() -> dict[tuple[str, str, str], str]:
+    """The inline ``llm`` stamps the committed caches carry, keyed ``(corpus, str(page),
+    quote)`` like the tier pass keys them. Read before the caches are rewritten, so a
+    re-run keeps each quote's judging model instead of re-stamping it with ``--llm``."""
+    stamps = {}
+    for path in OUT.values():
+        if not os.path.exists(path):
+            continue
+        for recs in (worklist_io.read(path, required=False, default={}) or {}).values():
+            for rec in recs:
+                for s in rec.get("sources") or []:
+                    if s.get("llm"):
+                        stamps[(s["corpus"], str(s["page"]), s["quote"])] = s["llm"]
+    return stamps
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--dry-run", action="store_true", help="report without writing")
@@ -225,7 +251,9 @@ def main() -> int:
     ap.add_argument("--strength-judged", default=STRENGTH_JUDGED,
                     help="tier pass to apply on top (skipped when the file is absent)")
     ap.add_argument("--llm", default="opus", choices=("haiku", "mistral-5-flash", "sonnet", "opus"),
-                    help="the model that judged this file (stamped on every quote)")
+                    help="the model that judged this file (stamped on every quote the "
+                         "committed caches do not already cite; a cited quote keeps its "
+                         "own stamp)")
     args = ap.parse_args()
 
     for path in PAGE_DIR.values():
@@ -241,7 +269,8 @@ def main() -> int:
     work = worklist_io.read(WORKLIST)
     judged = worklist_io.read(args.judged)
     strength_judged = worklist_io.read(args.strength_judged, required=False)
-    out, stats, rejected = apply(work, judged, PageGate(PAGE_DIR), args.llm, strength_judged)
+    out, stats, rejected = apply(work, judged, PageGate(PAGE_DIR), args.llm, strength_judged,
+                                 kept_stamps())
 
     for corpus, path in OUT.items():
         print(f"{os.path.basename(path)}: {len(out[corpus])} drugs, "

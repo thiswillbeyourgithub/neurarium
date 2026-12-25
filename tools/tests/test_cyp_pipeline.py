@@ -136,6 +136,29 @@ class GateTest(unittest.TestCase):
         self.assertIn("mainly", rows[0]["sources"][0]["quote"])
 
 
+class KeptStampsTest(unittest.TestCase):
+    """A re-run keeps a cited quote's inline ``llm`` stamp: the stamp records the model
+    that judged the pick, so re-running under another ``--llm`` must not re-attribute it."""
+
+    WORK = worklist("It is metabolized by CYP2D6 .")
+    JUDGED = {"testdrug": [{"n": 0, "enzyme": "cyp2d6", "role": "substrate"}]}
+    QUOTE = "It is metabolized by CYP2D6 ."
+
+    def stamp_of(self, kept):
+        out, _stats, _rejected = A.apply(self.WORK, judge(self.WORK, dict(self.JUDGED)),
+                                         StubGate(), llm="opus", kept_stamps=kept)
+        return out["stahl"]["testdrug"][0]["sources"][0]["llm"]
+
+    def test_a_cited_quote_keeps_its_stamp_under_another_llm(self):
+        kept = {("stahl", "1", self.QUOTE): "mistral-5-flash"}
+        self.assertEqual(self.stamp_of(kept), "mistral-5-flash")
+
+    def test_a_quote_the_caches_do_not_cite_gets_the_run_llm(self):
+        self.assertEqual(self.stamp_of({}), "opus")
+        kept = {("stahl", "1", "another sentence entirely"): "sonnet"}
+        self.assertEqual(self.stamp_of(kept), "opus")
+
+
 class StrengthPassTest(unittest.TestCase):
     """The tier pass: a second sentence may back a kept row's strength, never change it."""
 
