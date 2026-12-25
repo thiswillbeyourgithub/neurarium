@@ -156,12 +156,14 @@ def check_reachability(report, meta, structures, projections, circuits,
             if target not in targets:
                 report.error(f"drug {did}: binding target {target!r} is not a known "
                              f"target (the binding can never be focused)")
-            # An affinity_only binding (PDSP Ki with no known direction) carries no
-            # action/effect; every other binding must name a known action.
+            # An affinity_only binding (a measured affinity with no known direction)
+            # carries no action/effect; every other binding must name a known action.
+            # It must show something: a Ki, or a note saying what was measured when
+            # the source gives a percent-inhibition cell instead of one.
             if binding.get("affinity_only"):
-                if not binding.get("ki"):
+                if not binding.get("ki") and not binding.get("note"):
                     report.error(f"drug {did}: affinity_only binding {target!r} has "
-                                 f"no ki (it would show nothing)")
+                                 f"neither ki nor note (it would show nothing)")
             else:
                 require(binding.get("action"), meta.get("drug_actions", {}),
                         f"drug {did}: binding action {binding.get('action')!r} is not "
@@ -221,6 +223,13 @@ def check_reachability(report, meta, structures, projections, circuits,
             if binding.get("target") not in targets:
                 report.error(f"metabolite {mid!r} binding target "
                              f"{binding.get('target')!r} is not a known target")
+            # Same rule as a drug's: an affinity-only row must show something (a Ki,
+            # or a note saying what was measured when no Ki exists).
+            if (binding.get("affinity_only") and not binding.get("ki")
+                    and not binding.get("note")):
+                report.error(f"metabolite {mid!r}: affinity_only binding "
+                             f"{binding.get('target')!r} has neither ki nor note "
+                             f"(it would show nothing)")
 
     # Addon nodes carry their own insertion point, so "does it resolve?" is two
     # questions: does the anchored node exist, and is the slot one the viewer offers.

@@ -136,9 +136,11 @@ export function makeBindings(P) {
   // chip with its own verified badge; the binding's source pill sits to the right
   // of that whole block. `nameText` leads the row (the target name on a drug
   // panel, the drug name on a target panel); `onActivate`, when given, makes the
-  // row a clickable link. An affinity_only binding (PDSP Ki, no known direction)
-  // gets a muted neutral glyph + an "affinity only" line and no source pill (Stahl
-  // never stated it; the Ki's verified badge is its only source).
+  // row a clickable link. An affinity_only binding (a measured affinity, no known
+  // direction) gets a muted neutral glyph + an "affinity only" line and no source
+  // pill while its Ki chip carries the verified badge (Stahl never stated it); a
+  // ki-less affinity row (a percent-inhibition cell, kept as a note) shows its own
+  // pill instead.
   // `compound`, when given, names the molecule the row comes from (the drug or one
   // of its active metabolites, see metaboliteContributors) as an .eff-from tag,
   // which then replaces the "via" line.
@@ -154,11 +156,13 @@ export function makeBindings(P) {
     // Name + the binding's own source pill share the first line, so the pill sits
     // right of the target name rather than being stranded at the far panel edge
     // past the (wide) Ki line below it. An affinity_only binding carries no source
-    // pill (its Ki's verified badge is the only source), so the name stands alone.
+    // pill when its Ki chip below already carries the verified badge; a ki-less one
+    // (a percent-inhibition cell kept as a note) has no badge anywhere else, so its
+    // own pill shows here.
     const nameRow = el("div", "bind-name");
     nameRow.appendChild(el("span", "bind-target", nameText));
     if (compound) nameRow.appendChild(el("span", "eff-from", compound));
-    if (!affinity) nameRow.appendChild(nodePill(binding));
+    if (!affinity || !binding.ki) nameRow.appendChild(nodePill(binding));
     txt.appendChild(nameRow);
     const parts = [affinity ? t("drug.affinityOnly") : binding.actionLabel,
                    binding.note,

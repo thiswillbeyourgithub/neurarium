@@ -194,10 +194,13 @@ class MetaAndTranslationsTest(unittest.TestCase):
                 self.assertIn(b["target"], valid_targets,
                               f"{m['name']} binding hits unknown target {b['target']}")
                 # An action binding names a functional action (the viewer derives the
-                # net effect from it); an affinity-only one carries only a Ki.
+                # net effect from it); an affinity-only one carries a Ki, or a note
+                # saying what was measured when the source gives a percent-inhibition
+                # cell instead of one (dextrorphan's 5-HT1B / H1 rows).
                 if b.get("affinity_only"):
-                    self.assertIn("ki", b,
-                                  f"{m['name']} affinity-only binding lacks a Ki")
+                    self.assertTrue(b.get("ki") or b.get("note"),
+                                    f"{m['name']} affinity-only binding has neither "
+                                    f"a Ki nor a note (it would show nothing)")
                 else:
                     self.assertTrue(b.get("action"),
                                     f"{m['name']} action binding lacks an action")

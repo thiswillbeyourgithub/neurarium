@@ -229,6 +229,28 @@
         "target": "net",
         "action": "reuptake_inhibitor",
         "quote": "retains DXM's activity as a norepinephrine reuptake inhibitor"
+      },
+      {
+        "target": "5ht1b",
+        "note": {
+          "en": "54% inhibition at 1 μM (rat), 5-HT 1B/1D row, no Ki stated",
+          "fr": "inhibition de 54 % à 1 μM (rat), ligne 5-HT 1B/1D, pas de Ki indiqué"
+        },
+        "quote": "5-HT 1B / 1D | 54% at 1 μM | Rat",
+        "corpus": "wikipedia_pharm",
+        "page": "dextrorphan",
+        "extraction": "code"
+      },
+      {
+        "target": "h1",
+        "note": {
+          "en": "95% inhibition at 1 μM (rat), no Ki stated",
+          "fr": "inhibition de 95 % à 1 μM (rat), pas de Ki indiqué"
+        },
+        "quote": "H 1 | 95% at 1 μM | Rat",
+        "corpus": "wikipedia_pharm",
+        "page": "dextrorphan",
+        "extraction": "code"
       }
     ]
   },
@@ -518,5 +540,16 @@
   },
   "alpha_dihydrotetrabenazine": {
     "bindings": []
+  },
+  "eslicarbazepine": {
+    "bindings": [
+      {
+        "target": "nav",
+        "action": "blocker",
+        "quote": "The active component, eslicarbazepine, has the same mechanism of action as oxcarbazepine (which is a prodrug for licarbazepine, the racemate of eslicarbazepine) and most likely the closely related carbamazepine. It stabilises the inactive state of voltage-gated sodium channels , allowing for less sodium to enter neural cells, which leaves them less excitable.",
+        "corpus": "wikipedia_pharm",
+        "page": "eslicarbazepine_acetate"
+      }
+    ]
   }
 }

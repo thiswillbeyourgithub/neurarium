@@ -14,9 +14,11 @@ imports BeautifulSoup at load time; no HTML is parsed here.
 
 This is the applier half of the metabolite-bindings pass (see docs/DRUGS.md "Drugs" ->
 "Half-life + active metabolites", and its fetcher ``tools/fetch/fetch_metabolite_bindings.py``).
-It is the SOLE writer of a non-modeled metabolite's ``bindings`` list, and idempotent:
-each run rebuilds that list entirely from the worklist + the judge's picks, so re-running
-just refreshes.
+It writes a non-modeled metabolite's ``bindings`` list from the worklist + the judge's
+picks, and is a fixpoint: a re-run over unchanged inputs changes nothing. What the
+inputs no longer derive (a hand-authored claim, a row a later pass wrote, a molecule
+the fetcher does not cover) is KEPT with a warning, never silently deleted; retiring a
+claim is a hand edit of the record, which the next run then preserves.
 
 Pipeline (mirrors the brand / PK / Wikipedia-Ki passes)::
 
@@ -38,8 +40,10 @@ What a metabolite binding is made of (decision recorded in docs/DRUGS.md):
   measured value, no functional direction), mirroring the drug-level Wikipedia pass.
 
 So an action binding may carry a Ki or not (a prose-only claim like norquetiapine's NET
-reuptake inhibition has no affinity table), and an affinity-only binding always carries a
-Ki (it would be meaningless otherwise).
+reuptake inhibition has no affinity table), and an affinity-only binding carries a Ki,
+or - when the source table gives a percent-inhibition cell instead of a Ki - a ``note``
+saying what was measured, with the table row as its quote source (a judged pick with no
+``action`` but a ``note`` emits exactly that; dextrorphan's 5-HT1B / H1 rows).
 
 Usage (from the repo root; no network)::
 
@@ -105,8 +109,11 @@ def build_bindings(metab_name: str, entry: dict, judged: dict,
 
     ``entry`` is the fetcher worklist record (slug, ki_bindings, ...); ``judged`` is the
     LLM's ``{"bindings": [{target, action, quote}, ...]}`` for this metabolite; a pick
-    carrying ``corpus`` + ``page`` is gated on that cited page instead of the articles. Returns
-    the emitted binding dicts (action bindings first, then affinity-only Ki rows)."""
+    carrying ``corpus`` + ``page`` is gated on that cited page instead of the articles.
+    A pick with no ``action`` but a ``note`` emits an ``affinity_only`` binding whose
+    note says what was measured (a percent-inhibition table cell, no Ki), and a pick may
+    carry ``extraction`` to state how its quote was found. Returns the emitted binding
+    dicts (judged picks first, then affinity-only Ki rows)."""
     slug = entry["slug"]
     # A judged action quote may come from the metabolite's OWN article OR its parent's
     # (the #3 relaxation the fetcher now collects both), so gate against EACH candidate
@@ -139,11 +146,18 @@ def build_bindings(metab_name: str, entry: dict, judged: dict,
 
     out, emitted = [], set()
     for jb in (judged or {}).get("bindings", []):
-        target, action, quote = jb.get("target"), jb.get("action"), jb.get("quote")
+        target, action, quote, note = (jb.get("target"), jb.get("action"),
+                                       jb.get("quote"), jb.get("note"))
         if target not in valid_ids:
             warn(f"{metab_name}: unknown target {target!r} - dropped")
             continue
-        if action not in DRUG_ACTIONS:
+        # A pick states a direction (action) or, when no direction is known, what was
+        # measured instead of a Ki (note: a percent-inhibition table cell, kept as an
+        # affinity claim with the row as its quote). A pick with neither says nothing.
+        if action is None and not note:
+            warn(f"{metab_name}: pick for {target} has neither an action nor a note - dropped")
+            continue
+        if action is not None and action not in DRUG_ACTIONS:
             warn(f"{metab_name}: unknown action {action!r} for {target} - dropped")
             continue
         if jb.get("corpus"):
@@ -159,11 +173,21 @@ def build_bindings(metab_name: str, entry: dict, judged: dict,
                 warn(f"{metab_name}: quote for {target} not verbatim on any of {pages} - dropped")
                 continue
             src = {"corpus": "wikipedia_pharm", "page": src_slug}
+        if jb.get("extraction"):
+            # How the quote was found, stated by the pass that recorded the pick (a
+            # code copy of a table row needs no judge; see quote_table.quote_pipeline).
+            src["extraction"] = jb["extraction"]
         if target in emitted:
             continue
         emitted.add(target)
-        b = {"target": target, "action": action,
-             "sources": [{**src, "quote": quote, "provenance": "verified"}]}
+        b = {"target": target}
+        if action is not None:
+            b["action"] = action
+        else:
+            b["affinity_only"] = True
+        if note:
+            b["note"] = note
+        b["sources"] = [{**src, "quote": quote, "provenance": "verified"}]
         ki = ki_for(target)
         if ki:
             b["ki"] = ki
@@ -201,7 +225,7 @@ def build_bindings(metab_name: str, entry: dict, judged: dict,
 OWN_KI_CORPORA = frozenset({"pdsp_ki", "wikipedia_pharm"})
 
 
-def keep_foreign(old: list[dict], new: list[dict]) -> list[dict]:
+def keep_foreign(old: list[dict], new: list[dict], warn=None, metab_name: str = "") -> list[dict]:
     """``new`` with every claim a LATER pass wrote onto ``old`` carried over.
 
     This pass owns only what it derives: the judged actions and the PDSP / Wikipedia Ki.
@@ -210,6 +234,11 @@ def keep_foreign(old: list[dict], new: list[dict]) -> list[dict]:
     from a corpus it never writes survive a re-run, so a full run is a fixpoint instead
     of clobbering the later passes (mCPP's 5-HT1A partial agonism, norquetiapine's
     GtoPdb NET Ki).
+
+    A target the inputs no longer derive at all (a hand-authored claim, a row whose
+    source was refined away) is KEPT, never silently deleted: with ``warn`` given, each
+    kept orphan is named so a human can remove it by hand when it should go (the
+    2-Oxoquazepam nicotinic mis-attribution was retired exactly that way).
     """
     prior = {b["target"]: b for b in old}
     out = []
@@ -226,6 +255,13 @@ def keep_foreign(old: list[dict], new: list[dict]) -> list[dict]:
         if ki and (ki.get("source") or {}).get("corpus") not in OWN_KI_CORPORA:
             b["ki"] = ki
         out.append({k: b[k] for k in [*was, *(k for k in b if k not in was)] if k in b})
+    if warn is not None:
+        rebuilt = {b["target"] for b in new}
+        for b in old:
+            if b["target"] not in rebuilt:
+                warn(f"{metab_name}: {b['target']!r} is not derivable from the worklist + "
+                     f"judged picks - kept (remove it by hand if it should go)")
+                out.append(b)
     return out
 
 
@@ -260,19 +296,29 @@ def main() -> int:
         m = by_id[mm["id"]]
         key = wikistore.title_slug(m["name"]).lower()
         entry = worklist.get(key)
+        old = m.get("bindings") or []
         if not entry:
-            warn(f"{m['name']}: no worklist entry (run the fetcher) - skipped")
-            m.pop("bindings", None)
+            # No fetcher output for this molecule: keep whatever the record holds
+            # (hand-authored, or a later pass's) rather than deleting it.
+            if old:
+                warn(f"{m['name']}: no worklist entry (run the fetcher) - keeping "
+                     f"{len(old)} existing binding(s) untouched")
             continue
-        bindings = keep_foreign(m.get("bindings") or [],
+        bindings = keep_foreign(old,
                                 build_bindings(m["name"], entry, judged.get(key), valid_ids, warn,
-                                             owner_id=m["id"]))
+                                               owner_id=m["id"]),
+                                warn=warn, metab_name=m["name"])
         if bindings:
             m["bindings"] = bindings
             n_metab += 1
             n_bind += len(bindings)
             n_action += sum(1 for b in bindings if not b.get("affinity_only"))
             n_affinity += sum(1 for b in bindings if b.get("affinity_only"))
+        elif old:
+            # The rebuild derived nothing (every pick gated out, no Ki rows left):
+            # keep the existing list rather than wiping it, and say so loudly.
+            warn(f"{m['name']}: rebuild produced no bindings - keeping {len(old)} existing "
+                 f"({', '.join(str(b.get('target')) for b in old)})")
         else:
             m.pop("bindings", None)
     for mid in modeled:
