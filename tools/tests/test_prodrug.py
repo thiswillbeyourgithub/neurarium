@@ -96,6 +96,14 @@ class GateTest(unittest.TestCase):
         self.assertEqual(A.names_of("Desmethyldiazepam (nordazepam)"),
                          ["desmethyldiazepam", "nordazepam"])
 
+    def test_null_judgment_rejected_without_crashing(self):
+        """A null value records 'judged, not a prodrug' (valpromide, meprobamate)."""
+        applied, dropped, rejected = A.apply({"psilocybin": None}, self.offered,
+                                             self.drugs, self.gate, self.store)
+        self.assertEqual((applied, dropped), ([], []))
+        self.assertEqual(rejected, ["psilocybin: judged no prodrug claim"])
+        self.assertNotIn("prodrug", self.drugs[0])
+
 
 class GeneratorTest(unittest.TestCase):
     """``_drug_prodrug``: a prodrug may carry no own binding and needs a metabolite,

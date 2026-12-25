@@ -7,6 +7,10 @@ answered, per drug, by candidate **index** into
 
     {"<drug id>": {"index": 1, "metabolite": "Psilocin", "drug_id": null}}
 
+A drug judged NOT to be a prodrug is either omitted (the judge instructions) or
+recorded as an explicit ``null`` value, which the applier reports as a rejection
+("judged no prodrug claim") and never gates.
+
 Every gate is re-derived here, never trusted from the judged file:
 
 1. the drug is **offered** by a fresh ``fetch_prodrug_worklist.build()``;
@@ -62,7 +66,8 @@ def gate(did: str, rec: dict, cands: list[dict], ids: set[str],
     """``(source, "")`` or ``(None, why)`` for one judged drug."""
     cand, why = resolve(cands, rec)
     if why:
-        return None, f"index {rec.get('index')!r}: {why}"
+        index = rec.get("index") if isinstance(rec, dict) else rec
+        return None, f"index {index!r}: {why}"
     quote = cand["line"]
     if not wl.PRODRUG_RE.search(quote):
         return None, "the quote does not say prodrug / inactive"
@@ -89,6 +94,11 @@ def apply(judged: dict, offered: dict, drugs: list[dict], pages: PageGate,
         drug = by_id.get(did)
         if drug is None or did not in offered:
             rejected.append(f"{did}: not offered")
+            continue
+        if not isinstance(rec, dict):
+            # A null judgment records "judged, not a prodrug" (the judge instructions
+            # say to omit such a drug; an explicit null says the same, kept as a record).
+            rejected.append(f"{did}: judged no prodrug claim")
             continue
         src, why = gate(did, rec, offered[did]["candidates"], set(by_id), pages)
         if src is None:
