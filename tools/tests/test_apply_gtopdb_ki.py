@@ -122,5 +122,50 @@ class MetaboliteTest(unittest.TestCase):
         self.assertEqual(out2, once)
 
 
+class KeyOrderTest(unittest.TestCase):
+    """A re-run that changes nothing must not reorder a binding's keys: the strip
+    pops and the merge re-adds them, which would move each to the end and rewrite
+    the line (drugs_io._in_prior_order fixes the same bug at the record level)."""
+
+    QUOTE = "agomelatine at 5-HT2B receptor (HTR2B, Human): Antagonist / Antagonist, pKi 7.1"
+
+    def _run(self, binding, with_ki=False):
+        from lib.quote_match import normalize_for_match
+        page = normalize_for_match(self.QUOTE)
+        gate = apply_gtopdb_ki.PageGate(
+            read=lambda corpus, slug: page if slug == "agomelatine" else None)
+        drugs = [{"id": "agomelatine", "bindings": [binding]}]
+        entry = {"action": "antagonist",
+                 "source": {"corpus": CORPUS, "page": "agomelatine", "quote": self.QUOTE,
+                            "provenance": "verified"}}
+        if with_ki:
+            entry["ki"] = {"median": 79.43, "min": 79.43, "max": 79.43, "param": "pKi"}
+        proposals = {"agomelatine": {"5ht2b": entry}}
+        apply_gtopdb_ki.apply_all(drugs, proposals, {}, gate)
+        return drugs[0]["bindings"][0]
+
+    def test_a_round_tripped_binding_keeps_its_key_order(self):
+        # The shape a previous run left: our provisional direction and its citation
+        # before a Ki another corpus measured (ki last, as fetch_ki appended it).
+        binding = {"target": "5ht2b", "action": "antagonist", "provisional_action": True,
+                   "sources": [_source(self.QUOTE)],
+                   "ki": {"median": 100.0, "min": 100.0, "max": 100.0,
+                          "source": {"corpus": "pdsp_ki", "page": "1"}}}
+        before = list(binding.keys())
+        out = self._run(binding)
+        self.assertEqual(list(out.keys()), before)
+        self.assertEqual(out["action"], "antagonist")
+        self.assertEqual(out["ki"]["source"]["corpus"], "pdsp_ki")
+
+    def test_a_new_key_lands_last(self):
+        # A binding with no Ki gains one: the new key goes last, the existing
+        # order is kept.
+        binding = {"target": "5ht2b", "action": "antagonist",
+                   "sources": [_source(self.QUOTE)]}
+        out = self._run(binding, with_ki=True)
+        self.assertEqual(list(out.keys()), ["target", "action", "sources", "ki"])
+        self.assertEqual(out["ki"]["source"]["corpus"], CORPUS)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -106,8 +106,32 @@ def strip_previous(binding: dict) -> None:
         _drop_our_source(binding)
 
 
+def _restore_order(binding: dict, order: list[str]) -> None:
+    """Put ``binding``'s keys back in ``order`` (keys it gained last), in place.
+
+    ``strip_previous`` pops and the merge re-adds keys, which moves each to the
+    end; without this a re-run that changes nothing still rewrites every touched
+    line (the same bug ``drugs_io._in_prior_order`` fixes at the record level)."""
+    keys = [k for k in order if k in binding] + [k for k in binding if k not in order]
+    if keys != list(binding.keys()):
+        items = {k: binding[k] for k in keys}
+        binding.clear()
+        binding.update(items)
+
+
 def apply_entry(binding: dict, entry: dict | None, owner: str, gate: PageGate,
                 tally: Counter, refinements: list, conflicts: list) -> None:
+    """Merge one GtoPdb proposal into one binding, keeping its on-disk key order.
+
+    The strip/rebuild pops and re-adds keys, so the wrapper restores the order
+    ``binding`` had on entry; a re-run that changes nothing writes the same bytes."""
+    order = list(binding.keys())
+    _apply_entry(binding, entry, owner, gate, tally, refinements, conflicts)
+    _restore_order(binding, order)
+
+
+def _apply_entry(binding: dict, entry: dict | None, owner: str, gate: PageGate,
+                 tally: Counter, refinements: list, conflicts: list) -> None:
     """Merge one GtoPdb proposal into one binding (a drug's or a metabolite's).
 
     The four guarantees of the module docstring, applied identically to either owner:
