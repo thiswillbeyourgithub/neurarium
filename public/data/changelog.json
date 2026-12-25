@@ -1,6 +1,33 @@
 {
   "versions": [
     {
+      "version": "3.208.13",
+      "date": "2026-12-25",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "Metabolite data: 2-oxoquazepam's PDSP assay row 9376 is no longer mis-attributed to a nicotinic target (nachr_a7); it backs a gaba_a affinity claim (Ki median 205 nM, human cloned, Pritchett 1989)",
+          "commits": [
+            "1309d57"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "Metabolite data: dextrorphan's 5-HT1B and H1 rows no longer carry a fabricated Ki parsed from a percent-inhibition cell of the Wikipedia table (\"54% at 1 uM\" / \"95% at 1 uM\", rat); the claims are kept as affinity-only rows whose note carries the percent figure and whose quote source is shown",
+          "commits": [
+            "1309d57"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Metabolite bindings applier: a binding its inputs (worklist + judged file) no longer derive is kept and named in a warning instead of being silently deleted, and hand-authored bindings are recorded in the judged file so they stay derivable (eslicarbazepine nav blocker); judged picks may carry a note instead of an action; dopamine D1/D4 Ki medians refresh from the complete PDSP assay pool (D1 2340 to 3320 nM, D4 318.1 to 180 nM)",
+          "commits": [
+            "1309d57"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.12",
       "date": "2026-12-23",
       "entries": [
