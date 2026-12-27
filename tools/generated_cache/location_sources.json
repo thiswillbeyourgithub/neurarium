@@ -2143,6 +2143,16 @@
      "species": "Rat"
     }
    ],
+   "hypothalamus": [
+    {
+     "corpus": "gtopdb",
+     "llm": "mistral-5-flash",
+     "page": 216,
+     "provenance": "verified",
+     "quote": "Accumbens nucleus, islands of Calleja, bed nucleus of the stria terminalis, hippocampus, mammillary nuclei, substantia nigra.",
+     "species": "Rat"
+    }
+   ],
    "olfactory_bulb": [
     {
      "corpus": "gtopdb",

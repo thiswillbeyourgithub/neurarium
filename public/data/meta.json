@@ -13268,11 +13268,11 @@
       "receptor_locations": {
         "total": 391,
         "verified": 353,
-        "uncertain": 17,
+        "uncertain": 18,
         "sourced": 0,
-        "llm": 21,
+        "llm": 20,
         "nosource": 0,
-        "missing": 21,
+        "missing": 20,
         "unknown": 0
       },
       "receptor_density": {
@@ -13389,13 +13389,13 @@
     "nodes": {
       "total": 13739,
       "verified": 12862,
-      "uncertain": 468,
+      "uncertain": 469,
       "sourced": 1,
-      "llm": 243,
+      "llm": 242,
       "nosource": 165,
-      "missing": 408,
+      "missing": 407,
       "unknown": 594,
-      "backed": 13331,
+      "backed": 13332,
       "pct_backed": 97
     },
     "ki_coverage": {

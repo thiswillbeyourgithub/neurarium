@@ -9,7 +9,7 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | Node kind | Total | Verified | Uncertain | Sourced | `llm` | NOSOURCE | Unknown |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `drug_binding_action` | 1706 | 1314 | 121 | 0 | 132 | 139 | 584 |
-| `receptor_locations` | 391 | 353 | 17 | 0 | 21 | 0 | 0 |
+| `receptor_locations` | 391 | 353 | 18 | 0 | 20 | 0 | 0 |
 | `projection_transmitter` | 123 | 93 | 11 | 0 | 19 | 0 | 0 |
 | `drug_bindings` | 2077 | 1869 | 191 | 0 | 0 | 17 | 0 |
 | `receptor_synaptic` | 57 | 42 | 0 | 0 | 15 | 0 | 0 |
