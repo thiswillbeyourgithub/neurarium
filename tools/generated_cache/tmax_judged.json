@@ -479,6 +479,12 @@
   "hours": 24.0,
   "qid": "e790fdc2"
  },
+ "palonosetron": {
+  "index": 0,
+  "hours": 4,
+  "qid": "26117480",
+  "hours_max": 5
+ },
  "paroxetine": {
   "index": 0,
   "hours": 6.0,

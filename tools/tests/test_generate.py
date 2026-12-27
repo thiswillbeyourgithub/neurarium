@@ -921,13 +921,19 @@ class ContradictionTest(unittest.TestCase):
     def test_a_quote_label_is_never_a_tmax_source(self):
         # fetch_tmax reads only dailymed_labels.json: a combination label stored for one
         # quote must stay out of it, or its kinetics would be published as one drug's.
+        # The reverse direction is allowed: a label CHOSEN as a drug's tmax source may
+        # also be cited by a contradiction (palonosetron's AKYNZEO label states both the
+        # oral and the IV peak), because it was already in the pool before any quote
+        # cited it. What must never happen is a quote-only label entering the pool, and
+        # every cited page being stored (QUOTE_LABELS or chosen, both fetched to pages/).
         import fetch_dailymed
         chosen = json.loads(fetch_dailymed.CACHE_PATH.read_text(encoding="utf-8"))
+        chosen_ids = {m["setid"] for m in chosen.values()}
         cited = {src["page"] for entry in self.table.values()
                  for src in self.uncertainty.contradicted_sources(entry)
                  if src["corpus"] == "dailymed"}
-        self.assertTrue(cited <= set(fetch_dailymed.QUOTE_LABELS))
-        self.assertFalse({m["setid"] for m in chosen.values()} & set(fetch_dailymed.QUOTE_LABELS))
+        self.assertTrue(cited <= set(fetch_dailymed.QUOTE_LABELS) | chosen_ids)
+        self.assertFalse(chosen_ids & set(fetch_dailymed.QUOTE_LABELS))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

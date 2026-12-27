@@ -65,11 +65,11 @@ def _book(corpus: str, page: int, quote: str, llm: str = "opus") -> dict[str, An
             "provenance": "verified", "llm": llm}
 
 
-def _dailymed(setid: str, quote: str) -> dict[str, Any]:
+def _dailymed(setid: str, quote: str, llm: str = "opus") -> dict[str, Any]:
     """A denial read off a stored US label (corpus #14, ``page`` = set id), judged like
     any LLM-picked quote. The label is stored by ``fetch_dailymed.QUOTE_LABELS``."""
     return {"corpus": "dailymed", "page": setid, "quote": quote,
-            "provenance": "verified", "llm": "opus"}
+            "provenance": "verified", "llm": llm}
 
 
 def _bdpm_rcp(cis: str, quote: str, llm: str = "opus") -> dict[str, Any]:
@@ -282,6 +282,19 @@ CONTRADICTIONS: dict[str, dict[str, Any] | list[dict[str, Any]]] = {
         _pdsp(78930, "3H-5-CT", "Ray TS 2010"),
     ],
     # --- pharmacokinetic durations (the value dict is the node) ---
+    # Palonosetron's stored Tmax is the AKYNZEO label's ORAL figure, 4-5 h (capsules,
+    # Table 8). The SAME label peaks intravenous palonosetron at the end of the
+    # 30-minute infusion (Table 9), so the unqualified molecule-level claim conflates
+    # two routes; the oral value is kept (no oral-only formulation node can hold it:
+    # the label's title names both products and the BDPM has no oral product) and the
+    # IV sentence is quoted as the denier so the UI states the discrepancy.
+    # (Entry written and judged by mistral-5-flash.)
+    "drug:palonosetron/tmax": _dailymed(
+        "d53aad46-1dc6-4b09-a44c-8c175ffa53e6",
+        "Following single intravenous doses of AKYNZEO for injection in patients or "
+        "fosnetupitant in healthy subjects, C max of netupitant and palonosetron were "
+        "achieved at the end of the 30-minute infusion (Table 9).",
+        llm="mistral-5-flash"),
     # Stahl prints d-methylphenidate's mean T½ as 2.2 h "same as d,l-methylphenidate"
     # (p.513), yet its own d,l monograph gives 3.5 h (p.521); and the serdexmethylphenidate
     # monograph (p.757) gives d-methylphenidate 11.7 h (formed slowly from the prodrug,

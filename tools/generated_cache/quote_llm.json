@@ -2948,6 +2948,9 @@
 "drug:guanfacine/workup[heart_rate:before]": "opus",
 "drug:guanfacine/workup[weight:before]": "opus"
 },
+"q_26ec585b9f3c": {
+"drug:palonosetron/tmax": "mistral-5-flash"
+},
 "q_26fa03d2f7ba": {
 "drug:baclofen/excretion[route:renal]": "opus"
 },
