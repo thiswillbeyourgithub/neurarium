@@ -1,6 +1,26 @@
 {
   "versions": [
     {
+      "version": "3.208.17",
+      "date": "2026-12-27",
+      "entries": [
+        {
+          "category": "data",
+          "text": "One receptor expression claim gains a verified source from the existing GtoPdb corpus, picked and re-checked by two independent amnesic mistral-5-flash reads: the d3 dopamine receptor in hypothalamus, attested by a rat in situ hybridization line naming the mammillary nuclei (PMID 1839781); the row shows the animal-evidence badge since the only attesting line is rat",
+          "commits": [
+            "32fba7a6"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "The same pass judged the sixteen open receptor-location claims over thirteen receptors: fifteen stay grey because no candidate line on their GtoPdb pages names the region, one mis-pick (bare \"brain\" offered for cerebellum) was caught in manual review, and one ambiguous mapping (\"olivary nucleus\" for medulla, inferior vs superior olive) was rejected by the recheck judge",
+          "commits": [
+            "32fba7a6"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.16",
       "date": "2026-12-27",
       "entries": [

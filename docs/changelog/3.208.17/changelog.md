@@ -1,0 +1,8 @@
+# 3.208.17 (2026-12-27)
+
+## Data
+
+- One receptor expression claim gains a verified source from the existing GtoPdb corpus, picked and re-checked by two independent amnesic mistral-5-flash reads: the d3 dopamine receptor in hypothalamus, attested by a rat in situ hybridization line naming the mammillary nuclei (PMID 1839781); the row shows the animal-evidence badge since the only attesting line is rat (32fba7a6)
+  fr: Une affirmation d'expression de récepteur gagne une source vérifiée dans le corpus GtoPdb existant, choisie et revérifiée par deux lectures amnésiques indépendantes de mistral-5-flash : le récepteur dopaminergique d3 dans l'hypothalamus, attesté par une ligne d'hybridation in situ chez le rat nommant les noyaux mammillaires (PMID 1839781) ; la ligne porte le badge de preuve animale puisque seule une ligne rat l'atteste (32fba7a6)
+- The same pass judged the sixteen open receptor-location claims over thirteen receptors: fifteen stay grey because no candidate line on their GtoPdb pages names the region, one mis-pick (bare "brain" offered for cerebellum) was caught in manual review, and one ambiguous mapping ("olivary nucleus" for medulla, inferior vs superior olive) was rejected by the recheck judge (32fba7a6)
+  fr: La même passe a jugé les seize affirmations ouvertes de localisation de récepteurs sur treize récepteurs : quinze restent grises car aucune ligne candidate de leurs pages GtoPdb ne nomme la région, un choix erroné (« brain » nu proposé pour le cervelet) a été repéré en revue manuelle, et un mappage ambigu (« olivary nucleus » pour la moelle, olive inférieure vs supérieure) a été rejeté par le juge de relecture (32fba7a6)
