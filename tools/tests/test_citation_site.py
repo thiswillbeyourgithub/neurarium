@@ -148,6 +148,15 @@ class BothEndsAgreeTest(unittest.TestCase):
             for site in sites - self.authoring[qid]:
                 if any(mark in site for mark in HAND_AUTHORED):
                     continue
+                # "projection" is deliberately not in the kind filter below: a
+                # node-level projection site mixes machine-writable cache citations
+                # (projection_sources.json, walked) with hand-authored pathway sources
+                # (the quotes/kandel.py registries, reported not rewritten), and the
+                # emitted data cannot tell the two apart, so the forward check would
+                # flag honest hand-authored sites. The reverse check below covers the
+                # resolver now that the cache is walked; a facet site
+                # (projection:a->b/transmitter) is derived by word test and refused
+                # loudly by demote_quotes, never silently over-removed.
                 if site.split(":", 1)[0] in ("drug", "receptor", "target", "enzyme"):
                     unreachable.append((qid, site, sorted(self.authoring[qid])[:2]))
         self.assertEqual(unreachable, [], "a judge would name a site the applier "

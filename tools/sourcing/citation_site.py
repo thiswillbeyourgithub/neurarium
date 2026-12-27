@@ -61,6 +61,17 @@ def site(kind: str, owner: str, facet: str | None = None,
     return out
 
 
+def is_projection_facet(site_str: str) -> bool:
+    """Whether a site names one facet of a projection (``projection:a->b/transmitter``).
+
+    The node-level site (``projection:a->b``) has no slash after the colon; the pathway
+    ids themselves never contain one. A facet site is derived by word test from the
+    pathway's flat source list at emit time, so no authoring file addresses it.
+    """
+    head, _, rest = site_str.partition(":")
+    return head == "projection" and "/" in rest
+
+
 def binding_key(row: dict) -> str:
     """A binding row's key: the target AND the action.
 
@@ -290,6 +301,14 @@ RESOLVERS = {
     # ``release_modulation.json``: ``<receptor>/<node key>`` (one node per key).
     "release_modulation.json": lambda path: (
         site("receptor", path[0], "release_modulation", path[1]) if len(path) >= 2 else None),
+    # ``projection_sources.json``: ``projections/<from->to>`` holding one flat source list
+    # per pathway. Only the node-level site is addressable: which transmitter / sign
+    # claim a source backs is derived at emit time by word test over that flat list
+    # (quotes/attestation.py ``_claim``), so no authoring path names a facet. Demoting
+    # the source at the node site is what removes its facet citations; a facet-narrowed
+    # verdict is refused loudly by demote_quotes rather than silently over-removing.
+    "projection_sources.json": lambda path: (
+        site("projection", path[1]) if len(path) >= 2 and path[0] == "projections" else None),
     "enzyme_variability.json": lambda path: (
         site("enzyme", path[1], "variability") if len(path) >= 2 else None),
 }

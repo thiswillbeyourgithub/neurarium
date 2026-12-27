@@ -18,7 +18,7 @@ Sources live in two machine-writable places, and this walks both:
 * ``tools/data/drugs_data.jsonl`` + ``metabolites_data.jsonl`` (bindings, NbN, class, brands, half-life, metabolites
   and their bindings / formed_by rows);
 * ``tools/generated_cache/*.json`` (the applier-written caches: expression locations,
-  classifications, the two enzyme caches, expression density).
+  classifications, the two enzyme caches, expression density, the projection sources).
 
 Anything else is hand-authored Python (``tools/data_generators/quotes/*.py`` and the
 registries in ``provenance.py``), which no script should be rewriting. Those ids are
@@ -34,6 +34,21 @@ class, so a target may carry ``"sites"``, the citation sites (see ``citation_sit
 the demotion applies at. The quote's other citations keep their source, and the quote
 keeps its judging stamp. A site that matches nothing is reported rather than passing for
 a run that changed nothing.
+
+Projection sources carry one extra half. ``projection_sources.json`` is additive
+(``apply_projection_sources.py`` merges, never clobbers), so a demoted source would be
+re-applied by the pick still sitting in ``projection_judged.json`` - a rebuilt worklist
+would bring it back to life, and the fixpoint test would go red. A run therefore also
+prunes the picks whose stored text fingerprint matches a demoted quote, matched by
+fingerprint rather than by resolving the index against the worklist: a rebuilt worklist
+shifts indices, and a stale pick is exactly the one that must not return. The fetcher
+dedups candidates by line text per pathway, so the fingerprint names one candidate. Two
+limits follow from the cache's shape, both refused loudly rather than silently
+over-removed: a pathway's transmitter / sign citations are derived by word test from its
+flat source list at emit time, so a verdict naming one facet
+(``projection:a->b/transmitter``) cannot be acted on (the site is dropped, and the target
+with it when nothing else remains); and a pick cannot be rewritten, so a ``--replace``
+proposal meeting a projection source demotes it instead.
 
 Usage:
     python tools/sourcing/demote_quotes.py --flagged            # every flagged quote
@@ -66,6 +81,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from data_generators.quote_table import quote_id  # noqa: E402
 from lib.quote_match import emitted_page_dirs, normalize_for_match  # noqa: E402
 from pipeline.gate import PageGate  # noqa: E402 (the applier's page gate)
+from pipeline.judged import qid as text_fingerprint  # noqa: E402 (a pick's stored fingerprint)
 import citation_site as CS  # noqa: E402
 from lib.io_atomic import atomic_write_text  # noqa: E402
 from lib import cache_io  # noqa: E402
@@ -79,6 +95,7 @@ CACHE_FILES = ("location_sources.json", "classification_sources.json",
                "receptor_effects.json", "release_modulation.json",
                "receptor_demographics.json", "workup.json",
                "excretion.json", "bioavailability.json", "drug_occupancy.json",
+               "projection_sources.json",
                *(k.cache.name for k in DRUG_EFFECT_KINDS))
 
 
@@ -120,6 +137,7 @@ class Editor:
         self.removed: list[str] = []
         self.replaced: list[str] = []
         self.rejected: list[str] = []
+        self.refused: list[str] = []
         self.seen: set[str] = set()
         # Every site a narrowed target actually reached, so one that reached nothing can
         # be reported instead of passing for a silent no-op.
@@ -145,6 +163,14 @@ class Editor:
                 return False
             self.hit_sites.add(here)
         new = target.get("quote")
+        if new is not None and root == "projection_sources.json":
+            # A projection pick names its candidate by index into the worklist, so there
+            # is no way to rewrite the quote a pick re-applies: the replacement is
+            # refused, the source demoted instead, and the pick prune in main() keeps
+            # the old text from coming back. A new pick pass replaces it properly.
+            self.refused.append(f"{qid}: a replacement cannot rewrite a projection "
+                                f"pick, demoted instead")
+            new = None
         # A re-extraction that answers with the sentence it was asked to replace has
         # found nothing: writing it back would leave the rejected quote in place while
         # reporting a repair, so it falls through to removal like any other miss.
@@ -190,15 +216,23 @@ class Editor:
         return node
 
 
-def _targets(args) -> dict[str, dict]:
-    """``qid -> {}`` (remove) or ``{"quote": ...}`` (replace), from the CLI."""
+def _targets(args) -> tuple[dict[str, dict], dict[str, str]]:
+    """``(qid -> {} (remove) or {"quote": ...} (replace), qid -> quote text)``, from the CLI.
+
+    The texts come from the flagged rows (which carry the quote) and are merged with
+    ``quotes.jsonl`` by the caller: the projection pick prune matches picks by their
+    text fingerprint, and a quote no longer emitted is only reachable through its row.
+    """
     out: dict[str, dict] = {}
+    texts: dict[str, str] = {}
     if args.flagged:
         path = os.path.join(CACHE, "quote_recheck_flagged.json")
         with open(path, encoding="utf-8") as fh:
             for row in json.load(fh):
                 # A split verdict flags only the sites it rejected (recheck_quotes.py).
                 out[row["qid"]] = {"sites": list(row["sites"])} if row.get("sites") else {}
+                if row.get("quote"):
+                    texts[row["qid"]] = row["quote"]
     sites = [x.strip() for x in (args.sites or "").split(",") if x.strip()]
     for qid in (args.ids or "").split(","):
         if qid.strip():
@@ -224,7 +258,93 @@ def _targets(args) -> dict[str, dict]:
             if p.get("sites"):
                 entry["sites"] = list(p["sites"])
             out[qid] = entry
-    return out
+    return out, texts
+
+
+def _strip_inexpressible_sites(targets: dict[str, dict]) -> list[tuple[str, str]]:
+    """Drop projection facet sites a demotion cannot act on, returning ``(qid, site)``.
+
+    A pathway's transmitter / sign citations are derived by word test from its flat
+    source list at emit time, so no authoring file addresses them: removing the source
+    removes every facet at once, which would strip the facets the verdict kept. The
+    site is dropped rather than widened into a whole-quote demotion, and a target left
+    with no site at all is dropped with it (widening it would over-remove everywhere).
+    """
+    refused = []
+    for qid, target in list(targets.items()):
+        sites = (target or {}).get("sites") or []
+        dropped = [s for s in sites if CS.is_projection_facet(s)]
+        if not dropped:
+            continue
+        keep = [s for s in sites if not CS.is_projection_facet(s)]
+        refused.extend((qid, s) for s in dropped)
+        if keep:
+            target["sites"] = keep
+        else:
+            del targets[qid]
+    return refused
+
+
+def prune_projection_picks(path: str, targets: dict[str, dict],
+                           texts: dict[str, str], ed: "Editor",
+                           dry_run: bool = False) -> int:
+    """Remove the projection picks that would re-apply a demoted quote; returns the count.
+
+    ``projection_sources.json`` is additive, so a pick left in ``projection_judged.json``
+    re-applies its candidate on the next run and a demoted source silently comes back.
+    Picks are matched by their stored text fingerprint (``pipeline.judged.qid`` over the
+    quote text) rather than by resolving the index against the worklist: a rebuilt
+    worklist shifts indices, and a stale pick is exactly the one that must not come back
+    to life. The fetcher dedups candidates by line text per pathway, so the fingerprint
+    names one candidate; matched across pathways it can over-prune a pick whose candidate
+    shares the text from another page, which is reported with the count rather than
+    hidden. A target narrowed by ``sites`` keeps its picks on the pathways the verdict
+    did not name; a whole-quote target loses them everywhere, the verdict having rejected
+    the text rather than one citation of it. A replacement target prunes too: a pick
+    cannot be rewritten, only re-picked.
+    """
+    if not os.path.exists(path):
+        return 0
+    with open(path, encoding="utf-8") as fh:
+        judged = json.load(fh)
+    by_hash: dict[str, list[str]] = {}
+    for qid, target in targets.items():
+        text = texts.get(qid)
+        if text:
+            by_hash.setdefault(text_fingerprint(text), []).append(qid)
+    if not by_hash:
+        return 0
+    pruned = 0
+    for key in list(judged):
+        attrs = judged[key]
+        node_site = CS.site("projection", key)
+        for attr in list(attrs):
+            keep = []
+            for pick in attrs[attr]:
+                matched = (by_hash.get(pick.get("qid"))
+                           if isinstance(pick, dict) else None)
+                if not matched:
+                    keep.append(pick)
+                    continue
+                drop = False
+                for qid in matched:
+                    ed.seen.add(qid)
+                    wanted = (targets[qid] or {}).get("sites")
+                    if not wanted or node_site in wanted:
+                        drop = True
+                if drop:
+                    pruned += 1
+                else:
+                    keep.append(pick)
+            if keep:
+                attrs[attr] = keep
+            else:
+                del attrs[attr]
+        if not attrs:
+            del judged[key]
+    if pruned and not dry_run:
+        cache_io.write(path, judged)
+    return pruned
 
 
 def main() -> None:
@@ -241,9 +361,16 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true", help="report, write nothing")
     args = ap.parse_args()
 
-    targets = _targets(args)
+    targets, texts = _targets(args)
     if not targets:
         sys.exit("nothing to do: pass --flagged, --ids or --replace")
+    for qid, site_str in _strip_inexpressible_sites(targets):
+        print(f"  [refused] {qid}: {site_str} names one facet of a projection, which no "
+              f"authoring file addresses (its transmitter / sign citations are derived "
+              f"by word test from the pathway's flat source list); demote the node-level "
+              f"site or the whole quote instead")
+    if not targets:
+        sys.exit("nothing expressible left: every site named a projection facet")
 
     ed = Editor(targets, emitted_page_dirs())
 
@@ -265,9 +392,35 @@ def main() -> None:
             continue
         with open(path, encoding="utf-8") as fh:
             data = json.load(fh)
+        # A projection key whose list this run emptied goes with it: the cache keys
+        # pathways rather than `*_sources` facets, so the walk's empty-key rule does not
+        # reach it and a husk would linger in the committed file. Keys already empty
+        # before the run are left alone (not this run's business).
+        had = ({k for k, v in (data.get("projections") or {}).items() if v}
+               if name == "projection_sources.json" else None)
         data = ed.walk(data, name, ())
+        if had is not None:
+            data["projections"] = {k: v for k, v in (data.get("projections") or {}).items()
+                                   if v or k not in had}
         if not args.dry_run:
             cache_io.write(path, data)
+
+    # Quote texts for the projection pick prune (a pick stores only the fingerprint of
+    # its candidate's line), merged under the flagged rows' own copies: a quote no
+    # longer emitted survives only in its flagged row.
+    quotes = {}
+    qpath = os.path.join(DATA, "quotes.jsonl")
+    if os.path.exists(qpath):
+        with open(qpath, encoding="utf-8") as fh:
+            for line in fh:
+                if line.strip():
+                    q = json.loads(line)
+                    quotes[q["id"]] = q
+    for qid, q in quotes.items():
+        if q.get("quote"):
+            texts.setdefault(qid, q["quote"])
+    pruned = prune_projection_picks(os.path.join(CACHE, "projection_judged.json"),
+                                    targets, texts, ed, dry_run=args.dry_run)
 
     # A stamp on a quote nobody cites any more is dead weight, and a flag on one that
     # has been dealt with would be re-proposed by the next pass, so both are cleared.
@@ -299,7 +452,11 @@ def main() -> None:
     print(f"removed {len(ed.removed)} source(s), replaced {len(ed.replaced)}"
           + (f", rejected {len(ed.rejected)} replacement(s) as not verbatim on the page"
              if ed.rejected else "")
+          + (f", pruned {pruned} projection pick(s) so a rebuilt worklist cannot "
+             f"re-apply them" if pruned else "")
           + (" (dry run, nothing written)" if args.dry_run else ""))
+    for msg in ed.refused:
+        print(f"  [refused] {msg}")
     if missed:
         print(f"{len(missed)} citation site(s) matched nothing (check the spelling "
               f"against citation_site.py):")
@@ -307,11 +464,6 @@ def main() -> None:
             print(f"  {site}")
     if unreachable:
         # Hand-authored, so reported with enough to grep for rather than rewritten.
-        quotes = {}
-        with open(os.path.join(DATA, "quotes.jsonl"), encoding="utf-8") as fh:
-            for line in fh:
-                q = json.loads(line)
-                quotes[q["id"]] = q
         print(f"{len(unreachable)} quote(s) live in hand-authored Python; edit them "
               f"by hand (grep tools/data_generators/):")
         for qid in unreachable:
