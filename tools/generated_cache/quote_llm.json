@@ -10640,6 +10640,10 @@
 "q_8ce7ec221127": {
 "drug:amoxapine/bindings[delta:partial_agonist]": "opus"
 },
+"q_8cfe2ed15e7c": {
+"drug:palonosetron/enzymes[cyp2d6:substrate]": "mistral-5-flash",
+"drug:palonosetron/enzymes[cyp2d6:substrate]/strength": "mistral-5-flash"
+},
 "q_8d030895a8ae": {
 "drug:pipothiazine/food_interactions[alcohol_avoid]": "opus",
 "drug:pipothiazine/food_interactions[alcohol_potentiates]": "opus"

@@ -3934,6 +3934,12 @@
      "page": "palonosetron",
      "provenance": "verified",
      "quote": "40% of the substance are eliminated in the unchanged form, and a further 45–50% are metabolized by the liver enzyme CYP2D6 and to a lesser extent by CYP3A4 and CYP1A2 ."
+    },
+    {
+     "corpus": "wikipedia_pharm",
+     "page": "palonosetron",
+     "provenance": "verified",
+     "quote": "Metabolism | Liver , 50% (mostly CYP2D6 -mediated, CYP3A4 and CYP1A2 also involved)"
     }
    ],
    "strength": "major"

@@ -46,5 +46,14 @@
    "strength": "minor",
    "qid": "4c98cbe1"
   }
+ ],
+ "palonosetron": [
+  {
+   "enzyme": "cyp2d6",
+   "n": 0,
+   "role": "substrate",
+   "strength": "major",
+   "qid": "0e542e5a"
+  }
  ]
 }

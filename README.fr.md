@@ -222,7 +222,7 @@ Neuron pathways                                                                 
 Drug target bindings                                                                 ██████████████████████████   99%  2060/2077
 Drug class                                                                           █████████████████████████░   97%    352/362
 Receptor expression regions                                                          █████████████████████████░   95%    370/391
-Drug metabolism strength tier                                                        ████████████████████████░░   91%    158/173
+Drug metabolism strength tier                                                        ████████████████████████░░   92%    159/173
 Receptor sign (excit./inhib.)                                                        ████████████████████████░░   91%      52/57
 Target expression regions                                                            ████████████████████████░░   91%    143/158
 Drug binding directions                                                              ██████████████████████░░░░   84%  1435/1706

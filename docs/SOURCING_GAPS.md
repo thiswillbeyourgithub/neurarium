@@ -12,9 +12,9 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | `projection_transmitter` | 123 | 90 | 11 | 0 | 22 | 0 | 0 |
 | `receptor_locations` | 391 | 353 | 17 | 0 | 21 | 0 | 0 |
 | `drug_bindings` | 2077 | 1869 | 191 | 0 | 0 | 17 | 0 |
-| `drug_enzyme_strength` | 173 | 155 | 3 | 0 | 15 | 0 | 0 |
 | `receptor_synaptic` | 57 | 42 | 0 | 0 | 15 | 0 | 0 |
 | `target_locations` | 158 | 143 | 0 | 0 | 15 | 0 | 0 |
+| `drug_enzyme_strength` | 173 | 156 | 3 | 0 | 14 | 0 | 0 |
 | `projection_sign` | 42 | 17 | 13 | 0 | 12 | 0 | 0 |
 | `drug_categories` | 362 | 352 | 0 | 0 | 10 | 0 | 0 |
 | `functional_areas` | 43 | 35 | 0 | 0 | 0 | 8 | 0 |

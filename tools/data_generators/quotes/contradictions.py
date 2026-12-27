@@ -165,6 +165,30 @@ CONTRADICTIONS: dict[str, dict[str, Any] | list[dict[str, Any]]] = {
         "CYP3A4 , a member of the Cytochrome P450 family, was not the responsible enzyme "
         "since itraconazole , a known inhibitor of CYP3A4, did not affect its metabolism.",
         llm="mistral-5-flash"),
+    # The FDA XCOPRI label counts oxidation via CYP2E1, CYP2A6 and CYP2B6 among the
+    # "primary metabolic pathways" (its "to a lesser extent" hedge covers only
+    # CYP2C19 and CYP3A4/5), while Wikipedia says the same three enzymes "play
+    # smaller roles". Two graded sources, opposite tiers on one isoform. The stored
+    # minor tier is not rewritten; the label's sentence is quoted underneath it.
+    # (Entry written and judged by mistral-5-flash.)
+    "drug:cenobamate/enzymes[cyp2e1:substrate]/strength": _dailymed(
+        "565c2126-57ae-4e29-b443-723bbe7e2072",
+        "The primary metabolic pathways are by glucuronidation via UGT2B7 and to a "
+        "lesser extent by UGT2B4, and by oxidation via CYP2E1, CYP2A6, CYP2B6, and to "
+        "a lesser extent by CYP2C19 and CYP3A4/5.",
+        llm="mistral-5-flash"),
+    "drug:cenobamate/enzymes[cyp2a6:substrate]/strength": _dailymed(
+        "565c2126-57ae-4e29-b443-723bbe7e2072",
+        "The primary metabolic pathways are by glucuronidation via UGT2B7 and to a "
+        "lesser extent by UGT2B4, and by oxidation via CYP2E1, CYP2A6, CYP2B6, and to "
+        "a lesser extent by CYP2C19 and CYP3A4/5.",
+        llm="mistral-5-flash"),
+    "drug:cenobamate/enzymes[cyp2b6:substrate]/strength": _dailymed(
+        "565c2126-57ae-4e29-b443-723bbe7e2072",
+        "The primary metabolic pathways are by glucuronidation via UGT2B7 and to a "
+        "lesser extent by UGT2B4, and by oxidation via CYP2E1, CYP2A6, CYP2B6, and to "
+        "a lesser extent by CYP2C19 and CYP3A4/5.",
+        llm="mistral-5-flash"),
 
     # --- receptor classification attributes a corpus states otherwise. The sourcing
     # pass never rewrites data to match a source, so these were reported as conflicts

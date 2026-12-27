@@ -13096,12 +13096,12 @@
       },
       "drug_enzyme_strength": {
         "total": 173,
-        "verified": 155,
+        "verified": 156,
         "uncertain": 3,
         "sourced": 0,
-        "llm": 15,
+        "llm": 14,
         "nosource": 0,
-        "missing": 15,
+        "missing": 14,
         "unknown": 0
       },
       "drug_pgx": {
@@ -13387,14 +13387,14 @@
     },
     "nodes": {
       "total": 13739,
-      "verified": 12857,
+      "verified": 12858,
       "uncertain": 468,
       "sourced": 1,
-      "llm": 247,
+      "llm": 246,
       "nosource": 166,
-      "missing": 413,
+      "missing": 412,
       "unknown": 594,
-      "backed": 13326,
+      "backed": 13327,
       "pct_backed": 97
     },
     "ki_coverage": {
