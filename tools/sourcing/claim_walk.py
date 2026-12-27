@@ -478,17 +478,23 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
         kind["now"] = "drug_enzymes"
         for e in d.get("enzymes", []):
             tier = f", {e['strength']}" if e.get("strength") else ""
+            row_site = CS.site("drug", d["id"], f"enzymes[{CS.enzyme_key(e)}]")
             for q in _qids(e.get("sources", [])):
                 add(q, f"Drug {nm} is a {e['role']} of the enzyme "
                        f"{e['enzyme'].upper()}{tier}.",
-                    CS.site("drug", d["id"], f"enzymes[{CS.enzyme_key(e)}]"), e)
+                    row_site, e)
+            # A row no source attests can still be contradicted by one.
+            _place_bullets(row_site, e)
             kind["now"] = "drug_enzyme_strength"
             strength = (e.get("claims") or {}).get("strength") or {}
+            strength_site = CS.site("drug", d["id"],
+                                    f"enzymes[{CS.enzyme_key(e)}]/strength")
             for q in _qids(strength.get("sources", [])):
                 add(q, f"Drug {nm} is a {e.get('strength')} {e['role']} of the enzyme "
                        f"{e['enzyme'].upper()} (the strength of that role is the claim).",
-                    CS.site("drug", d["id"], f"enzymes[{CS.enzyme_key(e)}]/strength"),
-                    strength)
+                    strength_site, strength)
+            # A tier no source attests can still be contradicted by one.
+            _place_bullets(strength_site, strength)
             kind["now"] = "drug_enzymes"
         for m in d.get("metabolites", []):
             mn = metab_by_id[m["id"]]["name"]
@@ -558,8 +564,11 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
                                      f"has that effect)."),):
             claim = (p.get("claims") or {}).get(facet) or {}
             kind["now"] = f"projection_{facet}"
+            claim_site = CS.site("projection", f"{p['from']}->{p['to']}", facet)
             for q in _qids(claim.get("sources", [])):
-                add(q, text, CS.site("projection", f"{p['from']}->{p['to']}", facet), claim)
+                add(q, text, claim_site, claim)
+            # A sub-claim no source attests can still be contradicted by one.
+            _place_bullets(claim_site, claim)
         kind["now"] = "projections"
 
     kind["now"] = "circuits"

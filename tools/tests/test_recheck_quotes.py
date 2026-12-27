@@ -617,5 +617,62 @@ class EveryPickedCitationIsPlacedTest(unittest.TestCase):
         self.assertEqual(missed, [])
 
 
+class SourceLessContradictedClaimTest(unittest.TestCase):
+    """A claim no source attests can still carry a contradicted bullet.
+
+    The enzyme walks placed a node's uncertainty bullets only inside its sources
+    loop, so a source-less contradicted tier shipped its denial citation unplaced
+    (site ``*``, never shown to a judge). The receptor-classification walk already
+    called ``_place_bullets`` unconditionally; these guard the same contract for an
+    enzyme row, its strength tier, and a projection sub-claim.
+    """
+
+    def _data(self, enzymes=(), projections=()):
+        return {
+            "meta": {"drug_category_labels": {}, "drug_targets": {}},
+            "receptors": [], "metabolites": [],
+            "drugs": [{"id": "d1", "name": "Drug One", "enzymes": list(enzymes)}],
+            "projections": list(projections), "circuits": [],
+            "projection_groups": [], "structures": [], "addons": [],
+            "functional_areas": [], "networks": [], "collectives": [],
+        }
+
+    def _placed(self, data):
+        import claim_walk as CW
+        quotes = {"q_denial": {"id": "q_denial", "corpus": "wikipedia_pharm"}}
+        placed = []
+        claims, _ = CW.reconstruct_claims(
+            quotes, data, on_cite=lambda site, ref: placed.append((site, ref["quote_id"])))
+        return placed, claims
+
+    def test_a_sourceless_contradicted_tier_places_its_denial(self):
+        row = {"enzyme": "cyp2e1", "role": "substrate", "strength": "minor",
+               "sources": [],
+               "claims": {"strength": {"grade": "llm", "uncertainty": [
+                   {"kind": "contradicted", "sources": [{"quote_id": "q_denial"}]}]}}}
+        placed, claims = self._placed(self._data(enzymes=[row]))
+        site = "drug:d1/enzymes[cyp2e1:substrate]/strength/uncertainty[contradicted]"
+        self.assertIn((site, "q_denial"), placed)
+        self.assertTrue(any(c.startswith(f"{site} | ") for c in claims.get("q_denial", [])),
+                        "the judge must be shown the denial as its own claim")
+
+    def test_a_sourceless_contradicted_row_places_its_denial(self):
+        row = {"enzyme": "cyp3a4", "role": "substrate", "sources": [],
+               "uncertainty": [{"kind": "contradicted",
+                                "sources": [{"quote_id": "q_denial"}]}]}
+        placed, _ = self._placed(self._data(enzymes=[row]))
+        self.assertIn(("drug:d1/enzymes[cyp3a4:substrate]/uncertainty[contradicted]",
+                       "q_denial"), placed)
+
+    def test_a_sourceless_contradicted_projection_claim_places_its_denial(self):
+        proj = {"from": "a", "to": "b", "kind": "glutamate", "neurotransmitter": "Glutamate",
+                "sources": [],
+                "claims": {"transmitter": {"grade": "llm", "uncertainty": [
+                    {"kind": "contradicted", "sources": [{"quote_id": "q_denial"}]}]}}}
+        placed, _ = self._placed(self._data(projections=[proj]))
+        self.assertIn(("projection:a->b/transmitter/uncertainty[contradicted]",
+                       "q_denial"), placed)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
