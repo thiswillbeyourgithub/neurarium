@@ -1,6 +1,26 @@
 {
   "versions": [
     {
+      "version": "3.208.16",
+      "date": "2026-12-27",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Three projection transmitter claims gain verified sources from the existing corpora, picked and judged by amnesic mistral-5-flash reads: thalamus to cingulate is glutamatergic (Nieuwenhuys p446 \"These thalamocortical projections ... are glutamatergic\", Stahl Essential p120 thalamo-cortical glutamate pathway), VTA to temporal cortex is dopaminergic (Kandel p1052 and p982, Stahl Essential p427), and claustrum to insula is glutamatergic (two Europe PMC papers, 24904319 and 39289358)",
+          "commits": [
+            "2ab99902"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "The recheck judge demoted two over-eager picks, which stay grey: Kandel p1414 describes the entorhinal trisynaptic LTP circuit, not a cingulate-to-hippocampus arrow, and Stahl Essential p105 the motor direct pathway, not the Papez circuit; the projection worklist was refreshed to the 57 pathways that still have an open claim",
+          "commits": [
+            "2ab99902"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.15",
       "date": "2026-12-27",
       "entries": [
