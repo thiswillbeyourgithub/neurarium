@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.208.18",
+      "date": "2026-12-27",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "Sourcing tooling: the demotion tool now covers the projection caches. A judged rejection can demote a pathway source in projection_sources.json (previously reported unreachable), and the run also prunes the matching pick from projection_judged.json so a rebuilt worklist cannot silently re-apply the demoted source; two asks the cache cannot express (a verdict naming one transmitter / sign facet, a replacement quote for a pick) are refused loudly instead of silently over-removing",
+          "commits": [
+            "dd984f7b"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.17",
       "date": "2026-12-27",
       "entries": [
