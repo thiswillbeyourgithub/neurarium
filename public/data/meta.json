@@ -12260,6 +12260,7 @@
         "24423243": "https://doi.org/10.1017/s1461145713001764",
         "24451483": "https://doi.org/10.1017/s1461145713001612",
         "24656792": "https://doi.org/10.1016/j.npep.2014.02.003",
+        "24904319": "https://doi.org/10.3389/fnsys.2014.00098",
         "2569655": "https://doi.org/10.1016/0024-3205(89)90145-8",
         "26170874": "https://doi.org/10.1155/2015/483942",
         "26171218": "https://doi.org/10.1002/prp2.130",
@@ -13146,22 +13147,22 @@
       },
       "projections": {
         "total": 123,
-        "verified": 88,
+        "verified": 89,
         "uncertain": 34,
         "sourced": 0,
         "llm": 0,
-        "nosource": 1,
-        "missing": 1,
+        "nosource": 0,
+        "missing": 0,
         "unknown": 0
       },
       "projection_transmitter": {
         "total": 123,
-        "verified": 90,
+        "verified": 93,
         "uncertain": 11,
         "sourced": 0,
-        "llm": 22,
+        "llm": 19,
         "nosource": 0,
-        "missing": 22,
+        "missing": 19,
         "unknown": 0
       },
       "projection_sign": {
@@ -13387,14 +13388,14 @@
     },
     "nodes": {
       "total": 13739,
-      "verified": 12858,
+      "verified": 12862,
       "uncertain": 468,
       "sourced": 1,
-      "llm": 246,
-      "nosource": 166,
-      "missing": 412,
+      "llm": 243,
+      "nosource": 165,
+      "missing": 408,
       "unknown": 594,
-      "backed": 13327,
+      "backed": 13331,
       "pct_backed": 97
     },
     "ki_coverage": {

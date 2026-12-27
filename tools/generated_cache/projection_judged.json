@@ -43,6 +43,16 @@
     "index": 15,
     "qid": "b62bbf12"
    }
+  ],
+  "transmitter": [
+   {
+    "index": 6,
+    "qid": "5d86ce0d"
+   },
+   {
+    "index": 42,
+    "qid": "964b86f5"
+   }
   ]
  },
  "occipital_R->thalamus_R": {
@@ -286,6 +296,20 @@
    {
     "index": 89,
     "qid": "dc2f918b"
+   }
+  ],
+  "transmitter": [
+   {
+    "index": 1,
+    "qid": "2f96143b"
+   },
+   {
+    "index": 17,
+    "qid": "43fd81c6"
+   },
+   {
+    "index": 28,
+    "qid": "4a97f017"
    }
   ]
  },
@@ -690,6 +714,18 @@
    {
     "index": 2,
     "qid": "da827b1f"
+   }
+  ]
+ },
+ "claustrum_R->insula_R": {
+  "transmitter": [
+   {
+    "index": 16,
+    "qid": "d7a6bc96"
+   },
+   {
+    "index": 31,
+    "qid": "58237012"
    }
   ]
  }

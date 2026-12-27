@@ -3181,6 +3181,10 @@
 "q_29701b83875e": {
 "drug:domperidone/food_interactions[meal_increases]": "opus"
 },
+"q_2971cafc8de1": {
+"projection:thalamus_R->cingulate_R": "mistral-5-flash",
+"projection:thalamus_R->cingulate_R/transmitter": "mistral-5-flash"
+},
 "q_2977b822ad31": {
 "projection:accumbens_R->globus_pallidus_R": "opus",
 "projection:accumbens_R->globus_pallidus_R/sign": "opus",
@@ -4210,6 +4214,10 @@
 },
 "q_383b1769f75b": {
 "drug:risperidone/first_approval": "opus"
+},
+"q_383fece40084": {
+"projection:claustrum_R->insula_R": "mistral-5-flash",
+"projection:claustrum_R->insula_R/transmitter": "mistral-5-flash"
 },
 "q_3853a0b2c6e1": {
 "drug:donepezil/brands[Namzaric (in combination with memantine)]": "sonnet"
@@ -5713,6 +5721,8 @@
 "drug:vortioxetine/seizure_threshold[possibly_lowers]": "opus"
 },
 "q_4b9ed6571d81": {
+"projection:thalamus_R->cingulate_R": "mistral-5-flash",
+"projection:thalamus_R->cingulate_R/transmitter": "mistral-5-flash",
 "projection:thalamus_R->frontal_R": "opus",
 "projection:thalamus_R->frontal_R/transmitter": "opus"
 },
@@ -6185,6 +6195,10 @@
 "q_51ca5f3e7cfb": {
 "drug:diazepam/bioavailability[oral]": "opus",
 "drug:diazepam/bioavailability[rectal]": "opus"
+},
+"q_51d219c82e8f": {
+"projection:vta_R->temporal_R": "mistral-5-flash",
+"projection:vta_R->temporal_R/transmitter": "mistral-5-flash"
 },
 "q_51d8fad772b0": {
 "projection:raphe->medulla": "opus",
@@ -8191,7 +8205,9 @@
 "projection:substantia_nigra_R->caudate_R": "opus",
 "projection:substantia_nigra_R->caudate_R/transmitter": "opus",
 "projection:substantia_nigra_R->putamen_R": "opus",
-"projection:substantia_nigra_R->putamen_R/transmitter": "opus"
+"projection:substantia_nigra_R->putamen_R/transmitter": "opus",
+"projection:vta_R->temporal_R": "mistral-5-flash",
+"projection:vta_R->temporal_R/transmitter": "mistral-5-flash"
 },
 "q_6d2bb05b2468": {
 "drug:tetrabenazine/food_interactions[meal_no_effect]": "opus"
@@ -9617,6 +9633,8 @@
 "projection:tuberomammillary_R->thalamus_R/transmitter": "opus",
 "projection:vta_R->hypothalamus_R": "opus",
 "projection:vta_R->hypothalamus_R/transmitter": "opus",
+"projection:vta_R->temporal_R": "mistral-5-flash",
+"projection:vta_R->temporal_R/transmitter": "mistral-5-flash",
 "projection:vta_R->thalamus_R": "opus",
 "projection:vta_R->thalamus_R/transmitter": "opus",
 "structure:tuberomammillary_L": "opus",
@@ -19430,7 +19448,9 @@
 },
 "q_feb18eb5529b": {
 "projection:claustrum_R->frontal_R": "opus",
-"projection:claustrum_R->frontal_R/transmitter": "opus"
+"projection:claustrum_R->frontal_R/transmitter": "opus",
+"projection:claustrum_R->insula_R": "mistral-5-flash",
+"projection:claustrum_R->insula_R/transmitter": "mistral-5-flash"
 },
 "q_feeaf47ec672": {
 "drug:clomethiazole/brands[Nevrin]": "sonnet"

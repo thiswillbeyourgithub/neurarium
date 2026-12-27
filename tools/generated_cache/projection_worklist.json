@@ -97,559 +97,6 @@
    "label": "Postcommissural fornix",
    "candidates": []
   },
-  "thalamus_R->cingulate_R": {
-   "from": "thalamus_R",
-   "to": "cingulate_R",
-   "transmitter": "Glutamate",
-   "sign": "excitatory",
-   "need": [
-    "transmitter"
-   ],
-   "flag": [],
-   "label": "Anterior thalamocingulate",
-   "candidates": [
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "Glutamatergic inputs from both cerebral cortex and thalamus also impinge on striatal interneurons.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "2c649738"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "The subthalamus therefore receives phasic excitatory (glutamatergic) signals from the cerebral cortex, thalamus, and brain stem.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "4e63a51b"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "Signals received by the striatum from the cerebral cortex and thalamus are conveyed by excitatory glutamatergic neurotransmission.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "a0f0fdc8"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 105,
-     "line": "In the absence of GABA release in the thalamus, a glutamatergic neuron is activated and releases glutamate into the cortex, stimulating movement.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "4941b7b1"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 632,
-     "line": "loops, 87, 362, 365–9 cortico-thalamic glutamate pathway, 105 CREB system, 15 criminogenic behavior, 146, 147 cytochrome P450 (CYP450), 49–50, 323",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "87846e79"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 121,
-     "line": "information from the thalamus back into the cortex, often to process sensory information. (e) **Cortico-thalamic glutamate pathway.** A fifth glutamate",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "8b21d760"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 446,
-     "line": "These thalamocortical projections innervate cortical layers I and III, and to a lesser extent layer V [414]. They are glutamatergic and activate cortical neurons.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "5d86ce0d"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 37238731,
-     "line": "Local administration of MK801 into the reticular thalamic nucleus (RTN) increased L-glutamate release in the medial frontal cortex (mPFC) (MK801-evoked L-glutamate release).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "2d2e3c10"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "Finally, dopamine input is necessary for both longterm potentiation and long-term depression of glutamatergic inputs to striatal medium spiny neurons from both cortex and thalamus.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "1674e59f"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 638,
-     "line": "54–5 thalamic dopamine pathway, 85 thalamo-cortical glutamate pathway, 104 third-messenger kinase, 14, 16 third-messenger phosphatase, 15, 16 thyroid, 333 tonic inhibition, 259, 263",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "6c2797d0"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 411,
-     "line": "When this occurs at suprasegmental levels in the thalamus and cortex, it is likely linked to release mostly of glutamate via the same N-type and P/Q-type VSCCs (Figures 9-14 and 9-15).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "e8fb2f25"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 632,
-     "line": "loops, 87, 362, 365–9 cortico-thalamic glutamate pathway, 105 CREB system, 15 criminogenic behavior, 146, 147 cytochrome P450 (CYP450), 49–50, 323 347–51 anticonvulsants with uncertain",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "fe9c7223"
-    },
-    {
-     "corpus": "nolte",
-     "page": 206,
-     "line": "For example, the enings of primary aerents in the spinal cor, the enings of ascening pathways in the thalamus, an the myria o  utputs from the cerebral cortex use glutamate as an excitatory neurotransmitter.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "5c4ed8c4"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 638,
-     "line": "54–5 thalamic dopamine pathway, 85 thalamo-cortical glutamate pathway, 104 third-messenger kinase, 14, 16 third-messenger phosphatase, 15, 16 thyroid, 333 tonic inhibition, 259, 263 567 tetrameric ligand-gated ion channels,",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "83ae398b"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 118,
-     "line": "(a) Cortico-brainstem (b) Cortico-striatal (c) Hippocampal-striatal (d) Thalamo-cortical (e) Cortico-thalamic (f) Cortico-cortical (direct) (g) Cortico-cortical (indirect) (a) **Cortico-brainstem** **glutamate pathways.** A very",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "d0dfcdc8"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 388,
-     "line": "Hypothetically, the amygdala does this by increasing the efficiency of neurotransmission at glutamatergic synapses in the lateral amygdala as sensory input about those stimuli comes in from the thalamus or sensory cortex (Figure 8-21).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "2957f060"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "The main external sources of input to the striatum also provide parallel inputs to the subthalamic nucleus. The subthalamus therefore receives phasic excitatory (glutamatergic) signals from the cerebral cortex, thalamus, and brain stem.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "fe239c71"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 105,
-     "line": "The released GABA inhibits activity of another GABAergic neuron that projects to the thalamus. In the absence of GABA release in the thalamus, a glutamatergic neuron is activated and releases glutamate into the cortex, stimulating movement.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "44dfdbbc"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "Glutamatergic inputs from both cerebral cortex and thalamus also impinge on striatal interneurons. It is important to appreciate that these signals come from external structures that are simultaneously generating a wide range of behavioral options.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "1c55f7fd"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 121,
-     "line": "pathway, known as the cortico-thalamic glutamate pathway, projects directly back to the thalamus, where it may direct the manner in which neurons react to sensory information (pathway e in Figure 4-28). (f) **Direct cortico-cortical glutamate pathways.**",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "281b4de5"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "**The Striatum and Subthalamic Nucleus Receive** **Signals Mainly from the Cerebral Cortex,** **Thalamus, and Ventral Midbrain** Signals received by the striatum from the cerebral cortex and thalamus are conveyed by excitatory glutamatergic neurotransmission.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "6f0b90d2"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 37238731,
-     "line": "Local administration of MK801 into the reticular thalamic nucleus (RTN) increased L-glutamate release in the medial frontal cortex (mPFC) (MK801-evoked L-glutamate release). Local administration of L-BAIBA into the mPFC suppressed MK801-evoked L-glutamate release.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "d93e69de"
-    },
-    {
-     "corpus": "kandel",
-     "page": 982,
-     "line": "Topographically organized inputs derive not only from large parts of frontal cortex, but also from various thalamic and brain stem structures. The subthalamic nucleus is the only component of the basal ganglia that has excitatory (glutamatergic) output connections.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "348ee10c"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 121,
-     "line": "information from the thalamus back into the cortex, often to process sensory information. (e) **Cortico-thalamic glutamate pathway.** A fifth glutamate their own neurotransmitter glutamate (f in Figure 4-28). (g) **Indirect cortico-cortical glutamate pathways.** On",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "88b42d94"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 549,
-     "line": "Hypothetically, dextromethorphan–bupropion blocks the excessive excitatory glutamate output from the agitation network that leads to motor and emotional agitation by blocking NMDA receptors in the cortex, thalamus, amygdala, ventral tegmental area (VTA), and locus coeruleus (LC).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "bf808ee5"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 435,
-     "line": "The principal afferent systems to the striatum are glutamatergic fibres from the cerebral cortex [98, 221, 391] and from the intralaminar thalamic nucleus [351], dopaminergic fibres from the substantia nigra [233] and serotoninergic fibres from the dorsal raphe nucleus [243, 319].",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "39a782b1"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 37238731,
-     "line": "Clozapine did not directly bind III-mGluR or GABA B -R, whereas L-BAIBA activated these receptors in the astrocytes. Local administration of MK801 into the reticular thalamic nucleus (RTN) increased L-glutamate release in the medial frontal cortex (mPFC) (MK801-evoked L-glutamate release).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "5b46a3f7"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1509,
-     "line": "Neuronal activity of cortical and thalamic neurons becomes synchronized during a generalized onset seizure. The depolarization is dependent on conductances in α-amino-3-hydroxy5-methyl-4-isoxazolepropionic acid (AMPA)-type glutamate receptor-channels and T-type voltage-gated Ca [2+] channels.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "9a141c7e"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 120,
-     "line": "Like the cortico-striatal glutamate pathway (b in Figure 4-28), the hippocampal glutamate projection to the nucleus accumbens (c in Figure 4-28) also terminates on GABA neurons there that in turn project to a relay station in the globus pallidus. (d) **Thalamo-cortical glutamate pathway.** The thalamo",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "a013c8b9"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "Finally, dopamine input is necessary for both longterm potentiation and long-term depression of glutamatergic inputs to striatal medium spiny neurons from both cortex and thalamus. This latter point is of great significance for the role played by the basal ganglia in reinforcement learning (see below).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "b6d0aff0"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 15574468,
-     "line": "We investigated whether microiontophoretic ejection of beta antagonists could inhibit thalamocortical activity in response to superior sagittal sinus (SSS) stimulation. We also studied 'postsynaptic' actions of these drugs through their modulatory actions on L-glutamate-evoked third order neuronal firing.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "f4076405"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 549,
-     "line": "Hypothetically dextromethorphan–bupropion blocks the excessive excitatory glutamate output from the agitation network that leads to motor (Figure 12-45B) and emotional agitation (Figure 12-46B) by blocking NMDA receptors in cortex, thalamus, amygdala, ventral tegmental area, and locus coeruleus (Figure 12-48).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "004bf74c"
-    },
-    {
-     "corpus": "nolte",
-     "page": 206,
-     "line": "For example, the enings of primary aerents in the spinal cor, the enings of ascening pathways in the thalamus, an the myria o  utputs from the cerebral cortex use glutamate as an excitatory neurotransmitter. In fact, it is estimate that glutamate is one of the transmitters at more than 90% of CNS synapses.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "58712f69"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1053,
-     "line": "They do this in part by modulating the activity of neurons in the brain stem, hypothalamus, basal forebrain, and thalamus that activate the cerebral cortex. Both noradrenergic and serotonergic neurons innervate the parabrachial complex, a glutamatergic cell group that is critical for maintaining a waking forebrain.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "6e2d77c9"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 638,
-     "line": "pathophysiology, 170–4 treatment, 174–81 tasimelteon, 439 tau protein, 488, 494, 502, 503 tetrabenazine, 175–6 tetrahydrocannabinol (THC), 563, 565, 54–5 thalamic dopamine pathway, 85 thalamo-cortical glutamate pathway, 104 third-messenger kinase, 14, 16 third-messenger phosphatase, 15, 16 thyroid, 333 tonic inhibition, 259, 263",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "8d66265e"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 121,
-     "line": "Calcium influx through NMDA receptors contributes to long-term potentiation, a phenomenon that may be involved in long-term learning, synaptogenesis, and other neuronal functions. information from the thalamus back into the cortex, often to process sensory information. (e) **Cortico-thalamic glutamate pathway.** A fifth glutamate",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "31c9446c"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 383,
-     "line": "Symptoms of worry, such as anxious misery, apprehensive expectations, catastrophic thinking, and obsessions, are associated with malfunctioning of cortico-striato-thalamo-cortical loops, which are regulated by serotonin (5HT), γ-aminobutyric acid (GABA), dopamine (DA), norepinephrine (NE), glutamate, and voltage-gated ion channels.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "046ca2bf"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 105,
-     "line": "In the absence of GABA release in the STN, a glutamatergic neuron is activated and releases glutamate into the globus pallidus interna, which in turn stimulates a GABAergic neuron to release GABA into the thalamus. GABA then binds to a glutamatergic neuron, inhibiting it from releasing glutamate into the cortex and thus inhibiting movement.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "d116fe58"
-    },
-    {
-     "corpus": "nolte",
-     "page": 543,
-     "line": "spine-covered dendrites, receives inputs from the thalamus, and makes excitatory (glutamate) synapses on nearby neurons; most or all of the others make inhibitory (γ-aminobutyric acid) synapses on their targets. erefore pyramidal cells are the principal output neurons of the neocortex, and nonpyramidal cells are the principal interneurons.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "5d907c6b"
-    },
-    {
-     "corpus": "nolte",
-     "page": 206,
-     "line": "As may be expecte from these roles, neurons containing glutamate or GABA are wiesprea in the nervous system (Tables 8.4 an 8.5). For example, the enings of primary aerents in the spinal cor, the enings of ascening pathways in the thalamus, an the myria o  utputs from the cerebral cortex use glutamate as an excitatory neurotransmitter.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "9890bb0e"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1124,
-     "line": "This work is beginning to define the distinct roles that various glutamatergic projections to the nucleus accumbens— from the prefrontal cortex, hippocampus, amygdala, and thalamus—play in controlling different cell types in the nucleus accumbens and the broader reward circuitry and in producing distinct addiction-related behavioral abnormalities.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "94968b0f"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 388,
-     "line": "The amygdala is theoretically involved in “remembering” the various stimuli associated with a given fearful situation. Hypothetically, the amygdala does this by increasing the efficiency of neurotransmission at glutamatergic synapses in the lateral amygdala as sensory input about those stimuli comes in from the thalamus or sensory cortex (Figure 8-21).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "a98b1820"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 120,
-     "line": "Like the cortico-striatal glutamate pathway (b in Figure 4-28), the hippocampal glutamate projection to the nucleus accumbens (c in Figure 4-28) also terminates on GABA neurons there that in turn project to a relay station in the globus pallidus. (d) **Thalamo-cortical glutamate pathway.** The thalamo cortical glutamate pathway (d in Figure 4-28) brings",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "964b86f5"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 38027491,
-     "line": "Signals generated by acupuncture can modulate the central structures and interconnected neural circuits of multiple brain regions, including the medulla oblongata, cerebral cortex, thalamus, and hypothalamus. This analgesic process also involves the participation of various neurotransmitters and/or receptors, such as 5-hydroxytryptamine, glutamate, and enkephalin.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "f7495176"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 411,
-     "line": "When this occurs at suprasegmental levels in the thalamus and cortex, it is likely linked to release mostly of glutamate via the same N-type and P/Q-type VSCCs (Figures 9-14 and 9-15). The idea is that low release of neurotransmitter creates no pain response because there is insufficient neurotransmitter release to stimulate the postsynaptic receptors (Figure 9-14A).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "3f16fb9d"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 549,
-     "line": "Hypothetically dextromethorphan–bupropion blocks the excessive excitatory glutamate output from the agitation network that leads to motor (Figure 12-45B) and emotional agitation (Figure 12-46B) by blocking NMDA receptors in cortex, thalamus, amygdala, ventral tegmental area, and locus coeruleus (Figure 12-48). **NMDA Antagonism Reduces Agitation in Alzheimer Disease**",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "8035b536"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 411,
-     "line": "Figure 9-14), which is often coupled to the release of glutamate, but also to aspartate, substance P (SP), calcitonin-gene-related peptide (CGRP), and other neurotransmitters (Figure 9-2). When this occurs at suprasegmental levels in the thalamus and cortex, it is likely linked to release mostly of glutamate via the same N-type and P/Q-type VSCCs (Figures 9-14 and 9-15).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "33d7ea85"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 383,
-     "line": "Symptoms of worry, such as anxious misery, apprehensive expectations, catastrophic thinking, and obsessions, are associated with malfunctioning of cortico-striato-thalamo-cortical loops, which are regulated by serotonin (5HT), γ-aminobutyric acid (GABA), dopamine (DA), norepinephrine (NE), glutamate, and voltage-gated ion channels. **Figure 8-16** Worry/obsessions circuit.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "c0c32321"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 105,
-     "line": "In the absence of GABA release in the thalamus, a glutamatergic neuron is activated and releases glutamate into the cortex, stimulating movement. These same movement disorders can be replicated by drugs that block D2 DA receptors in this pathway, causing drug-induced parkinsonism (sometimes called by its better-known but much less accurate name extrapyramidal symptoms or EPS).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "39e60974"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 120,
-     "line": "Specific theories link this particular pathway to schizophrenia (see below). Like the cortico-striatal glutamate pathway (b in Figure 4-28), the hippocampal glutamate projection to the nucleus accumbens (c in Figure 4-28) also terminates on GABA neurons there that in turn project to a relay station in the globus pallidus. (d) **Thalamo-cortical glutamate pathway.** The thalamo",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "0e956907"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 121,
-     "line": "pathway, known as the cortico-thalamic glutamate pathway, projects directly back to the thalamus, where it may direct the manner in which neurons react to sensory information (pathway e in Figure 4-28). (f) **Direct cortico-cortical glutamate pathways.** Finally, a complex of many cortico-cortical glutamate pathways is present within the cortex (Figure 4-28, pathways f and g).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "0455aff0"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "There is further evidence that dopamine can increase the excitability of medium spiny neurons in the direct pathways while at the same time decreasing the excitability of those in the indirect pathway. Finally, dopamine input is necessary for both longterm potentiation and long-term depression of glutamatergic inputs to striatal medium spiny neurons from both cortex and thalamus.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "ef4d97cb"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 455,
-     "line": "circuit are as follows: cortical activation of the inhibitory, GABA and enkephalin-containing MSNs reduces the output of GPe activity, resulting in a decreased inhibition or disinhibition of STN neurons, which causes an increase in the glutamatergic activation of GPe/SNr. The activation of the inhibitory output of these centres reduces the thalamic activation of cortical neurons.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "25bdfbc3"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 19535593,
-     "line": "On the other hand, the cortical input exhibits graded paired-pulse facilitation and the capacity to activate metabotropic glutamatergic responses, all features of a modulatory pathway. Our results extend the notion of driving and modulating inputs to the AD, indicating that it is a first-order relay nucleus and suggesting that these criteria may be general to the whole of thalamus.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "cc7cee0e"
-    },
-    {
-     "corpus": "nolte",
-     "page": 543,
-     "line": "spine-covered dendrites, receives inputs from the thalamus, and makes excitatory (glutamate) synapses on nearby neurons; most or all of the others make inhibitory (γ-aminobutyric acid) synapses on their targets. erefore pyramidal cells are the principal output neurons of the neocortex, and nonpyramidal cells are the principal interneurons. e dendritic spines of pyramidal cells (see Fig.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "c18a49f2"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 472,
-     "line": "The basal ganglia receive their principal afferents from the cerebral cortex and project back to the cortex via the thalamus. Within this overall sequence of cortico-subcortico-cortical connections, two different circuits, a direct one and an indirect one, can be distinguished, both of which being composed of consecutive sets of excitatory glutamatergic and inhibitory GABAergic neurons (Fig.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "d3521dad"
-    },
-    {
-     "corpus": "nolte",
-     "page": 543,
-     "line": "McMullen, University of Arizona College of Medicine.) spine-covered dendrites, receives inputs from the thalamus, and makes excitatory (glutamate) synapses on nearby neurons; most or all of the others make inhibitory (γ-aminobutyric acid) synapses on their targets. erefore pyramidal cells are the principal output neurons of the neocortex, and nonpyramidal cells are the principal interneurons.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "4ed07d57"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 632,
-     "line": "539–43, 575 OCD, 295, 360, 576–7 conceptual disorganization, 78 conditioned responses, 539 conditioned stimuli, 539, 544 consolidation, 375 constitutive activity, 37, 57 continuous positive airway pressure, 443 controlled substance, 447 cortico-brainstem glutamate pathways, 102 cortico-cortical glutamate pathways, 105 cortico-striatal glutamate pathways, 104 cortico-striato-thalamo-cortical (CSTC)",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "79d3cc88"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 383,
-     "line": "**Figure 8-15** Linking worry symptoms to circuits to neurotransmitters. Symptoms of worry, such as anxious misery, apprehensive expectations, catastrophic thinking, and obsessions, are associated with malfunctioning of cortico-striato-thalamo-cortical loops, which are regulated by serotonin (5HT), γ-aminobutyric acid (GABA), dopamine (DA), norepinephrine (NE), glutamate, and voltage-gated ion channels.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "9e29a35e"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "These fast, phasically active excitatory inputs are mediated predominantly by α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) and kainate receptors when the medium spiny neurons are near resting potential; _N_ -methyld-aspartate (NMDA) receptors play a greater role when the neurons are depolarized. Glutamatergic inputs from both cerebral cortex and thalamus also impinge on striatal interneurons.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "61d2e7d5"
-    }
-   ]
-  },
   "cingulate_R->hippocampus_R": {
    "from": "cingulate_R",
    "to": "hippocampus_R",
@@ -1431,6 +878,15 @@
     },
     {
      "corpus": "europepmc",
+     "page": 33762906,
+     "line": "Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "da9dc479"
+    },
+    {
+     "corpus": "europepmc",
      "page": 8762094,
      "line": "In mesencephalic raphe, hippocampus and frontal cortex slices, the 5-HT1D/1B receptor agonist, sumatriptan and the 5-HT1 receptor agonist, 5-methoxytryptamine (5-MeOT) but not the 5-HT1B receptor agonist, CP93129, inhibited electrically the evoked release of [3H]-5-HT in a concentration-dependent manner.",
      "attrs": [
@@ -1482,6 +938,15 @@
       "route"
      ],
      "qid": "6b5658bc"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 33762906,
+     "line": "A lp-ntPET model approach was implemented to determine the dynamic of serotonin release during the challenge study. Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "d10ecebe"
     },
     {
      "corpus": "europepmc",
@@ -1548,6 +1013,15 @@
     },
     {
      "corpus": "europepmc",
+     "page": 33762906,
+     "line": "Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum. Administration of d-fenfluramine during PET acquisition indicates changes in occupancy from 10% (thalamus) to 31% (gray matter of cerebellum) even though the dissociation rate of [ 18 F]F13640 over the 90 min acquisition time was modest.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "067c9303"
+    },
+    {
+     "corpus": "europepmc",
      "page": 8762094,
      "line": "The aims of the present study were (i) to characterize further the pharmacology of 5-HT1D autoreceptors modulating 5-HT release in guinea-pig mesencephalic raphe, hippocampus and frontal cortex; (ii) to determine whether 5-HT1D receptors in the mesencephalic raphe are located on 5-HT neurones; (iii) to determine whether 5-HT1D autoreceptors are coupled to G proteins; and (iv) to assess their sensitivity following long-term 5-HT reuptake blockade and inhibition of type-A monoamine oxidase. In mesencephalic raphe, hippocampus and frontal cortex slices, the 5-HT1D/1B receptor agonist, sumatriptan and the 5-HT1 receptor agonist, 5-methoxytryptamine (5-MeOT) but not the 5-HT1B receptor agonist, CP93129, inhibited electrically the evoked release of [3H]-5-HT in a concentration-dependent manner.",
      "attrs": [
@@ -1590,6 +1064,15 @@
     },
     {
      "corpus": "europepmc",
+     "page": 33762906,
+     "line": "Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "da9dc479"
+    },
+    {
+     "corpus": "europepmc",
      "page": 11282252,
      "line": "Voxelwise analysis revealed a significant global decrease of 5-HT(1A) BP with age (set level <.001). ROI analysis revealed significant age-related 5-HT(1A) BP decreases in DLPFC (r = -0.56), ACC (r = -0.44), OFC (r = -0.42), LTC (r = -0.40), parietal (r = -0.65), and occipital cortex (r = -0.43), but not in MTC or raphe nuclei.",
      "attrs": [
@@ -1617,12 +1100,30 @@
     },
     {
      "corpus": "europepmc",
+     "page": 33762906,
+     "line": "A lp-ntPET model approach was implemented to determine the dynamic of serotonin release during the challenge study. Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "d10ecebe"
+    },
+    {
+     "corpus": "europepmc",
      "page": 11282252,
      "line": "Positron emission tomography (PET) and [11C]WAY-100635 were used to examine the effect of age on serotonin-1A (5-HT1A) receptor binding potential (BP) in 19 healthy subjects. Regions of interest (ROI) were drawn on the co-registered magnetic resonance imaging (MRI) in orbitofrontal (OFC), dorsolateral prefrontal (DLPFC), anterior cingulate (ACC), lateral (LTC), and mediotemporal (MTC), parietal, occipital and cerebellar cortex, and the raphe nuclei.",
      "attrs": [
       "route"
      ],
      "qid": "432e2851"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 33762906,
+     "line": "Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum. Administration of d-fenfluramine during PET acquisition indicates changes in occupancy from 10% (thalamus) to 31% (gray matter of cerebellum) even though the dissociation rate of [ 18 F]F13640 over the 90 min acquisition time was modest.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "067c9303"
     }
    ]
   },
@@ -1682,6 +1183,15 @@
     },
     {
      "corpus": "europepmc",
+     "page": 33762906,
+     "line": "Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "da9dc479"
+    },
+    {
+     "corpus": "europepmc",
      "page": 11282252,
      "line": "Voxelwise analysis revealed a significant global decrease of 5-HT(1A) BP with age (set level <.001). ROI analysis revealed significant age-related 5-HT(1A) BP decreases in DLPFC (r = -0.56), ACC (r = -0.44), OFC (r = -0.42), LTC (r = -0.40), parietal (r = -0.65), and occipital cortex (r = -0.43), but not in MTC or raphe nuclei.",
      "attrs": [
@@ -1727,12 +1237,30 @@
     },
     {
      "corpus": "europepmc",
+     "page": 33762906,
+     "line": "A lp-ntPET model approach was implemented to determine the dynamic of serotonin release during the challenge study. Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "d10ecebe"
+    },
+    {
+     "corpus": "europepmc",
      "page": 11282252,
      "line": "Positron emission tomography (PET) and [11C]WAY-100635 were used to examine the effect of age on serotonin-1A (5-HT1A) receptor binding potential (BP) in 19 healthy subjects. Regions of interest (ROI) were drawn on the co-registered magnetic resonance imaging (MRI) in orbitofrontal (OFC), dorsolateral prefrontal (DLPFC), anterior cingulate (ACC), lateral (LTC), and mediotemporal (MTC), parietal, occipital and cerebellar cortex, and the raphe nuclei.",
      "attrs": [
       "route"
      ],
      "qid": "432e2851"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 33762906,
+     "line": "Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum. Administration of d-fenfluramine during PET acquisition indicates changes in occupancy from 10% (thalamus) to 31% (gray matter of cerebellum) even though the dissociation rate of [ 18 F]F13640 over the 90 min acquisition time was modest.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "067c9303"
     }
    ]
   },
@@ -1805,6 +1333,15 @@
     },
     {
      "corpus": "europepmc",
+     "page": 36202797,
+     "line": "After treatment, average SERT occupancy in the SSRI + ICBT group was >80%, with positive associations between symptom improvement and occupancy in the nucleus accumbens, putamen and anterior cingulate cortex. Following placebo+ICBT, SERT binding increased in the raphe nuclei.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "5da267fc"
+    },
+    {
+     "corpus": "europepmc",
      "page": 11282252,
      "line": "Regions of interest (ROI) were drawn on the co-registered magnetic resonance imaging (MRI) in orbitofrontal (OFC), dorsolateral prefrontal (DLPFC), anterior cingulate (ACC), lateral (LTC), and mediotemporal (MTC), parietal, occipital and cerebellar cortex, and the raphe nuclei.",
      "attrs": [
@@ -1841,6 +1378,15 @@
     },
     {
      "corpus": "europepmc",
+     "page": 33762906,
+     "line": "Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "da9dc479"
+    },
+    {
+     "corpus": "europepmc",
      "page": 11282252,
      "line": "Regions of interest (ROI) were drawn on the co-registered magnetic resonance imaging (MRI) in orbitofrontal (OFC), dorsolateral prefrontal (DLPFC), anterior cingulate (ACC), lateral (LTC), and mediotemporal (MTC), parietal, occipital and cerebellar cortex, and the raphe nuclei. BP values were calculated using a simplified reference tissue method.",
      "attrs": [
@@ -1865,6 +1411,15 @@
       "route"
      ],
      "qid": "0c67a6f8"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 33762906,
+     "line": "A lp-ntPET model approach was implemented to determine the dynamic of serotonin release during the challenge study. Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "d10ecebe"
     },
     {
      "corpus": "europepmc",
@@ -1910,6 +1465,15 @@
       "route"
      ],
      "qid": "2ea0fe2b"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 33762906,
+     "line": "Results D-fenfluramine pretreatment elicited a massive inhibition of [ 18 F]F13640 labeling in regions known to express 5-HT 1A receptors, e.g., raphe nuclei, hippocampus, thalamus, anterior cingulate cortex, caudate putamen, occipital, frontal and parietal cortices, and gray matter of cerebellum. Administration of d-fenfluramine during PET acquisition indicates changes in occupancy from 10% (thalamus) to 31% (gray matter of cerebellum) even though the dissociation rate of [ 18 F]F13640 over the 90 min acquisition time was modest.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "067c9303"
     }
    ]
   },
@@ -2601,6 +2165,15 @@
     },
     {
      "corpus": "europepmc",
+     "page": 16896954,
+     "line": "Results During baseline conditions, (S,S)-[18F]FMeNER-D2 uptake was highest in the locus coeruleus, thalamus, mesencephalon, and the cingulate gyrus, whereas the radioactivity in the caudate was low.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "1bfebcd3"
+    },
+    {
+     "corpus": "europepmc",
      "page": 36630309,
      "line": "Psilocybin and ketamine produced acutely comparable elevations in c-Fos expression in numerous brain regions, including anterior cingulate cortex, locus coeruleus, primary visual cortex, central and basolateral amygdala, medial and lateral habenula, and claustrum.",
      "attrs": [
@@ -2627,6 +2200,15 @@
      "qid": "5476492e"
     },
     {
+     "corpus": "europepmc",
+     "page": 16896954,
+     "line": "Results During baseline conditions, (S,S)-[18F]FMeNER-D2 uptake was highest in the locus coeruleus, thalamus, mesencephalon, and the cingulate gyrus, whereas the radioactivity in the caudate was low. Peak equilibrium measurements were achieved using (S,S)-[18F]FMeNER-D2 in contrast to the previously reported data for [11C]MeNER.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "ce610c32"
+    },
+    {
      "corpus": "stahl_essential",
      "page": 560,
      "line": "Addiction is a horrible disease. What starts out as fun and increased dopamine release in the ventral striatum with enhanced anterior cingulate cortex (ACC) activity and reward ends up with the locus of control in the habit circuit as a mindless, automatic, and powerful compulsive drive to obtain drugs that is basically irresistible.",
@@ -2634,6 +2216,15 @@
       "route"
      ],
      "qid": "9062788a"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 16896954,
+     "line": "A prolonged intravenous (i.v.) infusion design was developed rather than an i.v. bolus to better mimic an oral absorption profile and to reach plasma steady state. Results During baseline conditions, (S,S)-[18F]FMeNER-D2 uptake was highest in the locus coeruleus, thalamus, mesencephalon, and the cingulate gyrus, whereas the radioactivity in the caudate was low.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "a65125d9"
     },
     {
      "corpus": "nieuwenhuys",
@@ -3669,559 +3260,6 @@
     }
    ]
   },
-  "vta_R->temporal_R": {
-   "from": "vta_R",
-   "to": "temporal_R",
-   "transmitter": "Dopamine",
-   "sign": null,
-   "need": [
-    "transmitter"
-   ],
-   "flag": [],
-   "label": "Mesocortical (temporal)",
-   "candidates": [
-    {
-     "corpus": "stahl_essential",
-     "page": 110,
-     "line": "The mesocortical dopamine pathway projects from the ventral tegmental area (VTA) to the prefrontal cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "053ea79f"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 427,
-     "line": "Release of dopamine from the ventral tegmental area (VTA) into cortical areas is associated with wakefulness.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "2f96143b"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 429,
-     "line": "Orexin also causes the release of dopamine from the ventral tegmental area onto cortical areas (Figure 10-14)",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "2aca979b"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 542,
-     "line": "Glutamate neurons in the prefrontal cortex project to the ventral tegmental area (VTA) where they connect with dopamine neurons (glutamate node).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "bdb4c9ec"
-    },
-    {
-     "corpus": "nolte",
-     "page": 653,
-     "line": "Nigral dopaminergic neurons project to the striatum, whereas those of the nearby ventral tegmental area project mostly to frontal cortex and limbic structures.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "e3822577"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 427,
-     "line": "**Figure 10-14** Dopamine projections and wakefulness. Release of dopamine from the ventral tegmental area (VTA) into cortical areas is associated with wakefulness.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "5bfb1f7d"
-    },
-    {
-     "corpus": "kandel",
-     "page": 418,
-     "line": "An interesting example of co-release of two small-molecule transmitters is that of glutamate and dopamine by neurons projecting to the ventral striatum, cortex, and elsewhere.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "43b4fe85"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 472,
-     "line": "The flow of information from the cerebral cortex through the basal ganglia is at the level of the striatum modulated by dopaminergic fibres originating from the ventral mesencephalon.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "accb61ac"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 110,
-     "line": "**Figure 4-17** Mesocortical pathway to the dorsolateral prefrontal cortex (DLPFC). The mesocortical dopamine pathway projects from the ventral tegmental area (VTA) to the prefrontal cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "ea991203"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 110,
-     "line": "**Figure 4-18** Mesocortical pathway to the ventromedial prefrontal cortex (VMPFC). The mesocortical dopamine pathway projects from the ventral tegmental area (VTA) to the prefrontal cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "245fc519"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 324,
-     "line": "In addition, by blocking 5HT2C receptors in the ventral tegmental area (VTA) and locus coeruleus (LC), agomelatine promotes dopamine (DA) and norepinephrine (NE) release in the prefrontal cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "0438f57b"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1125,
-     "line": "the brain include dopaminergic neurons and brain areas targeted by dopaminergic neurons, such as the nucleus accumbens, ventral pallidum, amygdala, hippocampus, and parts of the prefrontal cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "471edacf"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 901,
-     "line": "Dopaminergic projections to the cerebellar nuclei and non-dopaminergic projections from this area to the cerebellar cortex were traced in the rat by Ikai et al. [92] from the ventral tegmental area.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "88c56012"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 542,
-     "line": "Glutamate neurons in the prefrontal cortex project to the ventral tegmental area (VTA) where they connect with dopamine neurons (glutamate node). Those dopamine neurons then project to the striatum.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "683011a2"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 429,
-     "line": "Orexin also causes the release of dopamine from the ventral tegmental area onto cortical areas (Figure 10-14) Orexin stimulates the release of norepinephrine from the locus coeruleus onto cortical areas (Figure 10-15)",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "0ed2cf5f"
-    },
-    {
-     "corpus": "kandel",
-     "page": 979,
-     "line": "The Striatum and Subthalamic Nucleus Receive Signals Mainly from the Cerebral Cortex, Thalamus, and Ventral Midbrain Ventral Midbrain Dopamine Neurons Receive Input From External Structures and Other Basal Ganglia Nuclei",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "6c6ebfa7"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 478,
-     "line": "**Signal Increased and Noise Reduced** cortex (PFC). neuron may receive norepinephrine (NE) input from the locus coeruleus (LC) on one spine and dopamine (DA) input from the ventral tegmental area (VTA) on another spine.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "6fc51a0b"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1052,
-     "line": "The noradrenergic locus ceruleus, serotonergic dorsal and median raphe nuclei, dopaminergic A10 neurons, and histaminergic tuberomammillary neurons innervate the thalamus, hypothalamus, basal forebrain, and cerebral cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "43fd81c6"
-    },
-    {
-     "corpus": "kandel",
-     "page": 25,
-     "line": "The Striatum and Subthalamic Nucleus Receive Signals Mainly from the Cerebral Cortex, Thalamus, and Ventral Midbrain 939 Ventral Midbrain Dopamine Neurons Receive Input From External Structures and Other Basal Ganglia Nuclei 939",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "22512bc4"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1558,
-     "line": "The reward circuitry comprises the dopaminergic projections from the ventral tegmental area of the midbrain to forebrain targets, including the nucleus accumbens, habenula, prefrontal cortex, hippocampus, and amygdala (Chapter 43).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "7c2b635e"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 427,
-     "line": "Release of dopamine from the ventral tegmental area (VTA) into cortical areas is associated with wakefulness. Orexin/hypocretin may thus stabilize wakefulness through its regulation of dopamine (and other arousal neurotransmitters).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "163cd23e"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 324,
-     "line": "In addition, by blocking 5HT2C receptors in the ventral tegmental area (VTA) and locus coeruleus (LC), agomelatine promotes dopamine (DA) and norepinephrine (NE) release in the prefrontal cortex. **Figure 7-40** Mirtazapine and mianserin.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "540066bc"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 101,
-     "line": "**Figure 4-9** Mesocortical vs. mesostriatal neurons. (A) Mesocortical neurons project from the ventral tegmental area (VTA) to the prefrontal cortex (PFC). In the VTA, dopamine release is regulated by somatodendritic D2 and D3 autoreceptors.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "9ada53a2"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 361,
-     "line": "**Figure 7-73** Dopamine 3 antagonism/partial agonism in the ventral tegmental area (VTA). (A) Presynaptic D3 receptors detect dopamine and inhibit further dopamine release. These receptors are present in the VTA but not in the prefrontal cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "5cdecbba"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 218,
-     "line": "The principal connections of the dopaminergic elements in the ventral tegmental area pass ventrally through the lateral hypothalamus to terminate in a variety of limbic structures, including the cingulate cortex, the accumbens nucleus and the amygdala.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "f8f5fd32"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 652,
-     "line": "Dysregulation in the circuits interconnecting the orbitofrontal cortex, ventral striatum and dopaminergic midbrain are associated with several mental health disorders, including depression [448, 449], drug addiction [175, 357, 663, 792] and schizophrenia [284].",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "f3b16ef0"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 472,
-     "line": "The flow of information from the cerebral cortex through the basal ganglia is at the level of the striatum modulated by dopaminergic fibres originating from the ventral mesencephalon. These dopaminergic fibres, which reach all functional domains of the striatum (Fig.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "ccf7db39"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 324,
-     "line": "5HT2C receptors are also present in the SCN and blocked by agomelatine. In addition, by blocking 5HT2C receptors in the ventral tegmental area (VTA) and locus coeruleus (LC), agomelatine promotes dopamine (DA) and norepinephrine (NE) release in the prefrontal cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "c60aa13c"
-    },
-    {
-     "corpus": "kandel",
-     "page": 982,
-     "line": "The substantia nigra pars compacta/ventral tegmental area contain an important population of dopaminergic neurons. These neurons represent the third major input station of the basal ganglia and give rise to the nigrostriatal and mesolimbic/mesocortical dopamine projections.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "4a97f017"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 344,
-     "line": "Synergy of α1 antagonism with 5HT2A antagonism can theoretically also enhance antidepressant action, this time in the circuit of pyramidal neurons innervating the ventral tegmental area dopamine neurons that project to the prefrontal cortex (Figure 7-58B and Chapter 5, Figure 5-17C).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "0558bc0c"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 478,
-     "line": "**Figure 11-21** Dopamine and norepinephrine improperly “tune” the prefrontal cortex (PFC) in ADHD. The same pyramidal neuron may receive norepinephrine (NE) input from the locus coeruleus (LC) on one spine and dopamine (DA) input from the ventral tegmental area (VTA) on another spine.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "2064cba8"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 901,
-     "line": "According to van Dijken [194] the dopaminergic projection in the rat is scarce or absent. Dopaminergic projections to the cerebellar nuclei and non-dopaminergic projections from this area to the cerebellar cortex were traced in the rat by Ikai et al. [92] from the ventral tegmental area.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "823a7021"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 429,
-     "line": "Orexin induces the release of acetylcholine from the basal forebrain in cortical areas and from the pedunculopontine and laterodorsal tegmental nuclei onto the thalamus (Figure 10-13) Orexin also causes the release of dopamine from the ventral tegmental area onto cortical areas (Figure 10-14)",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "c2237eeb"
-    },
-    {
-     "corpus": "kandel",
-     "page": 986,
-     "line": "For example, the sensorimotor territories of the dorsolateral striatum receive collateral fibers from motor cortex axons that send signals to the spinal cord. The effects of dopaminergic inputs from the ventral midbrain on striatal neuronal activity are complicated, with many conflicting results.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "d90df948"
-    },
-    {
-     "corpus": "nolte",
-     "page": 653,
-     "line": "Dpamine A catecholamine neurotransmitter used by neurons of the substantia nigra, ventral tegmental area, and a few other neuronal types. Nigral dopaminergic neurons project to the striatum, whereas those of the nearby ventral tegmental area project mostly to frontal cortex and limbic structures.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "6069885a"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 560,
-     "line": "What starts out as fun and increased dopamine release in the ventral striatum with enhanced anterior cingulate cortex (ACC) activity and reward ends up with the locus of control in the habit circuit as a mindless, automatic, and powerful compulsive drive to obtain drugs that is basically irresistible.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "5476492e"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1115,
-     "line": "These dopaminergic neurons are excited by glutamatergic cells in the prefrontal cortex and amygdala as well as from cholinergic cells in the laterodorsal tegmental and pedunculopontine nuclei of the hindbrain, and are inhibited by local GABAergic cells within or just caudal to the ventral tegmental area.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "5b53a378"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 542,
-     "line": "The symptoms of psychosis seem to be mediated by communication at synapses (nodes) between glutamate, γ-aminobutyric acid (GABA), serotonin, and dopamine neurons. Glutamate neurons in the prefrontal cortex project to the ventral tegmental area (VTA) where they connect with dopamine neurons (glutamate node).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "99ba420b"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 118,
-     "line": "important descending glutamatergic pathway projects from glutamatergic cortical pyramidal neurons to brainstem neurotransmitter centers, including the raphe for serotonin, the ventral tegmental area (VTA) and substantia nigra for dopamine, and the locus coeruleus for norepinephrine (pathway a in Figure 4-28).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "17606323"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 523,
-     "line": "The M1 receptor is thought to be key to memory function in the hippocampus and neocortex, where it may facilitate dopamine release, whereas the M4 receptor is thought to be involved in regulating the ventral tegmental dopamine neurons to inhibit dopamine release in the mesolimbic pathway and reduce psychosis.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "cdecc1a0"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 901,
-     "line": "Dopaminergic projections to the cerebellar nuclei and non-dopaminergic projections from this area to the cerebellar cortex were traced in the rat by Ikai et al. [92] from the ventral tegmental area. Dopaminergic fibres descend, mainly ipsilaterally, in the dorsolateral funiculus and the superficial dorsal horn.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "91d9b4e0"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 38703387,
-     "line": "Male Long Evans rats underwent chronic operant ethanol self-administration before testing the effect of intraperitoneal psilocybin or directly within the nucleus accumbens core or the ventral tegmental area. Transcripts from the dopaminergic system were quantified in the nucleus accumbens and prefrontal cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "cdb1c201"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1052,
-     "line": "Many monoaminergic neurons also participate in regulating overall arousal (Figure 40–15). The noradrenergic locus ceruleus, serotonergic dorsal and median raphe nuclei, dopaminergic A10 neurons, and histaminergic tuberomammillary neurons innervate the thalamus, hypothalamus, basal forebrain, and cerebral cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "f5b614a6"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2896323,
-     "line": "In this study, retrograde transport of Fast blue was combined with tyrosine hydroxylase immunohistochemistry to reveal the presence of projections from both dopaminergic and non-dopaminergic neurons of the substantia nigra-ventral tegmental area to the parietal cortex of cynomolgus monkeys (Macaca fascicularis).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "9d4ce3ac"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 544,
-     "line": "Specifically, amygdala output to the ventral tegmental area activates dopamine release in the mesolimbic pathway, worsening the thalamic filter and sparking _emotions_ (Figure 1246B). Amygdala output to the locus coeruleus elicits norepinephrine release in the cortex mobilizing arousal and emotions (Figure 12-46B).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "56d0bcda"
-    },
-    {
-     "corpus": "kandel",
-     "page": 418,
-     "line": "An interesting example of co-release of two small-molecule transmitters is that of glutamate and dopamine by neurons projecting to the ventral striatum, cortex, and elsewhere. This co-release may have important implications for modulation of motivated behaviors and for establishing the patterns of axonal projections.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "448f2a63"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 110,
-     "line": "The mesocortical dopamine pathway projects from the ventral tegmental area (VTA) to the prefrontal cortex. Projections specifically to the VMPFC are associated with emotions and affect (A), with hypoactivity in this pathway classically believed to be involved in the negative and affective symptoms of schizophrenia (B).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "d9db1340"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 295,
-     "line": "**Figure 6-40** Major monoamine projections. (A) Dopamine has widespread ascending projections that originate predominantly in the brainstem (particularly the ventral tegmental area and substantia nigra) and extend via the hypothalamus to the prefrontal cortex, basal forebrain, striatum, nucleus accumbens, and other regions.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "b0ea8c7a"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1144,
-     "line": "The key neurons required to drive wakefulness are glutamatergic neurons in the parabrachial and pedunculopontine tegmental nuclei, dopaminergic neurons in the midbrain, glutamatergic neurons in the supramammillary nucleus, and GABAergic and cholinergic neurons in the basal forebrain that directly innervate the cerebral cortex.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "589a4966"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 560,
-     "line": "Addiction is a horrible disease. What starts out as fun and increased dopamine release in the ventral striatum with enhanced anterior cingulate cortex (ACC) activity and reward ends up with the locus of control in the habit circuit as a mindless, automatic, and powerful compulsive drive to obtain drugs that is basically irresistible.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "9062788a"
-    },
-    {
-     "corpus": "kandel",
-     "page": 1558,
-     "line": "Functional abnormalities of brain reward circuitry may also play a role in the symptoms of mood disorders. The reward circuitry comprises the dopaminergic projections from the ventral tegmental area of the midbrain to forebrain targets, including the nucleus accumbens, habenula, prefrontal cortex, hippocampus, and amygdala (Chapter 43).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "03906e49"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 110,
-     "line": "The mesocortical dopamine pathway projects from the ventral tegmental area (VTA) to the prefrontal cortex. Projections specifically to the DLPFC are associated with cognitive and executive functioning (A), with hypoactivity in this pathway classically believed to be involved in the cognitive and some negative symptoms of schizophrenia (B).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "b6c47d4d"
-    },
-    {
-     "corpus": "kandel",
-     "page": 984,
-     "line": "Afferent connections to the subthalamic nucleus, at least from cerebral cortex, are also topographically organized according to the limbic, associative, and sensorimotor classification. However, there is no evidence of the same kind of precise topographical input from external structures to SNc and VTA dopamine neurons in the ventral midbrain.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "ffbb11cc"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 218,
-     "line": "The dopaminergic cells in the substantia nigra project to the caudate nucleus and the putamen. The principal connections of the dopaminergic elements in the ventral tegmental area pass ventrally through the lateral hypothalamus to terminate in a variety of limbic structures, including the cingulate cortex, the accumbens nucleus and the amygdala.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "d2218063"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 28034961,
-     "line": "The encounter increased c-Fos expression in the prefrontal cortex, dorsal raphe nucleus and ventral tegmental area in methamphetamine-sensitized mice, while it did not in control mice. Furthermore, the encounter increased extracellular serotonin (5-HT) and dopamine, but not noradrenaline, levels in the prefrontal cortex in methamphetamine-sensitized mice.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "9bf50663"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 201,
-     "line": "Excessive stimulation of these 5HT2A receptors leads to a reduction in dopamine release in the motor striatum and can cause side effects such as drug-induced parkinsonism. (C) 5HT2A receptors are located on descending glutamatergic pyramidal neurons that indirectly innervate mesocortical dopamine neurons via a GABAergic interneuron in the ventral tegmental area.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "fb61d3e5"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 118,
-     "line": "(a) **Cortico-brainstem** **glutamate pathways.** A very important descending glutamatergic pathway projects from glutamatergic cortical pyramidal neurons to brainstem neurotransmitter centers, including the raphe for serotonin, the ventral tegmental area (VTA) and substantia nigra for dopamine, and the locus coeruleus for norepinephrine (pathway a in Figure 4-28).",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "93fcf35f"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 202,
-     "line": "The increased dopamine release in the motor striatum can reduce motor side effects caused by D2 antagonism because there is more dopamine to compete with the D2 antagonist. (C) 5HT2A antagonism reduces glutamatergic output in the ventral tegmental area, leading to reduced activity of the GABA interneuron and therefore disinhibition of the mesocortical dopamine pathway.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "eaf7020c"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 38703387,
-     "line": "Transcripts from the dopaminergic system were quantified in the nucleus accumbens and prefrontal cortex. Psilocybin significantly reduced (by 50%) ethanol self-administration when injected 4 h before the session either intraperitoneally (1 mg/kg) or directly within the left nucleus accumbens (0.15 μg) but not the right nucleus accumbens or the left ventral tegmental area.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "1c335456"
-    },
-    {
-     "corpus": "stahl_essential",
-     "page": 256,
-     "line": "In brief, D3 antagonist/ partial agonist action may block key postsynaptic D3 receptors in limbic areas to reduce dopamine overactivity in emotional striatum and key somatodendritic presynaptic D3 receptors in the ventral tegmental area/ mesostriatal/integrative hub to increase dopamine release in the prefrontal cortex and improve negative, affective, and cognitive symptoms.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "9ce5a0ee"
-    }
-   ]
-  },
   "tuberomammillary_R->frontal_R": {
    "from": "tuberomammillary_R",
    "to": "frontal_R",
@@ -4654,6 +3692,38 @@
     }
    ]
   },
+  "periaqueductal_gray->raphe": {
+   "from": "periaqueductal_gray",
+   "to": "raphe",
+   "transmitter": "Glutamate",
+   "sign": "excitatory",
+   "need": [
+    "transmitter",
+    "sign"
+   ],
+   "flag": [],
+   "label": "Periaqueductal gray to raphe (pain control)",
+   "candidates": [
+    {
+     "corpus": "kandel",
+     "page": 535,
+     "line": "Few of the neurons in the periaqueductal gray matter project directly to the dorsal horn of the spinal cord. Most make excitatory connections with neurons of the rostroventral medulla, including serotonergic neurons in a midline region called the nucleus raphe magnus.",
+     "attrs": [
+      "sign"
+     ],
+     "qid": "51575905"
+    },
+    {
+     "corpus": "nolte",
+     "page": 298,
+     "line": "11.21 (A) The periaqueductal gray-raphe nuclei pathway, one of several pain-control systems. Microinjection of opiates into either the periaqueductal gray or the posterior horn of the spinal cord elicits analgesia. (B) Serotonin-containing neurons of the nucleus raphes magnus (5) and nearby reticular neurons, when stimulated by projection neurons of the periaqueductal gray (4), inhibit pain transmission by presynaptically inhibiting nociceptive primary afferents (6) and by inhibiting spinothalamic tract neurons either directly (7) or by making excitatory synapses on inhibitory, enkephalin-containing interneurons (8) in the substantia gelatinosa.",
+     "attrs": [
+      "sign"
+     ],
+     "qid": "e167b319"
+    }
+   ]
+  },
   "nucleus_basalis_R->frontal_R": {
    "from": "nucleus_basalis_R",
    "to": "frontal_R",
@@ -4958,6 +4028,15 @@
      "qid": "1fd337e1"
     },
     {
+     "corpus": "europepmc",
+     "page": 34224852,
+     "line": "Three reference regions (cerebellum white matter (CERWM), frontal white matter (FLWM), and corpus callosum (CC)) were tested.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "3337ca7c"
+    },
+    {
      "corpus": "nieuwenhuys",
      "page": 80,
      "line": "The area subcallosa can be found at the medial side of the frontal lobe located beneath the genu and rostrum of the corpus callosum (Figs.",
@@ -4974,6 +4053,15 @@
       "route"
      ],
      "qid": "6ac36a6c"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 29105121,
+     "line": "Smoking reduced V T by 21 ± 9% (average ±SD) in corpus callosum, 17 ± 9% in frontal cortex, 36 ± 11% in cerebellum, and 22 ± 10% in putamen.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "85045c73"
     },
     {
      "corpus": "nieuwenhuys",
@@ -5120,6 +4208,15 @@
      "qid": "e8ff3ad2"
     },
     {
+     "corpus": "europepmc",
+     "page": 34224852,
+     "line": "Logan graphical analysis with Reference (LREF) and Simplified Reference Tissue Method (SRTM). Three reference regions (cerebellum white matter (CERWM), frontal white matter (FLWM), and corpus callosum (CC)) were tested.",
+     "attrs": [
+      "route"
+     ],
+     "qid": "b25c4b70"
+    },
+    {
      "corpus": "nieuwenhuys",
      "page": 827,
      "line": "A dorsolateral subnucleus of the parvocellular red nucleus projects to the contralateral cervical cord [26]. Apart from its cerebellar afferents, the red nucleus receives a corticorubral projection from the frontal lobe.",
@@ -5255,6 +4352,15 @@
      "qid": "f2afef9c"
     },
     {
+     "corpus": "europepmc",
+     "page": 34224852,
+     "line": "Three reference regions (cerebellum white matter (CERWM), frontal white matter (FLWM), and corpus callosum (CC)) were tested. Results We showed high test-retest reproducibility of DVR estimation with LREF and SRTM regardless of reference region (CC, CERWM, FLWM).",
+     "attrs": [
+      "route"
+     ],
+     "qid": "535e7187"
+    },
+    {
      "corpus": "nolte",
      "page": 532,
      "line": "Damage to the frontal eye eld of one hemisphere causes the inability to look voluntarily to the contralateral side. It can easily be shown, however, that the appropriate muscles are not paralyzed, because other movements, such as those of the VOR, remain intact.",
@@ -5388,42 +4494,6 @@
       "route"
      ],
      "qid": "2c7a1752"
-    },
-    {
-     "corpus": "kandel",
-     "page": 59,
-     "line": "The insular cortex, which lies buried within the overlying frontal, parietal, and temporal lobes, plays an important role in emotion, homeostasis, and taste perception. These internal views also afford examination of the _corpus callosum_, the prominent axon _fiber tract_ that connects the two hemispheres.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "fb7e2b9b"
-    },
-    {
-     "corpus": "nolte",
-     "page": 658,
-     "line": "It includes part of premotor cortex, as well as the frontal eye eld, which is involved in initiating voluntary eye movements to the contralateral side. Midde tempa gu One of three longitudinally oriented gyri on the lateral surface of the temporal lobe between the superior and inferior temporal gyri.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "8f65fb09"
-    },
-    {
-     "corpus": "nolte",
-     "page": 561,
-     "line": "damage, the le hemisphere can manage to attend to only the contralateral side, so the le side of the world is neglected. Contralateral neglect has traditionally been attributed to damage in the right inferior parietal lobule, but damage to the frontal areas with which it is connected can also cause neglect.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "9ccb0d27"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 584,
-     "line": "planted HRP pellets in area 7 of the parietal lobe in one hemisphere and injected a mixture of tritiated amino acids in area 9 of the frontal lobe of the other hemisphere. It appeared that, in the prefrontal cortex, contralateral callosal fibre columns interdigitate with ipsilateral associational fibre columns.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "3577b1f0"
     }
    ]
   },
@@ -6534,50 +5604,11 @@
    "transmitter": "Glutamate",
    "sign": "excitatory",
    "need": [
-    "transmitter",
-    "route"
+    "transmitter"
    ],
-   "flag": [
-    "set_claim"
-   ],
+   "flag": [],
    "label": "Anterior commissure",
    "candidates": [
-    {
-     "corpus": "nolte",
-     "page": 636,
-     "line": "Fibers that will cross in the anterior commissure, interconnecting the temporal lobes.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4fb2429e"
-    },
-    {
-     "corpus": "nolte",
-     "page": 83,
-     "line": "3.20 Sections through the anterior commissure, which interconnects portions of the temporal lobes.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "bc355bcb"
-    },
-    {
-     "corpus": "nolte",
-     "page": 634,
-     "line": "Commissural bers interconnecting the temporal lobes, together with a few crossing olfactory bers.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "da827b1f"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 64,
-     "line": "In a later phase of development, fibres originating from the temporal neocortex join this commissure.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b33d6559"
-    },
     {
      "corpus": "europepmc",
      "page": 32769158,
@@ -6586,294 +5617,6 @@
       "transmitter"
      ],
      "qid": "3579c450"
-    },
-    {
-     "corpus": "nolte",
-     "page": 636,
-     "line": "Fibers that will cross in the anterior commissure, interconnecting the temporal lobes. Posterior limb of the internal capsule.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "06794e92"
-    },
-    {
-     "corpus": "nolte",
-     "page": 83,
-     "line": "Anterior commissure Parahippocampal gyrus 3.20 Sections through the anterior commissure, which interconnects portions of the temporal lobes.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "eb4c7d73"
-    },
-    {
-     "corpus": "kandel",
-     "page": 549,
-     "line": "Fibers from the temporal hemiretina stay on the same side, joining the fibers from the nasal hemiretina of the contralateral eye to form the optic tract.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "0ed0f8e7"
-    },
-    {
-     "corpus": "kandel",
-     "page": 558,
-     "line": "The lateral geniculate nucleus in each hemisphere receives input from the temporal retina of the ipsilateral eye and the nasal retina of the contralateral eye.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "80e87ce5"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 599,
-     "line": "5.5, 5.6, 5.21–5.24), interconnects the anterior portions of the middle and inferior temporal gyri. A _corpus_ _callosum_ is lacking in monotremes and marsupials [511].",
-     "attrs": [
-      "route"
-     ],
-     "qid": "1e1bdd30"
-    },
-    {
-     "corpus": "nolte",
-     "page": 634,
-     "line": "Commissural bers interconnecting the temporal lobes, together with a few crossing olfactory bers. Projections from the olfactory bulb to the piriform cortex and amygdala.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "896b4a6d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 636,
-     "line": "The two portions indicated are separated by the interthalamic adhesion (massa intermedia). Fibers that will cross in the anterior commissure, interconnecting the temporal lobes.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "1b2a9669"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 582,
-     "line": "Neurons in these various regions are known to project both contralaterally and ipsilaterally to cytoarchitectonically diverse areas within the frontal, temporal and parietal lobes.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "1f4111cd"
-    },
-    {
-     "corpus": "nolte",
-     "page": 634,
-     "line": "Efferents from the hippocampus to the septal nuclei, basal forebrain, and mammillary body. Commissural bers interconnecting the temporal lobes, together with a few crossing olfactory bers.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "805b56d0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 657,
-     "line": "In the frontal and parietal lobes, extending posteriorly to the region of the splenium of the corpus callosum. Inferior horn. e temporal horn, curving down and forward into the temporal lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4fedb92a"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "22.27). ose interconnecting parts of the temporal lobes (particularly inferior parts) traverse the anterior commissure, along with crossing bers from the anterior olfactory nucleus (see Figs.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "a8a77c24"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 761,
-     "line": "The nasal periphery of the retina, concerned with the temporal, monocular periphery of the visual field, projects to the extreme anterior part of the visual cortex, next to the splenium of the corpus callosum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "1183ca34"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 80,
-     "line": "It consists of the _cingulate gyrus_, which concentrically surrounds the corpus callosum, and the _para-_ _hippocampal_ and _hippocampal_ _gyri_, which are located medially on the ventral side of the temporal lobe (Figs.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "a92e5074"
-    },
-    {
-     "corpus": "nolte",
-     "page": 443,
-     "line": "All information from the temporal side of a vertical line passing through a given fovea enters the ipsilateral optic tract; all information from the nasal side crosses in the chiasm and enters the contralateral optic tract.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "8c3d8eac"
-    },
-    {
-     "corpus": "kandel",
-     "page": 549,
-     "line": "A lesion of the optic radiation fibers that curve into the temporal lobe (Meyer’s loop) causes loss of vision in the upper quadrant of the contralateral visual hemifield in both eyes (upper contralateral quadrantic anopsia).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "61cc5059"
-    },
-    {
-     "corpus": "nolte",
-     "page": 576,
-     "line": "We know that inputs spread to both hemispheres under normal circumstances via the corpus callosum. is interesting paper describes what happens if one hemisphere is temporarily inactivated during the acquisition of a memory.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5bcdb8ce"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 64,
-     "line": "The _anterior_ _commissure_, which is the first to appear, interconnects the olfactory regions of the cerebral hemispheres. In a later phase of development, fibres originating from the temporal neocortex join this commissure.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "01dcf65c"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 10360127,
-     "line": "Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ef06a7ac"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 596,
-     "line": "Posteriorly, it arches around the splenium of the corpus callosum and continues downward and forward within the parahippocampal gyrus. From there, its constituent fibres fan out in the adjoining parts of the medial temporal lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "60666a37"
-    },
-    {
-     "corpus": "nolte",
-     "page": 650,
-     "line": "Cacaine ucu A prominent, deep cerebral infolding, originating anteriorly in the temporal lobe near the splenium of the corpus callosum and continuing posteriorly into the occipital lobe, where it terminates at the occipital pole.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f6a7f418"
-    },
-    {
-     "corpus": "kandel",
-     "page": 558,
-     "line": "**Figure 21–12** Projections from the lateral geniculate nucleus to the visual cortex. The lateral geniculate nucleus in each hemisphere receives input from the temporal retina of the ipsilateral eye and the nasal retina of the contralateral eye.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "34c8f2b9"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 761,
-     "line": "ject to a smaller, intermediate part. The nasal periphery of the retina, concerned with the temporal, monocular periphery of the visual field, projects to the extreme anterior part of the visual cortex, next to the splenium of the corpus callosum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "cb9c082e"
-    },
-    {
-     "corpus": "kandel",
-     "page": 549,
-     "line": "A lesion of the optic chiasm causes a loss of vision in the temporal half of each visual hemifield (bitemporal hemianopsia). A lesion of the optic tract causes a loss of vision in the opposite half of the visual hemifield (contralateral hemianopsia).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "a7eccfc0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 104,
-     "line": "Herniation of the medial temporal lobe and uncus through the tentorial incisure may compress the midbrain cerebral peduncles and oculomotor nerve, causing motor decits contralateral to the lesion and diplopia and ipsilateral pupillary dilation (Figs.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "e66a1c05"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 383,
-     "line": "The _cingulum_ consists of a bundle of short and long association fibres that surround the corpus callosum. Passing through the core of the cingulate and parahippocampal gyri, it extends from the septal area to the uncal region in the temporal lobe (Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f2ce20f9"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 738,
-     "line": "In addition, the inferior colliculi of both sides are interconnected by commissural fibres. The final link in the auditory system is formed by the auditory radiation through which the medial geniculate body is connected with the superior temporal cortex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "34b17f11"
-    },
-    {
-     "corpus": "kandel",
-     "page": 546,
-     "line": "Beyond the chiasm, the fibers from each temporal hemiretina proceed to the ipsilateral hemisphere along the ipsilateral optic tract; fibers from the nasal hemiretinas cross to the contralateral hemisphere along the contralateral optic tract (Figure 21–5).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4c87dd87"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 370,
-     "line": "Near the splenium of the corpus callosum, the supracommissural hippocampus is continuous with the _retrocommissural_ _hippocampus,_ the expanded, morphologically most caudal end of the hippocampal formation, which is incorporated in the medial temporal lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "7e56962b"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 346,
-     "line": "The _medial_ _olfactory_ _stria_ extends towards the subcallosal area on the medial surface of the frontal lobe; the _lat-_ _eral_ _olfactory_ _stria_ passes laterally and then bends sharply around the limen insulae to enter the rostromedial part of the temporal lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "913accf0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 576,
-     "line": "We know that inputs spread to both hemispheres under normal circumstances via the corpus callosum. is interesting paper describes what happens if one hemisphere is temporarily inactivated during the acquisition of a memory. Long-lasting insomnia induced by preoptic neuron",
-     "attrs": [
-      "route"
-     ],
-     "qid": "2b8ea21a"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 599,
-     "line": "The fibres interconnecting the frontal lobes pass in the anterior half of the corpus callosum, the others pass in the posterior half, with the parietal fibres anterior to those from the temporal lobe, and the occipital lobe fibres most posteriorly, in the splenium [156, 533].",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ff3daea7"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 595,
-     "line": "The _superior_ _occipitofrontal_ _(or_ _subcallosal)_ _fasciculus_ is situated dorsolateral to the caudate nucleus, immediately underneath the most medial part of the radiation of the corpus callosum. Its fibres connect the occipital and temporal regions with the frontal lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "08bf5d3d"
     },
     {
      "corpus": "europepmc",
@@ -6885,33 +5628,6 @@
      "qid": "09aa17d9"
     },
     {
-     "corpus": "nieuwenhuys",
-     "page": 64,
-     "line": "In the adult human brain, the precommissural and supracallosal parts of the hippocampus are small, vestigial structures; only the _retro-_ _commissural_ _hippocampus_, which is carried into the temporal lobe, is well-developed and differentiated into the three layers already mentioned (Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ab336677"
-    },
-    {
-     "corpus": "nolte",
-     "page": 576,
-     "line": "hemisphere and transfer to the other hemisphere, Brain 86:37, 1963. We know that inputs spread to both hemispheres under normal circumstances via the corpus callosum. is interesting paper describes what happens if one hemisphere is temporarily inactivated during the acquisition of a memory.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "c0320bb5"
-    },
-    {
-     "corpus": "kandel",
-     "page": 558,
-     "line": "The lateral geniculate nucleus in each hemisphere receives input from the temporal retina of the ipsilateral eye and the nasal retina of the contralateral eye. The nucleus is a layered structure comprising four parvocellular layers (layers 3 to 6) and two magnocellular layers (layers 1 and 2).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "1a4ecde3"
-    },
-    {
      "corpus": "europepmc",
      "page": 32769158,
      "line": "Sensory cortical areas receive glutamatergic callosal projections that link information processing between brain hemispheres. In primary auditory cortex (A1), ipsilateral principal cells from a particular tonotopic region project to neurons in matching frequency space of the contralateral cortex.",
@@ -6921,166 +5637,31 @@
      "qid": "96bad70f"
     },
     {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "500adb53"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 421,
-     "line": "The claustrum can be divided into a compact dorsal or insular part and a more diffuse temporal or ventral part [24, 39, 101, 124, 169, 196]. The latter, which is fragmented by fibre bundles related to the anterior commissure and the uncinate fasciculus, extends laterally to the amygdaloid complex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "942810d9"
-    },
-    {
      "corpus": "kandel",
-     "page": 549,
-     "line": "Fibers from the temporal hemiretina stay on the same side, joining the fibers from the nasal hemiretina of the contralateral eye to form the optic tract. The optic tract carries information from the opposite visual hemifield originating in both eyes and projects into the lateral geniculate nucleus.",
+     "page": 737,
+     "line": "to form excitatory glutamatergic synapses with pyramidal neurons, the projection neurons of the cortex. Pyramidal neuron activity appears to be modulated by inhibitory inputs from local GABAergic interneurons as well as by excitatory inputs from other pyramidal neurons in the same and other olfactory cortical areas and the contralateral piriform cortex.",
      "attrs": [
-      "route"
+      "transmitter"
      ],
-     "qid": "2728a492"
+     "qid": "71fd1d5f"
     },
     {
-     "corpus": "kandel",
-     "page": 59,
-     "line": "The cingulate cortex lies dorsal to the corpus callosum and is important for regulation of emotion, pain perception, and cognition. The insular cortex, which lies buried within the overlying frontal, parietal, and temporal lobes, plays an important role in emotion, homeostasis, and taste perception.",
+     "corpus": "europepmc",
+     "page": 22357796,
+     "line": "In addition, during strong voluntary contractions IHI was unchanged in cervical SCI compared with rest. Our results indicate that GABAergic intracortical circuits, interhemispheric glutamatergic projections between motor cortices, and excitability of index finger motoneurons are neural mechanisms underlying, at least in part, the lack of crossed corticospinal facilitation observed after SCI.",
      "attrs": [
-      "route"
+      "transmitter"
      ],
-     "qid": "210049cf"
+     "qid": "6e345b43"
     },
     {
-     "corpus": "kandel",
-     "page": 546,
-     "line": "Because the temporal hemiretina of one eye sees the same half of the visual field (hemifield) as the nasal hemiretina of the other, the partial decussation of fibers at the chiasm ensures that all the information about each hemifield is processed in the visual cortex of the contralateral hemisphere.",
+     "corpus": "europepmc",
+     "page": 22357796,
+     "line": "Our results indicate that GABAergic intracortical circuits, interhemispheric glutamatergic projections between motor cortices, and excitability of index finger motoneurons are neural mechanisms underlying, at least in part, the lack of crossed corticospinal facilitation observed after SCI. Our data point to the spinal motoneurons as a critical site for modulating corticospinal transmission after chronic cervical SCI.",
      "attrs": [
-      "route"
+      "transmitter"
      ],
-     "qid": "cec28d20"
-    },
-    {
-     "corpus": "nolte",
-     "page": 565,
-     "line": "22.27), with a few notable exceptions such as the hand area of somatosensory and motor cortex and all of area 17 not representing areas adjacent to the vertical midline. e commissural bers to and from much of the temporal lobe, particularly its inferior parts, pass through the anterior commissure.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "722b2cbf"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 521,
-     "line": "As regards audition, Ferrier [182] and Ferrier and Yeo [183] reported on the effects of lesions of the superior temporal gyrus in monkeys. It was found that animals with bilateral lesions were totally irresponsive to hearing and that animals with unilateral lesions were deaf in the contralateral ear.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "15f66d77"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 763,
-     "line": "The boundaries of visual areas that have been identified in the human brain are indicated in lateral ( **A** ) and medial ( **C** ) views of the occipital and temporal lobes. These boundaries correspond to the projections of the vertical and horizontal meridians of the contralateral retina ( **B** ).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "54096227"
-    },
-    {
-     "corpus": "nolte",
-     "page": 554,
-     "line": "Area 42 is anked by area 22, which forms much of the superior temporal gyrus and is called the auditory association cortex. At levels rostral to the cochlear nuclei, both ears are represented in the auditory pathway of each side of the brain, although the contralateral ear predominates (see Chapter 14).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "04d04f95"
-    },
-    {
-     "corpus": "nolte",
-     "page": 443,
-     "line": "17.26 Schematic diagram illustrating the formation of the optic chiasm and tracts. All information from the temporal side of a vertical line passing through a given fovea enters the ipsilateral optic tract; all information from the nasal side crosses in the chiasm and enters the contralateral optic tract.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "040e7e3e"
-    },
-    {
-     "corpus": "kandel",
-     "page": 59,
-     "line": "The insular cortex, which lies buried within the overlying frontal, parietal, and temporal lobes, plays an important role in emotion, homeostasis, and taste perception. These internal views also afford examination of the _corpus callosum_, the prominent axon _fiber tract_ that connects the two hemispheres.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "fb7e2b9b"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 64,
-     "line": "Before the corpus callosum develops, the primordium of the hippocampal formation forms part of the medial wall of the telencephalic vesicles, and it has already been mentioned that, due to the curvature of these vesicles, the caudal part of the hippocampal formation is carried into the temporal lobes [65].",
-     "attrs": [
-      "route"
-     ],
-     "qid": "dfa8b33a"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 366,
-     "line": "In **C** the ventral part of the hippocampus, which is largely buried in the temporal lobe, has been projected upon the medial surface. The hippocampus is shown in _red_, the corpus callosum in _grey_ . **A** and **B** are based on O’Rahilly and Müller [158]; **D** and **E** are simplified from Stephan [214]",
-     "attrs": [
-      "route"
-     ],
-     "qid": "36cd1966"
-    },
-    {
-     "corpus": "nolte",
-     "page": 658,
-     "line": "It includes part of premotor cortex, as well as the frontal eye eld, which is involved in initiating voluntary eye movements to the contralateral side. Midde tempa gu One of three longitudinally oriented gyri on the lateral surface of the temporal lobe between the superior and inferior temporal gyri.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "8f65fb09"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 65,
-     "line": "that, due to the enlargement, curvature and infolding of the telencephalic vesicles, morphogenetic processes that are all driven by the expansion of the neopallium, two limbic structures, i.e. the _amygdaloid complex_ and the _retro-_ _commissural_ _hippocampus_, are displaced towards the temporal lobe (Figs.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5ff97551"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 80,
-     "line": "[1, 2]) used to describe the gyri located at the inneredge (or limbus) of the hemisphere. It consists of the _cingulate gyrus_, which concentrically surrounds the corpus callosum, and the _para-_ _hippocampal_ and _hippocampal_ _gyri_, which are located medially on the ventral side of the temporal lobe (Figs.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "abdb7770"
-    },
-    {
-     "corpus": "nolte",
-     "page": 650,
-     "line": "Cacaine ucu A prominent, deep cerebral infolding, originating anteriorly in the temporal lobe near the splenium of the corpus callosum and continuing posteriorly into the occipital lobe, where it terminates at the occipital pole. Its upper and lower banks contain the primary visual cortex (Brodmann area 17).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "11998988"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 599,
-     "line": "The fibres interconnecting the frontal lobes pass in the anterior half of the corpus callosum, the others pass in the posterior half, with the parietal fibres anterior to those from the temporal lobe, and the occipital lobe fibres most posteriorly, in the splenium [156, 533]. Experimental studies in rhesus monkeys",
-     "attrs": [
-      "route"
-     ],
-     "qid": "e2af63c2"
+     "qid": "48542fd3"
     }
    ]
   },
@@ -7193,200 +5774,11 @@
    "transmitter": "Glutamate",
    "sign": "excitatory",
    "need": [
-    "transmitter",
-    "sign",
-    "route"
+    "sign"
    ],
    "flag": [],
    "label": "Claustro-insular projection",
    "candidates": [
-    {
-     "corpus": "europepmc",
-     "page": 40185102,
-     "line": "Single-nucleus RNA sequencing of 227,750 macaque claustral cells identified 48 transcriptome-defined cell types, with most glutamatergic neurons similar to deep-layer insular neurons.",
-     "attrs": [
-      "transmitter",
-      "route"
-     ],
-     "qid": "8635b699"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 40185102,
-     "line": "Single-nucleus RNA sequencing of 227,750 macaque claustral cells identified 48 transcriptome-defined cell types, with most glutamatergic neurons similar to deep-layer insular neurons. Comparison of macaque, marmoset, and mouse transcriptomes revealed macaque-specific cell types.",
-     "attrs": [
-      "transmitter",
-      "route"
-     ],
-     "qid": "cb4bc20d"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 40185102,
-     "line": "Claustrum orchestrates brain functions via its connections with numerous brain regions, but its molecular and cellular organization remains unresolved. Single-nucleus RNA sequencing of 227,750 macaque claustral cells identified 48 transcriptome-defined cell types, with most glutamatergic neurons similar to deep-layer insular neurons.",
-     "attrs": [
-      "transmitter",
-      "route"
-     ],
-     "qid": "ebd88b3b"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "We found UCMA to be the most significantly enriched gene in the insular cortex and confirmed specific expression of NR4A2 , NTNG2 , and LXN in the claustrum. Furthermore, the insula was found to have enriched expression of genes associated with mood disorders, learning, cardiac muscle contraction, oxygen transport, glutamate and dopamine signaling.",
-     "attrs": [
-      "transmitter",
-      "route"
-     ],
-     "qid": "0b6b4007"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 42361098,
-     "line": "Claustrum exhibited anatomical connectivity with regions representing all implicated networks, and claustrum effective connectivity suggested an excitatory influence on regions in multiple task-associated networks. Task response and connectivity measures differed between the claustrum and regions prominently implicated in directing network states-the anterior insula and pulvinar.",
-     "attrs": [
-      "sign",
-      "route"
-     ],
-     "qid": "eec944fd"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "Furthermore, the insula was found to have enriched expression of genes associated with mood disorders, learning, cardiac muscle contraction, oxygen transport, glutamate and dopamine signaling. Specific expression in the claustrum was enriched for genes pertaining to human immunodeficiency virus (HIV), severe intellectual disability, epileptic encephalopathy, intracellular transport, spine development, and macroautophagy.",
-     "attrs": [
-      "transmitter",
-      "route"
-     ],
-     "qid": "323435b8"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 40920646,
-     "line": "We employed both in vivo and ex vivo electrophysiology and optogenetics in mice to dissect the synaptic organization of projections from the CLA to the anterior cingulate cortex (ACC), a robust claustro-cortical pathway implicated in cognitive functions. Optogenetic stimulation of CLA neurons expressing calcium/calmodulin-dependent protein kinase II alpha (CaMKIIa) or vesicular glutamate transporter-2 (VGLUT2) evoked distinct multiphasic excitatory and inhibitory responses in the ACC that depended on the stimulated CLA neuron population and the recipient layer in the ACC.",
-     "attrs": [
-      "transmitter",
-      "sign"
-     ],
-     "qid": "22f718ff"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 24904319,
-     "line": "Dendrites of claustral neurons did not invade the overlying insular territory.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4348b578"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 36516730,
-     "line": "The human claustrum is a gray matter structure in the white matter between insula and striatum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d6418c00"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 27580962,
-     "line": "The claustrum is a small, elongated nucleus close to the external capsule and deep in the insular cortex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "94ee8b67"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 30534060,
-     "line": "The claustrum is a narrow subcortical brain structure that resides between the striatum and insular cortex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "7344e74e"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 19168664,
-     "line": "Moreover, the claustrum is surrounded on all sides by layer VI insular cortex cells in both the rat and primate.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "1b55c745"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 38635579,
-     "line": "This coactivation has been reported in the left claustrum/insular cortex or in the right claustrum/insular cortex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "2323a4c4"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "Altogether, our results provide a novel molecular perspective on the unique properties of the insula and claustrum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "8816899f"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "Brain-wide, we find that markers of the adult claustrum are most specifically expressed in the fetal and adult insula.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d409066b"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 30534060,
-     "line": "In contrast, the insular cortex and endopiriform nucleus surrounding the claustrum had rich interconnectivity with aINS.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5eef2454"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 24904319,
-     "line": "The nurr1 (+) claustral neurons expressed VGluT1, a marker for cortical glutamatergic cells and send cortical projections.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "d7a6bc96"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "In addition, specific insular and claustral expression of genes pertaining to diseases, addiction, and depression was tested.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "41bf3730"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 27741357,
-     "line": "In the human brain, the claustrum is a small subcortical telencephalic nucleus, situated between the insular cortex and the putamen.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4f53ddfc"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "Exceptions include high insular expression of genes linked to cocaine abuse and genes associated with ever smoking in the claustrum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d7af5900"
-    },
     {
      "corpus": "europepmc",
      "page": 41921604,
@@ -7395,168 +5787,6 @@
       "sign"
      ],
      "qid": "f7a3e502"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 40838426,
-     "line": "The claustrum is a band-like gray matter structure located between putamen and insula whose exact functions are still actively researched.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "41940286"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 41431109,
-     "line": "Nurr1-deficient claustral cells aberrantly migrate into insular cortex, shaping claustrum from a crescent-like into a wing-like structure.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "569fb256"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 421,
-     "line": "The claustrum can be divided into a compact dorsal or insular part and a more diffuse temporal or ventral part [24, 39, 101, 124, 169, 196].",
-     "attrs": [
-      "route"
-     ],
-     "qid": "a19aabdf"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 38635579,
-     "line": "One of the most extended cognitive processes attributed to the claustrum is the salience process, which is also related to the insular cortex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d6c0e727"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 421,
-     "line": "Most authors held, however, that the claustrum arises independently from both the insular cortex and the striatum [47, 57, 58, 77, 91, 167, 168].",
-     "attrs": [
-      "route"
-     ],
-     "qid": "63596d22"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "We tested for enrichment of genes related to addiction and depression, but they were generally not highly specific to the insula-claustrum region.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "c338b11b"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 37095366,
-     "line": "The present study, employing a comparative proteomic approach, analyzes the protein profile of pig claustrum (CLA), putamen (PU), and insula (IN).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "75edc9e5"
-    },
-    {
-     "corpus": "nolte",
-     "page": 478,
-     "line": "The claustrum is a plate of gray matter that plays a role in consciousness and reward, which is layered between the putamen and the insular cortex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ff836337"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 28077707,
-     "line": "The claustrum, a subcortical structure situated between the insular cortex and striatum, is reciprocally connected with almost all neocortical regions.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4f5701e4"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 16147522,
-     "line": "The claustrum is a thin, irregular, sheet-like neuronal structure hidden beneath the inner surface of the neocortex in the general region of the insula.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "3dbca753"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 39289358,
-     "line": "The Claustrum/dorsal endopiriform cortex complex (CLA) is an enigmatic brain region with extensive glutamatergic projections to multiple cortical areas.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "58237012"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 38707622,
-     "line": "Background The claustrum (CLA), a subcortical area between the insular cortex and striatum, innervates almost all cortical regions of the mammalian brain.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "70683b6f"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 24904319,
-     "line": "NetrinG2 and nurr1 genes were co-expressed across entire cortex and claustrum, but cux2 and nurr1 were co-expressed only in the insular cortex and claustrum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "22609667"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "We found UCMA to be the most significantly enriched gene in the insular cortex and confirmed specific expression of NR4A2 , NTNG2 , and LXN in the claustrum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "2c23134d"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 40242731,
-     "line": "The IFOF was found to traverse through key areas, including the extreme capsule, insula, and claustrum, and was closely associated with the uncinate fasciculus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "fa171364"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "The insular cortex has been linked to a multitude of functions. In contrast, the nearby claustrum is a densely connected subcortical region with unclear function.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "73ce7d36"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 31827426,
-     "line": "To view the insula-claustrum region from the molecular perspective we analyzed the transcriptomic profile of these areas in six adult and four fetal human brains.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5a4e3c51"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 32531275,
-     "line": "We show that CLA-ACC neurons receive monosynaptic input from the insular cortex, thereby revealing a potential claustrum substrate mediating the Salience Network.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "8d1b262e"
     },
     {
      "corpus": "europepmc",
@@ -7569,183 +5799,84 @@
     },
     {
      "corpus": "europepmc",
-     "page": 40920646,
-     "line": "The claustrum (CLA) is a thin and elongated brain structure that is located between the insula and lateral striatum and is implicated in a wide range of behaviors.",
+     "page": 41921604,
+     "line": "Altogether, we uncovered a hyper-excitatory drive of the claustrum by the anterior cingulate cortex following chronic alcohol exposure. The data provide a foundational resource for the complex effects of chronic alcohol exposure on the claustrum, a critical cognitive control nucleus.",
      "attrs": [
-      "route"
+      "sign"
      ],
-     "qid": "d2210caf"
+     "qid": "46f9c7cd"
     },
     {
-     "corpus": "nieuwenhuys",
-     "page": 596,
-     "line": "The compact, intermediate parts of these bundles are situated directly underneath the claustrum and pass via the limen insulae from the frontal to the temporal lobe.",
+     "corpus": "europepmc",
+     "page": 39814878,
+     "line": "The ventrolateral pallial (VLp) excitatory neurons in the claustro-amygdalar complex and piriform cortex (PIR; which forms part of the palaeocortex) form reciprocal connections with the prefrontal cortex (PFC), integrating cognitive and sensory information that results in adaptive behaviours 1-5 .",
      "attrs": [
-      "route"
+      "sign"
      ],
-     "qid": "2b74ffdc"
+     "qid": "2e37197d"
     },
     {
      "corpus": "europepmc",
      "page": 25653596,
-     "line": "The claustrum is a telencephalic structure which consists of dorsal segment adjoining the insular cortex and a ventral segment termed also endopiriform nucleus (END).",
+     "line": "Among neurons expressing calcium binding proteins the calretinin (CR)-immunoreactive interneurons exert specific functions in neuronal circuits, including disinhibition of excitatory neurons. Previous anatomical data indicate extensive and reciprocally organized claustral projections with cerebral cortex.",
      "attrs": [
-      "route"
+      "sign"
      ],
-     "qid": "1491e945"
+     "qid": "9696ff46"
     },
     {
-     "corpus": "nieuwenhuys",
-     "page": 421,
-     "line": "The claustrum is a thin sheet of grey matter, embedded in the white matter of the cerebral hemispheres and largely situated between the putamen and the insular cortex.",
+     "corpus": "europepmc",
+     "page": 41921604,
+     "line": "In contrast, Type 2 and VGLUT2-expressing projection neurons exhibited increased responsivity to anterior cingulate cortex input due to strengthened pre- and post-synaptic transmission mechanisms. Altogether, we uncovered a hyper-excitatory drive of the claustrum by the anterior cingulate cortex following chronic alcohol exposure.",
      "attrs": [
-      "route"
+      "sign"
      ],
-     "qid": "272a9f41"
+     "qid": "67ad33a1"
+    },
+    {
+     "corpus": "europepmc",
+     "page": 32975316,
+     "line": "Claustrum inhibitory cells containing parvalbumin, somatostatin, and neuropeptide Y also show unique topographical distributions, suggesting different output modules are controlled by distinct inhibitory circuit motifs. The topographic organization of excitatory and inhibitory cell types may enable parallel claustrum outputs to independently coordinate distinct cortical networks.",
+     "attrs": [
+      "sign"
+     ],
+     "qid": "633a151c"
     },
     {
      "corpus": "europepmc",
      "page": 42361098,
-     "line": "Task response and connectivity measures differed between the claustrum and regions prominently implicated in directing network states-the anterior insula and pulvinar.",
+     "line": "Claustrum exhibited anatomical connectivity with regions representing all implicated networks, and claustrum effective connectivity suggested an excitatory influence on regions in multiple task-associated networks. Task response and connectivity measures differed between the claustrum and regions prominently implicated in directing network states-the anterior insula and pulvinar.",
      "attrs": [
-      "route"
+      "sign"
      ],
-     "qid": "f5841910"
+     "qid": "eec944fd"
     },
     {
      "corpus": "europepmc",
-     "page": 24319409,
-     "line": "A role is proposed for the phasic activation of the basal forebrain cholinergic nucleus by cortical projections from the complex consisting of the insula and claustrum.",
+     "page": 39814878,
+     "line": "The ventrolateral pallial (VLp) excitatory neurons in the claustro-amygdalar complex and piriform cortex (PIR; which forms part of the palaeocortex) form reciprocal connections with the prefrontal cortex (PFC), integrating cognitive and sensory information that results in adaptive behaviours 1-5 . Early-life disruptions in these circuits are linked to neuropsychiatric disorders 4-8 , highlighting the importance of understanding their development.",
      "attrs": [
-      "route"
+      "sign"
      ],
-     "qid": "ae33ca9e"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 421,
-     "line": "5.4–5.8, 5.31–5.34, 6.35–6.41). The claustrum can be divided into a compact dorsal or insular part and a more diffuse temporal or ventral part [24, 39, 101, 124, 169, 196].",
-     "attrs": [
-      "route"
-     ],
-     "qid": "6f30166c"
+     "qid": "b394b8c1"
     },
     {
      "corpus": "europepmc",
-     "page": 31827426,
-     "line": "At the anatomical level, we used brain-wide analyses to determine the specificity of our results and to determine the transcriptomic similarity of the insula-claustrum region.",
+     "page": 40920646,
+     "line": "We employed both in vivo and ex vivo electrophysiology and optogenetics in mice to dissect the synaptic organization of projections from the CLA to the anterior cingulate cortex (ACC), a robust claustro-cortical pathway implicated in cognitive functions. Optogenetic stimulation of CLA neurons expressing calcium/calmodulin-dependent protein kinase II alpha (CaMKIIa) or vesicular glutamate transporter-2 (VGLUT2) evoked distinct multiphasic excitatory and inhibitory responses in the ACC that depended on the stimulated CLA neuron population and the recipient layer in the ACC.",
      "attrs": [
-      "route"
+      "sign"
      ],
-     "qid": "a007fb7b"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 17275187,
-     "line": "The paralimbic cortices including the insular and transentorhinal cortices may connect visual areas with limbic areas by relay of the visuo-claustral or visuo-amygdaloid pathway.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "c508a970"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 24904319,
-     "line": "Latexin was expressed, in the macaque, only in the claustrum. The nurr1 (+) claustral neurons expressed VGluT1, a marker for cortical glutamatergic cells and send cortical projections.",
-     "attrs": [
-      "transmitter"
-     ],
-     "qid": "96b1256f"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 38027491,
-     "line": "The neural circuits involved are PBN-amygdala, LC-RVM, amygdala-insula, ACC-amygdala, claustrum-ACC, bed nucleus of the stria terminalis-PVN and the PVN-ventral lateral septum circuit.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "487bfa7e"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 38635579,
-     "line": "In the same way, studies with human subjects and functional magnetic resonance imaging have reported the coactivation of the claustrum/insular cortex in the integration of sensory signals.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "540897e7"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 24904319,
-     "line": "The identity of the claustrum as a part of cerebral cortex, and in particular of the adjacent insular cortex, has been investigated by connectivity features and patterns of gene expression.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "7180e9b4"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 27580962,
-     "line": "The claustrum is a small, elongated nucleus close to the external capsule and deep in the insular cortex. In rodents, this nucleus is characterized by a dense cluster of parvalbumin labeling.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f63d48fd"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 27038224,
-     "line": "Here we employed neuroanatomical tracers to map projections from the claustrum-insular region to the medial prefrontal and anterior cingulate cortex of the common marmoset (Callithrx jacchus).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "80dc47ab"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 27038224,
-     "line": "The resulting distribution of transported label showed rostral-caudal and dorsal-ventral topographic arrangement of claustrum connections and clear rostral-caudal topography of insular projections.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "c2e3065c"
+     "qid": "22f718ff"
     },
     {
      "corpus": "nolte",
      "page": 653,
-     "line": "Exteme capue e sheet of white matter between the insula and claustrum. is is the route taken by bers interconnecting the insula and other cortical areas and by some cortical association bers.",
+     "line": "Epithaamu One of the four subdivisions of the diencephalon; its most prominent components are the pineal gland and the habenula EPsP (excitat ptnaptic ptentia) See synapse Equiibium ptentia e potential at which a given ion has no net tendency to move in either direction across a membrane (i.e., the potential at which the ion's concentration gradient is counterbalanced by electrical driving forces). See Nernst equation Extena capue e sheet of white matter between the putamen and claustrum. is is the route taken by many cholinergic bers from the basal nucleus on their way to cerebral cortex, by some corticostriate bers, and by some cortical association bers.",
      "attrs": [
-      "route"
+      "sign"
      ],
-     "qid": "afd720e5"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 24904319,
-     "line": "Moreover, in the embryonic (E110) macaque brain, many nurr1 (+) neurons were scattered in the white matter between the claustrum and the insular cortex, possibly representing their migratory history.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "920888a2"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 30534060,
-     "line": "In contrast, the insular cortex and endopiriform nucleus surrounding the claustrum had rich interconnectivity with aINS. Additionally, we observed a modest interconnectivity between ACC and the aINS.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5318394c"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 421,
-     "line": "Brodmann thought that the claustrum is the product of a doubling of the deepest (i.e. the sixth) layer of the insular cortex, but according to Rose it develops directly from the insular cortical plate.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "721f02c4"
+     "qid": "49e951c5"
     }
    ]
   },
@@ -8003,576 +6134,6 @@
       "transmitter"
      ],
      "qid": "c21ea80e"
-    }
-   ]
-  },
-  "parietal_R->caudate_R": {
-   "from": "parietal_R",
-   "to": "caudate_R",
-   "transmitter": "Glutamate",
-   "sign": "excitatory",
-   "need": [
-    "route"
-   ],
-   "flag": [
-    "set_claim"
-   ],
-   "label": "Corticostriatal (parietal)",
-   "candidates": [
-    {
-     "corpus": "nolte",
-     "page": 482,
-     "line": "Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "03bce0c6"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "fb5b6da0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 637,
-     "line": "Contains projections to and from sensorimotor and parietal cortex, including corticospinal bers and the somatosensory radiation. Gray matter bridge between the putamen and caudate nucleus; part of the reason the striatum got its name.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f33352a0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus. SNr, substantia nigra (reticular part);",
-     "attrs": [
-      "route"
-     ],
-     "qid": "e683ae19"
-    },
-    {
-     "corpus": "kandel",
-     "page": 927,
-     "line": "A motor signal from the frontal eye field excites the caudate nucleus, which then inhibits the substantia nigra, allowing a saccade to occur. \u00079. \u0007The posterior parietal cortex projects an atten tional signal to the superior colliculus that does not distinguish between attention and movement.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ae63a82f"
-    },
-    {
-     "corpus": "nolte",
-     "page": 482,
-     "line": "Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig. 19.8). e partitioning of connections among striata subdivisions is not absoute.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "3c08c771"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "However, the demarcations are not as absolute as this gure implies. For example, the frontal eye eld (see Chapter 21) projects to the caudate nucleus, which is involved in eye movement control, and parietal association cortex projects to parts of the putamen as well as to parts of the caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "50e57cf5"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "baa316e3"
-    },
-    {
-     "corpus": "nolte",
-     "page": 482,
-     "line": "Other basa nucei oops use their own distinctive portions of the striatum, subthaamic nuceus, gobus paidus, substantia nigra, thaamus, and cerebra cortex. Coectivey the oops roughy correspond to the putamen, caudate nuceus, and nuceus accumbens, which receive inputs from motor and somatosensory cortex, association cortex, and imbic areas, respectivey (Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "3b538818"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d97ee615"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "Recent studies have addressed the myelo- and chemoarchitectonics of the primate insula. With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "48104bba"
-    },
-    {
-     "corpus": "kandel",
-     "page": 927,
-     "line": "These neurons are inhibited by a GABAergic projection from the substantia nigra and excited by projections from the frontal eye field and the posterior parietal cortex. A motor signal from the frontal eye field excites the caudate nucleus, which then inhibits the substantia nigra, allowing a saccade to occur. \u00079. \u0007The posterior parietal cortex projects an atten tional signal to the superior colliculus that does not distinguish between attention and movement.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "e870d80d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "sweeps along in a great arc above the insula between the frontal lobe and posterior portions of the hemisphere, where it fans out among the parietal, occipital, and temporal lobes. e superior occipitofrontal fasciculus, as its name implies, runs between the frontal lobe and superior parts of the parietal and occipital lobes. It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "cacfe4d0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 557,
-     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig. Similarly, patients with persistent Wernicke’s aphasia typically have extensive lesions that include not just the superior temporal gyrus but also parts of the middle temporal gyrus and inferior parietal lobule.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4443abf6"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "All the bisections were off to the right. As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "81f46686"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "19.9). e cortica input is by far the most massive of the three. ese bers originate in most areas of the cortex and pass through the interna and externa capsues to end in the striatum. e putamen underies the insua, at the base of the centra sucus, and receives most of the projections from the motor and somatosensory cortex; not surprisingy, body parts are mapped out systematicay in the putamen (Fig. 19.10). e caudate nuceus, as it curves around with the ventricuar",
-     "attrs": [
-      "route"
-     ],
-     "qid": "48b835c3"
-    },
-    {
-     "corpus": "kandel",
-     "page": 920,
-     "line": "This discharge is suppressed at the time of voluntary eye movements to the contralateral visual field (Figure 35–11B) by inhibitory input from neurons in the caudate nucleus, which fire before saccades to the contralateral visual field. The superior colliculus is controlled by two regions of the cerebral cortex that have overlapping but distinct functions: the lateral intraparietal area of the posterior parietal cortex (part of Brodmann’s area 7) and the frontal eye field (part of Brodmann’s area 8).",
-     "attrs": [
-      "route"
-     ],
-     "qid": "16d5dec2"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus. Experimental studies coupled with observations in humans provide the basis for a number of suggestions regarding the functional aspects of the insular lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b58b8c75"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "It becomes smaller as the temporal lobe curves into the parietal lobe, and it ends near the splenium of the corpus callosum. e fornix continues this curved course, arching anteriorly under the corpus callosum, then turning inferiorly and posteriorly toward the hypothalamus, where many of its bers end in the mammillary bodies. The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f0af2592"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page. However, he marked the gures on the right side of the page correctly. (D) A 70-year-old man with damage mostly conned to the parietal and temporal lobes marked gures on both sides of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f946d212"
-    },
-    {
-     "corpus": "nolte",
-     "page": 483,
-     "line": "The Cerebral Cortex, Substantia Nigra, and Thalamus Project to the Striatum e caudate nuceus, putamen, and ventra striatum receive inputs from the cerebra cortex, the substantia nigra (SNc) and nearby ventra tegmenta area, and the intraaminar nucei of the thaamus (see Fig. 19.9). e cortica input is by far the most massive of the three. ese bers originate in most areas of the cortex and pass through the interna and externa capsues to end in the striatum. e putamen underies the insua, at the base of the centra sucus, and receives most of the projections from the motor and somatosensory cortex; not surprisingy, body parts are mapped out systematicay in the putamen (Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "be533137"
-    }
-   ]
-  },
-  "temporal_R->caudate_R": {
-   "from": "temporal_R",
-   "to": "caudate_R",
-   "transmitter": "Glutamate",
-   "sign": "excitatory",
-   "need": [
-    "route"
-   ],
-   "flag": [
-    "set_claim"
-   ],
-   "label": "Corticostriatal (temporal)",
-   "candidates": [
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "454a22ec"
-    },
-    {
-     "corpus": "nolte",
-     "page": 480,
-     "line": "In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "fbbe1018"
-    },
-    {
-     "corpus": "nolte",
-     "page": 480,
-     "line": "In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig. external segment (GPe) internal segment (GPi)",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d0a84245"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 10360127,
-     "line": "Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ef06a7ac"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b8e44218"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "1fa7ac90"
-    },
-    {
-     "corpus": "nolte",
-     "page": 557,
-     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5e92b97c"
-    },
-    {
-     "corpus": "nolte",
-     "page": 665,
-     "line": "notch provides an aperture through which parts of the medial temporal lobe can herniate in response to expanding masses. Temina vein A deep cerebral vein traveling with the stria terminalis in the groove between the thalamus and the adjacent caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "2c3f51f5"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula. This study indicates that D2 losses with age are not limited to striatum and involve also thalamic as well as temporal cortical regions.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "cc87ce02"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 595,
-     "line": "The _superior_ _occipitofrontal_ _(or_ _subcallosal)_ _fasciculus_ is situated dorsolateral to the caudate nucleus, immediately underneath the most medial part of the radiation of the corpus callosum. Its fibres connect the occipital and temporal regions with the frontal lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "08bf5d3d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b570da3f"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "500adb53"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 433,
-     "line": "It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "9d78b396"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 10360127,
-     "line": "Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol. Haloperidol was analyzed by means of high-performance liquid chromatography with ultraviolet detection.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "6d01d4e0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 557,
-     "line": "In addition, not all patients with aphasia have damage in the expected location. For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "787b3a77"
-    },
-    {
-     "corpus": "nolte",
-     "page": 85,
-     "line": "The section is also posterior to the uncus, and the amygdala has been replaced by the hippocampus. (A) The caudate nucleus and lateral ventricle can now be seen in two places; because of their C shapes, they were transected twice in this and the next section. (B) Magnetic resonance image. S, superior temporal gyrus. (B, From Nolte J, Angevine JB Jr:",
-     "attrs": [
-      "route"
-     ],
-     "qid": "9213044f"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 10360127,
-     "line": "The aim of this study was to directly examine haloperidol concentrations in human brain tissue in relation to drug-free time. Method Haloperidol concentrations were measured in five regions (temporal cortex, cingulate gyrus, caudate nucleus, dentate nucleus, corpus callosum) of the postmortem brains of 11 patients previously treated with haloperidol.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5b6acd18"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "baa316e3"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions. The decrease in DA D2 receptor availability was 6.6% per decade in caudate, 8.2% in putamen, 7.6% in thalamus and 13% in temporal insula.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "66b1480c"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "DA D2 receptor availability was evaluated in 42 healthy male subjects (mean age 41 +/- 16, range 21 - 86 year old) with positron emission tomography (PET) and [11C]raclopride. Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "02b7602d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus. Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "5d114c84"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig. 3.18C). e lenticular nucleus, which is subdivided into the putamen and the globus pallidus, lies lateral and partially anterior to the thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "ca94b7b9"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "d97ee615"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "Recent studies have addressed the myelo- and chemoarchitectonics of the primate insula. With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "48104bba"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "sweeps along in a great arc above the insula between the frontal lobe and posterior portions of the hemisphere, where it fans out among the parietal, occipital, and temporal lobes. e superior occipitofrontal fasciculus, as its name implies, runs between the frontal lobe and superior parts of the parietal and occipital lobes. It travels parallel to the corpus callosum and, for much of its course, is located between the corpus callosum and the caudate nucleus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "cacfe4d0"
-    },
-    {
-     "corpus": "nolte",
-     "page": 557,
-     "line": "For example, damage restricted to Broca’s area causes only a mild, temporary decit in uency; patients with severe, persistent Broca’s aphasia have more extensive damage that involves the insula and possibly the head of the caudate nucleus (Box 22.3 and Fig. Similarly, patients with persistent Wernicke’s aphasia typically have extensive lesions that include not just the superior temporal gyrus but also parts of the middle temporal gyrus and inferior parietal lobule.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "4443abf6"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "All the bisections were off to the right. As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "81f46686"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 8684263,
-     "line": "Estimates of Bmax/Kd were obtained using the ratio of the distribution volume in the region of interest (caudate, putamen, thalamus, frontal, occipital cortices, temporal insula, cingulate and orbitofrontal gyri) to that in cerebellum. Correlations between age and D2 receptors were significant in putamen (r = -0.58, p < or = 0.0001), caudate (r = -0.54, p < or = 0.0002), thalamus (r = -0.33, p < or = 0.03) and temporal insula (r = -0.39, p < or = 0.01) but not in any of the frontal regions.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "59503694"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 433,
-     "line": "In the adult human brain, the _caudate_ _nu-_ _cleus_ is an elongated, curved cell mass, which is in direct contact with the lateral ventricle throughout its extent (Figs. It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "c09f0b08"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 460,
-     "line": "Apart from a strong input from limbic cortical regions and the amygdala, the nucleus accumbens and adjacent sectors of the caudate nucleus and the putamen receive afferents from the midline nuclear complex of the thalamus and from the ventral midbrain. The cortical afferents, which originate from the limbic, infralimbic, medial orbital, agranular insular, perirhinal and entorhinal cortices and from the hippocampal subiculum [106, 111], project bilaterally with an ipsilateral predominance to the ventral striatum.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "3b243765"
-    },
-    {
-     "corpus": "nolte",
-     "page": 480,
-     "line": "2.11). e caudate nuceus is found in the wa of the atera ventrice and grows with it in a C-shaped course during deveopment. e resut is that the caudate nuceus (Latin for “nuceus with a tai”) winds up with an enarged head that buges into the anterior horn, a body in the atera wa of the body of the ventrice, and a sender tail that borders on the inferior horn (Fig. In the tempora obe, the tai of the caudate nuceus is continuous with the amygdaa, which in turn is continuous with the putamen (see Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "c65c6f13"
-    },
-    {
-     "corpus": "europepmc",
-     "page": 2860583,
-     "line": "With the aid of a variety of methods investigators have demonstrated that the insular lobe has connections with: (1) portions of the frontal, parietal, and temporal lobes as well as of the cingulate gyrus, (2) the basal nuclei especially the tail of the caudate, putamen, and claustrum, (3) the amygdaloid body and other limbic constitutents, and (4) the dorsal thalamus. Experimental studies coupled with observations in humans provide the basis for a number of suggestions regarding the functional aspects of the insular lobe.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "b58b8c75"
-    },
-    {
-     "corpus": "nieuwenhuys",
-     "page": 433,
-     "line": "It consists of an enlarged rostral part known as the _head_ of the caudate nucleus, which protrudes into the anterior horn of the lateral ventricle; a short intermediate _body,_ which lies dorsolateral to the thalamus; and a long _tail,_ which enters the temporal lobe and terminates in the vicinity of the amygdaloid complex. The _accumbens_ _nucleus_ is a medial expansion of the head of the caudate nucleus, which extends around the ventral aspect of the lateral ventricle into the medial or septal wall of the hemisphere (Figs.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "76262007"
-    },
-    {
-     "corpus": "nolte",
-     "page": 593,
-     "line": "23.20): (1) from the hypothalamus and septal nuclei through the stria terminalis, a long, curved bundle that travels in the wall of the lateral ventricle beside the caudate nucleus and the thalamostriate (or terminal) vein; (2) from the thalamus and hypothalamus, and from the orbital and anterior cingulate cortex, through the ventral amygdalofugal pathway; (3) from the olfactory bulb and olfactory cortex through the lateral olfactory tract; and (4) directly from temporal lobe structures such as neocortical areas and the hippocampus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "9e3908da"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together with some brainstem structures with which they are interconnected). e caudate nucleus, another example of a C-shaped structure, has an enlarged head deep in the frontal lobe, and its increasingly attenuated body and tail follow the lateral ventricle around into the temporal lobe (see Fig.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "60d05597"
-    },
-    {
-     "corpus": "nolte",
-     "page": 593,
-     "line": "ese inputs arrive via four routes (Fig. 23.20): (1) from the hypothalamus and septal nuclei through the stria terminalis, a long, curved bundle that travels in the wall of the lateral ventricle beside the caudate nucleus and the thalamostriate (or terminal) vein; (2) from the thalamus and hypothalamus, and from the orbital and anterior cingulate cortex, through the ventral amygdalofugal pathway; (3) from the olfactory bulb and olfactory cortex through the lateral olfactory tract; and (4) directly from temporal lobe structures such as neocortical areas and the hippocampus.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "0cae080c"
-    },
-    {
-     "corpus": "nolte",
-     "page": 547,
-     "line": "Here it lies adjacent to the subcallosal fasciculus, a pale-staining bundle of bers on their way from several cortical areas to the caudate nucleus. e inferior occipitofrontal fasciculus passes below the insula between the frontal and occipital lobes, traversing the temporal lobe along the way. Its bers fan out at both ends of the fasciculus, and those at its anterior end lie adjacent to the uncinate fasciculus (from the Latin uncus, meaning “hook”), an association bundle that hooks around the margin of the lateral sulcus to interconnect the orbital cortex and anterior temporal cortex.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "7853503d"
-    },
-    {
-     "corpus": "nolte",
-     "page": 81,
-     "line": "It becomes smaller as the temporal lobe curves into the parietal lobe, and it ends near the splenium of the corpus callosum. e fornix continues this curved course, arching anteriorly under the corpus callosum, then turning inferiorly and posteriorly toward the hypothalamus, where many of its bers end in the mammillary bodies. The Caudate Nucleus, Putamen, and Globus Pallidus Are Major Components of the Basal Nuclei e basal nuclei (ganglia) are masses of neuronal cell bodies that lie deep in the cerebral cortex in each hemisphere. e major basal nuclei are the caudate and lenticular nuclei (together",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f0af2592"
-    },
-    {
-     "corpus": "nolte",
-     "page": 563,
-     "line": "As the lines moved farther to the left, the errors grew greater, until he nally missed the line entirely. (C and D) Two different patients with right middle cerebral artery strokes were asked to circle complete gures and cross out incomplete gures. (C) A 55-year-old man with damage to the parietal, temporal, and frontal lobes, the insula, and the caudate nucleus and putamen neglected most of the gures on the left side of the page. However, he marked the gures on the right side of the page correctly. (D) A 70-year-old man with damage mostly conned to the parietal and temporal lobes marked gures on both sides of the page.",
-     "attrs": [
-      "route"
-     ],
-     "qid": "f946d212"
     }
    ]
   }

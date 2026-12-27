@@ -82,6 +82,20 @@
     "provenance": "verified"
    }
   ],
+  "claustrum_R->insula_R": [
+   {
+    "corpus": "europepmc",
+    "page": 24904319,
+    "quote": "The nurr1 (+) claustral neurons expressed VGluT1, a marker for cortical glutamatergic cells and send cortical projections.",
+    "provenance": "verified"
+   },
+   {
+    "corpus": "europepmc",
+    "page": 39289358,
+    "quote": "The Claustrum/dorsal endopiriform cortex complex (CLA) is an enigmatic brain region with extensive glutamatergic projections to multiple cortical areas.",
+    "provenance": "verified"
+   }
+  ],
   "fornix_R->mammillary_R": [
    {
     "corpus": "europepmc",
@@ -594,6 +608,18 @@
     "page": 576,
     "quote": "The thalamocortical fibres form excitatory synapses ( _e_ ) with pyramidal and basket cells.",
     "provenance": "verified"
+   },
+   {
+    "corpus": "nieuwenhuys",
+    "page": 446,
+    "quote": "These thalamocortical projections innervate cortical layers I and III, and to a lesser extent layer V [414]. They are glutamatergic and activate cortical neurons.",
+    "provenance": "verified"
+   },
+   {
+    "corpus": "stahl_essential",
+    "page": 120,
+    "quote": "Like the cortico-striatal glutamate pathway (b in Figure 4-28), the hippocampal glutamate projection to the nucleus accumbens (c in Figure 4-28) also terminates on GABA neurons there that in turn project to a relay station in the globus pallidus. (d) **Thalamo-cortical glutamate pathway.** The thalamo cortical glutamate pathway (d in Figure 4-28) brings",
+    "provenance": "verified"
    }
   ],
   "thalamus_R->frontal_R": [
@@ -667,6 +693,24 @@
     "corpus": "kandel",
     "page": 1047,
     "quote": "The A10 group is located in the ventral tegmental area just medial to the substantia nigra. These cells project to the frontal and temporal cortex and limbic structures of the basal forebrain and play a role in emotion and memory.",
+    "provenance": "verified"
+   },
+   {
+    "corpus": "stahl_essential",
+    "page": 427,
+    "quote": "Release of dopamine from the ventral tegmental area (VTA) into cortical areas is associated with wakefulness.",
+    "provenance": "verified"
+   },
+   {
+    "corpus": "kandel",
+    "page": 1052,
+    "quote": "The noradrenergic locus ceruleus, serotonergic dorsal and median raphe nuclei, dopaminergic A10 neurons, and histaminergic tuberomammillary neurons innervate the thalamus, hypothalamus, basal forebrain, and cerebral cortex.",
+    "provenance": "verified"
+   },
+   {
+    "corpus": "kandel",
+    "page": 982,
+    "quote": "The substantia nigra pars compacta/ventral tegmental area contain an important population of dopaminergic neurons. These neurons represent the third major input station of the basal ganglia and give rise to the nigrostriatal and mesolimbic/mesocortical dopamine projections.",
     "provenance": "verified"
    }
   ],

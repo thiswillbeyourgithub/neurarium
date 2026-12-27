@@ -9,8 +9,8 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | Node kind | Total | Verified | Uncertain | Sourced | `llm` | NOSOURCE | Unknown |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `drug_binding_action` | 1706 | 1314 | 121 | 0 | 132 | 139 | 584 |
-| `projection_transmitter` | 123 | 90 | 11 | 0 | 22 | 0 | 0 |
 | `receptor_locations` | 391 | 353 | 17 | 0 | 21 | 0 | 0 |
+| `projection_transmitter` | 123 | 93 | 11 | 0 | 19 | 0 | 0 |
 | `drug_bindings` | 2077 | 1869 | 191 | 0 | 0 | 17 | 0 |
 | `receptor_synaptic` | 57 | 42 | 0 | 0 | 15 | 0 | 0 |
 | `target_locations` | 158 | 143 | 0 | 0 | 15 | 0 | 0 |
@@ -19,9 +19,9 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | `drug_categories` | 362 | 352 | 0 | 0 | 10 | 0 | 0 |
 | `functional_areas` | 43 | 35 | 0 | 0 | 0 | 8 | 0 |
 | `receptor_sign` | 57 | 52 | 0 | 0 | 5 | 0 | 0 |
-| `projections` | 123 | 88 | 34 | 0 | 0 | 1 | 0 |
 | `drug_brands` | 622 | 621 | 0 | 0 | 0 | 1 | 0 |
 | `references` | 519 | 0 | 0 | 519 | 0 | 0 | 0 |
+| `projections` | 123 | 89 | 34 | 0 | 0 | 0 | 0 |
 | `receptor_effect` | 208 | 183 | 25 | 0 | 0 | 0 | 10 |
 | `drug_half_life` | 328 | 304 | 24 | 0 | 0 | 0 | 0 |
 | `drug_metabolite_bindings` | 213 | 198 | 15 | 0 | 0 | 0 | 0 |

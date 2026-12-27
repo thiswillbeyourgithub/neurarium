@@ -178,6 +178,7 @@ Drug originator                                                                 
 Drug therapeutic reference ranges                                                    ██████████████████████████  100%    137/137
 Drug laboratory alert levels                                                         ██████████████████████████  100%    131/131
 Drug seizure threshold: lowers, raises, withdrawal (BETA)                            ██████████████████████████  100%    129/129
+Neuron pathways                                                                      ██████████████████████████  100%    123/123
 Drug nomenclature (NbN)                                                              ██████████████████████████  100%    116/116
 Clearance-speed prescribing guidance                                                 ██████████████████████████  100%    104/104
 Drug originator country                                                              ██████████████████████████  100%      97/97
@@ -205,15 +206,14 @@ Enzyme population variability                                                   
 Drug salt / combination constituents                                                 ██████████████████████████  100%        2/2
 Target tone polarity                                                                 ██████████████████████████  100%        2/2
 Drug brand names                                                                     ██████████████████████████  100%    621/622
-Neuron pathways                                                                      ██████████████████████████   99%    122/123
 Drug target bindings                                                                 ██████████████████████████   99%  2060/2077
 Drug class                                                                           █████████████████████████░   97%    352/362
 Receptor expression regions                                                          █████████████████████████░   95%    370/391
 Drug metabolism strength tier                                                        ████████████████████████░░   92%    159/173
 Receptor sign (excit./inhib.)                                                        ████████████████████████░░   91%      52/57
 Target expression regions                                                            ████████████████████████░░   91%    143/158
+Pathway transmitter                                                                  ██████████████████████░░░░   85%    104/123
 Drug binding directions                                                              ██████████████████████░░░░   84%  1435/1706
-Pathway transmitter                                                                  █████████████████████░░░░░   82%    101/123
 Functional areas (Brodmann, BETA)                                                    █████████████████████░░░░░   81%      35/43
 Receptor pre/postsynaptic site                                                       ███████████████████░░░░░░░   74%      42/57
 Pathway sign (excit./inhib.)                                                         ███████████████████░░░░░░░   71%      30/42
