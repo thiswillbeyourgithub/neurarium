@@ -1,0 +1,88 @@
+#!/usr/bin/env python
+"""Unit tests for tools/sourcing/claim_walk.py's drug-binding claims.
+
+Stdlib ``unittest`` only::
+
+    python -m unittest discover -t tools/tests -s tools/tests -p test_claim_walk.py
+
+The regression guarded here: the drug-binding loop named ``b['action']`` for every
+binding with quote sources, so the first affinity-only row carrying sources but no
+action (a ceiling or percent-inhibition cell kept as a note, which
+``tools/checks/reachability.py`` explicitly allows) crashed the whole generator with
+a ``KeyError`` instead of reaching the judge as a claim.
+
+Built with the help of Mistral Vibe.
+"""
+
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
+import claim_walk as CW  # noqa: E402
+
+QID = "q_test_affinity_only_ceiling"
+
+
+class AffinityOnlyBindingClaimTest(unittest.TestCase):
+    """A ki-less affinity_only binding with sources must walk, not crash."""
+
+    def _walk_with_injected_binding(self, binding):
+        data = CW.load_emitted()
+        quotes = {q["id"]: q for q in CW._jsonl("quotes.jsonl")}
+        quotes[QID] = {"id": QID, "corpus": "papers", "page": "yonemura1998",
+                       "quote": "Carpipramine Ach: Ki > 1300 nM (boldface)"}
+        drug = data["drugs"][0]
+        drug["bindings"] = list(drug.get("bindings") or []) + [binding]
+        return CW.reconstruct_claims(quotes, data)
+
+    def test_ki_less_affinity_only_binding_reaches_the_judge_as_a_claim(self):
+        binding = {
+            "target": "muscarinic", "affinity_only": True, "tentative": True,
+            "note": "Ki > 1300 nM (no displacement at the highest tested concentration)",
+            "sources": [{"quote_id": QID}],
+        }
+        claims, kinds = self._walk_with_injected_binding(binding)
+        mine = claims.get(QID) or []
+        self.assertTrue(mine, "the quote produced no claim (KeyError on 'action'?)")
+        text = " ".join(mine)
+        self.assertIn("affinity-only", text)
+        self.assertIn("Ki > 1300 nM", text, "the judge must see what was measured")
+        self.assertIn("Muscarinic", text)
+        self.assertEqual(kinds.get(QID), "drug_bindings")
+
+    def test_directed_binding_claim_wording_is_unchanged(self):
+        binding = {
+            "target": "d2", "action": "antagonist",
+            "sources": [{"quote_id": QID}],
+        }
+        claims, _ = self._walk_with_injected_binding(binding)
+        text = " ".join(claims.get(QID) or [])
+        self.assertIn(" acts on target '", text)
+        self.assertIn(" as antagonist", text)
+
+    def test_ki_only_binding_places_its_uncertainty_bullets(self):
+        # An animal-evidence flag resting on the measured Ki cites the Ki's own
+        # quote. A ki-only binding never reaches add(node=b), so without an
+        # explicit placement the bullet's citation stays unplaced (site "*") and
+        # no judge ever sees it -- check_data then fails it as unjudged.
+        binding = {
+            "target": "d1", "affinity_only": True,
+            "ki": {"median": 24.0, "min": 24.0, "max": 24.0,
+                   "n_human": 0, "n_nonhuman": 1,
+                   "source": {"quote_id": QID, "pipeline": "page_llm",
+                              "provenance": "verified", "value_nm": 24.0, "param": "Ki"}},
+            "uncertainty": [{"kind": "animal_evidence", "args": {"species": ["rat"]},
+                             "sources": [{"quote_id": QID, "pipeline": "page_llm"}]}],
+        }
+        claims, _ = self._walk_with_injected_binding(binding)
+        text = " ".join(claims.get(QID) or [])
+        self.assertIn("/ki |", text, "the Ki claim itself")
+        self.assertIn("/uncertainty[animal_evidence] |", text,
+                      "the doubt must reach the judge as its own claim")
+
+
+if __name__ == "__main__":
+    unittest.main()

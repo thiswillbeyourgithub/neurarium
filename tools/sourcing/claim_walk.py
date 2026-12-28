@@ -309,11 +309,27 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
         for b in d.get("bindings", []):
             tag = " (tentative)" if b.get("tentative") else ""
             tname = target_names.get(b["target"], b["target"])
+            site = CS.site("drug", d["id"], f"bindings[{CS.binding_key(b)}]")
             for q in _qids(b.get("sources", [])):
-                add(q, f"Drug {nm} acts on target '{tname}' as {b['action']}{tag}.",
-                    CS.site("drug", d["id"], f"bindings[{CS.binding_key(b)}]"), b)
-            _picked_ki_claim(add, b, f"Drug {nm}", tname,
-                             CS.site("drug", d["id"], f"bindings[{CS.binding_key(b)}]"))
+                if b.get("affinity_only"):
+                    # An affinity-only row states no direction, so there is no action
+                    # to name: the claim is the measured affinity itself, in the row's
+                    # own words (the note saying what was measured when the source
+                    # gives a ceiling or a percent-inhibition cell instead of a Ki).
+                    claim = (f"Drug {nm} has an affinity-only record on target "
+                             f"'{tname}'{tag}.")
+                    if b.get("note"):
+                        claim += f" The row notes: {b['note']}"
+                    add(q, claim, site, b)
+                else:
+                    add(q, f"Drug {nm} acts on target '{tname}' as {b['action']}{tag}.",
+                        site, b)
+            _picked_ki_claim(add, b, f"Drug {nm}", tname, site)
+            # A ki-only binding never reaches add(node=b), so its uncertainty
+            # bullets (an animal-evidence flag resting on the measured Ki) would
+            # stay unplaced and unjudged; place them at the binding site like any
+            # sourced binding's. Idempotent: add() already placed those.
+            _place_bullets(site, b)
         kind["now"] = "drug_categories"
         for q in _qids(d.get("category_sources", [])):
             cats = [cat_labels.get(c, c) for c in d.get("categories", [])]
@@ -523,12 +539,14 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
         kind["now"] = "drug_metabolite_bindings"
         for mb in m.get("bindings", []):
             mt = target_names.get(mb["target"], mb["target"])
+            msite = CS.site("metabolite", mid, f"bindings[{CS.binding_key(mb)}]")
             for q in _qids(mb.get("sources", [])):
                 add(q, f"{mn}, an active metabolite of {of}, acts on target "
                        f"'{mt}' as {mb.get('action') or 'a binder'}.",
-                    CS.site("metabolite", mid, f"bindings[{CS.binding_key(mb)}]"), mb)
-            _picked_ki_claim(add, mb, f"{mn}, an active metabolite of {of},", mt,
-                             CS.site("metabolite", mid, f"bindings[{CS.binding_key(mb)}]"))
+                    msite, mb)
+            _picked_ki_claim(add, mb, f"{mn}, an active metabolite of {of},", mt, msite)
+            # Same as a drug's ki-only binding: place the bullets add() never reached.
+            _place_bullets(msite, mb)
 
     for r in data["receptors"]:
         nm = r["name"]
