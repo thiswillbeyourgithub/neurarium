@@ -10,7 +10,9 @@ paper, ``data_sources/papers/pages/<key>.md``: a header (title, authors, journal
 ``pmid:``, ``source:``, ``fetched:`` = the PDF's own file date) then the text under one
 ``## PDF page N`` heading per page, so a quote can be found back in the PDF. ``page`` on a
 quote is the key (``monti2011``) and links at ``https://doi.org/<doi>``
-(``data_generators.page_links``).
+(``data_generators.page_links``). A section under :data:`TRANSCRIPTION_MARKER` (a table
+the text layer does not carry, transcribed from the rendered image by hand) is carried
+over across re-runs, since no PDF re-split can reproduce it.
 
 Usage (repo root)::
 
@@ -31,11 +33,30 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from lib.page_file import page_path  # noqa: E402
+from lib.page_file import page_path, read_page_file  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 PDF_DIR = ROOT / "data_sources" / "papers" / "pdf"
 PAGES_DIR = ROOT / "data_sources" / "papers" / "pages"
+
+# A table the PDF text layer does not carry (an image-only table) is transcribed by
+# hand under this marker (see data_sources/papers/pages/yonemura1998.md). A re-run
+# rebuilds each page from the PDF and would drop the section, taking every quote gated
+# on it down with it, so main() carries it over (preserve_transcription).
+TRANSCRIPTION_MARKER = "## Transcribed from an image, not the PDF text layer"
+
+
+def preserve_transcription(fresh: str, old: str | None) -> str:
+    """``fresh`` page text with the old file's transcribed section kept, if any.
+
+    The transcription is author-side data no PDF re-split can reproduce (a vision model
+    read the image), so it survives a re-run verbatim; the fresh PDF text wins
+    everywhere else.
+    """
+    if not old or TRANSCRIPTION_MARKER not in old:
+        return fresh
+    section = old[old.index(TRANSCRIPTION_MARKER):].strip()
+    return fresh.rstrip() + "\n\n" + section + "\n"
 
 # key -> metadata. `ocr` = the PDF has no usable text layer (pdf_to_pages --layout).
 # `drugs` = drug ids the paper is a study OF: the PK scans offer all its sentences for
@@ -228,8 +249,10 @@ def main() -> int:
             continue
         fetched = datetime.date.fromtimestamp(pdf.stat().st_mtime).isoformat()
         pages = split_pdf(pdf, bool(meta.get("ocr")))
-        page_path(PAGES_DIR, key).write_text(page_text(key, meta, pages, fetched),
-                                             encoding="utf-8")
+        path = page_path(PAGES_DIR, key)
+        old = read_page_file(path)
+        path.write_text(preserve_transcription(page_text(key, meta, pages, fetched), old),
+                        encoding="utf-8")
         print(f"[ok] {key}: {len(pages)} page(s)")
     return 0
 
