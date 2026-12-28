@@ -237,6 +237,19 @@ PAPERS: dict[str, str] = {
                 "defined daily dose and the usual therapeutic range (Cloos 2021, Table 5)",
     "42312333": "dose equivalent to 5 mg diazepam for the benzodiazepines and z-drugs, "
                 "beside the GABA-A occupancy curve tapering follows (Horowitz 2026, Table 3)",
+    # Free full texts from the 2026-12-28 second paper hunt (PAPERS.local.md), each
+    # filling a gap no held corpus states. The two OA-subset records fetch their JATS
+    # full text with the record; 23683707 got its JATS via NCBI efetch (author-side
+    # append, same flattener, like 32293706); 2864049 and 2206785 are scanned-archive
+    # PDFs whose efetch record is front matter only, so their pages stay abstract-only.
+    "34918875": "metopimazine: the MPZA acid metabolite is formed by liver amidase, not "
+                "CYP (minor aldehyde oxidase; CYP3A4/2D6 only minor in-vitro paths)",
+    "34877801": "cenobamate: CYP2B6/3A4/2C9/2C19 cocktail magnitudes (midazolam AUC "
+                "GMR 0.734 at 100 mg/day)",
+    "2864049": "loprazolam: elderly vs young PK, half-life and AUC greater in the elderly",
+    "23683707": "stiripentol: named among the GABA-A-modulating antiseizure drugs "
+                "(mechanism review)",
+    "2206785": "metopimazine: food effect on absorption, fed vs fasted serum curves",
 }
 
 # Owner id -> PubMed ids --ki-prose reads beside the papers its Wikipedia article cites:
