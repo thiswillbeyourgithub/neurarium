@@ -166,6 +166,56 @@ class FetcherMetaboliteTest(unittest.TestCase):
         self.assertFalse(pat.search("N-nordazepamine"))
 
 
+class FetcherFullTextTest(unittest.TestCase):
+    """The stored page's open-access full text is offered too, appended after every
+    abstract candidate so a judged index into the abstract list never shifts."""
+
+    ABSTRACT = "Venlafaxine 75 mg occupied 84% of SERT."
+    FULL = "The occupancy was 66.9% at a dose of 50 mg."
+    HEADER = ("# Venlafaxine SERT occupancy\npmid: 1\nsource: europepmc\n\n")
+
+    def page(self, pages, full_text):
+        text = self.HEADER + self.ABSTRACT + "\n"
+        if full_text is not None:
+            text += "\n## Full text (open access, CC BY, PMC1)\n\n" + full_text
+        (pages / "1.md").write_text(text, "utf-8")
+
+    def test_fulltext_lines_skips_headings_rows_and_marker_suffix(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = Path(tmp)
+            self.page(pages, "### Methods\n" + self.FULL
+                      + "\ncell | cell row\nA line without any number.\n\n### Results\nLast line.\n")
+            self.assertEqual(F.fulltext_lines("1", pages),
+                             [self.FULL, "A line without any number.", "Last line."])
+            self.page(pages, None)
+            self.assertEqual(F.fulltext_lines("1", pages), [])
+
+    def test_fulltext_candidates_offer_and_dedup(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = Path(tmp)
+            self.page(pages, self.ABSTRACT + "\n" + self.FULL + "\nNo figure here.\n")
+            species = {"1": ["human"]}
+            got = F.fulltext_candidates(["1"], species, pages, {("1", self.ABSTRACT)})
+            self.assertEqual([c["line"] for c in got], [self.FULL])
+            self.assertEqual(got[0]["page"], "1")
+            self.assertEqual(got[0]["title"], "Venlafaxine SERT occupancy")
+            # A non-human paper offers no full-text line either.
+            self.assertEqual(F.fulltext_candidates(["1"], {"1": ["rat"]}, pages), [])
+
+    def test_full_text_append_never_shifts_abstract_indices(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pages = Path(tmp)
+            species = {"1": ["human"]}
+            self.page(pages, None)
+            before = F.candidates(["1"], species, pages)
+            self.page(pages, self.FULL + "\n" + self.ABSTRACT + "\n")
+            after = F.candidates(["1"], species, pages)
+            after += F.fulltext_candidates(
+                ["1"], species, pages, exclude={(c["page"], c["line"]) for c in after})
+            self.assertEqual(after[:len(before)], before)
+            self.assertEqual([c["line"] for c in after[len(before):]], [self.FULL])
+
+
 class FakePages:
     def __init__(self, text):
         self.text = text

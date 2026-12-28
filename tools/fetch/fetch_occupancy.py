@@ -12,7 +12,12 @@ metabolite borrows the parent's papers naming it (:func:`borrowed_papers`). Each
 Only human papers are offered: the species ledger (``europepmc_species.json``, MeSH)
 names ``human``, or names no species at all (a recent record not yet MeSH-indexed) and
 the abstract carries a human-study word. A paper about monkeys or rats never reaches the
-pick. Only the abstract is read (before ``fetch_europepmc.FULL_TEXT_MARKER``).
+pick. The abstract is read first (before ``fetch_europepmc.FULL_TEXT_MARKER``); when the
+stored page also holds its open-access full text, those prose lines are offered too,
+**appended after every abstract candidate** so a judged index into the abstract list
+never shifts when a page gains its full text. Full-text table rows (``cell | cell``) are
+not offered: a bare row states no measure, and joining it to its caption is the
+affinity pass's job (:func:`fetch_europepmc.affinity_candidates`).
 
 Then an LLM answers per drug into ``tools/generated_cache/drug_occupancy_judged.json``
 (``[{index, qid, target, measure, value, value_max?, unit, dose?, dose_unit?,
@@ -39,8 +44,8 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE.parent))
 import fetch_tmax  # noqa: E402 (write_worklist)
 from fetch_demographics import abstract_lines  # noqa: E402
-from fetch_europepmc import (OCCUPANCY_SEARCH_LEDGER, PAGES_DIR, SPECIES_LEDGER,  # noqa: E402
-                             occupancy_site)
+from fetch_europepmc import (FULL_TEXT_MARKER, OCCUPANCY_SEARCH_LEDGER, PAGES_DIR,  # noqa: E402
+                             SPECIES_LEDGER, occupancy_site)
 from lib import drugs_io  # noqa: E402
 from lib.page_file import read_page  # noqa: E402
 from data_generators.occupancy import numbers_in  # noqa: E402
@@ -69,17 +74,53 @@ def is_human(pmid: str, species: dict[str, list[str]], lines: list[str]) -> bool
     return any(HUMAN_RE.search(ln) for ln in lines)
 
 
-def candidates(pmids: list[str], species: dict, pages: Path = PAGES_DIR) -> list[dict]:
-    """Indexed candidate sentences over ``pmids``, in ledger order, deduplicated."""
-    out, seen = [], set()
+def human_papers(pmids: list[str], species: dict, pages: Path = PAGES_DIR) -> list[tuple]:
+    """``(pmid, title, abstract lines)`` for the human papers among ``pmids``, in order."""
+    out = []
     for pmid in pmids:
         lines = abstract_lines(pmid, pages)
         if not lines or not is_human(pmid, species, lines):
             continue
-        title = title_of(pmid, pages)
+        out.append((pmid, title_of(pmid, pages), lines))
+    return out
+
+
+def candidates(pmids: list[str], species: dict, pages: Path = PAGES_DIR) -> list[dict]:
+    """Indexed candidate sentences over ``pmids``, in ledger order, deduplicated."""
+    out, seen = [], set()
+    for pmid, title, lines in human_papers(pmids, species, pages):
         for line in lines:
             if OCCUPANCY_RE.search(line) and numbers_in(line) and (pmid, line) not in seen:
                 seen.add((pmid, line))
+                out.append({"corpus": "europepmc", "page": pmid, "title": title,
+                            "line": line})
+    return out
+
+
+def fulltext_lines(pmid: str, pages: Path = PAGES_DIR) -> list[str]:
+    """The stored page's full-text prose lines: after ``FULL_TEXT_MARKER``, headings and
+    table rows skipped (a bare ``cell | cell`` row states no measure)."""
+    text = read_page(pages, pmid) or ""
+    _, marker, full = text.partition(FULL_TEXT_MARKER)
+    if not marker:
+        return []
+    _, _, body = full.partition("\n")          # drop the marker line's own suffix
+    return [ln.strip() for ln in body.splitlines()
+            if ln.strip() and not ln.lstrip().startswith("#") and " | " not in ln]
+
+
+def fulltext_candidates(pmids: list[str], species: dict, pages: Path = PAGES_DIR,
+                        exclude: set = frozenset()) -> list[dict]:
+    """The same offer over the full-text lines a stored page holds, deduplicated against
+    the abstract candidates (``exclude`` = their ``(page, line)`` keys)."""
+    out, seen = [], set(exclude)
+    for pmid, title, _ in human_papers(pmids, species, pages):
+        for line in fulltext_lines(pmid, pages):
+            key = (pmid, line)
+            if key in seen:
+                continue
+            if OCCUPANCY_RE.search(line) and numbers_in(line):
+                seen.add(key)
                 out.append({"corpus": "europepmc", "page": pmid, "title": title,
                             "line": line})
     return out
@@ -124,8 +165,12 @@ def build(only: set[str] | None = None) -> dict[str, dict]:
         if only and d["id"] not in only:
             continue
         own = read[d["id"]]
-        cands = candidates(own + [p for p in borrowed_papers(d["id"], read, metas)
-                                  if p not in own], species)
+        pmids = own + [p for p in borrowed_papers(d["id"], read, metas) if p not in own]
+        cands = candidates(pmids, species)
+        # Full-text lines append after every abstract candidate, so a judged index into
+        # the abstract list never shifts when a page gains its full text.
+        cands += fulltext_candidates(pmids, species,
+                                     exclude={(c["page"], c["line"]) for c in cands})
         if cands:
             work[d["id"]] = {"name": d["name"], "candidates": cands}
     return work

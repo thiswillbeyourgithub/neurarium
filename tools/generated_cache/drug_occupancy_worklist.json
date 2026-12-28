@@ -2085,6 +2085,111 @@
     "title": "PET scanning--a new tool in clinical psychopharmacology.",
     "line": "Different chemical classes of conventional and unconventional antipsychotic drugs produced a 65%-85% occupancy of D2 receptors when given in clinical doses to schizophrenic patients.",
     "qid": "34071afb"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Table 1.: This table, based on the E max equation of best fit derived from the data in Brouillet et al. (1991), after conversion to human equivalent dosage (Nair & Jacob, 2016), allows transformation from dosage of diazepam to indicator of biological effect, based on percentage occupancy of GABA-ATable 1. long description.",
+    "qid": "2bd92290"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Table 2.: This table demonstrates the doses required for reducing diazepam from 50 mg, in order to produce a linear reduction in biological effect (in this case approximately 1 percentage point decrements of estimated GABA-A occupancy)Table 2. long description.",
+    "qid": "5f0c9875"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Notes: Some rounding of dose has been conducted to allow easier prescription using available tablets, and to restrict the need for liquid formulations until doses are less than 10 mg. These dosages could be prescribed with a combination of tablets and liquid formulations. Some patients may be able to tolerate this reduction schedule with steps spaced out every 2 to 4 weeks; others will require slower reduction schedules with intermediate steps inserted between the values given. The best guide to a tolerable rate of taper is the degree of withdrawal symptoms experienced by the patient. Some patients may benefit from twice-daily dosing of diazepam despite its long half-life probably because some people become sensitized even to small variation in plasma levels (Horowitz & Taylor, 2024). GABA-A occupancy is given to three significant figures. Further examples for hyperbolic tapering of all licensed benzodiazepines and z-drugs can be found in The Maudsley Deprescribing Guidelines (Horowitz & Taylor, 2024).aThese doses are estimates based on averages, with limitations outlined in the text.",
+    "qid": "53e1d9ee"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Table 3.: Tablet and liquid formulations available for commonly used benzodiazepines and z-drugs, with corresponding estimated GABA occupancy provided for one-quarter the lowest dose of available tabletTable 3. long description.",
+    "qid": "6868ace3"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Withdrawal arises from both pharmacokinetic and pharmacodynamic adaptations and so withdrawal risk varies between benzodiazepines according to half-life, potency, lipophilicity, receptor affinity, and the presence of active metabolites (Shapiro, 2025; Teboul & Chouinard, 1990, 1991). Benzodiazepines with shorter elimination half-lives more commonly cause severe withdrawal problems (Chouinard, 2004; Horowitz & Taylor, 2024). Aspects such as the alpha half-life (the rate of decline in plasma concentrations due to the process of drug redistribution from the central to the peripheral compartment), derived from single dosing studies, may be even more influential on withdrawal risk. This is particularly the case for alprazolam and lorazepam, with short alpha half-lives (Teboul & Chouinard, 1990, 1991). High-potency benzodiazepines (greater receptor occupancy per milligram and tighter binding), such as alprazolam, clonazepam, and lorazepam, cause more withdrawal than lower-potency benzodiazepines (Chouinard, 2004). However, clonazepam’s favorable pharmacokinetic profile (longer alpha and beta half-lives) lends itself to less plasma fluctuations and inter-dose withdrawal anxiety despite its high potency (Teboul & Chouinard, 1991). Further risk factors for the withdrawal syndrome are shown in Box 3, including higher doses, longer duration of treatment, whether benzodiazepines have active metabolites with long half-lives, the presence of inter-dose withdrawal (Teboul & Chouinard, 1991), and a history of multiple drug switches or withdrawal attempts.Box 3.Risk factors for benzodiazepine withdrawal (All Wales Medicines Strategy Group, 2016; Ford et al., n.d.; Horowitz & Taylor, 2024; Teboul & Chouinard, 1990, 1991)Drug dose, frequency, and duration of use – frequent, long-term, high-dose users at increased riskHistory of exposure to numerous psychiatric medications and multiple switches or cessation of these drugs (‘kindling’ phenomenon)Experience of inter-dose withdrawal while on stable dosePast history of withdrawal effects on missed doses or attempts at reduction/cessationPrevious unsuccessful withdrawal attemptsUse of benzodiazepines with high potency and short alpha (time to distribute drug from central compartment to peripheries) and beta (elimination) half-lives (such as alprazolam and lorazepam)Higher potency benzodiazepines greater receptor occupancy per mg of drug cause more withdrawal (e.g. alprazolam, clonazepam, and lorazepam)Benzodiazepines with long-acting active metabolites (e.g. diazepam) have a lower risk of withdrawal than those withoutA history of current or past alcohol or other sedative-hypnotic useUse of recreational drugs",
+    "qid": "7a061068"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "PET scanning, using the radioligand [11C]flumazenil in non-human primates (Figure 2a), allows visualization of this hyperbolic relationship (Atkins & Nimmo, 1975; Brouillet et al., 1991; Holford, 2018). This relationship is notable for the relatively shallow slope of the relationship between dose and GABA-A occupancy at high doses of diazepam, and the steep gradient at lower doses.",
+    "qid": "961379a0"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Figure 2. The differential effects of tapering benzodiazepines according to a linear or hyperbolic pattern of reduction. (a) The relationship between dose of diazepam and action at GABA-A receptors. Note the hyperbolic relationship between dose and estimated GABA-A occupancy. This graph was adapted from Brouillet et al. (1991), a study conducted in baboons, with dosages converted to human equivalents, as outlined in Nair and Jacob (2016). (b) Linear dose reductions of diazepam cause hyperbolically increasing reductions in effect at the GABA-A receptor. This may be associated with increasingly severe withdrawal effects. (c) Hyperbolically decreasing dose reductions produce linear reductions in effect at GABA-A receptors. This may be associated with more ‘evenly spread’ withdrawal effects.Figure 2. long description.",
+    "qid": "8f11a6e2"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "The hyperbolic dose–receptor occupancy relationship is mirrored in multiple neurochemical and behavioral effects, indicating clinical relevance. GABA-gated currents increase hyperbolically with increasing diazepam concentrations in cellular models (Berezhnoy et al., 2008; Wongsamitkul et al., 2017), including recombinant human GABA-A receptors (Atack, 2009) (Figure 3a). Seizure threshold shows a hyperbolic relationship to dose in zebrafish (Gupta, Khobragade, & Shingatgeri, 2014), rats (Kapur & Macdonald, 1997), and non-human primates (Bottlaender et al., 1994) (Figure 3b). Anxiolytic effects increase hyperbolically in pigeons (Kleven & Koek, 1999), rats (Dubinsky et al., 2002), and non-human primates (Rowlett et al., 2005) (Figure 3c). Z-drugs display hyperbolic effects on locomotion, seizure threshold, muscle relaxation, and ataxia in mice (Sanger & Depoortere, 1998).",
+    "qid": "2b2215df"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Benzodiazepine dose demonstrates a hyperbolic relationship with both GABA-A occupancy and clinical effects. This suggests a linear relationship between GABA-A occupancy and clinical effects, supported by seizure-threshold studies in primates (Ashton, 2002; Framer, 2021; Nice, 2018). A similar linear relationship between withdrawal effects and GABA-A occupancy is plausible. To minimize withdrawal, especially at lower doses, GABA-A activity should be reduced linearly, which requires hyperbolically decreasing dose reductions. The benzodiazepine dose–response curve illustrates the impact of linear tapering (Figure 2a): reducing diazepam by fixed 12.5 mg intervals from 50 mg yields progressively larger drops in GABA-A occupancy – 6.6 percentage points (p.p.) (50 to 37.5 mg), 10.0 p.p. (37.5 to 25 mg), 16.7 p.p. (25 to 12.5 mg), and 33.6 p.p. (12.5 to 0 mg) (Figure 2b, Table 1). At low doses, small reductions have disproportionately large effects; for example, 5 to 0 mg changes occupancy by 16.8 p.p., exceeding the change from 100 to 50 mg (13.3 p.p.), consistent with the clinical observation of increasing withdrawal severity near zero (Ashton, 2004).",
+    "qid": "282c0d23"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "A regimen that reduces GABA-A occupancy linearly – e.g. 50 mg by 4 equal-sized steps of receptor occupancy – would entail 50 mg (66.9% occupancy), 24.9 mg (50.2%), 12.4 mg (33.5%), 5.0 mg (16.7%), and 0 mg (Figure 2c). A more gradual regimen reducing occupancy by approximately 1 percentage point at a time is shown in Table 2.",
+    "qid": "df9cdd0b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "A hyperbolic reduction regimen can be closely approximated by an exponential one, which can be easier to calculate. For example, reducing the dose by 10% of the most recent dose at each step equates to approximately 2 percentage-point reductions in GABA-A occupancy, while 5% reductions equate to approximately 1 percentage point reductions. This seems to support the validity of the roughly exponential regimens (5%–10% reductions of the most recent dose) derived from clinical experience (Ashton, 2002; Framer, 2021; Nice, 2018).",
+    "qid": "06800afa"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "This analysis suggests that final benzodiazepine doses before cessation should be far below therapeutic levels, so the last reduction to zero is no larger (in receptor occupancy terms) than previously tolerated steps. This aligns with regimens recommending final diazepam doses of 0.2–0.5 mg (1%–2% GABA-A occupancy), with some patients requiring even smaller doses (Ashton, 2005; Gupta, Cahill, & Miller, 2018).",
+    "qid": "c8bc0e5a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "The PET imaging data used to model the dose-occupancy curve come from non-human primates rather than humans; while receptor pharmacology is broadly comparable, species differences in subunit composition, distribution, and pharmacokinetics may exist (Atack et al., 2010; Friedman, Redmond, & Greenblatt, 1991). These data also represent single doses and population averages, which obscure inter-individual variability in receptor sensitivity, binding affinity, and pharmacodynamic response. No empirical studies have directly tested linear versus hyperbolic tapering; this remains a biologically plausible inference from receptor theory, supported by clinical experience, including patient-led experience. Modeling assumes steady-state pharmacokinetics and linear elimination, which may be disrupted by illness, polypharmacy, or metabolic variability.",
+    "qid": "d6eb82ca"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Therefore, tapering periods, especially for long-term users, might require months, and even years, to allow underlying neuroadaptations to resolve. A trial reduction of approximately 2% GABA-A occupancy (about 10% of the current dose) may be followed by 2–4 weeks of monitoring, resuming reductions only when symptom-free for at least a week. The Maudsley Deprescribing Guidelines (M. Horowitz & Taylor, 2024) provide drug-specific hyperbolic tapering schedules for all licensed benzodiazepines and z-drugs. In a large survey, self-paced tapers adjusted to withdrawal symptoms were linked to greater success (Lynch et al., 2024). If symptoms become unpleasant or severe, the taper may be paused or reversed, and then resumed at a slower rate (Horowitz & Taylor, 2024). Some may choose faster tapers despite more severe symptoms, though risks will be higher.",
+    "qid": "efaf5482"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "42312333",
+    "title": "Pharmacological principles for safe benzodiazepine and Z-drug dose reduction.",
+    "line": "Applying these principles in practice requires access to small-dose formulations – tablet cutters and liquid formulations are useful at higher doses. For many drugs, however, even one-quarter the lowest dose of tablet produces large GABA occupancy – e.g. lorazepam (0.125 mg, 5.3% GABA-A occupancy), clonazepam (0.125 mg, 7.8% occupancy), or temazepam (2.5 mg, 5.3% occupancy) (Table 3). For many drugs switching to manufacturer’s liquid formulations may be useful. Another alternative is to use liquids, capsules, or tablets prepared by a compounding pharmacy.",
+    "qid": "be09b15a"
    }
   ]
  },
@@ -2649,6 +2754,62 @@
     "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
     "line": "However, the occupancy is too low for TSPO mediated effects after oral dosing of etifoxine at 50 mg 3 times daily.",
     "qid": "a0ca423e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "Here we sought to gather appropriate pharmacokinetic and binding affinity data to enable use of these molecules in challenge studies in humans for exploration of effects of TSPO modulation. Although etifoxine is used clinically, there are no publicly available pharmacokinetic data. The binding affinity of etifoxine for TSPO in the rodent brain is approximately 12 μM,29 but the affinity in the human brain has not been reported publicly. The influence of differences in TSPO structure with the common rs6971 polymorphism, which changes the affinity of TSPO for many ligands,30 is also unknown. To test whether the current clinically approved dosing schedule of etifoxine produces plasma concentrations which are consistent with occupancy of TSPO, we measured etifoxine binding affinity for TSPO in the human brain in subjects having different rs6971 genotypes and performed pharmacokinetic studies at the approved clinical dose of 50 mg 3 times daily (TDS) in healthy volunteers.",
+    "qid": "cd4829c5"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "XBD173 was developed for the treatment of anxiety disorders. Pharmacokinetic studies with XBD173 suggested that a 90‐mg dose produces peak plasma concentrations in the micromolar range.16 However, positron emission tomography (PET) data subsequently showed only 80% TSPO peak occupancy in people with the rs6971 common variant (high affinity binders, HAB)30 following a 90‐mg dose.31 This occupancy figure is substantially lower than would be predicted, as the affinity of XBD173 for TSPO in the human brain is 2–3 nM and hence micromolar concentrations would be expected to saturate it.32 To better understand this dose occupancy relationship, we repeated pharmacokinetic analyses of XBD173 in healthy volunteers and conducted measurements of the plasma‐free fraction.",
+    "qid": "44b5de4e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "The median Cmax of 114 ng/mL and free fraction of 0.34%, suggests a predicted free plasma XBD173 concentration of approximately 1.0 nM and a TSPO occupancy of ~30% in HABs.",
+    "qid": "0ec136d5"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "For etifoxine, with an average Cmax was 32 ng/mL and free fraction of 0.29%, the predicted free etifoxine concentration was estimated to be approximately 0.31 nM. Given the affinity of etifoxine for TSPO estimated here (7.6 μM), this implies that TSPO occupancy of etifoxine at peak concentration will be <0.01%.",
+    "qid": "b726d799"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "We found that the affinity of etifoxine for TSPO in the human brain is approximately 7.8 μM, irrespective of rs6971 genotype. This estimate is similar to measures previously reported for the rodent brain (12.5 μM), heart (22.5 μM) and kidney (14 and 9 μM).29, 35, 36 However, following a 50‐mg oral dose, we also estimated a sub‐nanomolar free plasma concentration from our pharmacokinetic studies. Assuming equilibrium between free plasma concentration and brain tissue concentrations, this would equate to TSPO occupancy of approximately 0.01%. We also did not find evidence for drug accumulation after dosing at 50 mg TDS for 7 days. Indeed, plasma etifoxine concentration on day 7 was lower than on day 1, which may reflect variability or that a participant took the day 7 morning dose later than directed. We therefore conclude that any pharmacodynamic effects of etifoxine with a dose regimen of 50 mg TDS are not mediated by its interaction with TSPO. These low free plasma concentrations of etifoxine also appear inconsistent with pharmacological activity at the γ‐aminobutyric acid‐a receptor, the presumed target for anxiety.37, 38 Although the affinity has not been estimated in human tissue, in the rodent brain, etifoxine binds the γ‐aminobutyric acid‐a receptor with an IC50 of approximately 6.7 μM, and pharmacodynamic actions at the receptor are elicited only above 1 μM.35 If plasma free concentration reflects concentration in the brain, any pharmacodynamic effect due to etifoxine at the standard dose is likely to be independent of this target.",
+    "qid": "3cc5acb2"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "PET data with XBD173 showed that a 90‐mg dose is associated with only approximately 80% occupancy of TSPO in the brain,31 despite plasma concentrations reaching 1 μM.16 Our estimates of plasma concentration were lower (~320 nM) but would still predict saturation (>99% occupancy) of TSPO by XBD173. Here we also have shown that if free fraction is used for estimation of TSPO occupancy, assuming equilibrium between plasma concentration and brain tissue concentration, the previously observed in vivo TSPO occupancy can be predicted from XBD173 pharmacokinetic data. However, we also show there may be substantial intersubject variability in XBD173 plasma concentration, implying that 90 mg may be insufficient to achieve high TSPO occupancy in some participants.",
+    "qid": "307e2f6f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "Our study has important limitations. First, the sample size for the pharmacokinetic study was small. Second, we took only 5 samples over 4 hours and may therefore have underestimated Cmax. Third, due to limited solubility of etifoxine, the competition curve for the radioligand binding experiment with etifoxine did not plateau. The result of these limitations is that our estimates for the plasma concentrations and etifoxine binding affinity lack precision. However, the aim of this study was to determine whether the plasma concentrations were consistent with TSPO occupancy. The disparity between our estimates of etifoxine binding affinity and free plasma concentration is substantial. It is therefore unlikely that more precise estimates would materially alter the conclusions. When estimating TSPO occupancy of etifoxine in the brain, we made the assumption that free plasma and free brain concentrations of etifoxine are in equilibrium. This may not be the case. To definitively determine whether etifoxine binds TSPO in the brain at the administered doses, a PET occupancy study would be required. Finally, we did not formally assess compliance, beyond measuring etifoxine plasma concentration on day 7. It is therefore possible that day 7 etifoxine concentrations were no higher than day 1 concentrations because the participants did not take the drug as directed.",
+    "qid": "99dbe91d"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "35524344",
+    "title": "Human pharmacokinetics of XBD173 and etifoxine distinguish their potential for pharmacodynamic effects mediated by translocator protein.",
+    "line": "The pharmacokinetic and brain binding affinity data are consistent with potential anti‐inflammatory activity of orally administered XBD173 that is mediated by TSPO. However, the free plasma concentration of etifoxine is too low for pharmacologically relevant TSPO occupancy by etifoxine at the approved clinical dose of 50 mg TDS.",
+    "qid": "293ec511"
    }
   ]
  },
@@ -5429,6 +5590,125 @@
     "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
     "line": "Conclusion and implications The administration of pitolisant (40 mg) produces a high occupancy of H 3 receptors and may be a new tool for the treatment of a variety of CNS disorders that are associated with mechanisms involving H 3 receptors.",
     "qid": "fb16ce0b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "In preclinical radiolabelling ligand binding studies, pitolisant showed competitive antagonist effects (K i = 0.16 nM) and inverse agonist effects (EC 50 = 1.5 nM) at recombinant human H 3 receptors, with an intrinsic inverse agonist activity ~50% higher than the potent histamine H 3 receptor inverse agonist/antagonist ciproxifan (Ligneau et al., 2007).",
+    "qid": "060c0408"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "Similarly, pitolisant acted as a potent inhibitor (IC 50 = 5.3 nM 5.3 ± 2.2 nM) of [ 125]iodoproxyfan, a radiolabelled ligand at H 3 receptors isolated from the human cerebral cortex (Ligneau et al., 2007).",
+    "qid": "2a85e7fa"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "The aim of the present study was to determine the occupancy of brain H 3 receptors, 3 h after a single oral dose of 40 mg of pitolisant hydrochloride using PET with the radioligand [ 11C]GSK189254 in healthy human volunteers.",
+    "qid": "b45c82b2"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "Brain occupancies (Occ) were calculated using the Lassen plot: VTplacebo−VTblock=OccVTplacebo−VND (Cunningham, Rabiner, Slifstein, Laruelle, & Gunn, 2010; Lassen et al., 1995).",
+    "qid": "8b16dcfd"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "Each participant's brain occupancy was estimated with the Lassen plot (Cunningham et al., 2010; Lassen et al., 1995).",
+    "qid": "3e7a3ddc"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "The pitolisant (40 mg OD) occupancy was 84 ± 7% (mean ± SD), ranging between 77% and 94%.",
+    "qid": "ae4dbf1a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "The slope of the lines in the Lassen plot provides the brain occupancy (one per subject), at peak plasma concentration (3 hours) following an oral dose (OD) of 40 mg of pitolisant",
+    "qid": "538eb792"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "The purpose of the present study was to determine the occupancy of H 3 receptors by BF2.649 (pitolisant) at a plasma concentration consistent with that producing a therapeutic effect.",
+    "qid": "768251cf"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "The data from six participants demonstrated H 3 receptor occupancy of 84% ± 7% (mean ± SD ), 3 h after an oral dose of 40 mg pitolisant hydrochloride.",
+    "qid": "d495e250"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "Occupancy of 84% demonstrates significant potential for BF2.649 (pitolisant) to be an efficient pharmacological agent targeting the H 3 receptors.",
+    "qid": "bb51cac9"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "Constraining k 4 did not change the final occupancy (84% ± 7%).",
+    "qid": "f403f71b"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "However, the occupancy calculated after excluding these regions did not change (83 ± 10%).",
+    "qid": "0af753f3"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "While pitolisant scans were acquired at least 2 weeks after the placebo, and V T values of the second scan therefore are unlikely to be affected by carryover of “cold radioligand” from the first scan, tracer mass‐dose effects could still underestimate V T values in both scans, eventually differently, and therefore affect the occupancy estimation.",
+    "qid": "2029d756"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "Assuming f p values were acceptable, and using the “apparent” occupancy estimated above, the plasma concentration of [ 11C]GSK189254 and an indirect measurement of K D = 9.5 pM (Gallezot et al., 2017), the corrected “true” occupancy increases 6% points to 90 ± 5%.",
+    "qid": "b02efabf"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "The brain occupancy of the subject with the large motion, after frame realignment, was 85%; therefore, including or excluding it does not change the result.",
+    "qid": "d575a1e5"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "In summary, the results of this study showed that, in healthy subjects, a therapeutic dose of pitolisant occupied a large fraction of histamine H 3 receptors.",
+    "qid": "6fc7f85a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "32293706",
+    "title": "Exploring occupancy of the histamine H<sub>3</sub> receptor by pitolisant in humans using PET.",
+    "line": "Exploring occupancy of the histamine H 3 receptor by pitolisant in humans using PET.",
+    "qid": "14aefa3c"
    }
   ]
  },
