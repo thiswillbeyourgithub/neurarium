@@ -15078,6 +15078,12 @@
 "q_c3970c15ab85": {
 "drug:trimipramine/categories": "sonnet"
 },
+"q_c3a55b6f163a": {
+"drug:diazepam/occupancy[gaba_a:at_dose:16.7%@5mg:monkey]": "mistral-5-flash",
+"drug:diazepam/occupancy[gaba_a:at_dose:33.5%@12.4mg:monkey]": "mistral-5-flash",
+"drug:diazepam/occupancy[gaba_a:at_dose:50.2%@24.9mg:monkey]": "mistral-5-flash",
+"drug:diazepam/occupancy[gaba_a:at_dose:66.9%@50mg:monkey]": "mistral-5-flash"
+},
 "q_c3b3af8af296": {
 "drug:loxapine/food_interactions[alcohol_avoid]": "opus"
 },
@@ -19415,6 +19421,12 @@
 },
 "q_fde54394fa82": {
 "drug:pimavanserin/categories": "sonnet"
+},
+"q_fdebec66e859": {
+"drug:diazepam/occupancy[gaba_a:at_dose:16.7%@5mg:monkey]/species": "mistral-5-flash",
+"drug:diazepam/occupancy[gaba_a:at_dose:33.5%@12.4mg:monkey]/species": "mistral-5-flash",
+"drug:diazepam/occupancy[gaba_a:at_dose:50.2%@24.9mg:monkey]/species": "mistral-5-flash",
+"drug:diazepam/occupancy[gaba_a:at_dose:66.9%@50mg:monkey]/species": "mistral-5-flash"
 },
 "q_fdecb889c155": {
 "receptor:glycine/locations[medulla]": "sonnet",
