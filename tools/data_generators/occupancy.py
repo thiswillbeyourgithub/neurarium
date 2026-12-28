@@ -14,7 +14,11 @@ off human PET / SPECT abstracts (Europe PMC #17, found by ``fetch_europepmc.py
   "dose": 75, "dose_unit": "mg"}``.
 
 Optional ``regimen`` (``single`` dose or ``repeated`` dosing) says whether the figure is
-at steady state. Every figure (``value``, ``value_max``, ``dose``) must be a number
+at steady state. An optional ``species`` marker (a :data:`lib.species.SPECIES` key) says
+the figure's PET / SPECT data come from that species rather than from humans: it rides
+with its own attesting ``species_sources`` citation (the figures line often names no
+species), is part of the node key, and rewords the claim (no living-human-brain opener,
+"estimated" rather than a flat measurement). Every figure (``value``, ``value_max``, ``dose``) must be a number
 written in the node's quote, and every unit and the measure itself must be attested by
 it (:func:`node_error`), so the applier refuses a pick whose sentence does not state
 what it is filed under, and the generator refuses a hand edit that drifted. Numbers stay
@@ -34,6 +38,7 @@ from typing import Any, Callable
 from . import caches
 from .caches import attests, labels
 from lib.parse.numbers import fmt_number, fmt_range, number
+from lib.species import SPECIES, names as species_names
 
 CACHE = caches.CACHE_DIR / "drug_occupancy.json"
 
@@ -77,7 +82,8 @@ REGIMENS: dict[str, dict[str, str]] = {
     "repeated": {"en": "repeated dosing", "fr": "doses répétées"},
 }
 
-FIELDS = ("target", "measure", "value", "value_max", "unit", "dose", "dose_unit", "regimen")
+FIELDS = ("target", "measure", "value", "value_max", "unit", "dose", "dose_unit",
+          "regimen", "species")
 
 # A number as an abstract writes it: "5.8", "5,8" (decimal comma), "1,200" is not ours
 # (no dose or percentage that large is filed), so a comma always reads as a decimal.
@@ -104,9 +110,12 @@ def says_measure(measure: str, text: str | None) -> bool:
     return attests(MEASURES, measure, text)
 
 
-def node_error(node: dict, quote: str | None, targets: set[str] | None = None) -> str | None:
+def node_error(node: dict, quote: str | None, targets: set[str] | None = None,
+               species_quotes: tuple[str, ...] = ()) -> str | None:
     """Why ``node`` cannot be filed under ``quote``, or None. ``targets`` (when given) is
-    the set of known receptor / target ids."""
+    the set of known receptor / target ids; ``species_quotes`` are the node's
+    ``species_sources`` quotes, which must name its ``species`` marker (the figures
+    line itself often names no species)."""
     measure, unit = node.get("measure"), node.get("unit")
     if measure not in MEASURES:
         return f"measure {measure!r} not in occupancy.MEASURES"
@@ -116,6 +125,12 @@ def node_error(node: dict, quote: str | None, targets: set[str] | None = None) -
         return f"target {node.get('target')!r} is not a modeled receptor / target"
     if node.get("regimen") is not None and node["regimen"] not in REGIMENS:
         return f"regimen {node['regimen']!r} not in occupancy.REGIMENS"
+    species = node.get("species")
+    if species is not None:
+        if species not in SPECIES:
+            return f"species {species!r} not in species.SPECIES"
+        if not any(species_names(species, q) for q in species_quotes):
+            return f"species {species!r} is not named in any species_sources quote"
     has_dose = node.get("dose") is not None
     if (measure == "at_dose") != has_dose or has_dose != (node.get("dose_unit") is not None):
         return "a dose (+ dose_unit) is required for at_dose and only for it"
@@ -150,12 +165,16 @@ def _fig(node: dict) -> str:
 
 def node_key(node: dict) -> str:
     """The node's identity within a drug, e.g. ``sert:at_dose:84%@75mg``,
-    ``sert:ed50:5.8mg``, ``d2:at_dose:60-70%@2mg:repeated``."""
+    ``sert:ed50:5.8mg``, ``d2:at_dose:60-70%@2mg:repeated``; a ``species`` marker
+    closes the key (``gaba_a:at_dose:66.9%@50mg:monkey``), the same figures in
+    another species being another claim."""
     key = f"{node['target']}:{node['measure']}:{_fig(node)}{node['unit']}"
     if node.get("dose") is not None:
         key += f"@{fmt_number(node['dose'])}{node['dose_unit']}"
     if node.get("regimen"):
         key += f":{node['regimen']}"
+    if node.get("species"):
+        key += f":{node['species']}"
     return key
 
 
@@ -174,15 +193,28 @@ def claim_en(node: dict, drug: str, target: str) -> str:
     >>> claim_en({"target": "sert", "measure": "ed50", "value": 14.4, "unit": "mg"},
     ...          "desvenlafaxine", "SERT")
     'In the living human brain (PET / SPECT), the dose of drug desvenlafaxine occupying half of target SERT is 14.4 mg.'
+    >>> claim_en({"target": "gaba_a", "measure": "at_dose", "value": 66.9, "unit": "%",
+    ...           "dose": 50, "dose_unit": "mg", "species": "monkey"},
+    ...          "diazepam", "GABA-A")
+    'Drug diazepam at 50 mg is estimated to occupy 66.9% of target GABA-A.'
     """
     m = node["measure"]
+    species = node.get("species")
+    nonhuman = bool(species) and species != "human"
     if m == "at_dose":
-        body = (f"drug {drug} at {fmt_number(node['dose'])} {node['dose_unit']} occupies "
+        # A non-human marker means the figure is not a human measurement: say
+        # "estimated" and drop the living-human-brain opener rather than misstate
+        # it. The species itself is claimed by the node's species_sources citation,
+        # which claim_walk words at its own site.
+        verb = "is estimated to occupy" if nonhuman else "occupies"
+        body = (f"drug {drug} at {fmt_number(node['dose'])} {node['dose_unit']} {verb} "
                 f"{figure_en(node)} of target {target}")
     else:
         what = "dose" if m == "ed50" else "plasma concentration"
         body = f"the {what} of drug {drug} occupying half of target {target} is {figure_en(node)}"
     reg = f" ({REGIMENS[node['regimen']]['en']})" if node.get("regimen") else ""
+    if nonhuman:
+        return f"{body[0].upper()}{body[1:]}{reg}."
     return f"In the living human brain (PET / SPECT), {body}{reg}."
 
 
@@ -198,15 +230,19 @@ def load_cache() -> dict:
 def drug_occupancy(drug_id: str, quote_sources: Callable, data: dict | None = None,
                    targets: set[str] | None = None) -> dict[str, Any]:
     """The emitted ``occupancy`` field of one drug: ``[{target, measure, value, ...,
-    sources}]`` sorted by target then measure order, or ``{}``. Re-runs
-    :func:`node_error` against the quotes, so a hand edit of the cache fails the build."""
+    species?, sources, species_sources?}]`` sorted by target then measure order, or
+    ``{}``. Re-runs :func:`node_error` against the quotes (a ``species`` marker against
+    its ``species_sources`` quotes too), so a hand edit of the cache fails the build."""
     rows = ((data if data is not None else load_cache()).get("drugs") or {}).get(drug_id) or []
     out, seen = [], set()
     for r in rows:
         what = f"Drug {drug_id!r} occupancy {r.get('target')!r}:{r.get('measure')!r}"
         if not r.get("sources"):
             raise ValueError(f"{what}: no source")
-        errs = [node_error(r, s.get("quote"), targets) for s in r["sources"]]
+        attest = tuple(s.get("quote") for s in r.get("species_sources") or [])
+        if r.get("species") is not None and not attest:
+            raise ValueError(f"{what}: species {r['species']!r} with no species_sources")
+        errs = [node_error(r, s.get("quote"), targets, attest) for s in r["sources"]]
         if all(errs):
             raise ValueError(f"{what}: {errs[0]}")
         key = node_key(r)
@@ -215,6 +251,8 @@ def drug_occupancy(drug_id: str, quote_sources: Callable, data: dict | None = No
         seen.add(key)
         row = {k: r[k] for k in FIELDS if r.get(k) is not None}
         row["sources"] = quote_sources(r["sources"], what)
+        if r.get("species_sources"):
+            row["species_sources"] = quote_sources(r["species_sources"], f"{what} species")
         out.append(row)
     order = {m: i for i, m in enumerate(MEASURES)}
     out.sort(key=lambda r: (r["target"], order[r["measure"]], r.get("dose") or 0, r["value"]))

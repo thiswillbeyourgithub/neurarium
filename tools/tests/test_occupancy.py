@@ -24,6 +24,7 @@ sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
 import apply_occupancy as A  # noqa: E402
 import fetch_occupancy as F  # noqa: E402
 from lib import drugs_io  # noqa: E402
+from pipeline.judged import qid, text_of  # noqa: E402
 from judged_fixture import fill  # noqa: E402
 from data_generators import occupancy as O  # noqa: E402
 from data_generators.provenance import _quote_sources  # noqa: E402
@@ -32,6 +33,13 @@ ED50 = ("The total daily dose required to provide 50% SERT occupancy was 24.8 mg
         "SEP-227162 and 14.4 mg ODV.")
 AT_DOSE = "At 75 mg/day, venlafaxine occupied 76%-85% of the serotonin transporter."
 TARGETS = {"sert", "net", "d2"}
+# A modelled figure line and the species attestation line of the same page (the
+# diazepam 42312333 shape: the figures name no species, the caveat does).
+DIAZ = ("A regimen that reduces GABA-A occupancy linearly would entail 50 mg "
+        "(66.9% occupancy) and 24.9 mg (50.2%).")
+MONKEY = "The PET imaging data used to model the curve come from non-human primates rather than humans."
+DIAZ_NODE = {"target": "gaba_a", "measure": "at_dose", "value": 66.9, "unit": "%",
+             "dose": 50, "dose_unit": "mg", "species": "monkey"}
 
 
 class FigureTest(unittest.TestCase):
@@ -119,6 +127,32 @@ class FigureTest(unittest.TestCase):
                                      "value_max": 85, "unit": "%", "dose": 75,
                                      "dose_unit": "mg", "regimen": "repeated"}),
                          "sert:at_dose:76-85%@75mg:repeated")
+        # A species marker is part of the node's identity: the same figures measured
+        # in another species are another claim.
+        self.assertEqual(O.node_key(DIAZ_NODE), "gaba_a:at_dose:66.9%@50mg:monkey")
+
+    def test_node_error_species(self):
+        # The figures line names no species: the marker needs its own attesting quote.
+        err = O.node_error(DIAZ_NODE, DIAZ, None)
+        self.assertIn("species", err)
+        self.assertIsNone(O.node_error(DIAZ_NODE, DIAZ, None, species_quotes=(MONKEY,)))
+        # A closed vocabulary, and an attestation that actually names the species.
+        err = O.node_error({**DIAZ_NODE, "species": "dragon"}, DIAZ, None,
+                           species_quotes=(MONKEY,))
+        self.assertIn("not in", err)
+        err = O.node_error(DIAZ_NODE, DIAZ, None,
+                           species_quotes=("PET scanning in healthy humans.",))
+        self.assertIn("not named", err)
+
+    def test_claim_en_nonhuman_species(self):
+        claim = O.claim_en(DIAZ_NODE, "diazepam", "GABA-A")
+        self.assertNotIn("human", claim)
+        self.assertIn("is estimated to occupy 66.9%", claim)
+        # A human marker, or none, keeps the living-human-brain wording.
+        self.assertIn("living human brain",
+                      O.claim_en({**DIAZ_NODE, "species": "human"}, "diazepam", "GABA-A"))
+        bare = {k: v for k, v in DIAZ_NODE.items() if k != "species"}
+        self.assertIn("living human brain", O.claim_en(bare, "diazepam", "GABA-A"))
 
 
 class FetcherSpeciesTest(unittest.TestCase):
@@ -280,13 +314,67 @@ class ApplierGateTest(unittest.TestCase):
         self.assertIn("quote not found", rej[0])
 
 
+class ApplierSpeciesTest(unittest.TestCase):
+    """A pick carrying a ``species`` marker needs its attestation: ``species_index`` +
+    ``species_qid`` resolve to an offered candidate whose line names the species and is
+    verbatim on its page; that line becomes the node's ``species_sources``."""
+
+    OFFERED = {"diazepam": {"name": "Diazepam", "candidates": [
+        {"corpus": "europepmc", "page": "1", "title": "t", "line": DIAZ},
+        {"corpus": "europepmc", "page": "1", "title": "t", "line": MONKEY}]}}
+    PICK = {"index": 0, "target": "gaba_a", "measure": "at_dose", "value": 66.9,
+            "unit": "%", "dose": 50, "dose_unit": "mg", "species": "monkey",
+            "species_index": 1}
+
+    def gate(self, picks, page=DIAZ + "\n" + MONKEY):
+        cands = self.OFFERED["diazepam"]["candidates"]
+        judged = []
+        for p in picks:
+            p = fill(dict(p), cands)
+            i = p.get("species_index")
+            if isinstance(i, int) and 0 <= i < len(cands):
+                p.setdefault("species_qid", qid(text_of(cands[i])))
+            judged.append(p)
+        return A.gate({"diazepam": judged}, self.OFFERED, {"diazepam"},
+                      FakePages(page), targets={"gaba_a"})
+
+    def test_accepts_and_attaches_the_attestation(self):
+        out, rej = self.gate([self.PICK])
+        self.assertEqual(rej, [])
+        [node] = out["diazepam"]
+        self.assertEqual(node["species"], "monkey")
+        self.assertEqual(node["species_sources"],
+                         [{"corpus": "europepmc", "page": "1", "quote": MONKEY,
+                           "provenance": "verified"}])
+        self.assertEqual(node["sources"],
+                         [{"corpus": "europepmc", "page": "1", "quote": DIAZ,
+                           "provenance": "verified"}])
+
+    def test_rejections(self):
+        cases = [
+            ({**self.PICK, "species": "rat"}, "not named"),          # line names primates
+            ({**self.PICK, "species_qid": "deadbeef"}, "qid mismatch"),
+            ({k: v for k, v in self.PICK.items() if k != "species_index"}, "species_index"),
+            ({**self.PICK, "species_index": 9, "species_qid": "deadbeef"}, "out of range"),
+        ]
+        for pick, why in cases:
+            with self.subTest(why=why):
+                out, rej = self.gate([pick])
+                self.assertEqual(out, {})
+                self.assertIn(why, "\n".join(rej))
+        # The attestation line must be verbatim on its page too.
+        out, rej = self.gate([self.PICK], page=DIAZ)
+        self.assertEqual(out, {})
+        self.assertIn("not found", rej[0])
+
+
 class GeneratorTest(unittest.TestCase):
     SRC = [{"corpus": "europepmc", "page": "1", "quote": AT_DOSE, "provenance": "verified"}]
     ROW = {"target": "sert", "measure": "at_dose", "value": 76, "value_max": 85,
            "unit": "%", "dose": 75, "dose_unit": "mg"}
 
-    def run_rows(self, rows):
-        return O.drug_occupancy("x", _quote_sources, {"drugs": {"x": rows}}, TARGETS)
+    def run_rows(self, rows, targets=TARGETS):
+        return O.drug_occupancy("x", _quote_sources, {"drugs": {"x": rows}}, targets)
 
     def test_emits_sorted(self):
         ed50 = {"target": "net", "measure": "ed50", "value": 14.4, "unit": "mg",
@@ -305,6 +393,21 @@ class GeneratorTest(unittest.TestCase):
         for rows in bad:
             with self.subTest(rows=rows), self.assertRaises(ValueError):
                 self.run_rows(rows)
+
+    def test_species_rows(self):
+        src = [{"corpus": "europepmc", "page": "1", "quote": DIAZ, "provenance": "verified"}]
+        att = [{"corpus": "europepmc", "page": "1", "quote": MONKEY,
+                "provenance": "verified"}]
+        row = {**DIAZ_NODE, "sources": src, "species_sources": att}
+        [emitted] = self.run_rows([row], targets={"gaba_a"})["occupancy"]
+        self.assertEqual(emitted["species"], "monkey")
+        self.assertEqual(emitted["species_sources"][0]["quote"], MONKEY)
+        # A species marker with no attestation, or an attestation that does not name
+        # it, fails the build like a drifted figure does.
+        for bad in ([{**DIAZ_NODE, "sources": src}],
+                    [{**row, "species_sources": [{**att[0], "quote": "PET in humans."}]}]):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                self.run_rows(bad, targets={"gaba_a"})
 
     def test_committed_cache_validates(self):
         if not O.CACHE.exists():
