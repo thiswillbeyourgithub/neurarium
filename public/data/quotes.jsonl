@@ -28,6 +28,7 @@
 {"id": "q_00c1f9fc94a1", "corpus": "clinpgx", "page": "1447944755", "quote": "Patients with the CC genotype and schizophrenia may have an increased response according to the PANSS negative symptoms scale when treated with amisulpride, as compared to patients with the TT genotype. Other genetic and clinical factors may also influence response to amisulpride.", "fetched": "2026-10-13"}
 {"id": "q_00c34190963f", "corpus": "b3db", "page": "969472", "quote": "B3DB row 3231: eszopiclone, lunesta | CID 969472 | logBB - | BBB+ | group B | references R13, R26", "fetched": "2026-10-15"}
 {"id": "q_00c4a6f0fe33", "corpus": "clinpgx", "page": "1450809956", "quote": "Patients with the GG genotype may be at an increased risk of developing methamphetamine dependence as compared to patients with the CC or CG genotypes. Other genetic and clinical factors may also affect a patient's risk of developing methamphetamine dependence.", "fetched": "2026-10-13"}
+{"id": "q_00c7f2196ab8", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine 5HT2: Ki = 0.25 nM (boldface)", "species": "RAT", "llm": "mistral-large-4"}
 {"id": "q_00cac6f47698", "corpus": "wikipedia_pharm", "page": "agomelatine", "quote": "There is also the potential for agomelatine to interact with alcohol to increase the risk of hepatotoxicity .", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_00cd107c91eb", "corpus": "bdpm_compo", "page": "69388669", "quote": "Composition: comprimé | CITALOPRAM BASE | 20,00 mg | un comprimé | FT", "fetched": "2026-07-25"}
 {"id": "q_00cd5291962e", "corpus": "wikipedia_pharm", "page": "clomipramine", "quote": "The drug was first approved for medical use in Europe in the treatment of depression in 1970, and was the last of the major TCAs to be marketed.", "llm": "opus", "fetched": "2026-10-11"}
@@ -1420,6 +1421,7 @@
 {"id": "q_1e5b0a98b237", "corpus": "wikipedia_fr", "page": "sel_de_lithium", "quote": "Téralithe", "llm": "sonnet", "fetched": "2026-10-11"}
 {"id": "q_1e5b83b9a8b6", "corpus": "bdpm_rcp", "page": "65617572", "quote": "Enfin, le thiocolchicoside agit également comme un antagoniste des récepteurs de type GABAA (principalement situés au niveau du cortex cérébral), cette action pharmacologique étant connue pour avoir des propriétés convulsivantes ou proconvulsivantes.", "llm": "opus", "fetched": "2026-11-27"}
 {"id": "q_1e653fbff288", "corpus": "agnp_tdm", "page": 10, "quote": "Drugs: Risperidone | Enzymes and transporters: CYP2D6, CYP3A4, P-gp (ABCB1), BCRP (ABCG2) | CPIC pharmacogenetic gene recommendations (CPIC level): (CYP2D6 provisional (B))"}
+{"id": "q_1e6f9e6495d5", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine Ach: Ki > 1300 nM (boldface)", "llm": "mistral-large-4"}
 {"id": "q_1e719467dbbf", "corpus": "b3db", "page": "3396", "quote": "B3DB row 2484: fluspirilene | CID 3396 | logBB - | BBB+ | group B | references R1, R13, R19, R6, R14, R23, R24, R27, R27, R27, R30, R30", "fetched": "2026-10-15"}
 {"id": "q_1e73558512f7", "corpus": "bdpm_compo", "page": "69671845", "quote": "Composition: comprimé | CABERGOLINE | 0,5 mg | un comprimé | SA", "fetched": "2026-10-10"}
 {"id": "q_1e79cd07df85", "corpus": "bdpm_rcp", "page": "63344192", "quote": "Majoration par l’alcool de l’effet sédatif de ces substances. L’altération de la vigilance peut rendre dangereuses la conduite de véhicules et l’utilisation de machines.", "llm": "opus", "fetched": "2026-07-30"}
@@ -1840,6 +1842,7 @@
 {"id": "q_2681d65a87e9", "corpus": "wikipedia_pharm", "page": "alpidem", "quote": "Only trace amounts of unchanged alpidem are found in feces and urine.", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_2683961bba93", "corpus": "stahl", "page": 355, "quote": "Inhibits CYP3A4", "llm": "mistral-5-flash", "heading": ["Fluvoxamine", "Dosing and use", "Pharmacokinetics"]}
 {"id": "q_26868c04a42a", "corpus": "bdpm", "page": "60184188", "quote": "DEPAKINE", "fetched": "2026-10-11"}
+{"id": "q_268a06e3491a", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine D1: Ki = 24 nM (boldface)", "species": "RAT", "llm": "mistral-large-4"}
 {"id": "q_2691a5c03be0", "corpus": "clinpgx", "page": "1452050380", "quote": "Patients with the CC genotype who are treated with paroxetine may have increased risk of nausea or sexual dysfunctions as compared to patients with the CT or TT genotype. However, conflicting evidence has been reported. Other genetic and clinical factors may also effect patients' response to paroxetine.", "fetched": "2026-10-13"}
 {"id": "q_2698540545bb", "corpus": "drugsfda", "page": "NDA019032", "quote": "Drugs@FDA application NDA019032 (PROMIUS PHARMA)", "fetched": "2026-10-12"}
 {"id": "q_269b90bbfbbf", "corpus": "bdpm", "page": "61088036", "quote": "holder: AMDIPHARM", "fetched": "2026-10-10"}
@@ -2985,6 +2988,7 @@
 {"id": "q_3e2aa1da2f13", "corpus": "bdpm", "page": "67117128", "quote": "L'ingestion de nourriture n'a aucun effet sur son absorption et sa biodisponibilité.", "llm": "opus", "fetched": "2026-10-10"}
 {"id": "q_3e2c4473fad2", "corpus": "bdpm_rcp", "page": "67300599", "quote": "L’utilisation concomitante d’alcool ou de tout médicament dépresseur du SNC et d’oxybate de sodium peut entraîner une potentialisation des effets dépresseurs centraux de l’oxybate de sodium, ainsi qu’une augmentation du risque de dépression respiratoire. Par conséquent, les patients devront être mis en garde contre la prise d’alcool avec l’oxybate de sodium.", "llm": "opus", "fetched": "2026-10-10"}
 {"id": "q_3e317745c159", "corpus": "wikipedia_pharm", "page": "pramipexole", "quote": "Pramipexole was approved for medical use in the United States in 1997 and was first manufactured by Pharmacia and Upjohn .", "llm": "opus", "fetched": "2026-10-11"}
+{"id": "q_3e33f0adf4cd", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine 5HT3: Ki = 960 nM (boldface)", "species": "RAT", "llm": "mistral-large-4"}
 {"id": "q_3e3df81c5b0b", "corpus": "stahl", "page": 427, "quote": "Binds to synaptic vesicle protein SV2A, which is involved in synaptic vesicle exocytosis", "llm": "sonnet", "heading": ["Levetiracetam", "Therapeutics", "How the Drug Works"]}
 {"id": "q_3e41aad6e115", "corpus": "wikipedia_fr", "page": "clom_thiazole", "quote": "Distraneurin", "llm": "sonnet", "fetched": "2026-10-11"}
 {"id": "q_3e43114d9f91", "corpus": "stahl", "page": 887, "quote": "Blocks norepinephrine reuptake pump (norepinephrine transporter), presumably increasing noradrenergic neurotransmission", "llm": "sonnet", "heading": ["Venlafaxine", "Therapeutics", "How the Drug Works"]}
@@ -3494,6 +3498,7 @@
 {"id": "q_48bbf25d02d3", "corpus": "pubchem", "page": "16362", "quote": "Topological polar surface area: 35.6 Å²", "fetched": "2026-10-15"}
 {"id": "q_48c6b99896ab", "corpus": "clinpgx", "page": "1183617832", "quote": "Patients with the rs6295 GG genotype may have increased response when treated with paroxetine as compared to patients with the CC genotype. However, conflicting evidence has been reported. Other genetic and clinical factors may also influence response to paroxetine.", "fetched": "2026-10-13"}
 {"id": "q_48c8d9f24ed5", "corpus": "bdpm_rcp", "page": "64274416", "quote": "La pression artérielle et la fréquence cardiaque doivent être notées lors de chaque ajustement de la dose et au moins tous les six mois. Pour les patients pédiatriques, ces mesures doivent être notées sur une courbe en percentiles.", "llm": "opus", "fetched": "2026-07-30"}
+{"id": "q_48cc285af1c8", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine D4: Ki = 230 nM (boldface)", "species": "HUMAN", "llm": "mistral-large-4"}
 {"id": "q_48ce10aa3ea1", "corpus": "europepmc", "page": "32943948", "quote": "Ki Values of 630, 3900 and 6400 nM for NET, 5-HT2B and 5-HT2C, Respectively", "llm": "opus"}
 {"id": "q_48d727bedb44", "corpus": "dailymed", "page": "540edd43-165d-4257-b989-3bccc8f54afb", "quote": "METHADONE HYDROCHLORIDE TABLET [AMERICAN HEALTH PACKAGING]", "fetched": "2026-10-11"}
 {"id": "q_48dd9b59efbc", "corpus": "bdpm_rcp", "page": "60338857", "quote": "Lors d’un traitement antidépresseur, il existe un risque potentiel de convulsion. Par conséquent, comme avec d’autres antidépresseurs, le traitement par la fluoxétine doit être instauré avec précaution chez les patients ayant des antécédents d’épilepsie.", "llm": "opus", "fetched": "2026-07-18"}
@@ -5127,6 +5132,7 @@
 {"id": "q_695859f3956e", "corpus": "bdpm", "page": "61680130", "quote": "EPIDYOLEX", "fetched": "2026-10-10"}
 {"id": "q_695d910e5495", "corpus": "stahl", "page": 222, "quote": "Terminal half-life 8 hours", "llm": "sonnet", "heading": ["Daridorexant", "Dosing and use", "Pharmacokinetics"]}
 {"id": "q_695fcf3b8ffa", "corpus": "clinpgx", "page": "1184136899", "quote": "Patients with the HTTLPR short form (S allele)/HTTLPR short form (S allele) genotype who are treated with risperidone may have a reduced, but not absent, risk of side effects as compared to patients with the HTTLPR long form (L allele)/HTTLPR long form (L allele) genotype. Other genetic and clinical factors may also influence a patient's risk of drug-induced adverse events.", "fetched": "2026-10-13"}
+{"id": "q_6962d3ad8e46", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine alpha2: Ki = 14 nM", "species": "RAT", "llm": "mistral-large-4"}
 {"id": "q_6976f8304f46", "corpus": "bdpm_compo", "page": "66796142", "quote": "Forme pharmaceutique: comprimé quadrisécable", "fetched": "2026-10-10"}
 {"id": "q_6979df3fbb6a", "corpus": "clinpgx", "page": "1450932697", "quote": "Patients with the TT genotype and who are being treated with buprenorphine with optional fentanyl and tramadol for prescription opioid dependence may more likely to experience sexual dysfunction or reproductive system disorders as compared to patients with the CT genotype. Other genetic and clinical factors may also affect the incidence of adverse events during treatment for opioid dependence.", "fetched": "2026-10-13"}
 {"id": "q_697ab1a868be", "corpus": "wikipedia_pharm", "page": "lamotrigine", "quote": "Metabolism | Liver (mostly UGT1A4 -mediated)", "llm": "opus", "fetched": "2026-10-11"}
@@ -6989,6 +6995,7 @@
 {"id": "q_90029824fd34", "corpus": "gtopdb_ki", "page": "clozapine", "quote": "clozapine at 5-HT5A receptor (HTR5A, Human): Antagonist / Antagonist, pKi 6-6.5 [PMID 7988681]", "species": "Human", "fetched": "2026-10-12"}
 {"id": "q_9007877c9c82", "corpus": "wikipedia_pharm", "page": "solriamfetol", "quote": "In 2019, solriamfetol was approved by the U.S.", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_9007a91d6502", "corpus": "stahl", "page": 845, "quote": "Halcion", "llm": "sonnet", "heading": ["Triazolam", "Therapeutics"]}
+{"id": "q_900b4a602bdf", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine 5HT1A: Ki = 1700 nM (boldface)", "species": "RAT", "llm": "mistral-large-4"}
 {"id": "q_9011afa92016", "corpus": "bdpm_compo", "page": "69552780", "quote": "Composition: comprimé | ZONISAMIDE | 200 mg | un comprimé | SA", "fetched": "2026-12-02"}
 {"id": "q_9015806a90bb", "corpus": "stahl_essential", "page": 328, "quote": "Serotonin (5HT) binding at 5HT3 receptors on GABA interneurons is stimulatory; thus, it increases GABA release.", "llm": "opus", "heading": ["7 Treatments for Mood Disorders: So-Called “Antidepressants” and “Mood Stabilizers”"]}
 {"id": "q_9017dd73e539", "corpus": "bdpm_compo", "page": "66046596", "quote": "Composition: gélule | APRÉPITANT | 80 mg | une gélule | SA", "fetched": "2026-10-10"}
@@ -7608,6 +7615,7 @@
 {"id": "q_9bba02362875", "corpus": "clinpgx", "page": "1451760600", "quote": "Patients with the rs6311 CC genotype may have a decreased risk of experiencing adverse events when treated with selective serotonin reuptake inhibitors (SSRIs) as compared to patients with the CT or TT genotypes. However, conflicting evidence has been reported. Other genetic and clinical factors may also influence risk of experiencing adverse events when treated with SSRIs.", "fetched": "2026-10-13"}
 {"id": "q_9bc349db67be", "corpus": "gtopdb_class", "page": 1, "quote": "5-HT1A receptor (HTR1A), GtoPdb target 1 | type: gpcr | family: 5-Hydroxytryptamine receptors", "fetched": "2026-10-12"}
 {"id": "q_9bc401eff701", "corpus": "bdpm", "page": "67231270", "quote": "holder: TEOFARMA", "fetched": "2026-10-10"}
+{"id": "q_9bc4873120a0", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine alpha1: Ki = 34 nM", "species": "RAT", "llm": "mistral-large-4"}
 {"id": "q_9bc67e8524e6", "corpus": "gtopdb_class", "page": 4, "quote": "5-ht1e receptor (HTR1E), GtoPdb target 4 | type: gpcr | family: 5-Hydroxytryptamine receptors", "fetched": "2026-10-12"}
 {"id": "q_9bcece38e4d7", "corpus": "gtopdb_ki", "page": "moclobemide", "quote": "moclobemide at Monoamine oxidase A (MAOA, Human): Inhibitor / Inhibition, pKi 8.3 [PMID 21680183]", "species": "Human", "fetched": "2026-10-12"}
 {"id": "q_9bcf9bd95273", "corpus": "wikipedia_pharm", "page": "amoxapine", "quote": "It is a moderate and strong reuptake inhibitor of serotonin and norepinephrine , respectively, and binds to the 5-HT 2A , 5-HT 2B , 5-HT 2C , 5-HT 3 , 5-HT 6 , 5-HT 7 , D 2 , α 1 -adrenergic , D 3 , D 4 , and H 1 receptors with varying but significant affinity , where it acts as an antagonist (or inverse agonist depending on the receptor in question) at all sites.", "llm": "opus", "fetched": "2026-10-11"}
@@ -7726,6 +7734,7 @@
 {"id": "q_9dacbfd8605b", "corpus": "pubchem", "page": "92786", "quote": "XLogP3: 4.9", "fetched": "2026-10-15"}
 {"id": "q_9daf5e5cabe2", "corpus": "bdpm_compo", "page": "67103299", "quote": "Composition: comprimé | SUCCINATE DE DOXYLAMINE | 0,015 g | un comprimé | SA", "fetched": "2026-07-29"}
 {"id": "q_9daf850c749f", "corpus": "pubchem", "page": "9417", "quote": "Topological polar surface area: 30 Å²", "fetched": "2026-10-15"}
+{"id": "q_9db6444ab9d8", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine H1: Ki = 1700 nM (boldface)", "species": "RAT", "llm": "mistral-large-4"}
 {"id": "q_9db89b96cbd4", "corpus": "europepmc", "page": "23649882", "quote": "Results The D₂ receptor occupancy levels were 41-43% for 10 mg, 51-55% for 20 mg, 63-67% for 40 mg, 77-84% for 60 mg, and 73-79% for 80 mg of lurasidone.", "llm": "opus"}
 {"id": "q_9dba4d1accdc", "corpus": "wikipedia_pharm", "page": "rotigotine", "quote": "5-HT 1A | 30", "fetched": "2026-10-11"}
 {"id": "q_9dbdd55ba526", "corpus": "pubchem", "page": "4449", "quote": "Topological polar surface area: 51.6 Å²", "fetched": "2026-10-15"}
@@ -11503,6 +11512,7 @@
 {"id": "q_ea13e3413012", "corpus": "bdpm_compo", "page": "67208161", "quote": "Forme pharmaceutique: comprimé sécable", "fetched": "2026-07-27"}
 {"id": "q_ea1603a8677a", "corpus": "wikipedia_pharm", "page": "bupropion", "quote": "Excretion | Urine : 87% (0.5% unchanged) Feces : 10%", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_ea1b10e46cdb", "corpus": "pubchem", "page": "91801202", "quote": "Topological polar surface area: 88.9 Å²", "fetched": "2026-10-15"}
+{"id": "q_ea1bebdb4c0b", "corpus": "papers", "page": "yonemura1998", "quote": "Carpipramine sigma: Ki = 110 nM", "species": "RAT", "llm": "mistral-large-4"}
 {"id": "q_ea1e41f5265a", "corpus": "gtopdb_ki", "page": "entacapone", "quote": "entacapone at Catechol-O-methyltransferase (COMT, Human): Inhibitor / Inhibition, pKi 9.52 [PMID 7703232]", "species": "Human", "fetched": "2026-10-12"}
 {"id": "q_ea1e5a4aa2f3", "corpus": "gtopdb_ki", "page": "thioridazine", "quote": "thioridazine at H1 receptor (HRH1, Human): Antagonist / Antagonist, pKi 7.7 [PMID 12629531]", "species": "Human", "fetched": "2026-10-12"}
 {"id": "q_ea27ba612d3d", "corpus": "stahl", "page": 115, "quote": "Zulresso", "llm": "sonnet", "heading": ["Brexanolone", "Therapeutics"]}

@@ -24,6 +24,7 @@ HEDGE = re.compile(r"\b(may|might|could|perhaps|possibl[ey]|potentially|theoreti
 # (drug, target) -> why the binding is speculative though its quote states it flatly.
 EXEMPT = {
     ("acamprosate", "mglur1"): "Stahl names metabotropic glutamate receptors generically; the mGluR1 subtype is inferred",
+    ("carpipramine", "muscarinic"): "the quote is a ceiling, not a measured affinity (Ki > 1300 nM: no displacement at the highest tested concentration); the '>' carries the doubt, no hedge word does",
 }
 
 

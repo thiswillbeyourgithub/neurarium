@@ -59,6 +59,10 @@
 "q_00a4387f1e07": {
 "drug:benperidol/half_life": "sonnet"
 },
+"q_00c7f2196ab8": {
+"drug:carpipramine/bindings[5ht2a]/ki": "mistral-large-4",
+"drug:carpipramine/bindings[5ht2a]/uncertainty[animal_evidence]": "mistral-large-4"
+},
 "q_00cac6f47698": {
 "drug:agomelatine/food_interactions[alcohol_potentiates]": "opus"
 },
@@ -2231,6 +2235,9 @@
 "drug:thiocolchicoside/bindings[gaba_a:antagonist]": "opus",
 "drug:thiocolchicoside/seizure_threshold[lowers]": "opus"
 },
+"q_1e6f9e6495d5": {
+"drug:carpipramine/bindings[muscarinic]": "mistral-large-4"
+},
 "q_1e79cd07df85": {
 "drug:trimipramine/food_interactions[alcohol_potentiates]": "opus"
 },
@@ -2926,6 +2933,10 @@
 },
 "q_2681d65a87e9": {
 "drug:alpidem/excretion[unchanged:urine]": "opus"
+},
+"q_268a06e3491a": {
+"drug:carpipramine/bindings[d1]/ki": "mistral-large-4",
+"drug:carpipramine/bindings[d1]/uncertainty[animal_evidence]": "mistral-large-4"
 },
 "q_26a350ac3919": {
 "drug:iproniazid/excretion[route:renal]": "opus"
@@ -4686,6 +4697,10 @@
 "q_3e317745c159": {
 "drug:pramipexole/first_approval": "opus"
 },
+"q_3e33f0adf4cd": {
+"drug:carpipramine/bindings[5ht3]/ki": "mistral-large-4",
+"drug:carpipramine/bindings[5ht3]/uncertainty[animal_evidence]": "mistral-large-4"
+},
 "q_3e3df81c5b0b": {
 "drug:levetiracetam/bindings[sv2a:modulator]": "sonnet"
 },
@@ -5478,6 +5493,9 @@
 "q_48c8d9f24ed5": {
 "drug:lisdexamfetamine/workup[blood_pressure:during]": "opus",
 "drug:lisdexamfetamine/workup[heart_rate:during]": "opus"
+},
+"q_48cc285af1c8": {
+"drug:carpipramine/bindings[d4]/ki": "mistral-large-4"
 },
 "q_48ce10aa3ea1": {
 "drug:viloxazine/bindings[5ht2b:antagonist]/ki": "opus",
@@ -7935,6 +7953,10 @@
 },
 "q_695d910e5495": {
 "drug:daridorexant/half_life": "sonnet"
+},
+"q_6962d3ad8e46": {
+"drug:carpipramine/bindings[alpha2]/ki": "mistral-large-4",
+"drug:carpipramine/bindings[alpha2]/uncertainty[animal_evidence]": "mistral-large-4"
 },
 "q_697ab1a868be": {
 "drug:lamotrigine/enzymes[ugt1a4:substrate]": "opus",
@@ -10923,6 +10945,10 @@
 "q_9007a91d6502": {
 "drug:triazolam/brands[Halcion]": "sonnet"
 },
+"q_900b4a602bdf": {
+"drug:carpipramine/bindings[5ht1a]/ki": "mistral-large-4",
+"drug:carpipramine/bindings[5ht1a]/uncertainty[animal_evidence]": "mistral-large-4"
+},
 "q_9015806a90bb": {
 "receptor:5ht3/release_modulation[heteroreceptor:-:gaba_interneuron:gaba:increase]": "opus"
 },
@@ -11936,6 +11962,10 @@
 "q_9bacd4eb53ec": {
 "target:sv2a/classification": "sonnet"
 },
+"q_9bc4873120a0": {
+"drug:carpipramine/bindings[alpha1]/ki": "mistral-large-4",
+"drug:carpipramine/bindings[alpha1]/uncertainty[animal_evidence]": "mistral-large-4"
+},
 "q_9bcf9bd95273": {
 "drug:amoxapine/bindings[5ht2b:antagonist]": "opus",
 "drug:amoxapine/bindings[5ht3:antagonist]": "opus"
@@ -12103,6 +12133,10 @@
 },
 "q_9da8bbfee38a": {
 "receptor:ampa/classification[sign]": "opus"
+},
+"q_9db6444ab9d8": {
+"drug:carpipramine/bindings[h1]/ki": "mistral-large-4",
+"drug:carpipramine/bindings[h1]/uncertainty[animal_evidence]": "mistral-large-4"
 },
 "q_9db89b96cbd4": {
 "drug:lurasidone/occupancy[d2:at_dose:41-43%@10mg]": "opus",
@@ -17891,6 +17925,10 @@
 "drug:bupropion/excretion[route:fecal]": "opus",
 "drug:bupropion/excretion[route:renal]": "opus",
 "drug:bupropion/excretion[unchanged:urine]": "opus"
+},
+"q_ea1bebdb4c0b": {
+"drug:carpipramine/bindings[sigma1]/ki": "mistral-large-4",
+"drug:carpipramine/bindings[sigma1]/uncertainty[animal_evidence]": "mistral-large-4"
 },
 "q_ea27ba612d3d": {
 "drug:brexanolone/brands[Zulresso]": "sonnet"
