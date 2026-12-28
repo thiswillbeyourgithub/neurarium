@@ -594,6 +594,108 @@
     "value": 14.4
    }
   ],
+  "diazepam": [
+   {
+    "dose": 50,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "A regimen that reduces GABA-A occupancy linearly – e.g. 50 mg by 4 equal-sized steps of receptor occupancy – would entail 50 mg (66.9% occupancy), 24.9 mg (50.2%), 12.4 mg (33.5%), 5.0 mg (16.7%), and 0 mg (Figure 2c). A more gradual regimen reducing occupancy by approximately 1 percentage point at a time is shown in Table 2."
+     }
+    ],
+    "species": "monkey",
+    "species_sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "The PET imaging data used to model the dose-occupancy curve come from non-human primates rather than humans; while receptor pharmacology is broadly comparable, species differences in subunit composition, distribution, and pharmacokinetics may exist (Atack et al., 2010; Friedman, Redmond, & Greenblatt, 1991). These data also represent single doses and population averages, which obscure inter-individual variability in receptor sensitivity, binding affinity, and pharmacodynamic response. No empirical studies have directly tested linear versus hyperbolic tapering; this remains a biologically plausible inference from receptor theory, supported by clinical experience, including patient-led experience. Modeling assumes steady-state pharmacokinetics and linear elimination, which may be disrupted by illness, polypharmacy, or metabolic variability."
+     }
+    ],
+    "target": "gaba_a",
+    "unit": "%",
+    "value": 66.9
+   },
+   {
+    "dose": 24.9,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "A regimen that reduces GABA-A occupancy linearly – e.g. 50 mg by 4 equal-sized steps of receptor occupancy – would entail 50 mg (66.9% occupancy), 24.9 mg (50.2%), 12.4 mg (33.5%), 5.0 mg (16.7%), and 0 mg (Figure 2c). A more gradual regimen reducing occupancy by approximately 1 percentage point at a time is shown in Table 2."
+     }
+    ],
+    "species": "monkey",
+    "species_sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "The PET imaging data used to model the dose-occupancy curve come from non-human primates rather than humans; while receptor pharmacology is broadly comparable, species differences in subunit composition, distribution, and pharmacokinetics may exist (Atack et al., 2010; Friedman, Redmond, & Greenblatt, 1991). These data also represent single doses and population averages, which obscure inter-individual variability in receptor sensitivity, binding affinity, and pharmacodynamic response. No empirical studies have directly tested linear versus hyperbolic tapering; this remains a biologically plausible inference from receptor theory, supported by clinical experience, including patient-led experience. Modeling assumes steady-state pharmacokinetics and linear elimination, which may be disrupted by illness, polypharmacy, or metabolic variability."
+     }
+    ],
+    "target": "gaba_a",
+    "unit": "%",
+    "value": 50.2
+   },
+   {
+    "dose": 12.4,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "A regimen that reduces GABA-A occupancy linearly – e.g. 50 mg by 4 equal-sized steps of receptor occupancy – would entail 50 mg (66.9% occupancy), 24.9 mg (50.2%), 12.4 mg (33.5%), 5.0 mg (16.7%), and 0 mg (Figure 2c). A more gradual regimen reducing occupancy by approximately 1 percentage point at a time is shown in Table 2."
+     }
+    ],
+    "species": "monkey",
+    "species_sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "The PET imaging data used to model the dose-occupancy curve come from non-human primates rather than humans; while receptor pharmacology is broadly comparable, species differences in subunit composition, distribution, and pharmacokinetics may exist (Atack et al., 2010; Friedman, Redmond, & Greenblatt, 1991). These data also represent single doses and population averages, which obscure inter-individual variability in receptor sensitivity, binding affinity, and pharmacodynamic response. No empirical studies have directly tested linear versus hyperbolic tapering; this remains a biologically plausible inference from receptor theory, supported by clinical experience, including patient-led experience. Modeling assumes steady-state pharmacokinetics and linear elimination, which may be disrupted by illness, polypharmacy, or metabolic variability."
+     }
+    ],
+    "target": "gaba_a",
+    "unit": "%",
+    "value": 33.5
+   },
+   {
+    "dose": 5.0,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "A regimen that reduces GABA-A occupancy linearly – e.g. 50 mg by 4 equal-sized steps of receptor occupancy – would entail 50 mg (66.9% occupancy), 24.9 mg (50.2%), 12.4 mg (33.5%), 5.0 mg (16.7%), and 0 mg (Figure 2c). A more gradual regimen reducing occupancy by approximately 1 percentage point at a time is shown in Table 2."
+     }
+    ],
+    "species": "monkey",
+    "species_sources": [
+     {
+      "corpus": "europepmc",
+      "page": "42312333",
+      "provenance": "verified",
+      "quote": "The PET imaging data used to model the dose-occupancy curve come from non-human primates rather than humans; while receptor pharmacology is broadly comparable, species differences in subunit composition, distribution, and pharmacokinetics may exist (Atack et al., 2010; Friedman, Redmond, & Greenblatt, 1991). These data also represent single doses and population averages, which obscure inter-individual variability in receptor sensitivity, binding affinity, and pharmacodynamic response. No empirical studies have directly tested linear versus hyperbolic tapering; this remains a biologically plausible inference from receptor theory, supported by clinical experience, including patient-led experience. Modeling assumes steady-state pharmacokinetics and linear elimination, which may be disrupted by illness, polypharmacy, or metabolic variability."
+     }
+    ],
+    "target": "gaba_a",
+    "unit": "%",
+    "value": 16.7
+   }
+  ],
   "duloxetine": [
    {
     "dose": 20,

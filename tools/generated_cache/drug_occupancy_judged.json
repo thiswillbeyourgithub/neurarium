@@ -402,7 +402,60 @@
    "unit": "mg"
   }
  ],
- "diazepam": [],
+ "diazepam": [
+  {
+   "index": 12,
+   "qid": "df9cdd0b",
+   "target": "gaba_a",
+   "measure": "at_dose",
+   "value": 66.9,
+   "unit": "%",
+   "dose": 50,
+   "dose_unit": "mg",
+   "species": "monkey",
+   "species_index": 15,
+   "species_qid": "d6eb82ca"
+  },
+  {
+   "index": 12,
+   "qid": "df9cdd0b",
+   "target": "gaba_a",
+   "measure": "at_dose",
+   "value": 50.2,
+   "unit": "%",
+   "dose": 24.9,
+   "dose_unit": "mg",
+   "species": "monkey",
+   "species_index": 15,
+   "species_qid": "d6eb82ca"
+  },
+  {
+   "index": 12,
+   "qid": "df9cdd0b",
+   "target": "gaba_a",
+   "measure": "at_dose",
+   "value": 33.5,
+   "unit": "%",
+   "dose": 12.4,
+   "dose_unit": "mg",
+   "species": "monkey",
+   "species_index": 15,
+   "species_qid": "d6eb82ca"
+  },
+  {
+   "index": 12,
+   "qid": "df9cdd0b",
+   "target": "gaba_a",
+   "measure": "at_dose",
+   "value": 16.7,
+   "unit": "%",
+   "dose": 5.0,
+   "dose_unit": "mg",
+   "species": "monkey",
+   "species_index": 15,
+   "species_qid": "d6eb82ca"
+  }
+ ],
  "diphenhydramine": [],
  "dmt": [],
  "domperidone": [],
