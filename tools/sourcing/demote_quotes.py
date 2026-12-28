@@ -23,7 +23,14 @@ Sources live in two machine-writable places, and this walks both:
 Anything else is hand-authored Python (``tools/data_generators/quotes/*.py`` and the
 registries in ``provenance.py``), which no script should be rewriting. Those ids are
 **reported, not touched**, with their corpus/page/quote so the authoring site can be
-found by grep. Nothing is silently skipped.
+found by grep. Nothing is silently skipped: a whole-quote verdict rejects the text
+everywhere, so the run also reads the emitted citation sites (the same reader the
+judging pass uses) and lists every site a demoted quote still stands on that no
+machine-writable file addresses, for a hand edit; a site derived at emit time from a
+parent the walk did reach (a projection facet, an enzyme row's ``/strength``) vanishes
+on regeneration and is not listed (``citation_site.derived_parent``). A narrowed
+verdict names its sites, and one of those that matched nothing is reported as
+hand-authored when the emitted data knows it, as a spelling to check when it does not.
 
 Matching is by the same content hash the emitted data uses (``quote_table.quote_id``
 over corpus + page + quote + species), so an id from ``quote_recheck_flagged.json``,
@@ -67,6 +74,7 @@ Stdlib only; authoring helper, not served. Built with the help of Claude Code.
 from __future__ import annotations
 
 import argparse
+import collections
 import json
 import os
 import sys
@@ -139,6 +147,9 @@ class Editor:
         self.rejected: list[str] = []
         self.refused: list[str] = []
         self.seen: set[str] = set()
+        # qid -> the citation sites the walk reached, so a whole-quote demotion can
+        # report the emitted citations it could not reach (see main()).
+        self.reached: dict[str, set[str]] = collections.defaultdict(set)
         # Every site a narrowed target actually reached, so one that reached nothing can
         # be reported instead of passing for a silent no-op.
         self.hit_sites: set[str] = set()
@@ -152,10 +163,17 @@ class Editor:
         if qid not in self.targets:
             return False
         self.seen.add(qid)
+        # Every site the walk reaches is recorded, narrowed or not: a whole-quote
+        # verdict rejects the text everywhere, so main() can compare these against
+        # the emitted citation sites and report the ones no machine-writable file
+        # addresses (hand-authored Python, or derived at emit time) instead of
+        # leaving a green pill standing on a rejected sentence.
+        here = CS.resolve(root, list(path))
+        if here:
+            self.reached[qid].add(here)
         target = self.targets[qid] or {}
         wanted = target.get("sites")
         if wanted:
-            here = CS.resolve(root, list(path))
             if here not in wanted:
                 # A citation the verdict did not name keeps its source: that is the whole
                 # point of judging per claim rather than per sentence.
@@ -347,6 +365,26 @@ def prune_projection_picks(path: str, targets: dict[str, dict],
     return pruned
 
 
+def _emitted_citation_sites(qids: set[str]) -> dict[str, set[str]]:
+    """``qid -> {site}`` as the judging pass names them out of the emitted data.
+
+    Read through the one reader of the emitted side (``claim_walk.reconstruct_claims``,
+    re-exported by ``recheck_quotes``), so a demotion reports the very sites a judge
+    was shown rather than a second spelling of them. Lazy import: the tool stays
+    usable where the emitted data is absent, and a test can mock the whole helper.
+    """
+    import recheck_quotes as R  # noqa: E402 (lazy: the emitted side, read on demand)
+    quotes = {q["id"]: q for q in R._jsonl("quotes.jsonl")}
+    claims, _ = R.reconstruct_claims(quotes)
+    out = {}
+    for qid in qids:
+        sites = {text.split(" | ", 1)[0] for text in claims.get(qid, [])
+                 if " | " in text}
+        if sites:
+            out[qid] = sites
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -443,12 +481,33 @@ def main() -> None:
         if not args.dry_run:
             cache_io.write(path, data)
 
+    # A whole-quote verdict rejects the text everywhere, so every emitted citation of
+    # it must go. One the walk did not reach lives in hand-authored Python, and staying
+    # silent would leave a green pill standing on a rejected sentence: list those sites
+    # for a hand edit. A site derived at emit time from a parent the walk DID reach (a
+    # projection facet, an enzyme row's /strength) vanishes on regeneration, so it is
+    # not a hand edit (citation_site.derived_parent). A narrowed verdict only rejects
+    # the sites it names, so its other citations are correctly left alone, unreported.
+    emitted = _emitted_citation_sites(set(targets))
+    hand = {}
+    for qid, target in targets.items():
+        if (target or {}).get("sites"):
+            continue
+        reached = ed.reached.get(qid, set())
+        left = sorted(s for s in emitted.get(qid, set())
+                      if s not in reached and CS.derived_parent(s) not in reached)
+        if left:
+            hand[qid] = left
+
     # A site that reached no citation is the one failure mode this abstraction adds:
     # the two ends name a claim differently and the demotion quietly does nothing. Say
-    # so, loudly, rather than reporting a successful run that changed nothing.
+    # so, loudly, rather than reporting a successful run that changed nothing. A missed
+    # site the emitted data knows is hand-authored (edit it by hand); one it does not
+    # know is a spelling to check against citation_site.py.
     asked = {x for t in targets.values() for x in (t or {}).get("sites", [])}
     missed = sorted(asked - ed.hit_sites)
-    unreachable = sorted(set(targets) - ed.seen)
+    known = {s for sites in emitted.values() for s in sites}
+    unreachable = sorted(set(targets) - ed.seen - set(hand))
     print(f"removed {len(ed.removed)} source(s), replaced {len(ed.replaced)}"
           + (f", rejected {len(ed.rejected)} replacement(s) as not verbatim on the page"
              if ed.rejected else "")
@@ -457,17 +516,33 @@ def main() -> None:
           + (" (dry run, nothing written)" if args.dry_run else ""))
     for msg in ed.refused:
         print(f"  [refused] {msg}")
+    for qid, sites in sorted(hand.items()):
+        print(f"  [hand-edit] {qid}: still cited at {len(sites)} emitted site(s) no "
+              f"machine-writable file addresses; edit them by hand:")
+        for site in sites:
+            print(f"    {site}")
     if missed:
-        print(f"{len(missed)} citation site(s) matched nothing (check the spelling "
-              f"against citation_site.py):")
-        for site in missed:
-            print(f"  {site}")
+        hand_sites = [s for s in missed if s in known]
+        unknown = [s for s in missed if s not in known]
+        if hand_sites:
+            print(f"{len(hand_sites)} citation site(s) matched nothing because no "
+                  f"machine-writable file addresses them; edit by hand:")
+            for site in hand_sites:
+                print(f"  {site}")
+        if unknown:
+            print(f"{len(unknown)} citation site(s) matched nothing (check the spelling "
+                  f"against citation_site.py):")
+            for site in unknown:
+                print(f"  {site}")
     if unreachable:
         # Hand-authored, so reported with enough to grep for rather than rewritten.
         print(f"{len(unreachable)} quote(s) live in hand-authored Python; edit them "
               f"by hand (grep tools/data_generators/):")
         for qid in unreachable:
-            q = quotes.get(qid, {})
+            q = quotes.get(qid)
+            if not q:
+                print(f"  {qid}  no longer emitted and in no machine-writable file")
+                continue
             print(f"  {qid}  {q.get('corpus')} p.{q.get('page')}  "
                   f"{(q.get('quote') or '')[:70]!r}")
 

@@ -92,6 +92,44 @@ class GrammarTest(unittest.TestCase):
         self.assertIsNone(CS.resolve("drugs_data.jsonl", ["clozapine"]))
 
 
+class DerivedParentTest(unittest.TestCase):
+    """``derived_parent`` separates citations that regenerate away from hand edits.
+
+    The hand-edit report in demote_quotes must not send the author after a citation
+    whose parent's demotion already removes it on regeneration (over-reporting), and
+    must never hide one that genuinely survives (under-reporting): the map is
+    deliberately conservative.
+    """
+
+    def test_a_projection_facet_reads_its_pathway(self):
+        self.assertEqual(CS.derived_parent("projection:a_R->b_R/transmitter"),
+                         "projection:a_R->b_R")
+        self.assertEqual(CS.derived_parent("projection:a_R->b_R/sign"),
+                         "projection:a_R->b_R")
+
+    def test_an_enzyme_strength_reads_its_row(self):
+        self.assertEqual(
+            CS.derived_parent("drug:x/enzymes[cyp1a2:substrate]/strength"),
+            "drug:x/enzymes[cyp1a2:substrate]")
+
+    def test_an_uncertainty_bullet_is_hand_authored(self):
+        # Hand-curated in the CONTRADICTIONS table, so never derived, even under a
+        # /strength whose row was reached.
+        self.assertIsNone(CS.derived_parent(
+            "drug:x/enzymes[cyp1a2:substrate]/strength/uncertainty[contradicted]"))
+        self.assertIsNone(CS.derived_parent("drug:x/half_life/uncertainty[contradicted]"))
+
+    def test_a_formed_by_row_is_hand_authored(self):
+        # METABOLITE_ENZYME_QUOTES is a Python table, not the metabolite ref's sources.
+        self.assertIsNone(CS.derived_parent(
+            "drug:x/metabolites[nortriptyline]/formed_by[cyp1a2]"))
+
+    def test_node_sites_are_not_derived(self):
+        self.assertIsNone(CS.derived_parent("projection:a_R->b_R"))
+        self.assertIsNone(CS.derived_parent("drug:x/half_life"))
+        self.assertIsNone(CS.derived_parent("drug:x/enzymes[cyp1a2:substrate]"))
+
+
 def _emitted_sites():
     """``qid -> {site}``, as the judging pass names them out of ``public/data``."""
     quotes = {q["id"]: q for q in R._jsonl("quotes.jsonl")}

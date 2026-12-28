@@ -72,6 +72,28 @@ def is_projection_facet(site_str: str) -> bool:
     return head == "projection" and "/" in rest
 
 
+def derived_parent(site_str: str) -> str | None:
+    """The site a derived citation reads its sources from, else None.
+
+    Two emitted site shapes carry no authored sources of their own: a projection facet
+    is attested by word test over the pathway's flat source list, and an enzyme row's
+    ``/strength`` sub-claim reads the row's own sources
+    (``attestation.apply_enzyme_strength_claims``). Demoting the parent's quote removes
+    the derived citation on regeneration, so the hand-edit report in ``demote_quotes``
+    must not list it. Everything else is authored somewhere a walk cannot reach and
+    stays reportable: ``formed_by`` rows live in ``METABOLITE_ENZYME_QUOTES`` and
+    ``/uncertainty[]`` bullets in the CONTRADICTIONS table. Conservative on purpose: a
+    missed derivation only over-reports, a wrong one would hide a live citation.
+    """
+    if "/uncertainty[" in site_str:
+        return None
+    if is_projection_facet(site_str):
+        return site_str.split("/", 1)[0]
+    if site_str.endswith("/strength") and "/enzymes[" in site_str:
+        return site_str[: -len("/strength")]
+    return None
+
+
 def binding_key(row: dict) -> str:
     """A binding row's key: the target AND the action.
 

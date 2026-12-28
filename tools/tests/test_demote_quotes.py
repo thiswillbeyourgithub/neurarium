@@ -34,6 +34,38 @@ STAHL = {"corpus": "stahl", "page": 42, "quote": "A wrong sentence.",
          "provenance": "verified"}
 
 
+def _run_main(tmp, cache_files, quotes_rows, argv, emitted=None, drugs_rows=None):
+    """Run ``demote_quotes.main()`` against a fake cache + data dir; ``(stdout, cache)``.
+
+    ``emitted`` mocks the emitted citation sites (``qid -> {site}``) the hand-edit
+    report reads, so a test names the very sites a judge would have been shown.
+    ``drugs_rows`` writes a ``drugs_data.jsonl`` the walk reads (and rewrites).
+    """
+    cache = Path(tmp) / "cache"
+    cache.mkdir(exist_ok=True)
+    for name, obj in cache_files.items():
+        cache_io.write(cache / name, obj)
+    data = Path(tmp) / "data"
+    data.mkdir(exist_ok=True)
+    (data / "quotes.jsonl").write_text(
+        "".join(json.dumps(r) + "\n" for r in quotes_rows), encoding="utf-8")
+    drugs = Path(tmp) / "drugs_data.jsonl"
+    if drugs_rows is not None:
+        drugs.write_text(
+            "".join(json.dumps(r) + "\n" for r in drugs_rows), encoding="utf-8")
+    out = io.StringIO()
+    with mock.patch.object(D, "CACHE", str(cache)), \
+            mock.patch.object(D, "DATA", str(data)), \
+            mock.patch.object(D, "DRUGS", str(drugs)), \
+            mock.patch.object(D, "METABOLITES", str(Path(tmp) / "no.jsonl")), \
+            mock.patch.object(D, "emitted_page_dirs", lambda: {}), \
+            mock.patch.object(D, "_emitted_citation_sites", lambda qids: emitted or {}), \
+            mock.patch.object(sys, "argv", argv), \
+            contextlib.redirect_stdout(out):
+        D.main()
+    return out.getvalue(), cache
+
+
 def _drug(sources):
     return {"id": "testolol", "categories": ["ssri"], "category_sources": sources}
 
@@ -308,24 +340,12 @@ class ProjectionTest(unittest.TestCase):
                              "the setup must actually exercise the resurrection path")
             qid = quote_id(out["a_R->b_R"][0])
 
-            cache = Path(tmp) / "cache"
-            cache.mkdir()
-            cache_io.write(cache / "projection_sources.json", {"projections": out})
-            cache_io.write(cache / "projection_judged.json", judged)
-            data = Path(tmp) / "data"
-            data.mkdir()
-            (data / "quotes.jsonl").write_text(
-                json.dumps({"id": qid, "corpus": "kandel", "page": 1,
-                            "quote": self.LINE}) + "\n", encoding="utf-8")
-            argv = ["demote_quotes.py", "--ids", qid]
-            with mock.patch.object(D, "CACHE", str(cache)), \
-                    mock.patch.object(D, "DATA", str(data)), \
-                    mock.patch.object(D, "DRUGS", str(Path(tmp) / "none.jsonl")), \
-                    mock.patch.object(D, "METABOLITES", str(Path(tmp) / "no.jsonl")), \
-                    mock.patch.object(D, "emitted_page_dirs", lambda: {}), \
-                    mock.patch.object(sys, "argv", argv), \
-                    contextlib.redirect_stdout(io.StringIO()):
-                D.main()
+            stdout, cache = _run_main(
+                tmp,
+                {"projection_sources.json": {"projections": out},
+                 "projection_judged.json": judged},
+                [{"id": qid, "corpus": "kandel", "page": 1, "quote": self.LINE}],
+                ["demote_quotes.py", "--ids", qid])
 
             after_sources = json.loads((cache / "projection_sources.json")
                                        .read_text("utf-8"))
@@ -340,6 +360,167 @@ class ProjectionTest(unittest.TestCase):
                                     pages={"kandel": pages})
             self.assertEqual(applied2, 0)
             self.assertEqual(out2, {}, "a rebuilt worklist cannot bring it back")
+
+
+class HandEditReportTest(unittest.TestCase):
+    """A demoted quote must not keep a green pill on a citation no machine-writable
+    file addresses: the run lists those emitted sites for a hand edit, and says why
+    a named site matched nothing (hand-authored vs misspelled)."""
+
+    # The projection fixtures are ProjectionTest's; shared, not copied.
+    LINE = ProjectionTest.LINE
+    SRC = ProjectionTest.SRC
+    KEPT = ProjectionTest.KEPT
+    _sources = ProjectionTest._sources
+
+    def test_the_editor_records_every_site_it_reaches(self):
+        qid = quote_id(self.SRC)
+        ed = D.Editor({qid: {}}, {})
+        ed.walk(self._sources(), "projection_sources.json", ())
+        self.assertEqual(ed.reached[qid],
+                         {"projection:a_R->b_R", "projection:c_R->d_R"})
+
+    def test_a_whole_quote_demotion_reports_its_hand_authored_citations(self):
+        # The Kandel p982 case: the quote sits in the cache at one pathway and in
+        # hand-authored registries at two others. Demoting it removes the cache
+        # citation and must name the two that survive.
+        qid = quote_id(self.SRC)
+        hand_sites = {"projection:substantia_nigra_R->putamen_R",
+                      "projection:substantia_nigra_R->caudate_R"}
+        emitted = {qid: {"projection:a_R->b_R"} | hand_sites}
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout, cache = _run_main(
+                tmp,
+                {"projection_sources.json": self._sources()},
+                [{"id": qid, "corpus": "kandel", "page": 1, "quote": self.LINE}],
+                ["demote_quotes.py", "--ids", qid],
+                emitted=emitted)
+            after = json.loads((cache / "projection_sources.json").read_text("utf-8"))
+        self.assertIn("[hand-edit]", stdout)
+        for site in hand_sites:
+            self.assertIn(site, stdout)
+        self.assertNotIn("projection:a_R->b_R", stdout,
+                         "the reached site was demoted, not left standing")
+        self.assertNotIn("live in hand-authored Python", stdout,
+                         "a qid the walk reached is not unreachable")
+        self.assertEqual([s["quote"] for s in after["projections"]["a_R->b_R"]],
+                         [self.KEPT["quote"]])
+        self.assertNotIn("c_R->d_R", after["projections"],
+                         "the emptied pathway key goes with its last source")
+
+    def test_a_narrowed_verdict_reports_nothing_beyond_its_sites(self):
+        # The verdict named one pathway; the quote's other citations (machine or
+        # hand-authored) were not rejected and are correctly left alone, unreported.
+        qid = quote_id(self.SRC)
+        emitted = {qid: {"projection:a_R->b_R", "projection:c_R->d_R",
+                         "projection:e_R->f_R"}}
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout, cache = _run_main(
+                tmp,
+                {"projection_sources.json": self._sources()},
+                [{"id": qid, "corpus": "kandel", "page": 1, "quote": self.LINE}],
+                ["demote_quotes.py", "--ids", qid,
+                 "--sites", "projection:a_R->b_R"],
+                emitted=emitted)
+            after = json.loads((cache / "projection_sources.json").read_text("utf-8"))
+        self.assertNotIn("[hand-edit]", stdout)
+        self.assertEqual([s["quote"] for s in after["projections"]["c_R->d_R"]],
+                         [self.LINE])
+
+    def test_a_missed_site_the_emitted_data_knows_is_hand_authored(self):
+        qid = quote_id(self.SRC)
+        sources = {"projections": {"a_R->b_R": [dict(self.SRC)]}}
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout, _ = _run_main(
+                tmp, {"projection_sources.json": sources},
+                [{"id": qid, "corpus": "kandel", "page": 1, "quote": self.LINE}],
+                ["demote_quotes.py", "--ids", qid,
+                 "--sites", "projection:c_R->d_R"],
+                emitted={qid: {"projection:c_R->d_R"}})
+        self.assertIn("no machine-writable file addresses them; edit by hand", stdout)
+        self.assertNotIn("check the spelling", stdout)
+
+    def test_a_missed_site_the_emitted_data_does_not_know_is_a_spelling(self):
+        qid = quote_id(self.SRC)
+        sources = {"projections": {"a_R->b_R": [dict(self.SRC)]}}
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout, _ = _run_main(
+                tmp, {"projection_sources.json": sources},
+                [{"id": qid, "corpus": "kandel", "page": 1, "quote": self.LINE}],
+                ["demote_quotes.py", "--ids", qid,
+                 "--sites", "projection:c_R->d_R"],
+                emitted={})
+        self.assertIn("check the spelling", stdout)
+        self.assertNotIn("edit by hand", stdout)
+
+    def test_a_quote_nowhere_left_reports_nothing_to_edit(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout, _ = _run_main(tmp, {}, [], ["demote_quotes.py", "--ids", "q-gone"])
+        self.assertIn("no longer emitted and in no machine-writable file", stdout)
+
+    @staticmethod
+    def _listed(stdout):
+        """The site lines of the hand-edit report (4-space indented)."""
+        return [l.strip() for l in stdout.splitlines() if l.startswith("    ")]
+
+    def test_a_derived_facet_of_a_reached_pathway_is_not_a_hand_edit(self):
+        # A projection facet reads the pathway's flat source list by word test, so
+        # demoting the pathway's quote removes the facet on regeneration. Only the
+        # citations whose parent the walk could not reach (a hand-authored registry
+        # entry, facet included) are listed.
+        qid = quote_id(self.SRC)
+        emitted = {qid: {"projection:a_R->b_R", "projection:a_R->b_R/transmitter",
+                         "projection:c_R->d_R/sign",
+                         "projection:substantia_nigra_R->putamen_R",
+                         "projection:substantia_nigra_R->putamen_R/transmitter"}}
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout, _ = _run_main(
+                tmp, {"projection_sources.json": self._sources()},
+                [{"id": qid, "corpus": "kandel", "page": 1, "quote": self.LINE}],
+                ["demote_quotes.py", "--ids", qid], emitted=emitted)
+        listed = self._listed(stdout)
+        self.assertIn("projection:substantia_nigra_R->putamen_R", listed)
+        self.assertIn("projection:substantia_nigra_R->putamen_R/transmitter", listed)
+        self.assertNotIn("projection:a_R->b_R", listed)
+        self.assertNotIn("projection:a_R->b_R/transmitter", listed)
+        self.assertNotIn("projection:c_R->d_R/sign", listed)
+
+    def test_an_enzyme_strength_of_a_reached_row_is_not_a_hand_edit(self):
+        # The /strength sub-claim reads the row's own sources, so demoting the row's
+        # quote removes it on regeneration. The /uncertainty[] bullet is hand-curated
+        # in the CONTRADICTIONS table, not derived, and must still be listed.
+        qid = quote_id(STAHL)
+        row = {"enzyme": "cyp1a2", "role": "substrate", "sources": [dict(STAHL)]}
+        emitted = {qid: {"drug:testolol/enzymes[cyp1a2:substrate]",
+                         "drug:testolol/enzymes[cyp1a2:substrate]/strength",
+                         "drug:testolol/enzymes[cyp1a2:substrate]/strength"
+                         "/uncertainty[contradicted]"}}
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout, _ = _run_main(
+                tmp, {}, [{"id": qid, "corpus": "stahl", "page": 42,
+                           "quote": STAHL["quote"]}],
+                ["demote_quotes.py", "--ids", qid], emitted=emitted,
+                drugs_rows=[{"id": "testolol", "enzymes": [row]}])
+        self.assertEqual(self._listed(stdout),
+                         ["drug:testolol/enzymes[cyp1a2:substrate]/strength"
+                          "/uncertainty[contradicted]"])
+
+    def test_a_formed_by_row_is_hand_authored_not_derived(self):
+        # formed_by sources live in METABOLITE_ENZYME_QUOTES, a Python table no walk
+        # reaches: even when the metabolite ref's own node site was demoted, the
+        # formed_by citation is a separate hand edit and must be listed.
+        qid = quote_id(STAHL)
+        emitted = {qid: {"drug:testolol/metabolites[nortestolol]",
+                         "drug:testolol/metabolites[nortestolol]/formed_by[cyp1a2]"}}
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout, _ = _run_main(
+                tmp, {}, [{"id": qid, "corpus": "stahl", "page": 42,
+                           "quote": STAHL["quote"]}],
+                ["demote_quotes.py", "--ids", qid], emitted=emitted,
+                drugs_rows=[{"id": "testolol", "metabolites": [
+                    {"id": "nortestolol", "sources": [dict(STAHL)]}]}])
+        self.assertEqual(self._listed(stdout),
+                         ["drug:testolol/metabolites[nortestolol]/formed_by[cyp1a2]"])
 
 
 if __name__ == "__main__":
