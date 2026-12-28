@@ -173,7 +173,10 @@ export function resolveDrugFacts(d, v) {
     routeLabel: (administrationRoutes || {})[x.route] || x.route,
     percent: x.percent,
     percentMax: x.percent_max ?? null,
-    // A route-less French label sentence cites its page header's route line too.
+    // A route-less sentence takes its route off its page: a French label's header line
+    // (cited too, in sources) or a single-study page's one extravascular route
+    // (routeFrame, noted on the row so the inference stays loud).
+    routeFrame: x.route_frame ?? null,
     sources: mapSources([...(x.sources || []), ...(x.route_sources || [])]),
     provenance: strongestGrade(x.sources),
   }));

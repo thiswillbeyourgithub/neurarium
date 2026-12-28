@@ -939,7 +939,14 @@
    "route": "oral"
   }
  ],
- "nefopam": [],
+ "nefopam": [
+  {
+   "index": 1,
+   "qid": "833f988a",
+   "route": "oral",
+   "percent": 36
+  }
+ ],
  "nicotine": [
   {
    "index": 0,
@@ -1464,6 +1471,12 @@
    "percent": 99,
    "qid": "ea44250e",
    "route": "oral"
+  },
+  {
+   "index": 1,
+   "qid": "cf661b97",
+   "route": "oral",
+   "percent": 99
   }
  ],
  "clotiazepam": [],

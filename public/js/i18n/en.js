@@ -906,6 +906,7 @@ window.__I18N_MESSAGES__.en = {
   "drug.bioavailabilitySub": "Share of a dose that reaches the bloodstream, per route",
   "drug.bioavailabilityHint": "Read off the drug's pharmacokinetics prose (English Wikipedia, Stahl, the US label on DailyMed, the French RCP section 5.2, held papers), each row quoting its sentence. Every figure is written in that sentence; a spread such as 76 ± 24% keeps only its mean. Intravenous is left out, being 100% by definition.",
   "drug.bioavailabilityShort": "Bioavailability:",
+  "drug.bioavailabilityFrame": "a source states the F value itself and names no route; its page names no other extravascular route, so the route is inferred",
   "drug.occupancy": "Brain target occupancy",
   "drug.occupancySub": "How much of each target a dose occupies in the living human brain (PET / SPECT)",
   "drug.occupancyHint": "Read off human PET / SPECT study abstracts (Europe PMC), each row quoting its sentence: the dose (ED50) or plasma level (EC50) occupying half the target, or the share occupied at one dose. A study measures its own patients, scanner and radioligand, so two studies of one drug can disagree; a single-dose figure is not at steady state.",

@@ -303,9 +303,15 @@ class Renderer:
                 own = item.get("sources")
                 own_tags = (self.tags("sources", own) if "sources" not in sourced
                             and isinstance(own, list) and own else None)
+                # A bioavailability row whose route was inferred off its page (a route-less
+                # F-value sentence) words the inference into its line, like first_approval's
+                # or_earlier bound, never as a raw route_frame bullet.
+                frame = item.get("route_frame") if key == "bioavailability" else None
                 parts, rest = [], []
                 for k, x in item.items():
                     if k in sourced or (k == "sources" and own_tags):
+                        continue
+                    if k == "route_frame" and frame:
                         continue
                     tags, nested = self.inline(item, att, k, depth + 2, key)
                     if self.is_scalar(x):
@@ -315,6 +321,10 @@ class Renderer:
                         rest += self.value(k, x, depth + 2, key)
                     rest += nested
                 head = "; ".join(parts) or "(item)"
+                if frame:
+                    head += (f" (route inferred: a source sentence states the "
+                             f"bioavailability fraction itself and names no route; its "
+                             f"page names {frame} as its only extravascular route)")
                 out.append(f"{pad}- {head}" + (f" {own_tags}" if own_tags else ""))
                 out += rest
             return out

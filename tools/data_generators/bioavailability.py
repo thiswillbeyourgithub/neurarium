@@ -19,15 +19,25 @@ The figure gate (:func:`node_error`), shared by the applier and the generator:
 * each figure is written in the quote, a decimal comma read as a point ("76,1");
 * a ± spread is not a range and is never read as a figure: "76.1 ± 24%" gives
   ``percent`` 76.1, and 24 is not written as far as the gate is concerned;
-* a fraction written in the quote counts as its percent ("F = 0.76" backs 76), which is
-  the only case: the quote must still name bioavailability, so a bare 0.76 elsewhere
-  in an unrelated sentence is never offered;
+* a figure written with its % sign reads as a percent ("0.5%" backs 0.5, never 50), a
+  bare figure above one reads as a percent by convention, and a bare figure at most one
+  reads as a fraction backing its percent ("F = 0.76" backs 76, never 0.76): the two
+  readings of a small bare number never both pass;
 * the quote names bioavailability (:data:`ABOUT`) and the route, or names no route at all
   while the node's ``route_sources`` carry the header line of the same French RCP page
   (:func:`header_route`): levomepromazine's 5.2 says only "La biodisponibilité est de
   50 %.", and its page header ``route: orale`` (the BDPM product's one route, code-read)
   is the second citation that makes it oral, like a formulation's ``release_sources``.
   A route the sentence names always wins: a header never re-routes a sentence naming one.
+* the same route-less exception exists for a single-study page (a PK_PAPERS-routed
+  Europe PMC abstract, corpus #17) whose line names the fraction itself ("F value",
+  "absolute bioavailability", :func:`definitional`): F is defined against an
+  intravenous reference, and the page naming exactly one extravascular route (the
+  ``route_frame`` the fetcher computes and the applier re-reads off the page) attests
+  it. The node carries ``route_frame`` so :func:`claim_en` tells the judge the route
+  was inferred, never read off the sentence. A page naming two extravascular routes,
+  or none, frames nothing, and a route-less line that is not definitional ("Assuming
+  100 per cent bioavailability...") is never offered: an assumption is not a measurement.
 
 Data lives in the committed ``tools/generated_cache/bioavailability.json``
 (``tools/sourcing/apply_bioavailability.py``-written, never hand-edited).
@@ -49,6 +59,27 @@ CACHE = caches.CACHE_DIR / "bioavailability.json"
 
 # A line about bioavailability, English or French.
 ABOUT = re.compile(r"bioavailab|biodisponib", re.IGNORECASE)
+
+# A line naming the fraction itself: "F value" (case-sensitive: the PK fraction F, not
+# a statistic's f) or "absolute bioavailability", both defined against an intravenous
+# reference. Such a line names no route; the page frame attests it (see node_error).
+_F_VALUE = re.compile(r"\bF\s*[- ]?\s*value\b")
+_ABSOLUTE = re.compile(r"absolute\s+bioavailab|biodisponib\w*\s+absolue", re.IGNORECASE)
+
+
+def definitional(text: str | None) -> bool:
+    """Whether ``text`` names the bioavailability fraction itself (F value, absolute).
+
+    >>> definitional("The F value (bioavailability) of the parent drug was 0.36+/-0.13.")
+    True
+    >>> definitional("Absolute bioavailability is 99 +/- 29%.")
+    True
+    >>> definitional("Assuming 100 per cent bioavailability, clearance was estimated.")
+    False
+    >>> definitional("The f value was 0.36.")  # a statistic's f, not the fraction
+    False
+    """
+    return bool(_F_VALUE.search(text or "") or _ABSOLUTE.search(text or ""))
 
 
 # The shared route vocabulary (``routes.ROUTES``) minus intravenous: see the docstring.
@@ -81,18 +112,45 @@ def says(route: str, *texts: str | None) -> bool:
     return attests(ROUTES, route, *texts)
 
 
+def _stripped(text: str | None) -> str:
+    """``text`` with every ± spread blanked out (a spread is never a figure)."""
+    return _SPREAD.sub(" ", text or "")
+
+
 def figures_in(text: str | None) -> set[float]:
     """Every figure ``text`` writes, ± spreads left out.
 
     >>> sorted(figures_in("a bioavailability of 76.1 ± 24% (range 60-80)"))
     [60.0, 76.1, 80.0]
     """
-    return numbers_in(_SPREAD.sub(" ", text or ""))
+    return numbers_in(_stripped(text))
 
 
-def _written(percent: float, written: set[float]) -> bool:
-    """``percent`` is written as itself, or as its fraction (76.1 as 0.761)."""
-    return float(percent) in written or round(percent / 100, 6) in written
+_PCT = re.compile(r"(\d+(?:[.,]\d+)?)\s*%")
+
+
+def percent_figures(text: str | None) -> set[float]:
+    """Every figure ``text`` writes WITH its % sign, ± spreads left out first.
+
+    >>> sorted(percent_figures("a bioavailability of 76.1 ± 24% (range 60-80%)"))
+    [80.0]
+    >>> percent_figures("76.1 ± 24%")  # the spread's % sign is stripped with it
+    set()
+    """
+    return {float(m.group(1).replace(",", ".")) for m in _PCT.finditer(_stripped(text))}
+
+
+def _written(percent: float, written: set[float], pct: set[float]) -> bool:
+    """How ``percent`` may be read off the quote (see the module docstring): written
+    with its % sign, bare above one (a percent by convention), or bare at most one (a
+    fraction backing its percent). A small bare number never reads both ways."""
+    percent = float(percent)
+    if percent in pct:
+        return True
+    if percent > 1 and percent in written:
+        return True
+    frac = round(percent / 100, 6)
+    return frac in written and frac not in pct
 
 
 def named(text: str) -> list[str]:
@@ -117,10 +175,11 @@ def route_quote(node: dict, src: dict) -> str | None:
     return None
 
 
-def node_error(node: dict, quote: str | None, header: str | None = None) -> str | None:
+def node_error(node: dict, quote: str | None, header: str | None = None,
+               frame: str | None = None) -> str | None:
     """Why ``node`` is not backed by ``quote`` (see the module docstring), or ``None``.
-    ``header`` is the page's ``route:`` line, consulted only when ``quote`` names no
-    route."""
+    ``header`` is the page's ``route:`` line, ``frame`` the one extravascular route a
+    single-study page names; both are consulted only when ``quote`` names no route."""
     route = node.get("route")
     if route not in ROUTES:
         return f"route {route!r} not in bioavailability.ROUTES"
@@ -132,8 +191,8 @@ def node_error(node: dict, quote: str | None, header: str | None = None) -> str 
         return f"figures must be numbers in (0, 100]: {figures}"
     if "percent_max" in figures and figures["percent_max"] <= figures["percent"]:
         return "percent_max must exceed percent"
-    written = figures_in(quote)
-    missing = [k for k, v in figures.items() if not _written(v, written)]
+    written, pct = figures_in(quote), percent_figures(quote)
+    missing = [k for k, v in figures.items() if not _written(v, written, pct)]
     if missing:
         return f"{', '.join(missing)} not written in the quote"
     if not ABOUT.search(quote or ""):
@@ -142,6 +201,12 @@ def node_error(node: dict, quote: str | None, header: str | None = None) -> str 
         return None
     if routes_in(quote):
         return f"the quote names another route than {route} ({', '.join(routes_in(quote))})"
+    if frame is not None:
+        if frame != route:
+            return f"the page frame attests {frame}, not {route}"
+        if not definitional(quote):
+            return "the quote is not an F-value / absolute-bioavailability line"
+        return None
     if header is None:
         return f"the quote does not name the {route} route"
     if header_route(header) != route:
@@ -166,6 +231,12 @@ def claim_en(node: dict, name: str, quote_of=lambda r: r.get("quote")) -> str:
         claim += (f" The sentence names no route: the route comes from the French label's "
                   f"header line {' / '.join(repr(h) for h in headers)}, the product's only "
                   f"route, so judge whether the sentence gives that product's figure.")
+    if node.get("route_frame"):
+        claim += (f" A source sentence names no route: it states the bioavailability "
+                  f"fraction itself (an F value / absolute bioavailability, defined against "
+                  f"an intravenous reference), and its page names "
+                  f"{ROUTES[node['route_frame']]['en']} as its only extravascular route, "
+                  f"so judge whether that sentence gives that route's figure.")
     return claim
 
 
@@ -189,16 +260,27 @@ def drug_bioavailability(drug_id: str, quote_sources: Callable, data: dict | Non
         if not r.get("sources"):
             raise ValueError(f"{what}: no source")
         for s in r["sources"]:
-            why = node_error(r, s.get("quote"), route_quote(r, s))
+            # The frame attests only a source whose own sentence names no route: a source
+            # naming the route, or riding its page header, is validated without it (one
+            # node can merge a header-routed label line and a frame-routed study line).
+            header = route_quote(r, s)
+            frame = r.get("route_frame")
+            if frame and (says(route, s.get("quote")) or header):
+                frame = None
+            why = node_error(r, s.get("quote"), header, frame=frame)
             if why:
                 raise ValueError(f"{what}: {why} ({s.get('corpus')} {s.get('page')})")
         for h in r.get("route_sources") or []:
             if header_route(h.get("quote")) != route:
                 raise ValueError(f"{what}: route_sources {h.get('quote')!r} does not name "
                                  f"the {route} route alone")
+        if r.get("route_frame") is not None and r["route_frame"] != route:
+            raise ValueError(f"{what}: route_frame {r['route_frame']!r} is not {route!r}")
         row = {"route": route, "percent": r["percent"]}
         if r.get("percent_max") is not None:
             row["percent_max"] = r["percent_max"]
+        if r.get("route_frame") is not None:
+            row["route_frame"] = r["route_frame"]
         row["sources"] = quote_sources(r["sources"], what)
         if r.get("route_sources"):
             row["route_sources"] = quote_sources(r["route_sources"], f"{what} route")

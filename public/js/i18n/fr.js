@@ -904,6 +904,7 @@ window.__I18N_MESSAGES__.fr = {
   "drug.bioavailabilitySub": "Part d'une dose qui atteint la circulation, par voie",
   "drug.bioavailabilityHint": "Lu dans la pharmacocinétique du médicament (Wikipédia en anglais, Stahl, la notice américaine sur DailyMed, la rubrique 5.2 du RCP français, des articles détenus), chaque ligne citant sa phrase. Chaque chiffre est écrit dans cette phrase ; une dispersion comme 76 ± 24 % ne garde que sa moyenne. La voie intraveineuse est exclue, valant 100 % par définition.",
   "drug.bioavailabilityShort": "Biodisponibilité :",
+  "drug.bioavailabilityFrame": "une source donne la valeur F elle-même sans nommer de voie ; sa page ne nomme aucune autre voie extravasculaire, donc la voie est déduite",
   "drug.occupancy": "Occupation des cibles cérébrales",
   "drug.occupancySub": "Quelle part de chaque cible une dose occupe dans le cerveau humain vivant (TEP / TEMP)",
   "drug.occupancyHint": "Lu dans les résumés d'études TEP / TEMP chez l'humain (Europe PMC), chaque ligne citant sa phrase : la dose (DE50) ou la concentration plasmatique (CE50) occupant la moitié de la cible, ou la part occupée à une dose. Chaque étude mesure ses propres patients, sa caméra et son radioligand, donc deux études d'un même médicament peuvent diverger ; un chiffre après dose unique n'est pas à l'équilibre.",

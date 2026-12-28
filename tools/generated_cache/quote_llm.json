@@ -5469,6 +5469,9 @@
 "drug:ramelteon/enzymes[cyp1a2:substrate]": "opus",
 "drug:ramelteon/enzymes[cyp1a2:substrate]/strength": "opus"
 },
+"q_48b1e9306d55": {
+"drug:nefopam/bioavailability[oral]": "mistral-5-flash"
+},
 "q_48b75d6791ec": {
 "drug:haloperidol/workup[ecg:before]": "opus"
 },
@@ -17187,6 +17190,9 @@
 },
 "q_e1b4aca67084": {
 "drug:clorazepate/food_interactions[alcohol_avoid]": "opus"
+},
+"q_e1c117999991": {
+"drug:tianeptine/bioavailability[oral]": "mistral-5-flash"
 },
 "q_e1c3a127d573": {
 "drug:baclofen/bindings[gaba_b:agonist]": "sonnet"

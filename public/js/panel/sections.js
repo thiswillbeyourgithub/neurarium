@@ -449,9 +449,11 @@ export function makeSections(P) {
     section: "excretion", host, nodesOf: field("excretion"),
     groups: (ns) => groupExcretion(ns, data.meta.excretionAspects), name: formatValue,
   });
-  // "Bioavailability": one row per administration route ("Oral: 76.1%").
+  // "Bioavailability": one row per administration route ("Oral: 76.1%"), a route inferred
+  // off the page rather than read in the sentence noted on its row.
   const appendBioavailability = (drug, host) => drugNodeSection(drug, {
     section: "bioavailability", host, nodesOf: field("bioavailability"), name: formatBioavailability,
+    note: (n) => (n.routeFrame ? t("drug.bioavailabilityFrame") : null),
   });
   // "Brain target occupancy": one human PET / SPECT figure per row, grouped by target.
   const appendOccupancy = (drug, host) => drugNodeSection(drug, {

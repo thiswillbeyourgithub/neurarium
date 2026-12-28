@@ -1718,6 +1718,21 @@
     ]
    }
   ],
+  "nefopam": [
+   {
+    "percent": 36,
+    "route": "oral",
+    "route_frame": "oral",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "12787260",
+      "provenance": "verified",
+      "quote": "The F value (bioavailability) of the parent drug was 0.36+/-0.13."
+     }
+    ]
+   }
+  ],
   "nicotine": [
    {
     "percent": 80,
@@ -2358,12 +2373,19 @@
    {
     "percent": 99,
     "route": "oral",
+    "route_frame": "oral",
     "sources": [
      {
       "corpus": "papers",
       "page": "zheng2014",
       "provenance": "verified",
       "quote": "The mean bioavailability and elimination half-life for oral tianeptine 12.5 mg tablet was reported to be 99% and 2.5 hours in healthy volunteers [17, 18]."
+     },
+     {
+      "corpus": "europepmc",
+      "page": "3180120",
+      "provenance": "verified",
+      "quote": "Absolute bioavailability is 99 +/- 29%."
      }
     ]
    }

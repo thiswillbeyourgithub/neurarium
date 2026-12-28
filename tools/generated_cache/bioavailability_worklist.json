@@ -2128,6 +2128,16 @@
      "oral"
     ],
     "qid": "f5f2e092"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "12787260",
+    "line": "The F value (bioavailability) of the parent drug was 0.36+/-0.13.",
+    "named": [
+     "oral"
+    ],
+    "route_frame": "oral",
+    "qid": "833f988a"
    }
   ]
  },
@@ -2967,6 +2977,16 @@
     ],
     "pdf_page": 2,
     "qid": "ea44250e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "3180120",
+    "line": "Absolute bioavailability is 99 +/- 29%.",
+    "named": [
+     "oral"
+    ],
+    "route_frame": "oral",
+    "qid": "cf661b97"
    }
   ]
  },

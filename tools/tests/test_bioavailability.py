@@ -65,6 +65,19 @@ class FigureGateTest(unittest.TestCase):
         self.assertIn("not written", self.err("The oral bioavailability (F) was 0.76.",
                                               percent=7.6))
 
+    def test_small_bare_number_reads_one_way_only(self):
+        # A bare figure at most one is a fraction: it backs its percent, never itself.
+        line = "The F value (bioavailability) of the parent drug was 0.36+/-0.13."
+        self.assertIsNone(B.node_error({"route": "oral", "percent": 36}, line, frame="oral"))
+        self.assertIn("not written", B.node_error({"route": "oral", "percent": 0.36}, line,
+                                                  frame="oral"))
+        # A %-signed figure is a percent: it never backs its hundredfold.
+        self.assertIsNone(self.err("The oral bioavailability was 0.5%.", percent=0.5))
+        self.assertIn("not written", self.err("The oral bioavailability was 0.5%.",
+                                              percent=50))
+        # A spread's % sign is stripped with the spread, so 24 backs nothing.
+        self.assertEqual(B.percent_figures(LINE0), set())
+
     def test_quote_must_name_bioavailability_and_route(self):
         self.assertIn("bioavailability", self.err("About 76.1% is absorbed orally.",
                                                   percent=76.1))
@@ -335,6 +348,139 @@ class HeaderRouteTest(unittest.TestCase):
                     and f" of drug {name} is " in c]
             self.assertTrue(mine, name)
             self.assertTrue(all(any(repr(h) in c for h in headers) for c in mine), mine)
+
+
+class FrameRouteTest(unittest.TestCase):
+    """A route-less F-value line takes the route its single-study page names alone."""
+    PAGE = ("# Comparative pharmacokinetics of intravenous and oral nefopam.\n"
+            "pmid: 12787260\n\n"
+            "Twenty-four healthy men received 20 mg nefopam orally or intravenously.\n"
+            "The F value (bioavailability) of the parent drug was 0.36+/-0.13.\n"
+            "Assuming 100 per cent bioavailability, clearance was estimated.\n"
+            "The oral bioavailability (F) was 0.76 in a second study.\n")
+    F_LINE = "The F value (bioavailability) of the parent drug was 0.36+/-0.13."
+    CAND = {"corpus": "europepmc", "page": "12787260", "line": F_LINE,
+            "named": ["oral"], "route_frame": "oral"}
+
+    def test_page_frame(self):
+        self.assertEqual(F.page_frame("given orally once\n"),
+                         "oral")
+        # Intravenous is outside bioavailability.ROUTES, so oral+IV still frames oral.
+        self.assertEqual(F.page_frame("given orally or intravenously\n"), "oral")
+        self.assertIsNone(F.page_frame("given orally or rectally\n"))
+        self.assertIsNone(F.page_frame("given intravenously\n"))
+        self.assertIsNone(F.page_frame(""))
+
+    def test_definitional(self):
+        self.assertTrue(B.definitional(self.F_LINE))
+        self.assertTrue(B.definitional("Absolute bioavailability is 99 +/- 29%."))
+        self.assertFalse(B.definitional(
+            "Assuming 100 per cent bioavailability, clearance was estimated."))
+        self.assertFalse(B.definitional("The f value was 0.36."))
+
+    def test_frame_candidates(self):
+        # Only the F-value line: the assumption is not definitional, the route-naming
+        # line is left to the plain scan, the methods line names no bioavailability.
+        self.assertEqual(F.frame_candidates(self.PAGE, "12787260"), [self.CAND])
+        # A page naming two extravascular routes frames nothing.
+        two = self.PAGE + "The rectal bioavailability was also measured.\n"
+        self.assertEqual(F.frame_candidates(two, "12787260"), [])
+
+    def test_node_error_frame_path(self):
+        # The frame supplies the route the line does not name.
+        self.assertIsNone(B.node_error({"route": "oral", "percent": 36}, self.F_LINE,
+                                       frame="oral"))
+        self.assertIn("does not name the oral route",
+                      B.node_error({"route": "oral", "percent": 36}, self.F_LINE))
+        self.assertIn("attests rectal",
+                      B.node_error({"route": "oral", "percent": 36}, self.F_LINE,
+                                   frame="rectal"))
+        self.assertIn("not an F-value",
+                      B.node_error({"route": "oral", "percent": 100},
+                                   "Assuming 100 per cent bioavailability, clearance "
+                                   "was estimated.", frame="oral"))
+        # The fraction still backs only its percent.
+        self.assertIn("not written", B.node_error({"route": "oral", "percent": 0.36},
+                                                  self.F_LINE, frame="oral"))
+
+    def test_claim_en_states_the_inference(self):
+        claim = B.claim_en({"route": "oral", "percent": 36, "route_frame": "oral"},
+                           "Nefopam")
+        self.assertIn("names no route", claim)
+        self.assertIn("only extravascular route", claim)
+        plain = B.claim_en({"route": "oral", "percent": 36}, "Nefopam")
+        self.assertNotIn("names no route", plain)
+
+    def gate(self, pick, page_text, cand=None):
+        cand = {"index": 0, **(cand or self.CAND)}
+        offered = {"nefopam": {"name": "Nefopam", "candidates": [cand]}}
+        judged = {"nefopam": [fill(dict(pick), [cand])]}
+        with mock.patch.object(A, "read_page_file", lambda _path: page_text):
+            return A.gate(judged, offered, {"nefopam"}, FakePages(page_text))
+
+    def test_applier_stores_the_frame(self):
+        out, rej = self.gate({"index": 0, "route": "oral", "percent": 36}, self.PAGE)
+        self.assertEqual(rej, [])
+        node = out["nefopam"][0]
+        self.assertEqual(node["route"], "oral")
+        self.assertEqual(node["percent"], 36)
+        self.assertEqual(node["route_frame"], "oral")
+        self.assertNotIn("route_sources", node)
+        self.assertEqual(node["sources"], [{"corpus": "europepmc", "page": "12787260",
+                                            "quote": self.F_LINE,
+                                            "provenance": "verified"}])
+
+    def test_applier_rereads_the_frame(self):
+        # The page came to name a second extravascular route: the offered frame is stale.
+        two = self.PAGE + "The rectal bioavailability was also measured.\n"
+        out, rej = self.gate({"index": 0, "route": "oral", "percent": 36}, two)
+        self.assertEqual(out, {})
+        self.assertIn("not the page's frame", rej[0])
+        # A foreign corpus cannot use the frame path at all.
+        foreign = dict(self.CAND, corpus="papers", page="yonemura1998")
+        out, rej = self.gate({"index": 0, "route": "oral", "percent": 36}, self.PAGE,
+                             foreign)
+        self.assertEqual(out, {})
+        self.assertIn("europepmc", rej[0])
+
+    def test_generator_emits_and_validates_route_frame(self):
+        src = [{"corpus": "europepmc", "page": "12787260", "quote": self.F_LINE,
+                "provenance": "verified"}]
+        run = lambda row: B.drug_bioavailability("nefopam", _quote_sources,
+                                                 {"drugs": {"nefopam": [row]}})
+        row = run({"route": "oral", "percent": 36, "route_frame": "oral", "sources": src})
+        self.assertEqual(row["bioavailability"][0]["route_frame"], "oral")
+        for bad in ({"route": "oral", "percent": 36, "sources": src},
+                    {"route": "oral", "percent": 36, "route_frame": "rectal",
+                     "sources": src},
+                    {"route": "oral", "percent": 0.36, "route_frame": "oral",
+                     "sources": src}):
+            with self.assertRaises(ValueError):
+                run(bad)
+
+    def test_generator_mixed_header_and_frame_sources(self):
+        # One node can merge a header-routed label line and a frame-routed study line:
+        # each source is validated against its own route attestation, so the frame is
+        # never forced onto the header-routed source (not an F-value line).
+        fr_line = "La biodisponibilité est de 36 %."
+        src = [{"corpus": "bdpm", "page": "67348996", "quote": fr_line,
+                "provenance": "verified"},
+               {"corpus": "europepmc", "page": "12787260", "quote": self.F_LINE,
+                "provenance": "verified"}]
+        hdr = [{"corpus": "bdpm", "page": "67348996", "quote": "route: orale",
+                "provenance": "verified", "extraction": "code"}]
+        row = B.drug_bioavailability("x", _quote_sources, {"drugs": {"x": [
+            {"route": "oral", "percent": 36, "route_frame": "oral",
+             "sources": src, "route_sources": hdr}]}})
+        self.assertEqual(row["bioavailability"][0]["route_frame"], "oral")
+        self.assertEqual(len(row["bioavailability"][0]["sources"]), 2)
+
+
+class DoctestTest(unittest.TestCase):
+    def test_module_doctests(self):
+        import doctest
+        self.assertEqual(doctest.testmod(B).failed, 0)
+        self.assertEqual(doctest.testmod(F).failed, 0)
 
 
 if __name__ == "__main__":
