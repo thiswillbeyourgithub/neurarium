@@ -50,8 +50,10 @@ DEFAULT_PROVENANCE = "llm"
 # Order is weakest first: a stronger model's doubt demotes a weaker one's stamp, a
 # weaker one's doubt only escalates to a dispute. mistral-5-flash sits just below
 # sonnet: the two are the accepted judging tier, and existing sonnet/opus stamps keep
-# their authority over a mistral doubt.
-SOURCING_LLMS: tuple[str, ...] = ("haiku", "mistral-5-flash", "sonnet", "opus")
+# their authority over a mistral doubt. mistral-large-4 sits between flash and sonnet:
+# the vision-capable judge (flash is text-only) image-transcribed quotes need, still
+# below sonnet so its doubt never demotes a sonnet stamp.
+SOURCING_LLMS: tuple[str, ...] = ("haiku", "mistral-5-flash", "mistral-large-4", "sonnet", "opus")
 
 # How a quote came to be on the page it is cited from, and what checked it on the way.
 # The grade above says how well a claim is backed; this says by what *mechanism*, which

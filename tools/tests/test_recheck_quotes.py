@@ -405,19 +405,10 @@ class SiteKeyedJudgeTest(unittest.TestCase):
             self.assertNotIn('"_extraction"', text, name)
 
 
-class SecondReadTest(unittest.TestCase):
-    """A second, weaker model reading a quote can corroborate it or dispute it, never
-    silently demote it.
-
-    The user's rule is that no LLM-picked quote ships unjudged by Sonnet or better, and
-    the corollary is that a quote Opus already confirmed does not become *less* trusted
-    because Sonnet read it too. So a confirming second pass keeps the stronger stamp, and
-    a contradicting one parks the quote in ``quote_recheck_disputed.json`` until the
-    stronger model is asked again.
-    """
+class _ApplyHelper:
+    """Run ``apply`` over one quote stamped ``prior``, returning the three caches."""
 
     def _apply(self, tmp, prior, verdict, llm):
-        """Run ``apply`` over one quote stamped ``prior``, returning the three caches."""
         qid = next(q["id"] for q in R._jsonl("quotes.jsonl"))
         cache, batches = Path(tmp) / "cache", Path(tmp) / "batches"
         cache.mkdir(), batches.mkdir()
@@ -441,6 +432,18 @@ class SecondReadTest(unittest.TestCase):
         stamps = {q: v.get("*") for q, v in read("quote_llm.json").items()}
         return qid, stamps, read("quote_recheck_flagged.json"), \
             read("quote_recheck_disputed.json")
+
+
+class SecondReadTest(_ApplyHelper, unittest.TestCase):
+    """A second, weaker model reading a quote can corroborate it or dispute it, never
+    silently demote it.
+
+    The user's rule is that no LLM-picked quote ships unjudged by Sonnet or better, and
+    the corollary is that a quote Opus already confirmed does not become *less* trusted
+    because Sonnet read it too. So a confirming second pass keeps the stronger stamp, and
+    a contradicting one parks the quote in ``quote_recheck_disputed.json`` until the
+    stronger model is asked again.
+    """
 
     def test_a_weaker_confirming_read_keeps_the_stronger_stamp(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -473,6 +476,38 @@ class SecondReadTest(unittest.TestCase):
                 tmp, "haiku", {"present": True, "supports": True}, "sonnet")
         self.assertEqual(stamped.get(qid), "sonnet")
 
+
+class VisionJudgeTest(_ApplyHelper, unittest.TestCase):
+    """mistral-large-4, the vision-capable judge image-transcribed quotes need.
+
+    It joins SOURCING_LLMS between mistral-5-flash (text-only) and sonnet: strong
+    enough to settle a flash stamp, never strong enough to demote a sonnet one.
+    """
+
+    def test_ranked_between_flash_and_sonnet(self):
+        rank = R.LLM_RANK
+        self.assertIn("mistral-large-4", rank)
+        self.assertLess(rank["mistral-5-flash"], rank["mistral-large-4"])
+        self.assertLess(rank["mistral-large-4"], rank["sonnet"])
+
+    def test_a_confirming_vision_read_upgrades_a_flash_stamp(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            qid, stamped, flagged, disputed = self._apply(
+                tmp, "mistral-5-flash", {"present": True, "supports": True},
+                "mistral-large-4")
+        self.assertEqual(stamped.get(qid), "mistral-large-4")
+        self.assertEqual(flagged, [])
+        self.assertEqual(disputed, [])
+
+    def test_a_vision_doubt_disputes_rather_than_demotes_a_sonnet_stamp(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            qid, stamped, flagged, disputed = self._apply(
+                tmp, "sonnet", {"present": True, "supports": False, "note": "no"},
+                "mistral-large-4")
+        self.assertEqual(stamped.get(qid), "sonnet")
+        self.assertEqual(flagged, [])
+        self.assertEqual([d["qid"] for d in disputed], [qid])
+        self.assertEqual(disputed[0]["doubted_by"], "mistral-large-4")
 
 
 class DoubtsAlreadyRecordedTest(unittest.TestCase):

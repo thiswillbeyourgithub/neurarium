@@ -775,7 +775,7 @@ there is no node-level catch-all `sources` block.
   string. Written last by `write_artifacts` from the externalize pass (see docs/I18N.md).
 - `quotes.jsonl` — the deduplicated source-quote side table, one quote node per line sorted by
   `id` (a `q_<12 hex>` content hash): `id`, `corpus`, `page`, `quote`, optional `species`, optional
-  `llm` (the model that extracted+judged the quote, `haiku`/`sonnet`/`opus`; absent = unknown),
+  `llm` (the model that extracted+judged the quote, `haiku`/`mistral-5-flash`/`mistral-large-4`/`sonnet`/`opus`; absent = unknown),
   optional `heading` (the trail of book headings the passage sits under, outermost first, derived
   by `fetch/fetch_quote_headers.py`; only the levels it could resolve are present). Every
   node's quote-bearing source references one by `quote_id`; the viewer + `check_data.py` rehydrate
