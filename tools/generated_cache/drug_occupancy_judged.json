@@ -413,8 +413,8 @@
    "dose": 50,
    "dose_unit": "mg",
    "species": "monkey",
-   "species_index": 15,
-   "species_qid": "d6eb82ca"
+   "species_index": 9,
+   "species_qid": "8f11a6e2"
   },
   {
    "index": 12,
@@ -426,8 +426,8 @@
    "dose": 24.9,
    "dose_unit": "mg",
    "species": "monkey",
-   "species_index": 15,
-   "species_qid": "d6eb82ca"
+   "species_index": 9,
+   "species_qid": "8f11a6e2"
   },
   {
    "index": 12,
@@ -439,8 +439,8 @@
    "dose": 12.4,
    "dose_unit": "mg",
    "species": "monkey",
-   "species_index": 15,
-   "species_qid": "d6eb82ca"
+   "species_index": 9,
+   "species_qid": "8f11a6e2"
   },
   {
    "index": 12,
@@ -452,8 +452,8 @@
    "dose": 5.0,
    "dose_unit": "mg",
    "species": "monkey",
-   "species_index": 15,
-   "species_qid": "d6eb82ca"
+   "species_index": 9,
+   "species_qid": "8f11a6e2"
   }
  ],
  "diphenhydramine": [],

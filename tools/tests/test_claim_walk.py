@@ -126,6 +126,7 @@ class OccupancySpeciesClaimTest(unittest.TestCase):
         claim = text.split(" | ", 1)[1]
         self.assertNotIn("66.9", claim, "the figures claim does not ride the attestation")
         self.assertNotIn("estimated to occupy", claim)
+        self.assertNotIn("PET", claim, "the claim asserts only what an attestation quote can state")
         self.assertEqual(kinds.get(self.QSP), "drug_occupancy")
 
 

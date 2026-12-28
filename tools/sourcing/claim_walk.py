@@ -428,7 +428,7 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
                 add(q, claim, CS.site("drug", d["id"], key))
             for q in _qids(x.get("species_sources", [])):
                 add(q, f"This occupancy figure is marked "
-                       f"{x['species'].replace('_', ' ')}: its PET / SPECT data come from "
+                       f"{x['species'].replace('_', ' ')}: the data behind it come from "
                        f"that species rather than from humans.",
                     CS.site("drug", d["id"], key + "/species"))
         kind["now"] = "drug_dose_units"
