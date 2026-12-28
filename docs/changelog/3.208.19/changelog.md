@@ -1,0 +1,6 @@
+# 3.208.19 (2026-12-27)
+
+## Fixed
+
+- Sourcing tooling: the demotion tool now lists the hand-authored citations a demoted quote still stands on. A whole-quote rejection used to remove every machine-writable citation silently while ones living in hand-authored Python (the Kandel registries, the CONTRADICTIONS table, METABOLITE_ENZYME_QUOTES) kept their green pill; the run now names those emitted sites for a hand edit, and excludes the ones that regenerate away on their own (a projection facet or an enzyme row's /strength whose parent was demoted) (bc192933)
+  fr: Outillage de sourcing : l'outil de rétrogradation liste désormais les citations rédigées à la main qu'une citation rétrogradée occupe encore. Un rejet portant sur la citation entière retirait silencieusement toutes les citations modifiables par machine tandis que celles vivant dans du Python rédigé à la main (les registres Kandel, la table CONTRADICTIONS, METABOLITE_ENZYME_QUOTES) gardaient leur pastille verte ; la passe nomme désormais ces sites émis pour une édition manuelle, et exclut ceux qui disparaissent d'eux-mêmes à la régénération (une facette de projection ou le /strength d'une ligne d'enzyme dont le parent a été rétrogradé) (bc192933)

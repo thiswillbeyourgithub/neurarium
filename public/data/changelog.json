@@ -1,6 +1,19 @@
 {
   "versions": [
     {
+      "version": "3.208.19",
+      "date": "2026-12-27",
+      "entries": [
+        {
+          "category": "fixed",
+          "text": "Sourcing tooling: the demotion tool now lists the hand-authored citations a demoted quote still stands on. A whole-quote rejection used to remove every machine-writable citation silently while ones living in hand-authored Python (the Kandel registries, the CONTRADICTIONS table, METABOLITE_ENZYME_QUOTES) kept their green pill; the run now names those emitted sites for a hand edit, and excludes the ones that regenerate away on their own (a projection facet or an enzyme row's /strength whose parent was demoted)",
+          "commits": [
+            "bc192933"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.18",
       "date": "2026-12-27",
       "entries": [
