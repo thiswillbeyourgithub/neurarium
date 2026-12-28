@@ -9,7 +9,7 @@ TOOLS = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(TOOLS))
 
 from data_generators.quotes.animal_evidence import apply_animal_evidence  # noqa: E402
-from lib.species import SPECIES, species_key  # noqa: E402
+from lib.species import SPECIES, names, species_key  # noqa: E402
 
 ROOT = TOOLS.parent
 
@@ -41,6 +41,35 @@ class SpeciesKeyTest(unittest.TestCase):
                        for lang in ("en", "fr"))
         for key in SPECIES:
             self.assertEqual(i18n.count(f'"species.{key}":'), 2, key)
+
+
+class SpeciesNamesTest(unittest.TestCase):
+    """``names`` asks after ONE species inside a sentence (an attestation quote names
+    it among other words), where ``species_key`` folds a whole label."""
+
+    def test_word_rules_inside_a_sentence(self):
+        self.assertTrue(names("monkey", "data come from non-human primates rather than humans"))
+        self.assertTrue(names("monkey", "a study conducted in baboons, with dosages converted"))
+        self.assertTrue(names("monkey", "PET scanning using [11C]flumazenil in monkeys"))
+        self.assertTrue(names("guinea_pig", "Guinea pigs were anaesthetised"))
+        self.assertTrue(names("rat", "Rats, Wistar, were used"))
+
+    def test_exact_labels_inside_a_sentence(self):
+        self.assertTrue(names("monkey", "Papio anubis baboons"))
+        self.assertTrue(names("human", "in humans and in Macaca mulatta"))
+
+    def test_absent_species_and_unknown_keys(self):
+        self.assertFalse(names("monkey", "PET scanning in healthy human volunteers"))
+        self.assertFalse(names("rat", "data come from non-human primates"))
+        self.assertFalse(names("monkey", None))
+        self.assertFalse(names("monkey", ""))
+        self.assertFalse(names("dragon", "monkeys were used"))
+
+    def test_not_exclusive(self):
+        # A sentence can name several species (a denial names the one it refuses);
+        # names() answers per species, it does not fold the sentence to one key.
+        self.assertTrue(names("human", "non-human primates rather than humans"))
+        self.assertTrue(names("monkey", "non-human primates rather than humans"))
 
 
 class AnimalEvidenceTest(unittest.TestCase):

@@ -13,7 +13,9 @@ Four corpora say which species a fact was measured in, each in its own spelling:
 :func:`species_key` folds any of those to one key of :data:`SPECIES` (or ``None`` when the
 label is not a species we can name), so the derived ``animal_evidence`` flag
 (``data_generators/quotes/uncertainty.py``) asks one question of every corpus: is any of a
-claim's evidence human or primate? The viewer labels a key through ``species.<key>`` in
+claim's evidence human or primate? :func:`names` asks the inverse question of a sentence:
+does it name one given species (an occupancy node's ``species_sources`` attest its
+``species`` marker with it). The viewer labels a key through ``species.<key>`` in
 ``js/i18n/<lang>.js``, so a key added here needs both catalogue strings.
 
 Built with the help of Claude Code.
@@ -50,7 +52,7 @@ _LABELS: dict[str, str] = {
 }
 _WORDS: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"\bhumans?\b"), "human"),
-    (re.compile(r"\bmacaca\b|\bmonkeys?\b|\bmacaques?\b"), "monkey"),
+    (re.compile(r"\bmacaca\b|\bmonkeys?\b|\bmacaques?\b|\bprimates?\b|\bbaboons?\b"), "monkey"),
     (re.compile(r"\brats?\b"), "rat"),
     (re.compile(r"\bmouse\b|\bmice\b"), "mouse"),
     (re.compile(r"\bguinea pigs?\b"), "guinea_pig"),
@@ -79,6 +81,22 @@ def species_key(label: str | None) -> str | None:
         if pattern.search(folded):
             return key
     return None
+
+
+def names(key: str, text: str | None) -> bool:
+    """Whether ``text`` names the species ``key``: one of its exact labels or word rules
+    appears in it. Where :func:`species_key` folds a whole label to one key, this asks
+    after one species inside a sentence, so an attestation quote can be checked for the
+    species it names (a denial names the species it refuses, so the answer is per
+    species, never exclusive)."""
+    folded = " ".join(str(text or "").lower().split())
+    if not folded or key not in SPECIES:
+        return False
+    for label, k in _LABELS.items():
+        if k == key and re.search(r"(?<![a-z0-9])" + re.escape(label) + r"(?![a-z0-9])",
+                                  folded):
+            return True
+    return any(k == key and pattern.search(folded) for pattern, k in _WORDS)
 
 
 def is_primate(key: str) -> bool:
