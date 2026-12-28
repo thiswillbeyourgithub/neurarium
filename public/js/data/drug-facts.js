@@ -193,6 +193,8 @@ export function resolveDrugFacts(d, v) {
   }));
   // PET / SPECT target occupancy (kind drug_occupancy, BETA): one node per (target,
   // measure, figures), rendered by js/occupancy.js + panel/sections.js appendOccupancy.
+  // A `species` marker says the figure's data come from that species, not humans; its
+  // attestation (species_sources) is cited beside the figure's own sources.
   d.occupancy = (d.occupancy || []).map((x) => {
     const tgt = (drugTargets || {})[x.target];
     return {
@@ -202,7 +204,8 @@ export function resolveDrugFacts(d, v) {
       dose: x.dose ?? null, doseUnit: x.dose_unit || null,
       regimen: x.regimen || null,
       regimenLabel: x.regimen ? occupancyRegimens[x.regimen] || x.regimen : null,
-      sources: mapSources(x.sources),
+      species: x.species || null,
+      sources: mapSources([...(x.sources || []), ...(x.species_sources || [])]),
       provenance: strongestGrade(x.sources),
       uncertainty: mapUncertainty(x.uncertainty),
     };

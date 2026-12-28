@@ -72,6 +72,10 @@ export function measuredEd50(nodes, target) {
   const logs = [];
   for (const n of nodes || []) {
     if (n.target !== target) continue;
+    // A non-human species marker means the figure was not measured in humans
+    // (a modelled primate curve), so it never anchors tier A; the visitor can
+    // still anchor tier B themselves.
+    if (n.species && n.species !== "human") continue;
     const v = n.valueMax != null ? (n.value + n.valueMax) / 2 : n.value;
     let e = null;
     if (n.measure === "ed50" && n.unit === "mg") e = v;

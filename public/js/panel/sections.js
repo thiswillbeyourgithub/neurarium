@@ -9,6 +9,7 @@ import { formatConditions, groupWorkup } from "../workup.js";
 import { formatValue, groupExcretion } from "../excretion.js";
 import { formatBioavailability } from "../bioavailability.js";
 import { formatOccupancy, groupOccupancy } from "../occupancy.js";
+import { speciesLabel } from "./pills.js";
 import { formatEquivalent, formatStrength } from "../diazepam-equivalents.js";
 import { formatDoseUnit, formatProducts, groupDoseUnits } from "../dose-units.js";
 import { groupByVariant, variantsForDrug } from "../receptor-variants.js";
@@ -455,10 +456,13 @@ export function makeSections(P) {
     section: "bioavailability", host, nodesOf: field("bioavailability"), name: formatBioavailability,
     note: (n) => (n.routeFrame ? t("drug.bioavailabilityFrame") : null),
   });
-  // "Brain target occupancy": one human PET / SPECT figure per row, grouped by target.
+  // "Brain target occupancy": one PET / SPECT figure per row, grouped by target; a
+  // species-marked row notes the species its data come from, not measured in humans.
   const appendOccupancy = (drug, host) => drugNodeSection(drug, {
     section: "occupancy", host, nodesOf: field("occupancy"), groups: groupOccupancy,
     name: (n) => formatOccupancy(n, t("drug.occupancyAtDose")),
+    note: (n) => (n.species && n.species !== "human"
+      ? t("drug.occupancySpecies", { species: speciesLabel(n.species) }) : null),
   });
   // "Diazepam-equivalent dose": the dose each published table puts level with its own
   // reference dose of diazepam ("0.5 mg = 10 mg diazepam"), the comparable strength per

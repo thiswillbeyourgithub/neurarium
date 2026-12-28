@@ -12,6 +12,7 @@ import { formatWorkup } from "../workup.js";
 import { formatExcretion } from "../excretion.js";
 import { formatBioavailability } from "../bioavailability.js";
 import { formatOccupancy } from "../occupancy.js";
+import { speciesLabel } from "../panel/pills.js";
 import { formatDoseUnit } from "../dose-units.js";
 import { formatEquivalent, formatStrength } from "../diazepam-equivalents.js";
 import { transmitterVars } from "../release-modulation.js";
@@ -378,8 +379,10 @@ export function collectNodes(data, deps, opts = {}) {
         `${t("drug.bioavailabilityShort")} ${formatBioavailability(n)}`, n.provenance, go, n);
     }
     for (const n of d.occupancy || []) {
+      const species = n.species && n.species !== "human"
+        ? ` (${t("drug.occupancySpecies", { species: speciesLabel(n.species) })})` : "";
       push("drug_occupancy", d.name,
-        `${t("drug.occupancyShort")} ${n.targetName}, ${formatOccupancy(n, t("drug.occupancyAtDose"))}`,
+        `${t("drug.occupancyShort")} ${n.targetName}, ${formatOccupancy(n, t("drug.occupancyAtDose"))}${species}`,
         n.provenance, go, n);
     }
     for (const n of d.diazepamEquivalent || []) {

@@ -11,6 +11,16 @@ import { withFetched } from "../data.js";
 
 const { t } = window.__I18N__;
 
+// A species label: a corpus's own spelling ("Rat") or a tools/species.py key
+// ("guinea_pig", what an animal_evidence bullet carries), via `species.<key>`;
+// an unknown value passes through unchanged. Module-level so the panel sections
+// and the node browser share it instead of re-folding keys themselves.
+export function speciesLabel(s) {
+  const key = `species.${String(s || "").toLowerCase().replace(/ /g, "_")}`;
+  const label = t(key);
+  return label === key ? (s || "") : label;
+}
+
 export function makePills(P) {
   const {
     data, el, sourcingModal,
@@ -200,13 +210,8 @@ export function makePills(P) {
 
   // Localized species name for an assay/expression source (Human/Rat/Mouse/Monkey,
   // as stored in the data); an unknown value passes through unchanged.
-  // A species label: a corpus's own spelling ("Rat") or a tools/species.py key
-  // ("guinea_pig", what an animal_evidence bullet carries), via `species.<key>`.
-  const speciesLabel = (s) => {
-    const key = `species.${String(s || "").toLowerCase().replace(/ /g, "_")}`;
-    const label = t(key);
-    return label === key ? (s || "") : label;
-  };
+  // (The folder itself is the module-level `speciesLabel`, exported for the panel
+  // sections and the node browser.)
 
   // A bullet's slot args as the sentence shows them: a species list is localized.
   const uncertaintyArgs = (args) => (args && Array.isArray(args.species)

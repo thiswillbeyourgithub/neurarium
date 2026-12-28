@@ -48,6 +48,23 @@ test("bestTarget picks the target with the most usable figures", () => {
   assert.equal(bestTarget([n("d2", "ec50")]), null);
 });
 
+test("measuredEd50 skips figures whose data come from a non-human species", () => {
+  // A modelled monkey figure (diazepam's dose-occupancy curve) is not a measured
+  // human PET / SPECT figure, so it must not light up tier A on its own.
+  const monkey = { target: "gaba_a", measure: "at_dose", value: 66.9, valueMax: null,
+    unit: "%", dose: 50, doseUnit: "mg", species: "monkey" };
+  const human = { target: "gaba_a", measure: "at_dose", value: 50, valueMax: null,
+    unit: "%", dose: 10, doseUnit: "mg", species: "human" };
+  const unmarked = { target: "gaba_a", measure: "at_dose", value: 50, valueMax: null,
+    unit: "%", dose: 10, doseUnit: "mg" };
+  assert.equal(measuredEd50([monkey], "gaba_a"), null);
+  assert.equal(bestTarget([monkey]), null);
+  close(measuredEd50([monkey, human], "gaba_a").ed50, 10);   // human anchor only: 50% at 10 mg
+  assert.equal(measuredEd50([monkey, human], "gaba_a").used.length, 1);
+  assert.equal(bestTarget([monkey, human]), "gaba_a");
+  close(measuredEd50([unmarked], "gaba_a").ed50, 10);          // unmarked still counts
+});
+
 test("occupancyTargets removes equal occupancy shares, last jump to zero included", () => {
   const t = occupancyTargets(60, 7.9, 7);
   const p0 = occupancy(60, 7.9);
