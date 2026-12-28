@@ -423,8 +423,14 @@ def reconstruct_claims(quotes, data=None, on_cite=None, site_kinds=None):
         kind["now"] = "drug_occupancy"
         for x in d.get("occupancy", []):
             claim = OCC.claim_en(x, nm, target_names.get(x["target"], x["target"]))
+            key = f"occupancy[{OCC.node_key(x)}]"
             for q in _qids(x.get("sources", [])):
-                add(q, claim, CS.site("drug", d["id"], f"occupancy[{OCC.node_key(x)}]"))
+                add(q, claim, CS.site("drug", d["id"], key))
+            for q in _qids(x.get("species_sources", [])):
+                add(q, f"This occupancy figure is marked "
+                       f"{x['species'].replace('_', ' ')}: its PET / SPECT data come from "
+                       f"that species rather than from humans.",
+                    CS.site("drug", d["id"], key + "/species"))
         kind["now"] = "drug_dose_units"
         for x in d.get("dose_units", []):
             claim = DU.claim_en(x, nm)

@@ -85,6 +85,10 @@ def iter_drug_sources(drug):
     for oi, x in enumerate(drug.get("occupancy", []) or []):
         yield from _listed(f"{did} occupancy[{oi}] sources", x.get("sources"), False,
                            "occupancy", x)
+        # The species attestation line ("... come from non-human primates rather than
+        # humans"), a full sentence naming the marker's species.
+        yield from _listed(f"{did} occupancy[{oi}] species_sources",
+                           x.get("species_sources"), False, "occupancy_species", x)
     # A dose unit's form line ("Forme pharmaceutique: comprimé") is short by design.
     for ui, x in enumerate(drug.get("dose_units", []) or []):
         yield from _listed(f"{did} dose_units[{ui}] sources", x.get("sources"), True,

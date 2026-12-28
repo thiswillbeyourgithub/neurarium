@@ -84,5 +84,50 @@ class AffinityOnlyBindingClaimTest(unittest.TestCase):
                       "the doubt must reach the judge as its own claim")
 
 
+class OccupancySpeciesClaimTest(unittest.TestCase):
+    """A species-marked occupancy node walks its attestation quote at its own
+    ``/species`` site, with the species claim, not the figures claim."""
+
+    QFIG = "q_test_occupancy_figures"
+    QSP = "q_test_occupancy_species"
+
+    def _walk(self):
+        data = CW.load_emitted()
+        quotes = {q["id"]: q for q in CW._jsonl("quotes.jsonl")}
+        quotes[self.QFIG] = {"id": self.QFIG, "corpus": "europepmc", "page": "42312333",
+                             "quote": "would entail 50 mg (66.9% occupancy)"}
+        quotes[self.QSP] = {"id": self.QSP, "corpus": "europepmc", "page": "42312333",
+                            "quote": "come from non-human primates rather than humans"}
+        drug = data["drugs"][0]
+        drug["occupancy"] = [{
+            "target": "gaba_a", "measure": "at_dose", "value": 66.9, "unit": "%",
+            "dose": 50, "dose_unit": "mg", "species": "monkey",
+            "sources": [{"quote_id": self.QFIG}],
+            "species_sources": [{"quote_id": self.QSP}],
+        }]
+        return CW.reconstruct_claims(quotes, data)
+
+    def test_figures_quote_gets_the_main_claim(self):
+        claims, kinds = self._walk()
+        text = " ".join(claims.get(self.QFIG) or [])
+        self.assertIn("occupancy[gaba_a:at_dose:66.9%@50mg:monkey]", text)
+        self.assertIn("is estimated to occupy 66.9%", text)
+        self.assertNotIn("living human brain", text)
+        self.assertEqual(kinds.get(self.QFIG), "drug_occupancy")
+
+    def test_attestation_quote_gets_its_own_species_site(self):
+        claims, kinds = self._walk()
+        mine = claims.get(self.QSP) or []
+        self.assertTrue(mine, "the species attestation produced no claim")
+        text = " ".join(mine)
+        self.assertIn("/species |", text)
+        self.assertIn("marked monkey", text)
+        self.assertIn("rather than from humans", text)
+        claim = text.split(" | ", 1)[1]
+        self.assertNotIn("66.9", claim, "the figures claim does not ride the attestation")
+        self.assertNotIn("estimated to occupy", claim)
+        self.assertEqual(kinds.get(self.QSP), "drug_occupancy")
+
+
 if __name__ == "__main__":
     unittest.main()
