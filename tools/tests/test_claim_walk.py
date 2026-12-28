@@ -29,13 +29,13 @@ QID = "q_test_affinity_only_ceiling"
 class AffinityOnlyBindingClaimTest(unittest.TestCase):
     """A ki-less affinity_only binding with sources must walk, not crash."""
 
-    def _walk_with_injected_binding(self, binding):
+    def _walk_with_injected_bindings(self, bindings):
         data = CW.load_emitted()
         quotes = {q["id"]: q for q in CW._jsonl("quotes.jsonl")}
         quotes[QID] = {"id": QID, "corpus": "papers", "page": "yonemura1998",
                        "quote": "Carpipramine Ach: Ki > 1300 nM (boldface)"}
         drug = data["drugs"][0]
-        drug["bindings"] = list(drug.get("bindings") or []) + [binding]
+        drug["bindings"] = list(drug.get("bindings") or []) + bindings
         return CW.reconstruct_claims(quotes, data)
 
     def test_ki_less_affinity_only_binding_reaches_the_judge_as_a_claim(self):
@@ -44,7 +44,7 @@ class AffinityOnlyBindingClaimTest(unittest.TestCase):
             "note": "Ki > 1300 nM (no displacement at the highest tested concentration)",
             "sources": [{"quote_id": QID}],
         }
-        claims, kinds = self._walk_with_injected_binding(binding)
+        claims, kinds = self._walk_with_injected_bindings([binding])
         mine = claims.get(QID) or []
         self.assertTrue(mine, "the quote produced no claim (KeyError on 'action'?)")
         text = " ".join(mine)
@@ -54,14 +54,26 @@ class AffinityOnlyBindingClaimTest(unittest.TestCase):
         self.assertEqual(kinds.get(QID), "drug_bindings")
 
     def test_directed_binding_claim_wording_is_unchanged(self):
-        binding = {
-            "target": "d2", "action": "antagonist",
+        # A directed binding next to an affinity-only sibling (the carpipramine
+        # shape): the walk must produce BOTH claims and the directed one keeps
+        # its wording. Pre-fix the loop read b['action'] on every sourced
+        # binding, so the affinity-only sibling crashed the walk with a
+        # KeyError; the old single-binding version of this test injected no
+        # such sibling and passed pre-fix without pinning anything.
+        directed = {"target": "d2", "action": "antagonist",
+                    "sources": [{"quote_id": QID}]}
+        affinity_only = {
+            "target": "muscarinic", "affinity_only": True, "tentative": True,
+            "note": "Ki > 1300 nM (no displacement at the highest tested concentration)",
             "sources": [{"quote_id": QID}],
         }
-        claims, _ = self._walk_with_injected_binding(binding)
+        claims, _ = self._walk_with_injected_bindings([directed, affinity_only])
         text = " ".join(claims.get(QID) or [])
         self.assertIn(" acts on target '", text)
         self.assertIn(" as antagonist", text)
+        self.assertIn("affinity-only record on target '", text,
+                      "the affinity-only sibling must walk beside the directed one")
+        self.assertIn("Muscarinic", text)
 
     def test_ki_only_binding_places_its_uncertainty_bullets(self):
         # An animal-evidence flag resting on the measured Ki cites the Ki's own
@@ -77,7 +89,7 @@ class AffinityOnlyBindingClaimTest(unittest.TestCase):
             "uncertainty": [{"kind": "animal_evidence", "args": {"species": ["rat"]},
                              "sources": [{"quote_id": QID, "pipeline": "page_llm"}]}],
         }
-        claims, _ = self._walk_with_injected_binding(binding)
+        claims, _ = self._walk_with_injected_bindings([binding])
         text = " ".join(claims.get(QID) or [])
         self.assertIn("/ki |", text, "the Ki claim itself")
         self.assertIn("/uncertainty[animal_evidence] |", text,

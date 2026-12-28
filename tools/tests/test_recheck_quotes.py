@@ -500,6 +500,13 @@ class VisionJudgeTest(_ApplyHelper, unittest.TestCase):
         self.assertEqual(disputed, [])
 
     def test_a_vision_doubt_disputes_rather_than_demotes_a_sonnet_stamp(self):
+        # The dispute outcome below holds only because mistral-large-4 is a
+        # RECOGNIZED judge ranked below sonnet: cmd_apply gives an unranked
+        # model rank -1 (LLM_RANK.get(llm, -1)), which would produce the same
+        # dispute by accident. Pin the rank inside the scenario; pre-fix this
+        # line raises KeyError, which is what makes the test prove the
+        # placement instead of passing on the unknown-model default.
+        self.assertLess(R.LLM_RANK["mistral-large-4"], R.LLM_RANK["sonnet"])
         with tempfile.TemporaryDirectory() as tmp:
             qid, stamped, flagged, disputed = self._apply(
                 tmp, "sonnet", {"present": True, "supports": False, "note": "no"},
