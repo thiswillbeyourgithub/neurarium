@@ -1,6 +1,40 @@
 {
   "versions": [
     {
+      "version": "3.208.20",
+      "date": "2026-12-28",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Pitolisant gains its first brain occupancy node: 84% H3 receptor occupancy 3 h after a single oral dose of 40 mg, measured by PET in six healthy participants",
+          "commits": [
+            "c1fc4438"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Nefopam's 3-8 h elimination half-life gains a second verified source: the Aymard 2003 study measured 5.1 h whether given orally or intravenously, inside the stored range",
+          "commits": [
+            "9daf247e"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The occupancy sourcing pass now also reads a stored paper's open-access full text, not just its abstract: the pitolisant PET study's figure set, split across abstract sentences, became pickable from one full-text line",
+          "commits": [
+            "52b454c3"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "The held-papers corpus registers the Kitakanto 1998 affinity-profile paper of 20 antipsychotics (Yonemura et al., DOI 10.2974/kmj.48.87), PDF held author-side",
+          "commits": [
+            "4c4569de"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.19",
       "date": "2026-12-27",
       "entries": [
