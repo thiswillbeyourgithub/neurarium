@@ -18982,6 +18982,9 @@
 "q_f852461d25c6": {
 "drug:nordazepam/excretion[route:renal]": "opus"
 },
+"q_f8647b5eda04": {
+"drug:nefopam/half_life": "mistral-5-flash"
+},
 "q_f869a311a4e5": {
 "drug:flupenthixol/nbn": "sonnet"
 },
