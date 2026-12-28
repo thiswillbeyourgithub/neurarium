@@ -181,6 +181,13 @@ PAPERS: dict[str, dict] = {
         "journal": "Journal of Pharmacology and Experimental Therapeutics 138(1):11-20, 1962",
         "doi": "10.1016/S0022-3565(25)26381-9", "pmid": "14034092",
         "drugs": ("iproniazid", "isocarboxazid")},
+    "yonemura1998": {
+        "title": "Profiles of the affinity of antipsychotic drugs for neurotransmitter "
+                 "receptors and their clinical implication",
+        "authors": "Yonemura K, Miyanaga K, Machiyama Y.",
+        "journal": "The Kitakanto Medical Journal 48(2):87-102, 1998",
+        "doi": "10.2974/kmj.48.87", "pmid": None,
+        "url": "https://www.jstage.jst.go.jp/article/kmj1997/48/2/48_2_87/_article"},
 }
 
 
