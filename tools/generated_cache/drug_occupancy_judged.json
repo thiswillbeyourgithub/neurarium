@@ -834,7 +834,18 @@
   }
  ],
  "pimozide": [],
- "pitolisant": [],
+ "pitolisant": [
+  {
+   "index": 11,
+   "qid": "d495e250",
+   "target": "h3",
+   "measure": "at_dose",
+   "value": 84,
+   "unit": "%",
+   "dose": 40,
+   "dose_unit": "mg"
+  }
+ ],
  "pramipexole": [],
  "prazosin": [],
  "prochlorperazine": [],

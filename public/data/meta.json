@@ -12286,6 +12286,7 @@
         "31707621": "https://doi.org/10.1007/s10548-019-00744-6",
         "31847007": "https://doi.org/10.1038/s41386-019-0590-6",
         "32019": "https://doi.org/10.1002/9780470720394.ch5",
+        "32293706": "https://doi.org/10.1111/bph.15067",
         "32508577": "https://doi.org/10.3389/fnins.2020.00484",
         "32769158": "https://doi.org/10.1523/eneuro.0256-20.2020",
         "32936897": "https://doi.org/10.1093/ijnp/pyaa071",
@@ -13027,8 +13028,8 @@
         "unknown": 0
       },
       "drug_occupancy": {
-        "total": 89,
-        "verified": 89,
+        "total": 90,
+        "verified": 90,
         "uncertain": 0,
         "sourced": 0,
         "llm": 0,
@@ -13388,15 +13389,15 @@
       }
     },
     "nodes": {
-      "total": 13739,
-      "verified": 12862,
+      "total": 13740,
+      "verified": 12863,
       "uncertain": 469,
       "sourced": 1,
       "llm": 242,
       "nosource": 165,
       "missing": 407,
       "unknown": 594,
-      "backed": 13332,
+      "backed": 13333,
       "pct_backed": 97
     },
     "ki_coverage": {

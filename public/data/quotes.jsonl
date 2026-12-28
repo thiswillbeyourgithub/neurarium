@@ -1021,6 +1021,7 @@
 {"id": "q_1610601a4457", "corpus": "bdpm_compo", "page": "61736604", "quote": "Composition: gélule | RIVASTIGMINE | 6 mg | une gélule | FT", "fetched": "2026-10-10"}
 {"id": "q_1612f266cac1", "corpus": "bdpm_rcp", "page": "67482372", "quote": "Majoration par l’alcool de l’effet sédatif des analgésiques morphiniques", "llm": "opus", "fetched": "2026-07-27"}
 {"id": "q_1616b6ef7859", "corpus": "dailymed", "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde", "quote": "Co-administration with a high-fat meal slowed absorption, but the extent of absorption remained unchanged.", "llm": "opus", "fetched": "2026-10-11"}
+{"id": "q_161c8f21b61a", "corpus": "europepmc", "page": "32293706", "quote": "The data from six participants demonstrated H 3 receptor occupancy of 84% ± 7% (mean ± SD ), 3 h after an oral dose of 40 mg pitolisant hydrochloride.", "llm": "mistral-5-flash"}
 {"id": "q_161cacfdc2df", "corpus": "wikipedia_pharm", "page": "levomilnacipran", "quote": "Levomilnacipran has a high oral bioavailability of 92% and a low plasma protein binding of 22%.", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_161df51f022a", "corpus": "wikipedia_pharm", "page": "methaqualone", "quote": "Elimination half-life | Biphasic (10–40; 20–60 hours)", "llm": "sonnet", "fetched": "2026-10-11"}
 {"id": "q_162d2fd2d040", "corpus": "gtopdb_ki", "page": "olanzapine", "quote": "olanzapine at α1A-adrenoceptor (Adra1a, Rat): Antagonist / Antagonist, pA2 7.4 [PMID 18542932]", "species": "Rat", "fetched": "2026-10-12"}

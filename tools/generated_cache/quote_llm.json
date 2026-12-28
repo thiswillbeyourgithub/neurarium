@@ -1601,6 +1601,9 @@
 "q_1616b6ef7859": {
 "drug:brivaracetam/food_interactions[meal_delays]": "opus"
 },
+"q_161c8f21b61a": {
+"drug:pitolisant/occupancy[h3:at_dose:84%@40mg]": "mistral-5-flash"
+},
 "q_161cacfdc2df": {
 "drug:levomilnacipran/bioavailability[oral]": "opus"
 },

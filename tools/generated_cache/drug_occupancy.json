@@ -1201,6 +1201,24 @@
     "value": 0.55
    }
   ],
+  "pitolisant": [
+   {
+    "dose": 40,
+    "dose_unit": "mg",
+    "measure": "at_dose",
+    "sources": [
+     {
+      "corpus": "europepmc",
+      "page": "32293706",
+      "provenance": "verified",
+      "quote": "The data from six participants demonstrated H 3 receptor occupancy of 84% ± 7% (mean ± SD ), 3 h after an oral dose of 40 mg pitolisant hydrochloride."
+     }
+    ],
+    "target": "h3",
+    "unit": "%",
+    "value": 84
+   }
+  ],
   "quetiapine": [
    {
     "measure": "ed50",
