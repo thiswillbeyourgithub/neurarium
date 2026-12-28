@@ -1,6 +1,79 @@
 {
   "versions": [
     {
+      "version": "3.208.21",
+      "date": "2026-12-28",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Carpipramine gains ten bindings from the Yonemura 1998 affinity table: nine measured Ki values (D1, D4, 5-HT1A, 5-HT2A, 5-HT3, alpha1, alpha2, H1, sigma1) plus a tentative muscarinic row carrying the Ach ceiling (Ki > 1300 nM), every transcription confirmed by three amnesic vision judges",
+          "commits": [
+            "d47d319f"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Diazepam gains four modelled GABA-A occupancy figures (50 mg -> 66.9%, 24.9 mg -> 50.2%, 12.4 mg -> 33.5%, 5.0 mg -> 16.7%), each marked as monkey data and attested by the paper's Figure 2 caption, which names the baboon study behind the curve",
+          "commits": [
+            "dffad011",
+            "cd7901e5"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Nefopam (36% oral) and tianeptine (99% oral) gain absolute-bioavailability sources whose route is read off their page",
+          "commits": [
+            "5983d376"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "An occupancy node can carry a non-human species marker backed by its own attestation citation; the drug panel and the node browser show the species on the row",
+          "commits": [
+            "23d1ab8d",
+            "d8912fc9",
+            "16669123",
+            "b1d039e8"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "mistral-large-4 joins the accepted quote judges, ranked between mistral-5-flash and sonnet, giving image-transcribed quotes a vision-capable judge",
+          "commits": [
+            "6d3f7feb"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The bioavailability pass offers a route-less F-value line when its page names exactly one extravascular route, and the row states that the route was inferred",
+          "commits": [
+            "5983d376"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "The taper planner never anchors its measured tier on a species-marked occupancy figure, so a modelled primate curve cannot pass for a human measurement",
+          "commits": [
+            "b1d039e8"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "Re-fetching a held paper preserves a hand transcription block instead of silently overwriting it",
+          "commits": [
+            "3a6cf376"
+          ]
+        },
+        {
+          "category": "fixed",
+          "text": "The claim walk no longer crashes on an affinity-only binding, and ki-quoted uncertainty bullets are placed at their own sites so a judge sees them",
+          "commits": [
+            "5ed5fd91"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.20",
       "date": "2026-12-28",
       "entries": [
