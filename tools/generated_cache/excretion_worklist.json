@@ -3713,6 +3713,15 @@
      "route:fecal"
     ],
     "qid": "d2924d2e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34877801",
+    "line": "These laboratory changes included increases in blood creatine phosphokinase, alanine aminotransferase, gamma‐glutamyltransferase, and aspartate aminotransferase, leukopenia, leukocytosis, and laboratory signs of urinary tract infection (Table S2), all of which resolved by the end of the study.",
+    "named": [
+     "route:renal"
+    ],
+    "qid": "0bf5b71b"
    }
   ]
  },
@@ -13218,6 +13227,214 @@
      "urine_ph:acidic_faster"
     ],
     "qid": "eb7a5577"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "The 100 mM potassium phosphate buffer was prepared by adding the monobasic potassium phosphate solution (100 mM) to dibasic potassium phosphate solution (100 mM) until the pH value adjusted to 7.4, 8.4, or 9.4.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "289e7afa"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "The reaction mixture contained 2.5 µM MPZ, pooled human liver or intestine S9 fraction (1 mg/ml S9 protein), 100 mM KPi buffer (pH 7.4).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "c91bcf99"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Optimization of protein concentration: For protein concentration optimization, MPZ at 1 µM was incubated with varying concentration of HLM proteins (0.1, 0.25, 0.5, and 1.0 mg/ml microsomal protein), 100 mM KPi buffer (pH 7.4).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "69113c4a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Optimization of Incubation Time: For incubation time optimization, MPZ at 1 µM was incubated with pooled HLM (0.5 mg/ml microsomal protein) and 100 mM KPi buffer (pH 7.4).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "8cebe409"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Initially, two sets of incubations were conducted with HLM (0.5 mg/ml microsomal protein), 1 and 10 μM MPZ, 100 mM KPi buffer (pH 7.4) where one set was in the presence and the other set was in the absence of 1 mM ABT, a non‐specific CYP inhibitor for 60 min.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "018645f6"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "The reaction mixture containing MPZ or CYP substrates, KPi buffer (pH 7.4), and CYP‐ enzyme was pre‐incubated at 37°C for 3–5 min.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "162d70b2"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "A reaction mixture containing KPi buffer (pH 8.4), HLM or HKM (0.5 mg/ml protein) and MPZ (1.0 and 10.0 µM) was pre‐incubated for 3–5 min at 37°C.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "398d9636"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "The reaction mixture containing MPZ or FMO substrate, KPi buffer (pH 8.4), and FMO Supersomes™ was pre‐incubated at 37°C for 3–5 min.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "9046d591"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Prior to the reaction for amidase activity, the reaction mixture containing KPi buffer (pH 7.4, 8.4, or 9.4) and HLM was pre‐incubated at 50°C for 5 min to inactivate CYP and FMO activities in HLM.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "00fa0162"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "To determine the contribution of microsomal FMOs on the metabolism of MPZ, incubations of MPZ were done in mixed, pooled HLM or HKM at 1 and 10 µM in triplicate in the presence of NADPH at pH 8.4 (a pH that should minimize CYP involvement) with and without an FMO inhibitor (methimazole).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "b4b610ea"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Considerable formation of MPZA was observed with all conditions in HLM at pH 8.4 and was increased with increasing concentration of MPZ.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "d8d6ea41"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Incubation of MPZ with HKM at pH 8.4 did not produce any metabolites (Figure 5A).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "b1e9e40d"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Together, these results indicate that liver metabolism is unaffected by pH, FMO‐ inhibition, or even high temperature incubation, while there is no evidence of metabolism by HKM.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "36a1647f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "The lack of formation of any metabolites at pH 8.4 in the HKM incubations demonstrates that the formation of MPZA is not catalyzed by pH alone.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "b45c15a4"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "FIGURE 5 (A) (Upper) Mean (±SD) concentrations of metopimazine, MPZA and MPZS following incubations of 1 µM metopimazine in mixed, pooled HKM in triplicate in the presence of NADPH at pH 8.4.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "2d9e6241"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "In order to track down what hydrolase activity was responsible for the metabolism of MPZ to MPZA, an HLM incubation was performed under previous conditions except at increasing pH values 7.4, 8.4 and 9.4.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "c043d72a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "MPZA formation was actually faster the higher the pH, including very strong formation at pH 9.4, consistent with amidase activity (Figure 6).",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "d8864030"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "When this amidase inhibitor was present, at least 97% of all activity was inhibited at 2 μM, even at the highest and most active pH conditions.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "d9aff40f"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "When this inhibitor concentration was increased to 16 μM, >99% of MPZA formation was inhibited at all three pH values.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "0b2d27e1"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "FIGURE 6 Formation of MPZA in nM (Mean ± SD) following 10 µM metopimazine incubation in HLM over 60 min in the absence and presence of 2 µM and 16 µM BNPP, a known amidase inhibitor, at pH 7.5, 8.4, and 9.4.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "e773e597"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Production of MPZA occurs at all pHs and increases at pH’s above physiologic pH, including pH 9.4.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "beef3350"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "This activity is not dependent on NADPH and increases under conditions above physiologic pH.",
+    "named": [
+     "urine_ph:dependent"
+    ],
+    "qid": "cd41e96e"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "Amidase/hydrolases, such as fatty acid amide hydrolase (FAAH) are known to have optimal activity in the pH range of 8.5–10.12, 13, 14 In HLM, the microsomal conversion of MPZ to MPZA was maximal at the highest pH tested, pH 9.4.",
+    "named": [
+     "urine_ph:dependent",
+     "urine_ph:acidic_faster"
+    ],
+    "qid": "fe2e80fc"
    }
   ]
  },

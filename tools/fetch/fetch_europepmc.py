@@ -273,8 +273,9 @@ PK_PAPERS: dict[str, tuple[str, ...]] = {
     "thiocolchicoside": ("8983937",),
     "tianeptine": ("2341111", "3180120"),
     "indalpine": ("3427208",),
-    "metopimazine": ("26171218", "8799530"),
+    "metopimazine": ("26171218", "8799530", "34918875", "2206785"),
     "lormetazepam": ("43806",),
+    "cenobamate": ("34877801",),
 }
 assert all(p in PAPERS for ps in (*KI_PAPERS.values(), *PK_PAPERS.values()) for p in ps), \
     "KI_PAPERS / PK_PAPERS name a PMID missing from PAPERS"

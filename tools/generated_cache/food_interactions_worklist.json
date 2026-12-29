@@ -10964,6 +10964,42 @@
     "qid": "9e88e6af"
    },
    {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "The reactions were terminated by the addition of sample mixture of acetonitrile and ethanol (90:10, v/v).",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "4b9993a9"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "All metabolic reactions in this study were terminated by the addition of chilled organic solvent (acetonitrile:ethanol 90:10, v/v) containing internal standards, unless otherwise indicated.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "165fd395"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "The reactions were terminated by the addition of chilled acetonitrile: methanol, 90:10, (v/v).",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "c1e8df98"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "2206785",
+    "line": "Food intake decreased the serum concentrations of MPZ, suggesting that MPZ should be taken preprandially.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "f4170859"
+   },
+   {
     "corpus": "bdpm_rcp",
     "page": "61183089",
     "section": "4.5",

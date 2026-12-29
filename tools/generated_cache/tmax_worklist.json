@@ -1023,6 +1023,114 @@
      }
     ],
     "qid": "a94d5802"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34877801",
+    "line": "Following a 2 mg dose of midazolam, both midazolam and 1′‐hydroxymidazolam reached peak concentrations at ~0.5–1.0 h postdose (range of 0.5–2.0 h) in the presence or absence of cenobamate 100 or 200 mg/day (Figure 4).",
+    "durations": [
+     {
+      "hours": 0.5,
+      "hours_max": 1.0
+     },
+     {
+      "hours": 0.5,
+      "hours_max": 2.0
+     }
+    ],
+    "qid": "a75ec4bc"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34877801",
+    "line": "Regardless of cenobamate co‐administration, maximum concentrations of total bupropion and of R‐ and S‐bupropion were reached at ~5 h postdose (range of 3–10 h), at 12 h (range of 6–24 h) postdose for R,R‐hydroxybupropion and total hydroxybupropion, and at 10 h postdose for threohydrobupropion.",
+    "durations": [
+     {
+      "hours": 5.0
+     },
+     {
+      "hours": 3.0,
+      "hours_max": 10.0
+     },
+     {
+      "hours": 12.0
+     },
+     {
+      "hours": 6.0,
+      "hours_max": 24.0
+     },
+     {
+      "hours": 10.0
+     }
+    ],
+    "qid": "0d14c97c"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34877801",
+    "line": "Peak concentrations of S,S‐hydroxybupropion occurred at 8 h (range of 5–10 h) and 6 h (range of 5–10 h) in the absence and presence of cenobamate, respectively.",
+    "durations": [
+     {
+      "hours": 8.0
+     },
+     {
+      "hours": 5.0,
+      "hours_max": 10.0
+     },
+     {
+      "hours": 6.0
+     },
+     {
+      "hours": 5.0,
+      "hours_max": 10.0
+     }
+    ],
+    "qid": "e5fa2255"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34877801",
+    "line": "Following a 20‐mg dose of delayed‐release omeprazole, both omeprazole and its metabolite, 5′‐hydroxyomeprazole, reached peak concentrations at ~3 h (range of 1–8 h) postdose (Figure 4).",
+    "durations": [
+     {
+      "hours": 3.0
+     },
+     {
+      "hours": 1.0,
+      "hours_max": 8.0
+     }
+    ],
+    "qid": "8f8724e6"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34877801",
+    "line": "Following multiple doses of cenobamate, time to Cmax decreased to 2 h (range 1–8 h) for both omeprazole and 5′‐hydroxyomeprazole.",
+    "durations": [
+     {
+      "hours": 2.0
+     },
+     {
+      "hours": 1.0,
+      "hours_max": 8.0
+     }
+    ],
+    "qid": "c44d61fd"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34877801",
+    "line": "Following a 5‐mg dose of warfarin, R‐warfarin and S‐warfarin reached Cmax at ~1.0 h (range of 0.5–5.0 h) postdose in either the presence or absence of cenobamate 200 mg/day (Figure 4).",
+    "durations": [
+     {
+      "hours": 1.0
+     },
+     {
+      "hours": 0.5,
+      "hours_max": 5.0
+     }
+    ],
+    "qid": "3c102313"
    }
   ]
  },
@@ -3557,6 +3665,18 @@
      }
     ],
     "qid": "b8cc3eeb"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "As expected, the major circulating metabolite was MPZA, with Tmax ranging from 1.25–3 h and this analyte was present at all time points.",
+    "durations": [
+     {
+      "hours": 1.25,
+      "hours_max": 3.0
+     }
+    ],
+    "qid": "389c11bc"
    }
   ]
  },

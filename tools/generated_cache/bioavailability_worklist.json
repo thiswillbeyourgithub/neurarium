@@ -1879,6 +1879,16 @@
      "oral"
     ],
     "qid": "422a414a"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "34918875",
+    "line": "A 10 mg dose of MPZ was reported to have an absolute bioavailability under 20%.4 MPZ does not penetrate the blood–brain barrier and is subject to high first pass metabolism in humans.4, 5",
+    "named": [
+     "oral"
+    ],
+    "route_frame": "oral",
+    "qid": "4c645b73"
    }
   ]
  },
