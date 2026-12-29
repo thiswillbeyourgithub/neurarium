@@ -1,6 +1,34 @@
 {
   "versions": [
     {
+      "version": "3.208.22",
+      "date": "2026-12-28",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Metopimazine's metabolism is no longer CYP-only: amidase (major), aldehyde oxidase (minor) and CYP3A4/CYP2D6 (minor) rows from Busby 2022, plus a second source on its metopimazine acid metabolite link",
+          "commits": [
+            "24d0acf3"
+          ]
+        },
+        {
+          "category": "data",
+          "text": "Cenobamate gains a CYP3A5 induction row from the Greene 2022 probe-cocktail study",
+          "commits": [
+            "24d0acf3"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "Amidase and aldehyde oxidase join the modeled drug-metabolising enzymes, and the CYP worklist gains a Europe PMC leg offering sentences from routed PK studies",
+          "commits": [
+            "1ac2f090",
+            "24d0acf3"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.21",
       "date": "2026-12-28",
       "entries": [
