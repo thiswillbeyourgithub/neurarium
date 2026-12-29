@@ -1,6 +1,33 @@
 {
   "versions": [
     {
+      "version": "3.208.23",
+      "date": "2026-12-28",
+      "entries": [
+        {
+          "category": "data",
+          "text": "Stiripentol's GABA-A binding gains a second source, the Greenfield 2013 review, which states the modulation only as \"one of several possible\" mechanisms without giving a direction, and the row carries a new orange badge so the claim does not read as certain",
+          "commits": [
+            "aa2694fd"
+          ]
+        },
+        {
+          "category": "added",
+          "text": "A new \"hedged claim\" uncertainty badge for a source that states a claim only quietly (the drug named among several others, no direction given), hand-curated like the contradicted badge and quoting the hedging sentence",
+          "commits": [
+            "aa2694fd"
+          ]
+        },
+        {
+          "category": "improved",
+          "text": "When several corpora hold the same enzyme row, a routed Europe PMC study and the DailyMed label now outrank Wikipedia",
+          "commits": [
+            "f2c213d2"
+          ]
+        }
+      ]
+    },
+    {
       "version": "3.208.22",
       "date": "2026-12-28",
       "entries": [
