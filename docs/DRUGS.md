@@ -390,20 +390,25 @@ nothing draws.
   emitted into `meta.enzymes*`. Field is `enzyme`, not `cyp`: the non-CYP routes (UGT, esterases,
   MAO) will want the same one. Strength is **ordinal on purpose**: the AUC fold-changes behind
   the regulatory tiers are not in the corpora (see `docs/SOURCING_GAPS.md`).
-- **Sourcing: the four-step pipeline**, over two corpora, writing two committed caches
+- **Sourcing: the four-step pipeline**, over four corpora, writing four committed caches
   `generate_data.py` merges (rows are NOT authored in `drugs_data.jsonl`); **Stahl wins** a
-  (enzyme, role) pair both state.
+  (enzyme, role) pair two corpora state, then the DailyMed label, then the routed Europe
+  PMC studies, then Wikipedia (an official label or a peer-reviewed study outranks the
+  tertiary article, the same discipline as the Ki fallback).
   - `tools/fetch/fetch_cyp_worklist.py` -> `generated_cache/cyp_worklist.json`: the worklist
     builder, and the only pass that reads a corpus. It offers candidate sentences with **no
-    verdict of its own**: Stahl's `Pharmacokinetics` bullets (via `fetch_cyp.py`) and the stored
+    verdict of its own**: Stahl's `Pharmacokinetics` bullets (via `fetch_cyp.py`), the stored
     English Wikipedia article's drugbox `Metabolism` row plus its isoform-naming sentences (via
-    `lib/corpora/wikipedia.py`), each already confirmed verbatim on a real page. It vetoes nothing:
+    `lib/corpora/wikipedia.py`), the US DailyMed label's pharmacokinetics sentences, and the
+    routed Europe PMC PK studies' isoform-naming sentences, each already confirmed verbatim on
+    a real page. It vetoes nothing:
     a negation or somebody else's drug is the judge's problem, not a regex's.
   - The extract pass answers per drug with a candidate **index** plus `(enzyme, role, strength?)`
     into `generated_cache/cyp_judged.json`. An index, never a string, so a paraphrase is not
     expressible; the worst failure is picking the wrong true sentence, which gate 3 below catches.
   - `tools/sourcing/apply_cyp_sources.py` -> `generated_cache/drug_enzymes.json` (Stahl) +
-    `drug_enzymes_wikipedia.json` (corpus #9), the **sole writer** of both. Five gates: drug and
+    `drug_enzymes_dailymed.json` (#14) + `drug_enzymes_europepmc.json` (#17) +
+    `drug_enzymes_wikipedia.json` (corpus #9), the **sole writer** of all four. Five gates: drug and
     index resolve; the triple is in the vocabulary; **the quote names the isoform the row claims**;
     the quote is verbatim on the cited page under `lib.quote_match.normalize_for_match`; one
     (enzyme, role) pair per drug per corpus, keeping the reading that carries a strength tier.

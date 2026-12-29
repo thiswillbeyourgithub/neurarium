@@ -381,3 +381,38 @@ class VocabularyTest(unittest.TestCase):
         # The bare "AO" abbreviation is deliberately not matched (stray sentences).
         self.assertEqual(fetch_cyp.isoforms("AO catalyzes the formation"), [])
         self.assertIsNone(fetch_cyp.ENZYME_RE.search("AO catalyzes the formation"))
+
+
+class EnzymeMergeOrderTest(unittest.TestCase):
+    """The corpus priority ``_load_drug_enzymes`` merges by, pinned so a reorder cannot
+    slip through silently: Stahl > DailyMed > Europe PMC > Wikipedia (an official label
+    or a peer-reviewed study outranks the tertiary article, the Ki-fallback discipline).
+    The applier's OUT order must mirror it, because a tier quote rides the first corpus
+    holding the pair."""
+
+    ORDER = [("drug_enzymes.json", "stahl"),
+             ("drug_enzymes_dailymed.json", "dailymed"),
+             ("drug_enzymes_europepmc.json", "europepmc"),
+             ("drug_enzymes_wikipedia.json", "wikipedia_pharm")]
+
+    def test_the_applier_out_order_mirrors_the_merge_priority(self):
+        self.assertEqual(list(A.OUT), [corpus for _name, corpus in self.ORDER])
+
+    def test_the_first_cache_holding_a_pair_wins(self):
+        import generate_data as G
+        for keep in range(len(self.ORDER)):
+            with self.subTest(dropped=self.ORDER[:keep]):
+                with tempfile.TemporaryDirectory() as tmp:
+                    d = Path(tmp)
+                    for name, corpus in self.ORDER[keep:]:
+                        row = {"enzyme": "cyp2d6", "role": "substrate",
+                               "sources": [{"corpus": corpus, "page": "p",
+                                            "quote": f"q-{corpus}",
+                                            "provenance": "verified"}]}
+                        (d / name).write_text(json.dumps({"testdrug": [row]}),
+                                              encoding="utf-8")
+                    merged = G._load_drug_enzymes(cache_dir=d)
+                    won = [r for r in merged.get("testdrug", [])
+                           if (r["enzyme"], r["role"]) == ("cyp2d6", "substrate")]
+                    self.assertEqual(len(won), 1, "the pair must survive exactly once")
+                    self.assertEqual(won[0]["sources"][0]["corpus"], self.ORDER[keep][1])

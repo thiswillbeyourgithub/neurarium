@@ -1125,8 +1125,10 @@ def _drug_pgx(drug_id: str) -> list[dict[str, Any]]:
     return out
 
 
-def _load_drug_enzymes() -> dict[str, list[dict[str, Any]]]:
+def _load_drug_enzymes(cache_dir: Path | None = None) -> dict[str, list[dict[str, Any]]]:
     """The committed CYP-role caches merged, drug id -> its enzyme rows.
+
+    ``cache_dir`` exists for tests; the real tree is ``tools/generated_cache``.
 
     Four corpus legs write these, all committed so this offline generator (and a clone
     with no author-side trees) reproduces the same data: ``fetch_cyp.py`` from Stahl's
@@ -1136,17 +1138,19 @@ def _load_drug_enzymes() -> dict[str, list[dict[str, Any]]]:
     PMC PK-study (#17) legs, applied by ``tools/sourcing/apply_cyp_sources.py``.
 
     **Stahl wins.** A (enzyme, role) pair Stahl already states keeps its Stahl quote;
-    Wikipedia only fills pairs Stahl is silent on, then DailyMed, then the routed
-    Europe PMC studies, each filling only pairs the corpora above are silent on. Same
-    discipline as the Ki fallback, where a Wikipedia value never overrides a measured
-    PDSP assay. CPIC (corpus #15) is read last and on the same terms, for the handful
-    of routes its own wording states outright (see :func:`cpic.enzyme_claims_for`).
+    the DailyMed label fills pairs Stahl is silent on, then the routed Europe PMC
+    studies, then Wikipedia, each filling only pairs the corpora above are silent on.
+    Same discipline as the Ki fallback, where a Wikipedia value never overrides a
+    measured PDSP assay: an official label or a peer-reviewed study outranks the
+    tertiary article. CPIC (corpus #15) is read last and on the same terms, for the
+    handful of routes its own wording states outright (see
+    :func:`cpic.enzyme_claims_for`).
     """
-    cache = Path(__file__).resolve().parent / "generated_cache"
+    cache = cache_dir or Path(__file__).resolve().parent / "generated_cache"
     merged: dict[str, list[dict[str, Any]]] = {}
     sources = [json.loads((cache / name).read_text(encoding="utf-8"))
-               for name in ("drug_enzymes.json", "drug_enzymes_wikipedia.json",
-                            "drug_enzymes_dailymed.json", "drug_enzymes_europepmc.json")
+               for name in ("drug_enzymes.json", "drug_enzymes_dailymed.json",
+                            "drug_enzymes_europepmc.json", "drug_enzymes_wikipedia.json")
                if (cache / name).exists()]
     sources.append(cpic.enzyme_claims_for(CPIC_GUIDANCE))
     for rows_by_drug in sources:
