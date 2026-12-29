@@ -33,7 +33,7 @@ Each candidate carries the nearest preceding heading, because the same sentence 
 different things in different sections and the judge is given no other context (see
 CLAUDE.md, "Where a quote sits").
 
-Three corpora, one worklist, because they ask the judge the same question:
+Four corpora, one worklist, because they ask the judge the same question:
 
 * **Stahl** (corpus #1): the drug's ``Pharmacokinetics`` answer from the structured
   dump, split into bullets, each resolved to the page file that holds it verbatim.
@@ -44,6 +44,10 @@ Three corpora, one worklist, because they ask the judge the same question:
   sections, every sentence naming a modeled isoform. Labels often state the fraction
   metabolized in words ("primarily", "mainly"), which is what the ``drug_enzyme_strength``
   gap pass needs.
+* **Europe PMC** (corpus #17): the drug's routed human PK studies
+  (``fetch_europepmc.PK_PAPERS``), every sentence naming a modeled isoform. A DDI
+  study mostly states its probe drugs' kinetics rather than the drug's own roles,
+  which is what the judge is for.
 
 Output: ``tools/generated_cache/cyp_worklist.json``, committed beside the judged file it
 feeds (like ``pk_worklist.json`` and ``brand_worklist.json``) so a reviewer can see what
@@ -90,6 +94,7 @@ from lib.corpora.wikipedia import (  # noqa: E402
     SENTENCE_SPLIT,
     page_for,
 )
+import fetch_europepmc  # noqa: E402  (PK_PAPERS routing + page tree, one definition)
 
 OUT = os.path.join(REPO, "tools", "generated_cache", "cyp_worklist.json")
 
@@ -232,6 +237,48 @@ def dailymed_candidates(drug: dict) -> list[dict]:
     return out
 
 
+def europepmc_candidates(pmids: tuple[str, ...], pages_dir=None) -> list[dict]:
+    """Every sentence of the drug's routed Europe PMC PK studies naming a modeled isoform.
+
+    Same offer-everything policy as ``dailymed_candidates``: a negation, a victim
+    frame (a DDI study mostly states its probe drugs' kinetics) and a sentence about
+    another molecule are all offered, because telling them apart is what the judge is
+    for. The pages carry Markdown headings (the paper title, the full-text marker), so
+    the heading trail is tracked like the Wikipedia leg, and reference-list lines are
+    skipped like there too. ``pages_dir`` exists for tests; the real tree is
+    ``fetch_europepmc.PAGES_DIR``.
+    """
+    pages_dir = pages_dir if pages_dir is not None else fetch_europepmc.PAGES_DIR
+    out, seen = [], set()
+    for pmid in pmids:
+        path = page_file(pages_dir, pmid)
+        if not path or not path.exists():
+            continue
+        text = read_page_file(path)
+        if not text:
+            continue
+        normalized = normalize_for_match(text)
+        heading = ""
+        for raw in text.splitlines():
+            head = HEADING_RE.match(raw)
+            if head:
+                heading = head.group(2)
+                continue
+            line = raw.strip()
+            if not line or not ENZYME_RE.search(line) or REFERENCE_RE.search(line):
+                continue
+            for piece in SENTENCE_SPLIT.split(line):
+                piece = piece.strip()
+                if not piece or not ENZYME_RE.search(piece) or piece in seen:
+                    continue
+                seen.add(piece)
+                if not _gated(piece, normalized):
+                    continue
+                out.append({"corpus": "europepmc", "page": pmid, "quote": piece,
+                            "heading": heading or "(header)"})
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", default=OUT, help="worklist output path")
@@ -267,6 +314,13 @@ def main() -> int:
             cands += dm
         else:
             stats["drug: no stored DailyMed label"] += 1
+        pmids = fetch_europepmc.PK_PAPERS.get(drug["id"], ())
+        if pmids:
+            em = europepmc_candidates(pmids)
+            if em:
+                cands += em
+            else:
+                stats["drug: routed Europe PMC pages name no modeled isoform"] += 1
         if not cands:
             stats["drug: no candidate names a modeled isoform"] += 1
             continue

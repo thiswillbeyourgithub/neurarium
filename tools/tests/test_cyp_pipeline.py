@@ -18,6 +18,7 @@ Built with the help of Claude Code.
 
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -25,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "tools" / "sourcing"))
 import apply_cyp_sources as A  # noqa: E402
 from judged_fixture import fill  # noqa: E402
+import fetch_cyp_worklist as F  # noqa: E402  (tools/fetch joins sys.path via A)
 
 CACHE = ROOT / "tools" / "generated_cache"
 
@@ -274,6 +276,73 @@ class SharedGateTest(unittest.TestCase):
         self.assertFalse(A.add_source(bucket, {"quote": "Inhibits CYP2D6."},
                                       key=A.normalize_for_match))
         self.assertEqual(len(bucket), 1)
+
+
+class EuropePmcLegTest(unittest.TestCase):
+    """The corpus #17 leg of ``fetch_cyp_worklist``: routed PK pages, offer-everything."""
+
+    PAGE = (
+        "# Cenobamate induces CYP3A4 in humans.\n"
+        "\n"
+        "pmid: 34877801\n"
+        "doi: 10.1234/example\n"
+        "\n"
+        "An abstract sentence naming no isoform at all.\n"
+        "The 90% CIs indicated that cenobamate induces the CYP3A4/5 isoenzymes.\n"
+        "A reference line PMID: 12345 naming CYP2D6.\n"
+        "\n"
+        "## Full text (open access, CC BY, PMC1)\n"
+        "\n"
+        "Co-administration with cenobamate increased CYP2B6 activity in volunteers.\n"
+        "The 90% CIs indicated that cenobamate induces the CYP3A4/5 isoenzymes.\n"
+    )
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        (Path(self.tmp.name) / "34877801.md").write_text(self.PAGE, encoding="utf-8")
+
+    def candidates(self, pmids=("34877801",)):
+        return F.europepmc_candidates(pmids, pages_dir=self.tmp.name)
+
+    def test_offers_isoform_sentences_with_corpus_page_and_heading(self):
+        by_quote = {c["quote"]: c for c in self.candidates()}
+        pick = by_quote["The 90% CIs indicated that cenobamate induces the CYP3A4/5 isoenzymes."]
+        self.assertEqual(pick["corpus"], "europepmc")
+        self.assertEqual(pick["page"], "34877801")
+        self.assertEqual(pick["heading"], "Cenobamate induces CYP3A4 in humans.")
+        body = by_quote["Co-administration with cenobamate increased CYP2B6 activity in volunteers."]
+        self.assertEqual(body["heading"], "Full text (open access, CC BY, PMC1)")
+
+    def test_skips_lines_naming_no_isoform_and_reference_lines(self):
+        quotes = [c["quote"] for c in self.candidates()]
+        self.assertNotIn("An abstract sentence naming no isoform at all.", quotes)
+        self.assertFalse(any("PMID" in q for q in quotes))
+
+    def test_a_repeated_sentence_is_offered_once(self):
+        quotes = [c["quote"] for c in self.candidates()]
+        self.assertEqual(quotes.count(
+            "The 90% CIs indicated that cenobamate induces the CYP3A4/5 isoenzymes."), 1)
+
+    def test_a_missing_page_offers_nothing(self):
+        self.assertEqual(self.candidates(("99999999",)), [])
+
+
+class EuropePmcCorpusTest(unittest.TestCase):
+    """A judged #17 pick lands in its own corpus cache, gated like every other."""
+
+    def test_a_routed_study_pick_writes_the_europepmc_cache(self):
+        work = worklist("It is metabolized by CYP2D6 .")
+        work["drugs"]["testdrug"]["candidates"][0].update(corpus="europepmc", page="34877801")
+        out, _stats, rejected = A.apply(
+            work, judge(work, {"testdrug": [{"n": 0, "enzyme": "cyp2d6", "role": "substrate"}]}),
+            StubGate())
+        self.assertEqual(rejected, [])
+        rows = out["europepmc"].get("testdrug", [])
+        self.assertEqual([r["enzyme"] for r in rows], ["cyp2d6"])
+        self.assertEqual(rows[0]["sources"][0]["corpus"], "europepmc")
+        self.assertEqual(rows[0]["sources"][0]["page"], "34877801")
+        self.assertNotIn("testdrug", out["stahl"])
 
 
 if __name__ == "__main__":

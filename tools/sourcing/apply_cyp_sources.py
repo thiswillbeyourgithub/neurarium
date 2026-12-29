@@ -43,11 +43,12 @@ wins the pair at generation time (Stahl's when both corpora hold it, mirroring
 sources carry **no** ``llm`` stamp: ``recheck_quotes.py build --kinds drug_enzymes
 --unjudged`` must judge them, as for every other prose pass.
 
-Output: ``tools/generated_cache/drug_enzymes.json`` (corpus #1) and
-``drug_enzymes_wikipedia.json`` (corpus #9), the shape ``generate_data.py`` already
-reads, split by corpus because it merges them in that order and lets Stahl win a pair
-both state. This script is their **sole writer**: a re-run replaces them from the
-current judged file rather than accumulating. A re-run also keeps the inline ``llm``
+Output: one cache per corpus - ``drug_enzymes.json`` (#1 Stahl),
+``drug_enzymes_wikipedia.json`` (#9), ``drug_enzymes_dailymed.json`` (#14) and
+``drug_enzymes_europepmc.json`` (#17, the routed PK studies) - the shape
+``generate_data.py`` already reads, split by corpus because it merges them in that
+order and lets the earlier corpus win a pair both state. This script is their **sole
+writer**: a re-run replaces them from the current judged file rather than accumulating. A re-run also keeps the inline ``llm``
 stamp each cited quote already carries (the model that judged that pick), so re-running
 with a different ``--llm`` re-stamps nothing; ``--llm`` only marks newly cited quotes.
 
@@ -75,6 +76,7 @@ sys.path.insert(0, os.path.join(REPO, "tools", "fetch"))
 sys.path.insert(0, HERE)
 
 from fetch_cyp import isoforms  # noqa: E402  (one definition of the isoform vocabulary)
+import fetch_europepmc  # noqa: E402  (corpus #17 page tree, one definition)
 from lib import worklist_io  # noqa: E402 (the one judged / worklist reader)
 from data_generators.quotes.attestation import pattern_for  # noqa: E402  (the tier word test)
 
@@ -92,10 +94,12 @@ JUDGED = os.path.join(CACHE, "cyp_judged.json")
 STRENGTH_JUDGED = os.path.join(CACHE, "cyp_strength_judged.json")
 OUT = {"stahl": os.path.join(CACHE, "drug_enzymes.json"),
        "wikipedia_pharm": os.path.join(CACHE, "drug_enzymes_wikipedia.json"),
-       "dailymed": os.path.join(CACHE, "drug_enzymes_dailymed.json")}
+       "dailymed": os.path.join(CACHE, "drug_enzymes_dailymed.json"),
+       "europepmc": os.path.join(CACHE, "drug_enzymes_europepmc.json")}
 PAGE_DIR = {"stahl": os.path.join(REPO, "data_sources", "books", "stahl", "pages"),
             "wikipedia_pharm": os.path.join(REPO, "data_sources", "wikipedia", "pages"),
-            "dailymed": os.path.join(REPO, "data_sources", "dailymed", "pages")}
+            "dailymed": os.path.join(REPO, "data_sources", "dailymed", "pages"),
+            "europepmc": str(fetch_europepmc.PAGES_DIR)}
 
 
 def apply(work: dict, judged: dict, gate: PageGate, llm: str = "opus",
