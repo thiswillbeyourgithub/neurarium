@@ -6523,6 +6523,9 @@
 "q_55e5ea52b9e5": {
 "drug:gabapentin/excretion[route:renal]": "opus"
 },
+"q_55e630168c64": {
+"drug:metopimazine/metabolites[metopimazine_acid]": "mistral-5-flash"
+},
 "q_55f51677e025": {
 "drug:chlordiazepoxide/metabolites[demoxepam]": "opus"
 },

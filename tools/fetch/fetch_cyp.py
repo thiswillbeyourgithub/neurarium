@@ -59,6 +59,11 @@ NON_CYP_ENZYMES = [
     (re.compile(r"\balcohol\s+dehydrogenase\b", re.I), "adh"),
     (re.compile(r"\bCES-?1\b|\bcarboxylesterase\s*1\b|\bhCE-?1\b", re.I), "ces1"),
     (re.compile(r"\bFMO-?3\b", re.I), "fmo3"),
+    # Amidase and aldehyde oxidase are not modeled drug targets (unlike MAO above),
+    # so a sentence naming them is about clearance BY them. Only the full phrase is
+    # matched: the bare "AO" abbreviation would offer and gate stray sentences.
+    (re.compile(r"\bamidases?\b", re.I), "amidase"),
+    (re.compile(r"\baldehyde\s+oxidases?\b", re.I), "aldehyde_oxidase"),
     # One pattern per modeled UGT isoform, derived from the ENZYMES vocabulary so a
     # newly modeled one is read with no second list to update ("UGT1A1" -> ugt1a1).
     *[(re.compile(rf"\bUGT-?{e[3:].upper()}\b", re.I), e)

@@ -367,3 +367,17 @@ class VocabularyTest(unittest.TestCase):
         import fetch_cyp
         self.assertEqual(fetch_cyp.isoforms("by UGT1A1, UGT1A3 and UGT2B10"),
                          ["ugt1a1", "ugt1a3", "ugt2b10"])
+
+    def test_amidase_and_aldehyde_oxidase_are_read_and_offered(self):
+        # Busby 2022 names both routes for metopimazine; before they were modeled no
+        # sentence naming them could be offered or pass the quote-must-name gate.
+        import fetch_cyp
+        amidase = "The formation of MPZA was primarily catalyzed by human liver microsomal amidase."
+        ao = "human liver cytosolic aldehyde oxidase (AO) catalyzes the formation of MPZA, in vitro"
+        self.assertEqual(fetch_cyp.isoforms(amidase), ["amidase"])
+        self.assertEqual(fetch_cyp.isoforms(ao), ["aldehyde_oxidase"])
+        self.assertTrue(fetch_cyp.ENZYME_RE.search(amidase))
+        self.assertTrue(fetch_cyp.ENZYME_RE.search(ao))
+        # The bare "AO" abbreviation is deliberately not matched (stray sentences).
+        self.assertEqual(fetch_cyp.isoforms("AO catalyzes the formation"), [])
+        self.assertIsNone(fetch_cyp.ENZYME_RE.search("AO catalyzes the formation"))

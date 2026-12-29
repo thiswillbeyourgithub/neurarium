@@ -10966,6 +10966,14 @@
       "label": "FMO3",
       "wikipedia": "https://en.wikipedia.org/wiki/FMO3"
     },
+    "amidase": {
+      "label": "Amidase",
+      "wikipedia": "https://en.wikipedia.org/wiki/Amidase"
+    },
+    "aldehyde_oxidase": {
+      "label": "Aldehyde oxidase",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aldehyde_oxidase"
+    },
     "ugt": {
       "label": "UGT (glucuronidation)",
       "wikipedia": "https://en.wikipedia.org/wiki/UDP-glucuronosyltransferase"
@@ -13088,8 +13096,8 @@
         "unknown": 0
       },
       "drug_enzymes": {
-        "total": 617,
-        "verified": 613,
+        "total": 622,
+        "verified": 618,
         "uncertain": 4,
         "sourced": 0,
         "llm": 0,
@@ -13098,8 +13106,8 @@
         "unknown": 0
       },
       "drug_enzyme_strength": {
-        "total": 173,
-        "verified": 156,
+        "total": 177,
+        "verified": 160,
         "uncertain": 3,
         "sourced": 0,
         "llm": 14,
@@ -13389,15 +13397,15 @@
       }
     },
     "nodes": {
-      "total": 13765,
-      "verified": 12870,
+      "total": 13774,
+      "verified": 12879,
       "uncertain": 477,
       "sourced": 1,
       "llm": 242,
       "nosource": 175,
       "missing": 417,
       "unknown": 594,
-      "backed": 13348,
+      "backed": 13357,
       "pct_backed": 97
     },
     "ki_coverage": {

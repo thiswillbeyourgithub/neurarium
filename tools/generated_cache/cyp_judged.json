@@ -4165,6 +4165,12 @@
    "role": "substrate",
    "strength": "minor",
    "qid": "950b75e7"
+  },
+  {
+   "n": 27,
+   "qid": "cef62498",
+   "enzyme": "cyp3a5",
+   "role": "inducer"
   }
  ],
  "felbamate": [
@@ -4261,5 +4267,35 @@
    "qid": "e38a2d0a"
   }
  ],
- "bromazepam": []
+ "bromazepam": [],
+ "metopimazine": [
+  {
+   "n": 1,
+   "qid": "d8678d3b",
+   "enzyme": "amidase",
+   "role": "substrate",
+   "strength": "major"
+  },
+  {
+   "n": 2,
+   "qid": "22d0ec8c",
+   "enzyme": "aldehyde_oxidase",
+   "role": "substrate",
+   "strength": "minor"
+  },
+  {
+   "n": 30,
+   "qid": "3a35e5d7",
+   "enzyme": "cyp3a4",
+   "role": "substrate",
+   "strength": "minor"
+  },
+  {
+   "n": 30,
+   "qid": "3a35e5d7",
+   "enzyme": "cyp2d6",
+   "role": "substrate",
+   "strength": "minor"
+  }
+ ]
 }

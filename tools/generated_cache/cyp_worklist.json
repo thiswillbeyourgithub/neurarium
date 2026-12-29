@@ -1898,6 +1898,302 @@
      "page": "565c2126-57ae-4e29-b443-723bbe7e2072",
      "qid": "bb221add",
      "quote": "Cenobamate induces CYP2B6, CYP2C8, and CYP3A4, but cenobamate does not induce CYP1A2, CYP2C9, or CYP2C19."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Effect of cenobamate on the single-dose pharmacokinetics of multiple cytochrome P450 probes using a cocktail approach in healthy subjects.",
+     "n": 11,
+     "page": "34877801",
+     "qid": "8d4d3fc1",
+     "quote": "This study was designed to evaluate the effects of cenobamate, an antiseizure medication for focal seizures, on the pharmacokinetics of cytochrome P450 probes (bupropion, CYP2B6; midazolam, CYP3A4/5; warfarin, CYP2C9; and omeprazole, CYP2C19) in healthy subjects."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Effect of cenobamate on the single-dose pharmacokinetics of multiple cytochrome P450 probes using a cocktail approach in healthy subjects.",
+     "n": 12,
+     "page": "34877801",
+     "qid": "3adcaec5",
+     "quote": "Co-administration of cenobamate with midazolam and bupropion probes led to values that were outside and below the no effect boundary, indicating that cenobamate induces the CYP3A4/5 and CYP2B6 enzymes."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Effect of cenobamate on the single-dose pharmacokinetics of multiple cytochrome P450 probes using a cocktail approach in healthy subjects.",
+     "n": 13,
+     "page": "34877801",
+     "qid": "5b568ec9",
+     "quote": "Co-administration of cenobamate led to omeprazole values which were outside and above the no-effect boundary, but with high variability, suggesting that cenobamate may moderately inhibit CYP2C19 activity."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Effect of cenobamate on the single-dose pharmacokinetics of multiple cytochrome P450 probes using a cocktail approach in healthy subjects.",
+     "n": 14,
+     "page": "34877801",
+     "qid": "f1794a99",
+     "quote": "No effect on CYP2C9 was observed with the cenobamate and warfarin combination."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Effect of cenobamate on the single-dose pharmacokinetics of multiple cytochrome P450 probes using a cocktail approach in healthy subjects.",
+     "n": 15,
+     "page": "34877801",
+     "qid": "f68ee534",
+     "quote": "In this study, 200 mg/day cenobamate moderately induced CYP3A4/5 (dose-dependently;"
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Effect of cenobamate on the single-dose pharmacokinetics of multiple cytochrome P450 probes using a cocktail approach in healthy subjects.",
+     "n": 16,
+     "page": "34877801",
+     "qid": "810c20aa",
+     "quote": "100 mg/day was a weak inducer), was a weak inducer of CYP2B6, moderately inhibited CYP2C19, and had a negligible effect on CYP2C9."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Study Highlights",
+     "n": 17,
+     "page": "34877801",
+     "qid": "2ac4f10a",
+     "quote": "These probe drugs include bupropion, (CYP2B6), midazolam (CYP3A4/5), warfarin (CYP2C9), and omeprazole (CYP2C19)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Study Highlights",
+     "n": 18,
+     "page": "34877801",
+     "qid": "1674d853",
+     "quote": "The results of this study indicate that cenobamate induces CYP2B6 activity, exhibits a dose‐dependent induction of CYP3A4/5 activity, inhibits CYP2C19 activity, and has a negligible effect on CYP2C9 activity."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "INTRODUCTION",
+     "n": 19,
+     "page": "34877801",
+     "qid": "1b941b05",
+     "quote": "In vitro study data indicated that cenobamate may interact with substrates of cytochrome P450 (CYP)2B6, CYP2C9, CYP2C19, and CYP3A4/5."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "INTRODUCTION",
+     "n": 20,
+     "page": "34877801",
+     "qid": "83276799",
+     "quote": "In one or more human hepatocyte cultures up to 600 μM, some concentration‐dependent increases were observed (>2.0‐fold change and >20% of the positive control) in CYP2B6, CYP2C19, and CYP3A4/5 activity, and in CYP2B6 and CYP3A4 mRNA concentrations following treatment with cenobamate (data on file)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "INTRODUCTION",
+     "n": 21,
+     "page": "34877801",
+     "qid": "9e6f1d62",
+     "quote": "Human microsomal studies revealed that cenobamate directly inhibited CYP2B6 (Ki = 82 μM), CYP2C19 (Ki = 110 μM), and CYP3A4/5 (half‐maximal inhibitory concentration [IC50] = 720–890 μM; data on file)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "INTRODUCTION",
+     "n": 22,
+     "page": "34877801",
+     "qid": "c24bd4a6",
+     "quote": "Previous phase I DDI studies have also suggested that cenobamate may affect the activity of the CYP2B6, CYP3A4/5, CYP2C9, and CYP2C19 enzymes.8 Probe drugs recommended by the FDA and EMA to examine effects on the CYP enzymes hypothesized to be affected by cenobamate include bupropion (CYP2B6 probe), midazolam (CYP3A4/5 probe), warfarin (CYP2C9 probe), and omeprazole (CYP2C19 probe).6, 7 The metabolic pathways for cenobamate and each of the recommended probes examined here, including the CYP enzymes for which they are sensitive index substrates, are outlined in Figure 1."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "INTRODUCTION",
+     "n": 23,
+     "page": "34877801",
+     "qid": "a8b64d10",
+     "quote": "The primary objective of this study was to assess the effect of steady‐state cenobamate on the PK of the FDA‐ and EMA‐recommended CYP probe drugs6, 7: bupropion/S‐bupropion (hydroxylation) for CYP2B6, midazolam/1‐hydroxymidazolam (hydroxylation) for CYP3A4/5, warfarin/S‐warfarin (hydroxylation) for CYP2C9, and omeprazole/5′‐hydroxyomeprazole for CYP2C19."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Midazolam (CYP3A4/5 probe)",
+     "n": 24,
+     "page": "34877801",
+     "qid": "c2cf78ec",
+     "quote": "The additional assessment for midazolam at 100 mg/day cenobamate was performed because a previous DDI study was conducted at this cenobamate dose, for which CYP3A4/5 was a major component in the interpretation of the PK data (data on file)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Midazolam (CYP3A4/5 probe)",
+     "n": 25,
+     "page": "34877801",
+     "qid": "1143a14c",
+     "quote": "Because there are multiple pathways by which midazolam is metabolized, the primary metabolite of midazolam, 1′‐hydroxymidazolam, was also assessed to provide a more complete examination of the CYP3A4/5 pathway."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Midazolam (CYP3A4/5 probe)",
+     "n": 26,
+     "page": "34877801",
+     "qid": "b28875e1",
+     "quote": "Compared to midazolam alone, the ratio of AUC0–last for 1′‐hydroxymidazolam over midazolam increased by 1.8‐fold with co‐administration of 100 mg/day cenobamate and 5.2‐fold with 200 mg/day of cenobamate (ratios of 0.43, 0.77, and 2.25, respectively), suggesting a potential dose‐dependent induction of the CYP3A4/5‐mediated hydroxylation pathway for midazolam by cenobamate."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Midazolam (CYP3A4/5 probe)",
+     "n": 27,
+     "page": "34877801",
+     "qid": "cef62498",
+     "quote": "The 90% CIs of the GMR values for AUC0–last and Cmax of midazolam were outside and below the no‐effect boundaries (80%–125%), indicating that cenobamate induces the CYP3A4/5 isoenzymes."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Bupropion (CYP2B6 probe)",
+     "n": 28,
+     "page": "34877801",
+     "qid": "ce0c3d97",
+     "quote": "Bupropion has competing metabolic pathways (Figure 1); thus, in addition to assessing the effects with racemic bupropion, both R,R‐ and S,S‐hydroxybupropion (2R, 3R‐, and 2S, 3S‐hydroxybupropion) were measured to evaluate any changes in the hydroxylation pathway via CYP2B6."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Bupropion (CYP2B6 probe)",
+     "n": 29,
+     "page": "34877801",
+     "qid": "a6e445eb",
+     "quote": "For both R,R‐hydroxybupropion and S,S‐hydroxybupropion, a four‐fold increase in the metabolite‐to‐parent ratio was observed when bupropion was co‐administered with cenobamate, suggesting an induction of the bupropion hydroxylation pathway through CYP2B6 by cenobamate."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Bupropion (CYP2B6 probe)",
+     "n": 30,
+     "page": "34877801",
+     "qid": "a353fa27",
+     "quote": "The 90% CIs of the GMR values for R‐, S‐, and total bupropion AUC0–last; for R‐bupropion and total bupropion Cmax; and for R,R‐, S,S‐hydroxybupropion, total hydroxybupropion, and threohydrobupropion AUC0–last and Cmax were outside of the no‐effect boundaries (80%–125%), indicating that cenobamate induced both CYP2B6‐mediated and 11β‐HSD1‐mediated metabolism of bupropion."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Omeprazole (CYP2C19 probe)",
+     "n": 31,
+     "page": "34877801",
+     "qid": "19eeb69b",
+     "quote": "Because there are two competing pathways for metabolism of omeprazole, 5′‐hydroxyomeprazole was also measured in order to better differentiate between effects on the CYP2C19 versus CYP3A4/5 isoenzymes (Figure 1)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Omeprazole (CYP2C19 probe)",
+     "n": 32,
+     "page": "34877801",
+     "qid": "d48cbeb2",
+     "quote": "Compared to omeprazole alone, the 5′‐hydroxyomeprazole‐to‐omeprazole ratio for AUC0–last decreased by 4.5‐fold when omeprazole was co‐administered with cenobamate, suggesting a possible inhibition by cenobamate of the CYP2C19‐mediated metabolic pathway of omeprazole."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Omeprazole (CYP2C19 probe)",
+     "n": 33,
+     "page": "34877801",
+     "qid": "afc952cb",
+     "quote": "Moreover, the 90% CIs of the GMR values for AUC0–last and Cmax were above the no‐effect boundaries, further confirming that cenobamate inhibited the CYP2C19‐mediated metabolic pathway."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "S‐warfarin (CYP2C9 probe)",
+     "n": 34,
+     "page": "34877801",
+     "qid": "8436156b",
+     "quote": "These results indicate that cenobamate had no significant effect on the primary metabolic pathway for S‐warfarin, via CYP2C9 (Figure 5 and Table 1)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 35,
+     "page": "34877801",
+     "qid": "aa75deae",
+     "quote": "The data indicated that daily administration of cenobamate in healthy subjects resulted in induction of CYP3A4/5 activity at both 100 and 200 mg/day doses, following 14 days of treatment with each cenobamate dose."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 36,
+     "page": "34877801",
+     "qid": "eb08865e",
+     "quote": "As the midazolam exposure decreased with the increased dose of cenobamate, 1′‐hydroxymidazolam (a CYP3A4/5 specific metabolite of midazolam) showed increases in Cmax and AUC with the higher dose of cenobamate."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 37,
+     "page": "34877801",
+     "qid": "240096e6",
+     "quote": "Because of a potential for reduced efficacy, drugs that are substrates for CYP3A4/5 may require dose increases when administered with cenobamate."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 38,
+     "page": "34877801",
+     "qid": "48f486b7",
+     "quote": "Results for bupropion were also outside and below the no‐effect boundary, indicating that cenobamate induced CYP2B6‐mediated metabolism of bupropion."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 39,
+     "page": "34877801",
+     "qid": "644bfded",
+     "quote": "This suggests reduced efficacy and that dosages of CYP2B6 substrates may need to be increased as needed when used concomitantly with cenobamate."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 40,
+     "page": "34877801",
+     "qid": "2a068901",
+     "quote": "However, it should be noted that concentrations of the primary active metabolite of bupropion, hydroxybupropion (produced through CYP2B6), increased, which may reduce the need for bupropion dose adjustments."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 41,
+     "page": "34877801",
+     "qid": "621e1972",
+     "quote": "Results following co‐administration of omeprazole and cenobamate (20 days of 200 mg/day treatment) indicated that peak omeprazole plasma concentrations and exposure were outside and above the no‐effect boundaries, but with high variability (Figure 5), indicating that cenobamate was a moderate inhibitor of CYP2C19 activity."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 42,
+     "page": "34877801",
+     "qid": "9ba24857",
+     "quote": "Based on in vitro CYP inhibition studies in human liver microsomes (data on file), cenobamate inhibited CYP2C19 with a Ki of 110 µM, which is near the 200 mg/day steady state exposure level (~89 µM)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 43,
+     "page": "34877801",
+     "qid": "36ca97e0",
+     "quote": "The reduction observed for the 5′‐hydroxyomeprazole metabolite in the presence of cenobamate also supports that cenobamate inhibits CYP2C19, because that metabolite of omeprazole is primarily formed through the CYP2C19 pathway."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 44,
+     "page": "34877801",
+     "qid": "4830fd90",
+     "quote": "Because of a potential for an increase in the risk of adverse reactions due to an increase in parent drug exposure, a dose reduction may be necessary for CYP2C19 substrates as clinically appropriate when used concomitantly with cenobamate."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 45,
+     "page": "34877801",
+     "qid": "105086ac",
+     "quote": "When cenobamate was administered along with the warfarin probe (20 days of 200 mg/day cenobamate treatment), results remained within the no‐effect boundaries for warfarin, indicating that cenobamate had no significant effect on the CYP2C9 isoenzyme."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 46,
+     "page": "34877801",
+     "qid": "9f08fc90",
+     "quote": "Given that seizures occur in patients with a variety of concomitant disorders, and many patients with epilepsy are on more than one ASM, the rationale for prescribing a new ASM requires careful consideration of the factors known to affect absorption, distribution, and metabolism of the drug in question and any concomitant agents.13 Several DDI studies have evaluated the PK effects of combination treatment with cenobamate and three commonly used ASMs: phenobarbital, carbamazepine, phenytoin, or divalproex sodium.3, 8 These agents are metabolized, at least in part, through the CYP3A4/5, CYP2C9, and CYP2C19 pathways, which can lead to changes in plasma exposure of these ASMs when taking adjunctive cenobamate.14 Thus, the cenobamate‐mediated effects on CYP enzymes observed here may result in the need for dose adjustments to other ASMs, which are commonly taken together."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 47,
+     "page": "34877801",
+     "qid": "29283bac",
+     "quote": "Due to the effects of cenobamate on the CYP3A4/5, CYP2B6, and CYP2C19 enzymes observed here, cenobamate may reduce plasma concentrations of drugs metabolized by CYP3A4/5 and CYP2B6 and may increase plasma concentrations of drugs metabolized by CYP2C19.8 Based on clinical trials in patients with epilepsy, guidance on management of specific concomitant ASMs with adjunctive cenobamate has been provided in the US prescribing information.3 The current data provide valuable insights on how cenobamate affects CYP450‐mediated metabolism of concomitantly administered drugs, which helps to predict and understand possible DDIs with cenobamate."
     }
    ],
    "name": "Cenobamate"
@@ -5972,6 +6268,403 @@
     }
    ],
    "name": "Metoclopramide"
+  },
+  "metopimazine": {
+   "candidates": [
+    {
+     "corpus": "wikipedia_pharm",
+     "heading": "Pharmacokinetics",
+     "n": 0,
+     "page": "metopimazine",
+     "qid": "e37beff6",
+     "quote": "Metopimazine is primarily metabolized by a liver amidase in humans and therefore present a low risk on drug- drug interaction ."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Metopimazine is primarily metabolized by a liver amidase in humans.",
+     "n": 1,
+     "page": "34918875",
+     "qid": "d8678d3b",
+     "quote": "The findings demonstrated that the formation of MPZA was primarily catalyzed by human liver microsomal amidase."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Metopimazine is primarily metabolized by a liver amidase in humans.",
+     "n": 2,
+     "page": "34918875",
+     "qid": "22d0ec8c",
+     "quote": "Additionally, human liver cytosolic aldehyde oxidase (AO) catalyzes the formation of MPZA, in vitro, although to a much lesser extent."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Metopimazine is primarily metabolized by a liver amidase in humans.",
+     "n": 3,
+     "page": "34918875",
+     "qid": "35ed8874",
+     "quote": "Neither cytochrome P450 enzymes nor flavin-monooxygenases (FMO) were involved in the formation MPZA, although two minor oxidative pathways were catalyzed by CYP3A4 and CYP2D6 in vitro."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Metopimazine is primarily metabolized by a liver amidase in humans.",
+     "n": 4,
+     "page": "34918875",
+     "qid": "52c7be3c",
+     "quote": "Analysis of plasma samples from subjects dosed 60 mg of MPZ verified that these oxidative pathways are very minor and that CYP enzyme involvement was negligible compared to microsomal amidase/hydrolase in overall MPZ metabolism in humans."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Metopimazine is primarily metabolized by a liver amidase in humans.",
+     "n": 5,
+     "page": "34918875",
+     "qid": "8fa1f29d",
+     "quote": "The metabolism by liver amidase, an enzyme family not well defined in small molecule drug metabolism, with minimal metabolism by CYPs, differentiates this drug from current D2 antagonists used or in development for the treatment of GP."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Abbreviations",
+     "n": 6,
+     "page": "34918875",
+     "qid": "f7f185e6",
+     "quote": "aldehyde oxidase"
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Test article, metabolites and reagents",
+     "n": 7,
+     "page": "34918875",
+     "qid": "55635f19",
+     "quote": "Supersomes™ CYP1A2, CYP2A6, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, CYP2E1, CYP3A4, CYP3A5, FMO1, FMO3, and FMO5, were purchased from Corning Inc.."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "HLM Incubation with CYP inhibitors",
+     "n": 8,
+     "page": "34918875",
+     "qid": "ecd8ee6b",
+     "quote": "The following CYP‐isoform specific chemical inhibitors were used; furafylline (10 µM), tranylcypromine (10 µM), montelucast (0.5 µM), sulfaphenazole (5 µM), (+)‐benzylnirvinol (5 µM), quinidine (1 µM) and itraconazole (2.5 µM), for CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, and CYP3A4/5."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "HLM Incubation with CYP inhibitors",
+     "n": 9,
+     "page": "34918875",
+     "qid": "f7ddf01d",
+     "quote": "Parallel incubation with seven CYP specific probe substrates (phenacetin for CYP1A2, bupropion for CYP2B6, paclitaxel for CYP2C8, diclofenac for CYP2C9, S‐mephenytoin for CYP2C19, dextromethorphan for CYP2D6 and midazolam for CYP3A4/5) were included in as positive controls."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Incubation with recombinant CYP‐isoforms",
+     "n": 10,
+     "page": "34918875",
+     "qid": "21971713",
+     "quote": "MPZ at 1.0 µM was incubated in triplicate with individual CYP Supersomes™ (CYP 1A2, CYP2A6, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, CYP2E1, CYP3A4, and CYP3A5)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Incubation with recombinant CYP‐isoforms",
+     "n": 11,
+     "page": "34918875",
+     "qid": "d2800dd1",
+     "quote": "The marker substrates (coumarin for CYP2A6, chlorzoxazone for CYP2E1, midazolam for CYP3A4 and CYP3A5 and probe substrates for other CYP isoforms same as indicated in Section 2.2.8) were incubated at 1.0 µM in parallel."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Incubation with recombinant FMO",
+     "n": 12,
+     "page": "34918875",
+     "qid": "2d4bcd85",
+     "quote": "MPZ at 1.0 µM was incubated in triplicate with individual recombinant FMO (Supersomes™ for FMO 1, FMO3, and FMO5)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Incubations with HLM for microsomal hydrolase/amidase activity",
+     "n": 13,
+     "page": "34918875",
+     "qid": "00fa0162",
+     "quote": "Prior to the reaction for amidase activity, the reaction mixture containing KPi buffer (pH 7.4, 8.4, or 9.4) and HLM was pre‐incubated at 50°C for 5 min to inactivate CYP and FMO activities in HLM."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Incubations with HLM for microsomal hydrolase/amidase activity",
+     "n": 14,
+     "page": "34918875",
+     "qid": "f08561e6",
+     "quote": "A parallel set of incubations was conducted with 10 µM MPZ in the presence at 2 and 16 µM, of BNPP (a known inhibitor of amidase)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Incubations with HLC fractions for AO activity",
+     "n": 15,
+     "page": "34918875",
+     "qid": "0a3276d5",
+     "quote": "A parallel set of incubations were also conducted 10 µM MPZ in the presence of 100 µM menadione, a known inhibitor of human aldehyde oxidase."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Incubations with HLC fractions for AO activity",
+     "n": 16,
+     "page": "34918875",
+     "qid": "0018b68c",
+     "quote": "Another set of incubation was also conducted 1 µM phthalazine, a known substrate for aldehyde oxidase as positive control, under identical conditions."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Cytochrome P450 involvement",
+     "n": 17,
+     "page": "34918875",
+     "qid": "c2bbe367",
+     "quote": "MPZS formation was clearly inhibited by the presence of the CYP3A4‐specific inhibitor itraconazole (Figure 3)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Cytochrome P450 involvement",
+     "n": 18,
+     "page": "34918875",
+     "qid": "0bc4c4c6",
+     "quote": "As shown in Figure 4, MPZS is mainly produced by CYP3A4."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Cytochrome P450 involvement",
+     "n": 19,
+     "page": "34918875",
+     "qid": "9e4317f6",
+     "quote": "Looking qualitatively at PAR, MPZH formation was inhibited by the 2D6‐inhibitor quinidine and was only produced with recombinant CYP2D6 (data not shown)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Cytochrome P450 involvement",
+     "n": 20,
+     "page": "34918875",
+     "qid": "b68bc85e",
+     "quote": "MPZS formation was inhibited by the presence of the CYP3A4/5 inhibitor itraconazole"
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Cytochrome P450 involvement",
+     "n": 21,
+     "page": "34918875",
+     "qid": "0f449ce1",
+     "quote": "MPZS was produced mainly by CYP3A4 and not CYP3A5"
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 22,
+     "page": "34918875",
+     "qid": "d8864030",
+     "quote": "MPZA formation was actually faster the higher the pH, including very strong formation at pH 9.4, consistent with amidase activity (Figure 6)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 23,
+     "page": "34918875",
+     "qid": "455e51e4",
+     "quote": "In addition, bis‐p‐nitrophenyl phosphate (BNPP), an amidase inhibitor, was also added to some of the incubations."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 24,
+     "page": "34918875",
+     "qid": "d9aff40f",
+     "quote": "When this amidase inhibitor was present, at least 97% of all activity was inhibited at 2 μM, even at the highest and most active pH conditions."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 25,
+     "page": "34918875",
+     "qid": "64bc77ee",
+     "quote": "Taken together, these results are consistent with MPZA being formed by a human microsomal liver amidase."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 26,
+     "page": "34918875",
+     "qid": "e773e597",
+     "quote": "FIGURE 6 Formation of MPZA in nM (Mean ± SD) following 10 µM metopimazine incubation in HLM over 60 min in the absence and presence of 2 µM and 16 µM BNPP, a known amidase inhibitor, at pH 7.5, 8.4, and 9.4."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 27,
+     "page": "34918875",
+     "qid": "755911ea",
+     "quote": "The amidase inhibitor BNPP effectively inhibits formation of MPZA under all conditions"
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 28,
+     "page": "34918875",
+     "qid": "de8b8cbc",
+     "quote": "These findings suggests that human liver cytosolic aldehyde oxidase is a potential contributor to the MPZA pathway."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 29,
+     "page": "34918875",
+     "qid": "9cdc6902",
+     "quote": "These results clearly demonstrate a plausible MPZ metabolic scheme in which the major in vivo metabolite, MPZA, is catalyzed by a liver amidase with some potential contribution from aldehyde oxidase."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "Enzymes involved in formation of MPZA",
+     "n": 30,
+     "page": "34918875",
+     "qid": "3a35e5d7",
+     "quote": "The oxidative metabolites are catalyzed by CYP3A4 and CYP2D6 in vitro but are very minor pathways in vivo and have a negligible impact on human metabolism and clearance (Figure 5)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 31,
+     "page": "34918875",
+     "qid": "08fd9d8b",
+     "quote": "This superfamily of hemoproteins accounts for the majority of drug metabolism reactions.10 Regulatory agencies require the investigation of the involvement of major CYP isoforms including CYP3A4 and CYP2D6.11 Our studies have shown that CYP involvement is minimal in MPZ metabolism, with MPZS produced mainly by CYP3A4 and MPZH was only produced by CYP2D6, in vitro."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 32,
+     "page": "34918875",
+     "qid": "fe2e80fc",
+     "quote": "Amidase/hydrolases, such as fatty acid amide hydrolase (FAAH) are known to have optimal activity in the pH range of 8.5–10.12, 13, 14 In HLM, the microsomal conversion of MPZ to MPZA was maximal at the highest pH tested, pH 9.4."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 33,
+     "page": "34918875",
+     "qid": "dcec4b3e",
+     "quote": "These characteristics clearly point to a liver amidase as the enzyme responsible for MPZA formation."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 34,
+     "page": "34918875",
+     "qid": "a5edacdb",
+     "quote": "Consistent with these findings, the addition of BNPP, a known amidase inhibitor,15, 16 dramatically inhibited the formation of MPZA in HLM."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 35,
+     "page": "34918875",
+     "qid": "d4afa0c6",
+     "quote": "There are over 100 human genes that encode hydrolases that include esterases, amidases, peptidases and other enzymes.17 For prodrugs, hydrolytic activation by non‐CYP enzymes is the norm.18, 19 In an examination of 22 pro‐drugs approved by the FDA between 2006 and 2015, 19 underwent metabolic bioactivation via a “hydrolase,” which encompassed the broad category of esterases, amidases and other hydrolytic activities.18 When prodrugs are excluded, however, non‐CYP metabolism is not as common as biotransformation by CYP enzymes."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 36,
+     "page": "34918875",
+     "qid": "cd343b61",
+     "quote": "Looking at this same time period but excluding prodrugs, 30% of the 125 FDA‐approved drugs were metabolized by non‐P450 enzymes compared to over half that were.18 Not surprisingly, conjugation by uridine 5’‐diphospho‐glucuronosyltransferases (UGTs) was the top non‐CYP activity but it was followed surprisingly closely by hydrolase activity (11.7% vs."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 37,
+     "page": "34918875",
+     "qid": "fd9f7ca6",
+     "quote": "10.8%, for UGTs and hydrolases, respectively)."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 38,
+     "page": "34918875",
+     "qid": "b95352e7",
+     "quote": "Of the non‐prodrugs that were metabolically hydrolyzed, amidase activity accounted for 84%.18"
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 39,
+     "page": "34918875",
+     "qid": "37c6285f",
+     "quote": "Amidases, a class of hydrolase enzymes, are ubiquitous and their functions vary widely.20, 21 They hydrolyze a wide variety of amides including short‐ and mid‐chain aliphatic amides, arylamides, α‐aminoamides, and α‐ hydroxyamides."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 40,
+     "page": "34918875",
+     "qid": "d6abff15",
+     "quote": "The catalytic mechanism of amidases involves the formation and hydrolysis of a covalent intermediate and adds water to the substrate without requiring additional cofactors."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 41,
+     "page": "34918875",
+     "qid": "bc8f7971",
+     "quote": "Amidases characteristically resist denaturation at higher pHs and temperatures, in stark contrast to CYP enzymes, likely due to the compact multimeric structure of amidases."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 42,
+     "page": "34918875",
+     "qid": "143d9984",
+     "quote": "Amidases such as Fatty Acid Amide Hydrolase (FAAH) are known to hydrolyze endogenous substrates such as endocannabinoid anandamide and oleamide.22 In vitro, FAAH can also cleave a variety of lipid amides23 and inhibition of FAAH‐1 has been used as a therapeutic strategy.24 However, amidases are not well defined in drug metabolism, despite the many amide‐containing drugs that undergo hydrolysis.21"
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 43,
+     "page": "34918875",
+     "qid": "0cfd6d38",
+     "quote": "While liver amidase conversion appears to be the primary biotransformation enzyme involved in MPZ metabolism, another enzyme that may contribute to the formation of MPZA is the cytosolic enzyme AO."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 44,
+     "page": "34918875",
+     "qid": "b7f25a70",
+     "quote": "Although the hydrolysis of the amide bond in metopimazine appears to be catalyzed to a greater degree by a microsomal liver amidase, cytosolic AO can catalyze this reaction in vitro."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 45,
+     "page": "34918875",
+     "qid": "e773eab6",
+     "quote": "We have demonstrated that the formation of MPZA from MPZ is primarily catalyzed by human liver amidase, with the potential for contribution from human liver cytosolic aldehyde oxidase, however to a much lesser extent."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 46,
+     "page": "34918875",
+     "qid": "666fbabf",
+     "quote": "MPZS is predominantly catalyzed by CYP3A4."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 47,
+     "page": "34918875",
+     "qid": "81f5d021",
+     "quote": "FIGURE 7 Metabolism of metopimazine in humans showing the formation of the major in vivo metabolite, MPZA, formed primarily by a liver amidase and to a lesser extent by cytosolic aldehyde oxidase."
+    },
+    {
+     "corpus": "europepmc",
+     "heading": "DISCUSSION",
+     "n": 48,
+     "page": "34918875",
+     "qid": "c8c9b3ea",
+     "quote": "Liver amidases are not commonly thought of as drug metabolizing enzymes for small molecules and there is a dearth of literature on predicting human clearance when amide hydrolysis is the principal metabolic route."
+    }
+   ],
+   "name": "Metopimazine"
   },
   "mianserin": {
    "candidates": [
@@ -10872,6 +11565,8 @@
  "vocabulary": {
   "enzymes": [
    "adh",
+   "aldehyde_oxidase",
+   "amidase",
    "ces1",
    "cyp1a1",
    "cyp1a2",

@@ -342,6 +342,15 @@ ENZYMES: dict[str, dict[str, Any]] = {
              "wikipedia": "https://en.wikipedia.org/wiki/Carboxylesterase_1"},
     "fmo3": {"label": "FMO3",
              "wikipedia": "https://en.wikipedia.org/wiki/FMO3"},
+    # Busby 2022 (corpus #17) found metopimazine's major route is a liver amidase,
+    # with aldehyde oxidase a minor one: both sat outside the vocabulary, which would
+    # have made the drug look CYP-only. Neither is a modeled drug target (the reason
+    # MAO stays out, see fetch_cyp.NON_CYP_ENZYMES), so a sentence naming them reads
+    # as clearance BY them.
+    "amidase": {"label": "Amidase",
+                "wikipedia": "https://en.wikipedia.org/wiki/Amidase"},
+    "aldehyde_oxidase": {"label": "Aldehyde oxidase",
+                         "wikipedia": "https://en.wikipedia.org/wiki/Aldehyde_oxidase"},
     # A drugbox often names glucuronidation without an isoform ("UGTs"), and the
     # dataset does not guess which: that source gets the generic row, and only a
     # source naming the isoform gets one of the isoform rows below.

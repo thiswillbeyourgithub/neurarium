@@ -1,0 +1,75 @@
+{
+ "cenobamate": [
+  {
+   "enzyme": "cyp3a5",
+   "role": "inducer",
+   "sources": [
+    {
+     "corpus": "europepmc",
+     "llm": "mistral-5-flash",
+     "page": "34877801",
+     "provenance": "verified",
+     "quote": "The 90% CIs of the GMR values for AUC0–last and Cmax of midazolam were outside and below the no‐effect boundaries (80%–125%), indicating that cenobamate induces the CYP3A4/5 isoenzymes."
+    }
+   ]
+  }
+ ],
+ "metopimazine": [
+  {
+   "enzyme": "aldehyde_oxidase",
+   "role": "substrate",
+   "sources": [
+    {
+     "corpus": "europepmc",
+     "llm": "mistral-5-flash",
+     "page": "34918875",
+     "provenance": "verified",
+     "quote": "Additionally, human liver cytosolic aldehyde oxidase (AO) catalyzes the formation of MPZA, in vitro, although to a much lesser extent."
+    }
+   ],
+   "strength": "minor"
+  },
+  {
+   "enzyme": "amidase",
+   "role": "substrate",
+   "sources": [
+    {
+     "corpus": "europepmc",
+     "llm": "mistral-5-flash",
+     "page": "34918875",
+     "provenance": "verified",
+     "quote": "The findings demonstrated that the formation of MPZA was primarily catalyzed by human liver microsomal amidase."
+    }
+   ],
+   "strength": "major"
+  },
+  {
+   "enzyme": "cyp2d6",
+   "role": "substrate",
+   "sources": [
+    {
+     "corpus": "europepmc",
+     "llm": "mistral-5-flash",
+     "page": "34918875",
+     "provenance": "verified",
+     "quote": "The oxidative metabolites are catalyzed by CYP3A4 and CYP2D6 in vitro but are very minor pathways in vivo and have a negligible impact on human metabolism and clearance (Figure 5)."
+    }
+   ],
+   "strength": "minor"
+  },
+  {
+   "enzyme": "cyp3a4",
+   "role": "substrate",
+   "sources": [
+    {
+     "corpus": "europepmc",
+     "llm": "mistral-5-flash",
+     "page": "34918875",
+     "provenance": "verified",
+     "quote": "The oxidative metabolites are catalyzed by CYP3A4 and CYP2D6 in vitro but are very minor pathways in vivo and have a negligible impact on human metabolism and clearance (Figure 5)."
+    }
+   ],
+   "strength": "minor"
+  }
+ ]
+}

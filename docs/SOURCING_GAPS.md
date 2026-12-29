@@ -14,7 +14,7 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | `drug_bindings` | 2087 | 1871 | 199 | 0 | 0 | 17 | 0 |
 | `receptor_synaptic` | 57 | 42 | 0 | 0 | 15 | 0 | 0 |
 | `target_locations` | 158 | 143 | 0 | 0 | 15 | 0 | 0 |
-| `drug_enzyme_strength` | 173 | 156 | 3 | 0 | 14 | 0 | 0 |
+| `drug_enzyme_strength` | 177 | 160 | 3 | 0 | 14 | 0 | 0 |
 | `projection_sign` | 42 | 17 | 13 | 0 | 12 | 0 | 0 |
 | `drug_categories` | 362 | 352 | 0 | 0 | 10 | 0 | 0 |
 | `functional_areas` | 43 | 35 | 0 | 0 | 0 | 8 | 0 |
@@ -26,7 +26,7 @@ Every node is graded (see `docs/PROVENANCE.md`); a bare `llm` grade and NOSOURCE
 | `drug_half_life` | 328 | 304 | 24 | 0 | 0 | 0 | 0 |
 | `drug_metabolite_bindings` | 213 | 198 | 15 | 0 | 0 | 0 | 0 |
 | `drug_sleep` | 54 | 47 | 7 | 0 | 0 | 0 | 0 |
-| `drug_enzymes` | 617 | 613 | 4 | 0 | 0 | 0 | 0 |
+| `drug_enzymes` | 622 | 618 | 4 | 0 | 0 | 0 | 0 |
 | `drug_metabolites` | 89 | 86 | 2 | 1 | 0 | 0 | 0 |
 | `drug_tmax` | 211 | 210 | 1 | 0 | 0 | 0 | 0 |
 
@@ -36,7 +36,7 @@ Facts no stored source states yet (absent, so outside the tally), over the 362 r
 - 36 carry no half-life (`half_life`).
 - 58 carry no first approval (`first_approval`).
 - 70 of 89 drug -> active-metabolite links name no forming enzyme.
-- 19 of 24 modeled enzymes carry no metabolizer-phenotype profile.
+- 21 of 26 modeled enzymes carry no metabolizer-phenotype profile.
 - 99 of 327 drugs with bindings carry no measured Ki; 1722 of 2068 bindings (83%) carry one.
 <!-- SOURCING_GAPS:END -->
 
