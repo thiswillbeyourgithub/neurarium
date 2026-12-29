@@ -12728,6 +12728,11 @@
       "absence": false,
       "args": []
     },
+    "hedged_claim": {
+      "source": "given",
+      "absence": false,
+      "args": []
+    },
     "animal_evidence": {
       "source": "own_quote",
       "absence": false,
@@ -12807,8 +12812,8 @@
       },
       "drug_bindings": {
         "total": 2087,
-        "verified": 1871,
-        "uncertain": 199,
+        "verified": 1870,
+        "uncertain": 200,
         "sourced": 0,
         "llm": 0,
         "nosource": 17,
@@ -12817,8 +12822,8 @@
       },
       "drug_binding_action": {
         "total": 1716,
-        "verified": 1314,
-        "uncertain": 121,
+        "verified": 1313,
+        "uncertain": 122,
         "sourced": 0,
         "llm": 132,
         "nosource": 149,
@@ -13398,8 +13403,8 @@
     },
     "nodes": {
       "total": 13774,
-      "verified": 12879,
-      "uncertain": 477,
+      "verified": 12877,
+      "uncertain": 479,
       "sourced": 1,
       "llm": 242,
       "nosource": 175,

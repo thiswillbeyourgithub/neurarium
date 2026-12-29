@@ -5412,6 +5412,7 @@
 {"id": "q_6eea6493ca92", "corpus": "gtopdb_ki", "page": "zotepine", "quote": "zotepine at 5-HT1D receptor (HTR1D, Human): Antagonist / Antagonist, pKi 9.3 [PMID 8935801]", "species": "Human", "fetched": "2026-10-12"}
 {"id": "q_6eed038d3cc4", "corpus": "wikipedia_pharm", "page": "ramelteon", "quote": "Ramelteon is excreted 84% in urine and 4% in feces .", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_6eeeb3a48082", "corpus": "bdpm", "page": "68880233", "quote": "Environ 87 % d’une dose de venlafaxine sont retrouvés dans les urines en 48 heures, sous forme inchangée (5 %), d’ODV non conjugué (29 %), d’ODV conjugué (26 %), ou d’autres métabolites inactifs mineurs (27 %).", "llm": "opus", "fetched": "2026-10-10"}
+{"id": "q_6f0d6a03b68d", "corpus": "europepmc", "page": "23683707", "quote": "For topiramate, felbamate, retigabine, losigamone and stiripentol, GABAAR modulation is one of several possible antiseizure mechanisms.", "llm": "mistral-5-flash"}
 {"id": "q_6f0ff7ed8785", "corpus": "wikipedia_pharm", "page": "caffeine", "quote": "It is also a competitive antagonist of the ionotropic glycine receptor .", "llm": "opus", "fetched": "2026-10-11"}
 {"id": "q_6f14acb5199d", "corpus": "dailymed", "page": "52781229-ee82-43f9-a113-4419a611978d", "quote": "RIVASTIGMINE TARTRATE CAPSULE [AMERICAN HEALTH PACKAGING]", "fetched": "2026-10-11"}
 {"id": "q_6f174fe24ba3", "corpus": "stahl", "page": 383, "quote": "Marax", "llm": "sonnet", "heading": ["Hydroxyzine", "Therapeutics", "Brands"]}

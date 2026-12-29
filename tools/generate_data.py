@@ -240,11 +240,12 @@ from data_generators.quotes import (  # noqa: E402
 )
 from data_generators.quotes.uncertainty import (  # noqa: E402
     apply_binding_uncertainty,
-    apply_contradictions,
+    apply_curated_uncertainty,
     apply_set_claim_uncertainty,
     apply_projection_uncertainty,
 )
 from data_generators.quotes.animal_evidence import apply_animal_evidence  # noqa: E402
+from data_generators.quotes.hedged import HEDGED  # noqa: E402
 from data_generators.quotes.attestation import (  # noqa: E402
     apply_enzyme_strength_claims,
     apply_projection_claims,
@@ -1803,14 +1804,19 @@ def _apply_uncertainty_passes(*, structures, projections, circuits, projection_g
     # CYP quote gate only ever checked that the quote names the isoform, so the strength
     # tier (which the interaction reading leans on) rode a check nothing had given it.
     apply_enzyme_strength_claims(drugs)
-    # The "contradicted" badge, from a hand-written table keyed by citation site rather
-    # than a derivation (see quotes/contradictions.py): a corpus denying what another
-    # states is the one doubt this dataset cannot resolve, so both ship and the node says
-    # so. One pass over every node kind; after the strength split it may land on.
-    apply_contradictions(*CS.node_index(
+    # The two hand-curated badges, from tables keyed by citation site rather than a
+    # derivation: "contradicted" (see quotes/contradictions.py), a corpus denying what
+    # another states, and "hedged_claim" (see quotes/hedged.py), one of the node's own
+    # sources stating the claim only quietly. Both ship and the node says so. One index
+    # over every node kind, shared by the two passes; after the strength split they may
+    # land on.
+    index = CS.node_index(
         drugs=drugs, metabolites=metabolites, receptors=receptors, targets=drug_targets,
         projections=projections, circuits=circuits, groups=projection_groups,
-        structures=structures))
+        structures=structures)
+    apply_curated_uncertainty(*index)
+    apply_curated_uncertainty(*index, table=HEDGED, kind="hedged_claim",
+                              table_name="HEDGED")
     # Last of the uncertainty passes (the others assign, this one appends): a claim whose
     # every species-recording source is a non-primate animal says so (rat, cat ...).
     flagged = apply_animal_evidence(drugs=drugs, metabolites=metabolites,

@@ -43,11 +43,14 @@ statement about a real system). But a flat green check overstates them, so they 
 **uncertain** badge instead: same source, same quote, plus the reasons to doubt it, each
 reason itself a badged, quote-gated claim.
 
-**Nothing here is authored per site.** The flags and every bullet are derived from the
-emitted data (the heading trail, the quote text, the drug's other sources, the Ki), so a
-data edit cannot leave a stale flag behind and a new drug is covered the day it lands. The
-derivation reproduces, binding for binding, the 89 that a hand audit of every Stahl
-side-effect quote had flagged.
+**Nothing here is authored per site.** The derived flags and every bullet are computed
+from the emitted data (the heading trail, the quote text, the drug's other sources, the
+Ki), so a data edit cannot leave a stale flag behind and a new drug is covered the day it
+lands. The two exceptions are hand-curated tables keyed by citation site, ``contradicted``
+(``quotes/contradictions.py``) and ``hedged_claim`` (``quotes/hedged.py``), which exist
+because their derivations' false-positive rate is worse than silence. The derivation
+reproduces, binding for binding, the 89 that a hand audit of every Stahl side-effect quote
+had flagged.
 
 **No prose is stored.** A bullet is a ``kind`` from :data:`UNCERTAINTY_REASONS` plus
 optional slot ``args``; the viewer builds the sentence from an i18n key, so both languages
@@ -134,11 +137,19 @@ UNCERTAINTY_REASONS: dict[str, dict[str, Any]] = {
     # blanket_claim, riding on a projection's sub-claim rather than the pathway ("the
     # cerebral cortex" -> "the striatum" for each lobe -> caudate / putamen arrow).
     "set_claim": {"source": "own_quote", "absence": False, "args": ("n",)},
-    # "Another corpus denies this claim outright." The only kind whose evidence is NOT
-    # the doubted node's own quote: it cites the DENYING sentence, handed in by the
+    # "Another corpus denies this claim outright." Its evidence is NOT the doubted
+    # node's own quote: it cites the DENYING sentence, handed in by the
     # caller (source mode "given"), so the reader gets both sides in one tooltip. Hand
     # -curated in quotes/contradictions.py, unlike the derived kinds above.
     "contradicted": {"source": "given", "absence": False, "args": ()},
+    # "One of the node's own sources states the claim only in a hedged way: it names
+    # the drug among several others, calls the mechanism 'one of several possible', or
+    # otherwise avoids stating it outright, so the claim should not be read as
+    # certain." The second hand-curated kind (quotes/hedged.py): the hedge lives in
+    # the source's own wording, which no derivation reads reliably. The bullet cites
+    # the hedging sentence (source mode "given"), usually also one of the node's own
+    # sources; the viewer prints that quote once, in the pill's source block.
+    "hedged_claim": {"source": "given", "absence": False, "args": ()},
     # "Every source that says which species it measured names a non-primate one (rat,
     # cat), and none is human." Cites one of that animal evidence (a quote or the Ki
     # row); ``species`` is a list of tools/species.py keys the viewer localizes.
@@ -577,26 +588,32 @@ def _set_claim_candidates(p: dict[str, Any]):
         yield claim, entry.get("sources") or []
 
 
-def contradicted_sources(entry: dict[str, Any] | list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """A :data:`~.contradictions.CONTRADICTIONS` value as a list (one source or several)."""
+def curated_sources(entry: dict[str, Any] | list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """A curated table value (:data:`~.contradictions.CONTRADICTIONS`,
+    :data:`~.hedged.HEDGED`) as a list (one source or several)."""
     return [entry] if isinstance(entry, dict) else list(entry)
 
 
-def apply_contradictions(nodes: dict[str, dict[str, Any]], ambiguous: set[str] = frozenset(),
-                         table: dict[str, Any] | None = None) -> None:
-    """Attach the ``contradicted`` bullet to every node the curated table names, in place.
+def apply_curated_uncertainty(nodes: dict[str, dict[str, Any]],
+                              ambiguous: set[str] = frozenset(),
+                              table: dict[str, Any] | None = None, *,
+                              kind: str = "contradicted",
+                              table_name: str = "CONTRADICTIONS") -> None:
+    """Attach a hand-curated bullet to every node the table names, in place.
 
-    The odd one out among the appliers here: the others *derive* their flags by looking
-    across siblings, while this one reads a hand-written table
-    (``quotes/contradictions.py``), because the derivation's false-positive rate makes it
-    worse than silence. See that module for the near misses that decided it.
+    The odd ones out among the appliers here: the others *derive* their flags by
+    looking across siblings, while these read hand-written tables
+    (``quotes/contradictions.py`` for ``kind="contradicted"``,
+    ``quotes/hedged.py`` for ``kind="hedged_claim"``), because the derivations'
+    false-positive rate makes them worse than silence. See those modules for the
+    near misses that decided it.
 
     ``nodes`` / ``ambiguous`` are ``citation_site.node_index`` over the records about to
     be written, so one pass covers every node kind. Must run after every pass that
     *assigns* ``uncertainty`` (the bullet is appended) and after
     ``attestation.apply_enzyme_strength_claims`` (which creates ``claims.strength``).
     Raises on a site naming no node, or two, so a fetcher re-run cannot quietly drop the
-    doubted claim and leave the contradiction unrecorded.
+    doubted claim and leave the flag unrecorded.
     """
     if table is None:
         from .contradictions import CONTRADICTIONS as table
@@ -604,12 +621,12 @@ def apply_contradictions(nodes: dict[str, dict[str, Any]], ambiguous: set[str] =
         node = None if key in ambiguous else nodes.get(key)
         if node is None:
             raise KeyError(
-                f"CONTRADICTIONS names {key!r}, which matches "
+                f"{table_name} names {key!r}, which matches "
                 f"{'two emitted nodes' if key in ambiguous else 'no emitted node'}. Either "
-                f"the claim it contradicts is gone (drop the entry), a fetcher stopped "
+                f"the claim it doubts is gone (drop the entry), a fetcher stopped "
                 f"emitting it (fix that first), or the site is a flat facet with no node "
-                f"of its own: a contradiction with nothing to contradict marks nothing.")
+                f"of its own: a flag with nothing to mark marks nothing.")
         # Appended, not assigned: a binding may already carry derived bullets.
         node["uncertainty"] = [*(node.get("uncertainty") or []), _uncertainty_bullet(
-            "contradicted", what=f"CONTRADICTIONS {key}", node=node,
-            source=contradicted_sources(entry))]
+            kind, what=f"{table_name} {key}", node=node,
+            source=curated_sources(entry))]

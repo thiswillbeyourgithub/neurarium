@@ -814,7 +814,7 @@ class ContradictionTest(unittest.TestCase):
             cited = [self.quotes[s["quote_id"]]["quote"] if "quote_id" in s else s["ki_id"]
                      for s in bullets[0]["sources"]]
             want = [s.get("quote", s.get("ki_id"))
-                    for s in self.uncertainty.contradicted_sources(entry)]
+                    for s in self.uncertainty.curated_sources(entry)]
             self.assertEqual(cited, want, f"{key} bullet does not cite the denial")
 
     def test_the_migrated_entries_kept_their_sites(self):
@@ -870,7 +870,7 @@ class ContradictionTest(unittest.TestCase):
         self.assertIn("contradicted", self.meta["uncertainty_reasons"])
 
     def _apply(self, table, **records):
-        self.uncertainty.apply_contradictions(*self.CS.node_index(**records), table=table)
+        self.uncertainty.apply_curated_uncertainty(*self.CS.node_index(**records), table=table)
 
     def test_any_node_kind_can_be_contradicted(self):
         src = {"corpus": "wikipedia_pharm", "page": "x", "quote": "q", "provenance": "verified"}
@@ -930,13 +930,118 @@ class ContradictionTest(unittest.TestCase):
         chosen = json.loads(fetch_dailymed.CACHE_PATH.read_text(encoding="utf-8"))
         chosen_ids = {m["setid"] for m in chosen.values()}
         cited = {src["page"] for entry in self.table.values()
-                 for src in self.uncertainty.contradicted_sources(entry)
+                 for src in self.uncertainty.curated_sources(entry)
                  if src["corpus"] == "dailymed"}
         self.assertTrue(cited <= set(fetch_dailymed.QUOTE_LABELS) | chosen_ids)
         self.assertFalse(chosen_ids & set(fetch_dailymed.QUOTE_LABELS))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class HedgedClaimTest(unittest.TestCase):
+    """The "hedged_claim" badge (tools/data_generators/quotes/hedged.py).
+
+    The sibling of ContradictionTest: a source that states the claim only quietly (a
+    review filing the drug under "one of several possible mechanisms") ships flagged
+    instead of silently green. The failure modes to guard are a contradiction's shape
+    again: an entry naming no emitted node (a fetcher re-run dropped the row), a bullet
+    citing a sentence the node does not carry (the table and the node's own sources
+    drifting apart), and a flagged node still tallying as verified.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        sys.path.insert(0, str(REPO_ROOT / "tools"))
+        sys.path.insert(0, str(REPO_ROOT / "tools" / "sourcing"))
+        import citation_site as CS
+        from data_generators.quotes import hedged, uncertainty
+        cls.CS = CS
+        cls.table = hedged.HEDGED
+        cls.uncertainty = uncertainty
+        cls.drugs = _load_jsonl(DATA_DIR / "drugs.jsonl")
+        cls.meta = json.loads((DATA_DIR / "meta.json").read_text(encoding="utf-8"))
+        cls.nodes, cls.ambiguous = CS.node_index(drugs=cls.drugs)
+        cls.quotes = {q["id"]: q for q in _load_jsonl(DATA_DIR / "quotes.jsonl")}
+
+    def _apply(self, table, **records):
+        self.uncertainty.apply_curated_uncertainty(
+            *self.CS.node_index(**records), table=table, kind="hedged_claim",
+            table_name="HEDGED")
+
+    def test_every_entry_lands_on_its_node_citing_the_hedge(self):
+        self.assertTrue(self.table, "no hedges curated at all")
+        for key, entry in self.table.items():
+            self.assertNotIn(key, self.ambiguous, f"{key} names two nodes")
+            self.assertIn(key, self.nodes, f"{key} names no emitted node")
+            bullets = [b for b in self.nodes[key].get("uncertainty", [])
+                       if b["kind"] == "hedged_claim"]
+            self.assertEqual(len(bullets), 1, f"{key} carries no (or two) badges")
+            cited = [self.quotes[s["quote_id"]]["quote"] for s in bullets[0]["sources"]]
+            want = [s["quote"] for s in self.uncertainty.curated_sources(entry)]
+            self.assertEqual(cited, want, f"{key} bullet does not cite the hedge")
+
+    def test_the_hedge_is_one_of_the_nodes_own_sources(self):
+        """A hedging sentence backs the claim quietly, so it is filed on the node as
+        well as in the table; this test is what keeps the two copies in step."""
+        for key, entry in self.table.items():
+            own = {self.quotes[s["quote_id"]]["quote"]
+                   for s in self.nodes[key].get("sources", []) if "quote_id" in s}
+            for src in self.uncertainty.curated_sources(entry):
+                self.assertIn(src["quote"], own, f"{key}: hedge not on the node")
+
+    def test_the_hedge_quote_ships_judged(self):
+        """The hand-filed source carries its inline judge stamp, so both of its
+        citations (the row's and the bullet's) derive the judged pipeline, not the
+        unjudged one check_data family 5 fails on."""
+        node = self.nodes["drug:stiripentol/bindings[gaba_a:pam]"]
+        bullet = [b for b in node["uncertainty"] if b["kind"] == "hedged_claim"][0]
+        refs = [*node.get("sources", []), *bullet["sources"]]
+        greenfield = [r for r in refs
+                      if self.quotes[r["quote_id"]].get("page") == "23683707"]
+        self.assertEqual(len(greenfield), 2, "row source + bullet source")
+        for r in greenfield:
+            self.assertEqual(r["pipeline"], "page_llm_judged")
+
+    def test_the_flagged_binding_buckets_as_uncertain(self):
+        """The hedge moves the row out of verified into uncertain in BOTH tally kinds
+        that read it (the binding and its direction), without leaving the backed
+        headline: uncertain is its own bucket out of verified (see bucket())."""
+        def strongest(rows_sources):
+            rank = {"llm": 1, "sourced": 2, "verified": 3}
+            return max((rank.get(s.get("provenance"), 0) for s in rows_sources),
+                       default=0)
+
+        bindings = [b for d in self.drugs for b in d.get("bindings", [])]
+        # drug_bindings grades the row's sources AND its Ki; drug_binding_action the
+        # quote sources alone, and only rows that state an action contribute a node.
+        expected = {
+            "drug_bindings": sum(
+                1 for b in bindings if b.get("uncertainty") and strongest(
+                    [*b.get("sources", []), (b.get("ki") or {}).get("source") or {}]) >= 2),
+            "drug_binding_action": sum(
+                1 for b in bindings if b.get("action") and b.get("uncertainty")
+                and strongest(b.get("sources", [])) >= 2),
+        }
+        for kind, want in expected.items():
+            c = self.meta["provenance_stats"]["by_kind"][kind]
+            self.assertEqual(c["uncertain"], want, kind)
+        self.assertGreaterEqual(expected["drug_bindings"], 1)
+
+    def test_a_site_with_nothing_to_flag_raises(self):
+        src = {"corpus": "europepmc", "page": "1", "quote": "q", "provenance": "verified"}
+        with self.assertRaises(KeyError):
+            self._apply({"drug:x/bindings[gaba_a:pam]": src},
+                        drugs=[{"id": "x", "bindings": []}])
+
+    def test_the_bullet_is_appended_not_assigned(self):
+        derived = {"kind": "family_claim"}
+        drug = {"id": "etomidate", "bindings": [{"target": "gaba_a", "action": "modulator",
+                                                 "sources": [], "uncertainty": [derived]}]}
+        src = {"corpus": "europepmc", "page": "1", "quote": "q", "provenance": "verified"}
+        self._apply({"drug:etomidate/bindings[gaba_a:modulator]": src}, drugs=[drug])
+        kinds = [b["kind"] for b in drug["bindings"][0]["uncertainty"]]
+        self.assertEqual(kinds, ["family_claim", "hedged_claim"])
 
 
 class ProjectionClaimTest(unittest.TestCase):
