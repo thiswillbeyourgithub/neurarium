@@ -2,27 +2,27 @@
  "acamprosate": [
   {
    "effect": "meal_decreases",
-   "index": 5,
+   "index": 4,
    "qid": "69ba4aba"
   },
   {
    "effect": "meal_no_effect",
-   "index": 7,
+   "index": 6,
    "qid": "9979d9a4"
   },
   {
    "effect": "meal_decreases",
-   "index": 11,
+   "index": 10,
    "qid": "3acdc367"
   },
   {
    "effect": "alcohol_no_effect",
-   "index": 12,
+   "index": 11,
    "qid": "6ee5eceb"
   },
   {
    "effect": "meal_decreases",
-   "index": 13,
+   "index": 12,
    "qid": "ae321a56"
   }
  ],
@@ -2370,7 +2370,7 @@
  "lormetazepam": [
   {
    "effect": "alcohol_potentiates",
-   "index": 1,
+   "index": 0,
    "qid": "933cba08"
   }
  ],
@@ -2679,12 +2679,12 @@
   },
   {
    "effect": "alcohol_potentiates",
-   "index": 5,
+   "index": 2,
    "qid": "6bbc3547"
   },
   {
    "effect": "alcohol_avoid",
-   "index": 6,
+   "index": 3,
    "qid": "80622afe"
   }
  ],

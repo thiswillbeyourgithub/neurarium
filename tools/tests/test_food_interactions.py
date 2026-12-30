@@ -6,6 +6,7 @@ Run: ``python -m unittest discover -s tools/tests -t tools/tests -p test_food_in
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 import unittest
@@ -46,6 +47,33 @@ class VocabularyTest(unittest.TestCase):
     def test_every_effect_is_grouped_under_a_food(self):
         self.assertEqual({e["group"] for e in F.EFFECTS.values()}, set(F.FOODS))
         self.assertEqual(set(F.FOODS), set(F.FOOD_PATTERNS))
+
+    def test_alcohol_word_needs_its_own_boundary(self):
+        # "[ée]thanol" without a leading boundary matched inside "methanol", and the
+        # POTENTIATE "additi" matched lab "addition of ethanol" and discourse
+        # "In addition,"; none of these states an alcohol effect.
+        for line in (
+                "The milk specimens were stabilized by the addition of ethanol to a final concentration of 10% (v/v).",
+                "The reactions were terminated by the addition of chilled acetonitrile: methanol, 90:10, (v/v).",
+                "All metabolic reactions were terminated by the addition of chilled organic solvent (acetonitrile:ethanol 90:10, v/v).",
+                "In addition, alcohol also inhibits the activity of NMDA receptors (NMDARs).",
+                "In addition to opioids, naltrexone blocks the rewarding effects.",
+                "Additionally, ethanol was used as a solvent in the assay.",
+                "The methanol extract was evaporated."):
+            self.assertEqual([e for e in F.named(line) if e.startswith("alcohol")], [], line)
+
+    def test_genuine_alcohol_lines_still_named(self):
+        for line, effect in (
+                ("Alcohol increases the sedative effects of this drug.", "alcohol_potentiates"),
+                ("L'alcool majore les effets s\u00e9datifs de la mol\u00e9cule.", "alcohol_potentiates"),
+                ("Additive CNS effects may occur with alcohol.", "alcohol_potentiates"),
+                ("Des effets additifs sont attendus avec l'alcool.", "alcohol_potentiates"),
+                ("An additional sedative effect is seen when combined with alcohol.", "alcohol_potentiates"),
+                ("Ethanol may potentiate the sedation.", "alcohol_potentiates"),
+                ("Avoid alcohol while taking this medication.", "alcohol_avoid"),
+                ("La consommation d'alcool est d\u00e9conseill\u00e9e pendant le traitement.", "alcohol_avoid"),
+                ("No interaction with alcohol was found.", "alcohol_no_effect")):
+            self.assertIn(effect, F.named(line), line)
 
 
 class NoEffectIsAFindingTest(unittest.TestCase):
@@ -160,6 +188,21 @@ class GeneratorTest(unittest.TestCase):
         self.assertEqual([r["effect"] for r in out["food_interactions"]],
                          ["meal_increases", "alcohol_avoid"])
         self.assertEqual(self.emit([]), {})
+
+    def test_every_filed_quote_still_attests_its_effect(self):
+        # The applier re-gates every pick with ``says`` on a fresh build, so a tightened
+        # pattern that a filed quote no longer matches silently drops the node on the
+        # next run. This invariant fails here first, at the pattern edit.
+        if not F.CACHE.exists():
+            self.skipTest("no food_interactions cache yet")
+        data = json.loads(F.CACHE.read_text(encoding="utf-8"))
+        for did, rows in data["drugs"].items():
+            for r in rows:
+                for s in r["sources"]:
+                    with self.subTest(drug=did, effect=r["effect"]):
+                        self.assertTrue(F.says(r["effect"], s["quote"]),
+                                        f"{did} {r['effect']} no longer attested:\n"
+                                        f"{s['quote']}")
 
 
 if __name__ == "__main__":

@@ -46,7 +46,7 @@ FOOD_PATTERNS: dict[str, str] = {
              r"\bfood\b|\bmeals?\b|\bfast(?:ing|ed)\b|\bfed\b|high[- ]fat|"
              r"riche en (?:graisses|lipides)|empty stomach"),
     "grapefruit": r"pamplemousse|grapefruit|pomelo",
-    "alcohol": r"\balcool|\balcohol|[ée]thanol",
+    "alcohol": r"\balcool|\balcohol|\b[ée]thanol",
     "st_johns_wort": r"millepertuis|st\.? john'?s[- ]wort|hypericum|hyperforin",
     "tyramine": r"tyramin",
     "acidic": (r"acidifiant|acidifying|jus de fruits?|fruit juices?|acide ascorbique|"
@@ -109,7 +109,10 @@ NO_EFFECT = (r"pas d['’](?:effet|influence|incidence)|aucun\w* (?:effet|influe
 AVOID = (r"[ée]vit|d[ée]conseill|avoid|not (?:be )?recommended|should not|ne doit pas|"
          r"ne pas (?:consommer|boire|prendre)|contre[- ]?indiqu|contraindicat|proscri|"
          r"abstenir|abstain|interdit")
-POTENTIATE = (r"majoration|potentiali|potentiat|renforc|enhanc|additi|augment|increas|"
+# "additi" alone matched lab "addition of ethanol" (sample prep) and discourse
+# "In addition," / "Additionally,"; keep only the adjective forms that state an
+# added effect ("additive CNS effects", "effets additifs", "additional effect").
+POTENTIATE = (r"majoration|potentiali|potentiat|renforc|enhanc|additive\b|additifs?\b|additional\b|augment|increas|"
               r"s[ée]dati|sedat|somnolen|drowsi|vigilance|d[ée]presseur|depress|"
               r"alt[ée]ration|impair|antabuse|disulfiram|toxicit|intoxica|worsen|aggrav")
 HYPERTENSIVE = r"hypertens|pression art[ée]rielle|blood pressure|fromage|cheese"

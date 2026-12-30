@@ -23,15 +23,6 @@
    {
     "corpus": "wikipedia_pharm",
     "page": "acamprosate",
-    "line": "In addition, alcohol also inhibits the activity of NMDA receptors (NMDARs).",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "f1f73665"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "acamprosate",
     "line": "The drug also protects cultured cells from excitotoxicity induced by alcohol withdrawal and from glutamate exposure combined with ethanol withdrawal.",
     "named": [
      "alcohol_potentiates"
@@ -188,6 +179,61 @@
    }
   ]
  },
+ "alfentanil": {
+  "name": "Alfentanil",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63670722",
+    "section": "4.4",
+    "line": "L’administration de ce médicament est à éviter avec le crizotinib, l’idélalisib et l’oxybate de sodium, ainsi qu’avec les boissons alcoolisées et les médicaments contenant de l’alcool (voir rubrique 4.5).",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "837eff88"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63670722",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif des analgésiques morphiniques. L'altération de la vigilance peut rendre dangereuses la conduite de véhicule et l'utilisation des machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "d68ddf74"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63670722",
+    "section": "4.5",
+    "line": "La consommation concomitante d’alcool avec RAPIFEN chez les patients respirant spontanément peut augmenter le risque de dépression respiratoire, de sédation profonde, de coma ou de mort.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "759ed557"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63670722",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "214f6295"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63670722",
+    "section": "4.5",
+    "line": "Concernant l’interaction avec l’alcool, voir le paragraphe « association déconseillée » ci-dessus.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "d26ab826"
+   }
+  ]
+ },
  "alimemazine": {
   "name": "Alimemazine",
   "candidates": [
@@ -221,6 +267,20 @@
      "alcohol_avoid"
     ],
     "qid": "9faac0f1"
+   }
+  ]
+ },
+ "almotriptan": {
+  "name": "Almotriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
+    "line": "food does not affect pharmacokinetics.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "827622c2"
    }
   ]
  },
@@ -637,6 +697,73 @@
    }
   ]
  },
+ "apomorphine": {
+  "name": "Apomorphine",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63665248",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif de ces substances. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "3e5d3fe1"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63665248",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "214f6295"
+   }
+  ]
+ },
+ "aprepitant": {
+  "name": "Aprepitant",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "696f9e80-9cae-403b-de9e-078343ce4713",
+    "line": "Oral administration of the capsule with a standard high-fat breakfast had no clinically meaningful effect on the bioavailability of aprepitant.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "a51ac85a"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "696f9e80-9cae-403b-de9e-078343ce4713",
+    "line": "In healthy young adults, the increase in AUC 0-∞ was 26% greater than dose proportional between 80-mg and 125-mg single doses administered in the fed state.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "706e5c50"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "66046596",
+    "line": "Chez le jeune adulte sain, l’augmentation de l’ASC0-∞ a été de 26 % supérieure à la proportionnalité de la dose, pour des doses uniques de 80 et de 125 mg administrées non à jeun.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "ad84f55b"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "66046596",
+    "section": "5.2",
+    "line": "La pharmacocinétique de l’aprépitant est non linéaire sur l’éventail des doses cliniques. Chez le jeune adulte sain, l’augmentation de l’ASC0-∞ a été de 26 % supérieure à la proportionnalité de la dose, pour des doses uniques de 80 et de 125 mg administrées non à jeun.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "e77aa928"
+   }
+  ]
+ },
  "aripiprazole": {
   "name": "Aripiprazole",
   "candidates": [
@@ -739,6 +866,21 @@
    }
   ]
  },
+ "atogepant": {
+  "name": "Atogepant",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "67880725",
+    "section": "5.2",
+    "line": "Après administration d’atogépant avec un repas à haute teneur en lipides, l’ASC et la Cmax étaient diminuées d’environ 18 % et 22 % respectivement, sans effet observé sur le temps médian jusqu’à la concentration plasmatique maximale de l’atogépant. Dans les études d’efficacité clinique, l’atogépant était pris au cours ou en dehors des repas.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "fe103e2f"
+   }
+  ]
+ },
  "atomoxetine": {
   "name": "Atomoxetine",
   "candidates": [
@@ -838,6 +980,30 @@
    }
   ]
  },
+ "betahistine": {
+  "name": "Betahistine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "betahistine",
+    "line": "Patients experiencing chronic digestive problems may lower their dose to the minimum effective and may mitigate the effects by taking betahistine with meals.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "8bb4a15e"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "62132998",
+    "line": "La prise de nourriture ralentit significativement l’absorption de la bétahistine (comme le montre la diminution de 30% environ de la Cmax) sans modifier les quantités absorbées.",
+    "named": [
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "3e759fb9"
+   }
+  ]
+ },
  "biperiden": {
   "name": "Biperiden",
   "candidates": [
@@ -910,6 +1076,89 @@
      "meal_no_effect"
     ],
     "qid": "f8f70170"
+   }
+  ]
+ },
+ "brivaracetam": {
+  "name": "Brivaracetam",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "brivaracetam",
+    "line": "No pharmacokinetic interaction was observed between single-dose 200mg brivaracetam and 0.6g/L ethanol in healthy subjects.",
+    "named": [
+     "alcohol_no_effect"
+    ],
+    "qid": "e4f2978a"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "brivaracetam",
+    "line": "Alcohol use while under brivaracetam treatment is not recommended.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "95b3d914"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+    "line": "The median T max for tablets taken without food is 1 hour (range 0.25 to 3 hours).",
+    "named": [
+     "meal_delays"
+    ],
+    "qid": "fc83e48e"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+    "line": "Co-administration with a high-fat meal slowed absorption, but the extent of absorption remained unchanged.",
+    "named": [
+     "meal_delays"
+    ],
+    "qid": "663695de"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
+    "line": "Specifically, when a 50 mg tablet was administered with a high-fat meal, C max (maximum brivaracetam plasma concentration during a dose interval, an exposure metric) was decreased by 37% and T max was delayed by 3 hours, but AUC (area under the brivaracetam plasma concentration versus time curve, an exposure metric) was essentially unchanged (decreased by 5%).",
+    "named": [
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "1a60fab0"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60632830",
+    "section": "4.5",
+    "line": "Les autres inducteurs enzymatiques puissants (par exemple, millepertuis [Hypericum perforatum]) pourraient également diminuer l’exposition systémique au brivaracétam. Par conséquent, l’introduction ou l’arrêt d’un traitement par millepertuis doit être effectué(e) avec prudence.",
+    "named": [
+     "st_johns_wort_lowers"
+    ],
+    "qid": "ed834a88"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60632830",
+    "section": "5.2",
+    "line": "Après administration orale, le brivaracétam est rapidement et complètement absorbé, sa biodisponibilité absolue est d’environ 100 %. Pour les comprimés pris en dehors des repas, le tmax médian est de 1 heure (intervalle du tmax : 0,25 à 3 heures).",
+    "named": [
+     "meal_delays"
+    ],
+    "qid": "849b8c5d"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60632830",
+    "section": "5.2",
+    "line": "La co-administration au cours d’un repas riche en graisses a ralenti la vitesse d’absorption du brivaracétam (tmax médian : 3 heures) et diminué sa concentration plasmatique maximale (de 37 %), tandis que l’ampleur de l’absorption n’était pas modifiée.",
+    "named": [
+     "meal_increases",
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "b8660878"
    }
   ]
  },
@@ -990,6 +1239,34 @@
      "meal_no_effect"
     ],
     "qid": "a766ef77"
+   }
+  ]
+ },
+ "bromocriptine": {
+  "name": "Bromocriptine",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
+    "line": "Effect of Food: Food did not significantly affect the systemic bromocriptine exposure following administration of 2.5 mg of bromocriptine mesylate.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "4d5400a5"
+   }
+  ]
+ },
+ "bumetanide": {
+  "name": "Bumetanide",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "bumetanide",
+    "line": "About 80% of bumetanide is absorbed, and its absorption does not change when it is taken with food.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "d88a6867"
    }
   ]
  },
@@ -1148,6 +1425,49 @@
    }
   ]
  },
+ "cabergoline": {
+  "name": "Cabergoline",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "cabergoline",
+    "line": "Also, a study on rats found that cabergoline reduces voluntary alcohol consumption, possibly by increasing GDNF expression in the ventral tegmental area .",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "e7896e3e"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "cabergoline",
+    "line": "Ingestion with food does not alter its absorption rate.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "35996961"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "69671845",
+    "section": "4.5",
+    "line": "Majoration par l’alcool de l’effet sédatif de ces substances. L’altération de la vigilance peut rendre dangereuse la conduite de véhicules et l’utilisation de machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "7d6e5659"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "69671845",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "80622afe"
+   }
+  ]
+ },
  "caffeine": {
   "name": "Caffeine",
   "candidates": [
@@ -1240,6 +1560,95 @@
    }
   ]
  },
+ "cannabidiol": {
+  "name": "Cannabidiol",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "cannabidiol",
+    "line": "Consumption Cannabis (drug) Drinks Edibles Smoking Tea Conversion of CBD to THC Vaping Adult lifetime cannabis use by country Annual cannabis use by country Bhang Blunt Charas Flower essential oil Hashish Oil Hemp Beer Milk Oil Protein Hempcrete Joint Kief Roach Synthetic cannabis Tincture",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "428e64bc"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "cannabidiol",
+    "line": "CBD derived from hemp (with 0.3% THC or lower) is legal to sell as a cosmetics ingredient or for other purposes not regulated by the FDA, but cannot be sold under federal law as an ingredient in food, dietary supplement, or animal feed.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "95ab2656"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "cannabidiol",
+    "line": "Studies in dogs with chronic pain associated with osteoarthritis showed an increase in level of activity in animals receiving CBD-rich food supplements .",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "50f2255e"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+    "line": "Coadministration of EPIDIOLEX (750 or 1500 mg) with a high-fat/high-calorie meal increased C max by 5‑fold, AUC by 4‑fold, and reduced the total variability, compared with the fasted state in healthy subjects [see Dosage and Administration ( 2.4 )] .",
+    "named": [
+     "meal_increases",
+     "meal_decreases"
+    ],
+    "qid": "83fd1f5e"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+    "line": "Coadministration of EPIDIOLEX with a low-fat/low-calorie meal increased C max and AUC by 4‑fold and 3‑fold, respectively.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "b1d6af8e"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+    "line": "Coadministration of EPIDIOLEX with alcohol also caused increased exposure to cannabidiol, with 93% increased C max and 63% greater AUC.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "b4682bc3"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
+    "line": "Coadministration of EPIDIOLEX (750 mg twice daily) with a single dose of caffeine (200 mg), a sensitive CYP1A2 substrate, showed increased caffeine exposure by 15% for C max and 95% for AUC compared to caffeine administered alone [see Drug Interactions ( 7.2 )] .",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "340638aa"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61680130",
+    "section": "4.2",
+    "line": "L’alimentation peut augmenter les niveaux de cannabidiol ; par conséquent, il doit être pris dans les mêmes conditions, avec ou sans aliments, y compris en cas de régime cétogène. En cas de prise avec des aliments, une composition alimentaire similaire doit être envisagée, si possible (voir rubrique 5.2).",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "fbbceb0a"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61680130",
+    "section": "4.4",
+    "line": "Le cannabidiol peut provoquer somnolence et sédation, qui apparaissent le plus souvent en début de traitement et peuvent se dissiper à la poursuite du traitement. L’incidence était plus élevée chez les patients prenant du clobazam en traitement concomitant (voir rubriques 4.5 et 4.8). Les autres dépresseurs du SNC, y compris l’alcool, peuvent potentialiser l’effet de somnolence et de sédation.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "81fd711b"
+   }
+  ]
+ },
  "caprylidene": {
   "name": "Caprylidene",
   "candidates": [
@@ -1326,6 +1735,31 @@
    }
   ]
  },
+ "carbidopa": {
+  "name": "Carbidopa",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+    "line": "Because levodopa competes with certain amino acids for transport across the gut wall, the absorption of levodopa may be impaired in some patients after eating a high protein meal.",
+    "named": [
+     "meal_decreases",
+     "protein_lowers"
+    ],
+    "qid": "7d651108"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+    "line": "Meals rich in large neutral amino acids may delay and reduce the absorption of levodopa [see Patient Counseling Information (17)] .",
+    "named": [
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "eb329d12"
+   }
+  ]
+ },
  "cariprazine": {
   "name": "Cariprazine",
   "candidates": [
@@ -1348,6 +1782,53 @@
      "grapefruit_avoid"
     ],
     "qid": "622f0cf7"
+   }
+  ]
+ },
+ "carisoprodol": {
+  "name": "Carisoprodol",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "carisoprodol",
+    "line": "Psychological dependence is more common in those who use carisoprodol non-medically and those who have a history of substance use (particularly sedatives or alcohol).",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "5b4be844"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "carisoprodol",
+    "line": "As with other GABAergic drugs, combination with other drugs that depress the respiratory system, such as alcohol, sedatives, and opioids, is risky.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "7017d23d"
+   }
+  ]
+ },
+ "cenobamate": {
+  "name": "Cenobamate",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "cenobamate",
+    "line": "Using cenobamate together with other central nervous system depressants such as barbiturates , benzodiazepines or alcohol may result in increased drowsiness and other central nervous system symptoms.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "9bfe36b6"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61025114",
+    "section": "4.5",
+    "line": "L’utilisation concomitante de cénobamate avec d’autres dépresseurs du SNC, y compris l’alcool, les barbituriques et les benzodiazépines, peut augmenter le risque d’effets indésirables neurologiques. Par conséquent, en fonction de la réponse individuelle, il convient de réduire les doses de barbituriques et de benzodiazépines, si besoin, en cas d’utilisation concomitante au cénobamate.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "48bab961"
    }
   ]
  },
@@ -2019,6 +2500,41 @@
    }
   ]
  },
+ "codeine": {
+  "name": "Codeine",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60811833",
+    "section": "4.4",
+    "line": "L’association de ce médicament est déconseillée avec les morphiniques agonistes-antagonistes, avec les morphiniques antagonistes partiels, avec des boissons alcoolisées ou d’autres médicaments contenant de l’alcool (voir rubrique 4.5).",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "27f6a8c0"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60811833",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif des antitussifs centraux. L'altération de la vigilance peut rendre dangereuse la conduite de véhicules et l'utilisation de machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "c6578764"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60811833",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "214f6295"
+   }
+  ]
+ },
  "cyamemazine": {
   "name": "Cyamemazine",
   "candidates": [
@@ -2128,6 +2644,22 @@
      "meal_no_effect"
     ],
     "qid": "b5009b7a"
+   }
+  ]
+ },
+ "dantrolene": {
+  "name": "Dantrolene",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60385682",
+    "section": "4.5",
+    "line": "La prise concomitante de dépresseurs du système nerveux central (tels que les tranquillisants de type benzodiazépines, les antihistaminiques, les sédatifs) et la consommation d'alcool doivent être évitées, car les effets indésirables avec DANTRIUM peuvent être accrus (en particulier l'effet dépresseur sur le système nerveux central et la faiblesse musculaire).",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "a6a9d643"
    }
   ]
  },
@@ -2576,6 +3108,81 @@
    }
   ]
  },
+ "dihydrocodeine": {
+  "name": "Dihydrocodeine",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "67482372",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "80622afe"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "67482372",
+    "section": "4.5",
+    "line": "Majoration par l’alcool de l’effet sédatif des analgésiques morphiniques",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "b88c8a68"
+   }
+  ]
+ },
+ "dihydroergotamine": {
+  "name": "Dihydroergotamine",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "62455371",
+    "section": "4.5",
+    "line": "Des inhibiteurs faibles à modérés du CYP3A4 tels que le jus de pamplemousse, le saquinavir, la cimétidine, le métronidazole, la quinupristine/dalfopristine, le clotrimazole, le fluconazole, la néfazodone, la fluoxétine, la fluvoxamine et le zileuton peuvent également augmenter l'exposition à l'ergotamine et une prudence est recommandée en cas d’utilisation concomitante.",
+    "named": [
+     "grapefruit_raises"
+    ],
+    "qid": "82c12d6b"
+   }
+  ]
+ },
+ "dimenhydrinate": {
+  "name": "Dimenhydrinate",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60173964",
+    "section": "4.4",
+    "line": "La prise de boissons alcoolisées et de médicaments contenant de l'alcool (voir rubrique 4.5) pendant le traitement est fortement déconseillée.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "3ba6cdd2"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60173964",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif des antihistaminiques H1. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "093df91b"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60173964",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "214f6295"
+   }
+  ]
+ },
  "diphenhydramine": {
   "name": "Diphenhydramine",
   "candidates": [
@@ -2880,20 +3487,6 @@
    }
   ]
  },
- "dmt": {
-  "name": "DMT",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "dimethyltryptamine",
-    "line": "Procedures using sodium cyanoborohydride and sodium triacetoxyborohydride (presumably created in situ from cyanoborohydride though this may not be the case due to the presence of water or methanol ) also result in the creation of cyanated tryptamine and beta -carboline byproducts of unknown toxicity while using sodium borohydride in absence of acid does not.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "2aed7114"
-   }
-  ]
- },
  "domperidone": {
   "name": "Domperidone",
   "candidates": [
@@ -3037,6 +3630,31 @@
    }
   ]
  },
+ "droperidol": {
+  "name": "Droperidol",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61646847",
+    "section": "4.4",
+    "line": "Il convient d'être prudent en cas d'utilisation du dropéridol chez des patients qui ont, ou sont suspectés d'avoir, des antécédents d'alcoolisme ainsi que chez les patients ayant absorbé récemment de grandes quantités d'alcool, en raison de l'augmentation potentielle du risque d'arythmie.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "8dd63f45"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61646847",
+    "section": "4.5",
+    "line": "La consommation de boissons alcoolisées et la prise de médicaments qui contiennent de l'alcool doivent être évitées.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "d5b22312"
+   }
+  ]
+ },
  "duloxetine": {
   "name": "Duloxetine",
   "candidates": [
@@ -3086,6 +3704,98 @@
      "meal_increases"
     ],
     "qid": "b39e8513"
+   }
+  ]
+ },
+ "eletriptan": {
+  "name": "Eletriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
+    "line": "The AUC and C max of eletriptan are increased by approximately 20 to 30% following oral administration with a high fat meal.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "f3b3f8e9"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "63476564",
+    "line": "L'ASC et la Cmax de l'élétriptan ont augmenté d'environ 20 à 30 % lors d'une administration orale au cours d'un repas riche en graisses.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "c38d08b9"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63476564",
+    "section": "5.2",
+    "line": "L'ASC et la Cmax de l'élétriptan ont augmenté d'environ 20 à 30 % lors d'une administration orale au cours d'un repas riche en graisses. Après une administration orale pendant une crise de migraine, une réduction d'environ 30 % de l'ASC a été observée, et le Tmax a été prolongé jusqu'à 2,8 heures.",
+    "named": [
+     "meal_increases",
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "116ff4a1"
+   }
+  ]
+ },
+ "entacapone": {
+  "name": "Entacapone",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "entacapone",
+    "line": "Use of entacapone in the presence of diarrhea can also be associated with weight loss , low potassium levels, and dehydration .",
+    "named": [
+     "salt_changes"
+    ],
+    "qid": "acdf8019"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+    "line": "Because levodopa competes with certain amino acids for transport across the gut wall, the absorption of levodopa may be impaired in some patients after eating a high protein meal.",
+    "named": [
+     "meal_decreases",
+     "protein_lowers"
+    ],
+    "qid": "7d651108"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
+    "line": "Meals rich in large neutral amino acids may delay and reduce the absorption of levodopa [see Patient Counseling Information (17)] .",
+    "named": [
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "eb329d12"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "65562898",
+    "line": "La nourriture n’a pas d’influence significative sur l’absorption de l’entacapone.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "cc33a51c"
+   }
+  ]
+ },
+ "ephedrine": {
+  "name": "Ephedrine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "ephedrine",
+    "line": "A 2021 systematic review found that ephedrine taken in doses from 60 mg to 150mg, with or without caffeine, for 4 to 24 weeks led to a 2 kilograms (4.4 lb) weight loss greater than placebo, raised heart rate , and reduced LDL and raised HDL , with no statistically significant difference in blood pressure .",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "057f7dde"
    }
   ]
  },
@@ -3171,6 +3881,30 @@
      "alcohol_avoid"
     ],
     "qid": "4db95de1"
+   }
+  ]
+ },
+ "eslicarbazepine_acetate": {
+  "name": "Eslicarbazepine acetate",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "eslicarbazepine_acetate",
+    "line": "Other fairly common side effects (1 to 10%) include impaired coordination, gastrointestinal disorders such as diarrhoea , nausea and vomiting, rash (1.1%), and hyponatremia (low sodium blood levels, 1.2%).",
+    "named": [
+     "salt_changes"
+    ],
+    "qid": "2c78f354"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63927729",
+    "section": "4.2",
+    "line": "Les patients qui n’arrivent pas à avaler les comprimés entiers peuvent les écraser et les mélanger à de l’eau ou à des aliments semi-liquides, tels que de la compote de pommes, juste avant leur administration par voie orale.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "a69f53d7"
    }
   ]
  },
@@ -3265,6 +3999,192 @@
      "meal_decreases"
     ],
     "qid": "e618cf3c"
+   }
+  ]
+ },
+ "ethanol": {
+  "name": "Ethanol",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "alcohol_drug",
+    "line": "This progression can lead to further complications, alcohol-related liver disease may cause exocrine pancreatic insufficiency , the inability to properly digest food due to a lack or reduction of digestive enzymes made by the pancreas.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "f50ea7b7"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "alcohol_drug",
+    "line": "Controlled animal and human studies showed that caffeine ( energy drinks ) in combination with alcohol increased the craving for more alcohol more strongly than alcohol alone.",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "db307de4"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "alcohol_drug",
+    "line": "SID Caffeine-induced anxiety disorder Caffeine-induced psychosis Caffeine-induced sleep disorder Caffeinism Caffeine withdrawal",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "61d4c63f"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "alcohol_drug",
+    "line": "Caffeine-induced anxiety disorder",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "29a2c306"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "alcohol_drug",
+    "line": "Caffeine-induced psychosis",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "767956df"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "alcohol_drug",
+    "line": "Caffeine-induced sleep disorder",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "40740b04"
+   }
+  ]
+ },
+ "etifoxine": {
+  "name": "Etifoxine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "etifoxine",
+    "line": "Caution is warranted with regard to combining etifoxine and other central depressants such as benzodiazepines , central analgesics , antipsychotics , sedative antihistamines , and alcohol .",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "7264def9"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "etifoxine",
+    "line": "L'alcool potentialise l'effet sédatif de l'étifoxine.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "14c02141"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63136857",
+    "section": "4.4",
+    "line": "l'absorption simultanée de boissons alcoolisées est à déconseiller.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "935e740e"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63136857",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif de ces substances. L'altération de la vigilance peut rendre dangereuse la conduite de véhicules et l'utilisation de machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "de3c5785"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63136857",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "214f6295"
+   }
+  ]
+ },
+ "etomidate": {
+  "name": "Etomidate",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63444171",
+    "section": "4.5",
+    "line": "L'effet hypnotique de l'étomidate peut être majoré par des médicaments neuroleptiques, morphiniques et sédatifs, et par l'alcool.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "067eb471"
+   }
+  ]
+ },
+ "felbamate": {
+  "name": "Felbamate",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "1aa40de5-c02d-49d6-8722-ed88c40c3ba6",
+    "line": "There was no effect of food on absorption of the tablet.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "3808aff6"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60223278",
+    "line": "La prise d’aliments n’affecte pas la vitesse et le degré d’absorption du felbamate.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "ab119fd5"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60223278",
+    "section": "5.2",
+    "line": "Après administration orale de felbamate 14C à des volontaires sains, 90 % environ de chaque dose sont retrouvés dans l'urine, et moins de 5 % dans les fèces. La biodisponibilité systémique absolue n'a pas été étudiée. Le felbamate est donc bien absorbé. La prise d’aliments n’affecte pas la vitesse et le degré d’absorption du felbamate.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "f101f6a7"
+   }
+  ]
+ },
+ "fenfluramine": {
+  "name": "Fenfluramine",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "62154820",
+    "section": "4.4",
+    "line": "D’autres dépresseurs du système nerveux central, dont l’alcool, pourraient potentialiser l’effet de somnolence induit par la fenfluramine (voir les rubriques 4.5 et 4.7).",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "49602d3b"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "62154820",
+    "section": "5.2",
+    "line": "Le délai jusqu’à la concentration plasmatique maximale (Tmax) de la fenfluramine est de l’ordre de 3 à 5 heures à l’état d’équilibre. La biodisponibilité absolue de la fenfluramine est d’environ 68 % à 83 %. La nourriture n’a eu aucun effet sur la pharmacocinétique de la fenfluramine ou de la norfenfluramine.",
+    "named": [
+     "meal_delays",
+     "meal_no_effect"
+    ],
+    "qid": "928029b6"
    }
   ]
  },
@@ -3411,6 +4331,20 @@
      "meal_increases"
     ],
     "qid": "29f0c508"
+   }
+  ]
+ },
+ "flunarizine": {
+  "name": "Flunarizine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "flunarizine",
+    "line": "The effects of other sedating drugs and alcohol, as well as antihypertensives , can be increased.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "5c249b79"
    }
   ]
  },
@@ -3636,6 +4570,46 @@
    }
   ]
  },
+ "fosphenytoin": {
+  "name": "Fosphenytoin",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60771794",
+    "section": "4.4",
+    "line": "La consommation aiguë d'alcool peut augmenter les concentrations plasmatiques de phénytoïne tandis que la consommation chronique d'alcool peut les diminuer.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "d9b55d87"
+   }
+  ]
+ },
+ "frovatriptan": {
+  "name": "Frovatriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "d303af88-e0c1-4fb2-ba8e-83b7e6d163cd",
+    "line": "Food has no significant effect on the bioavailability of frovatriptan, but delays tmax by one hour.",
+    "named": [
+     "meal_delays",
+     "meal_no_effect"
+    ],
+    "qid": "f1b29d20"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60435263",
+    "line": "L'alimentation n'a aucun effet significatif sur la biodisponibilité du frovatriptan, mais allonge légèrement le tmax d'environ 1 heure.",
+    "named": [
+     "meal_delays",
+     "meal_no_effect"
+    ],
+    "qid": "d2b05ee2"
+   }
+  ]
+ },
  "furosemide": {
   "name": "Furosemide",
   "candidates": [
@@ -3792,6 +4766,85 @@
    }
   ]
  },
+ "ganaxolone": {
+  "name": "Ganaxolone",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.4",
+    "line": "D’autres dépresseurs du système nerveux central (SNC), y compris des médicaments anticonvulsivants, des opioïdes, des antidépresseurs et de l’alcool utilisés de manière concomitante pourraient potentialiser l’effet de somnolence et de sédation.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "d5b50d97"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.4",
+    "line": "Chez les animaux, il a été démontré que la ganaxolone potentialise les effets de l’alcool. Les patients ne doivent pas consommer d’alcool pendant le traitement (voir rubrique 4.5).",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "823d5952"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.4",
+    "line": "L’utilisation concomitante d’inducteurs puissants du cytochrome P450 (CYP) 3A4 tels que la carbamazépine, le phénobarbital, la phénytoïne, la primidone, la rifampicine et le millepertuis doit être évitée car ils peuvent réduire l’exposition à la ganaxolone (voir rubrique 4.5).",
+    "named": [
+     "st_johns_wort_lowers"
+    ],
+    "qid": "2b4b1d79"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "4.5",
+    "line": "Une utilisation concomitante avec des dépresseurs du SNC (y compris l’alcool) peut augmenter le risque de sédation et de somnolence (voir rubrique 4.4). Il doit être interdit aux patients de boire de l’alcool pendant le traitement.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "92f14a5c"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005825",
+    "section": "5.2",
+    "line": "L’administration concomitante de ganaxolone et d’un repas riche en graisses a multiplié la Cmax par 2 et l’ASC par 3 par rapport aux taux à jeun. L’effet des différents types d’aliments n’est pas connu.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "c1b3749b"
+   }
+  ]
+ },
+ "gbl": {
+  "name": "GBL",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "gamma_butyrolactone",
+    "line": "When combined with alcohol the increased sedation and risk of vomiting results in a high risk of fatality.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "c4a65305"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "gamma_butyrolactone",
+    "line": "There have been several news reports of deaths associated with GBL, usually in combination with alcohol or other depressants.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "2376d1a4"
+   }
+  ]
+ },
  "guanfacine": {
   "name": "Guanfacine",
   "candidates": [
@@ -3885,6 +4938,62 @@
      "alcohol_potentiates"
     ],
     "qid": "db0b1247"
+   }
+  ]
+ },
+ "heroin": {
+  "name": "Heroin",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "heroin",
+    "line": "Contraindications : Ethanol ( alcoholic beverages ), isopropanol , 2M2B Barbiturates and benzodiazepines Stimulants Other opioids",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "350f8f0a"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "heroin",
+    "line": "However, many fatalities reported as overdoses are probably caused by interactions with other depressant drugs such as alcohol or benzodiazepines .",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "acc33a39"
+   }
+  ]
+ },
+ "hydromorphone": {
+  "name": "Hydromorphone",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "hydromorphone",
+    "line": "The depressant effect of hydromorphone also may be enhanced by monoamine oxidase inhibitors (MAO inhibitors), first-generation antihistamines (e.g., brompheniramine , promethazine , diphenhydramine , chlorphenamine ), beta blockers , and alcohol .",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "e43a3678"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "59d88866-e1ba-9d97-e063-6394a90a7b27",
+    "line": "In a study conducted with a single 8 mg dose of hydromorphone (2 mg hydromorphone immediate-release tablets), food lowered C",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "b2dcb8ec"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63771924",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif de ces substances.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "8062fdeb"
    }
   ]
  },
@@ -4045,6 +5154,31 @@
    }
   ]
  },
+ "iproniazid": {
+  "name": "Iproniazid",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61561635",
+    "section": "4.5",
+    "line": "Majoration des effets hypertenseurs et/ou hyperthermiques de la tyramine présente dans certains boissons (chianti, certaines bières, etc).",
+    "named": [
+     "tyramine_hypertensive"
+    ],
+    "qid": "ce86f5ba"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61561635",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "214f6295"
+   }
+  ]
+ },
  "isocarboxazid": {
   "name": "Isocarboxazid",
   "candidates": [
@@ -4086,6 +5220,20 @@
    }
   ]
  },
+ "istradefylline": {
+  "name": "Istradefylline",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "istradefylline",
+    "line": "Caffeine, theophylline, and several adenosine A2A receptor antagonists (MSX-3, MSX-4, Lu AA47070, istradefylline) can reverse the low-effort bias induced by systemically administered DA D2 antagonists (Farrar et al.",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "09ced486"
+   }
+  ]
+ },
  "ketamine": {
   "name": "Ketamine",
   "candidates": [
@@ -4106,6 +5254,50 @@
      "alcohol_potentiates"
     ],
     "qid": "f4c43e3f"
+   }
+  ]
+ },
+ "lacosamide": {
+  "name": "Lacosamide",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
+    "line": "Food does not affect the rate and extent of absorption.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "dee0dff7"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "60575525",
+    "line": "Les aliments n’affectent pas le taux et l’importance de l’absorption.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "8cf0f924"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60575525",
+    "section": "4.5",
+    "line": "Des inducteurs enzymatiques puissants comme la rifampicine ou le millepertuis (Hypericum perforatum) peuvent réduire modérément l’exposition systémique du lacosamide. Par conséquent, la mise en œuvre ou l’interruption d’un traitement par ces inducteurs enzymatiques doit être effectuée avec précaution.",
+    "named": [
+     "st_johns_wort_lowers"
+    ],
+    "qid": "5839f75d"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60575525",
+    "section": "5.2",
+    "line": "Après administration orale, la concentration plasmatique du lacosamide sous forme inchangée augmente rapidement et la Cmax est atteinte environ 0,5 à 4 heures après l’administration. Les aliments n’affectent pas le taux et l’importance de l’absorption.",
+    "named": [
+     "meal_increases",
+     "meal_no_effect"
+    ],
+    "qid": "7e8fd600"
    }
   ]
  },
@@ -4148,6 +5340,49 @@
      "meal_delays"
     ],
     "qid": "0ddf1980"
+   }
+  ]
+ },
+ "lasmiditan": {
+  "name": "Lasmiditan",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "lasmiditan",
+    "line": "It should be used with caution if taken in combination with alcohol or other CNS depressants.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "91593b5b"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+    "line": "Coadministration of lasmiditan with a high-fat meal increased the mean lasmiditan C max and AUC values by 22% and 19%, respectively, and delayed the median t max by 1 hour.",
+    "named": [
+     "meal_increases",
+     "meal_delays"
+    ],
+    "qid": "8e9228c9"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
+    "line": "Daily dosing of lasmiditan did not alter the PK of midazolam, caffeine, or tolbutamide, which are substrates of CYP3A, CYP1A2, and CYP2C9, respectively.",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "adfc2fe6"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "EMEA-H-C-005332",
+    "section": "4.4",
+    "line": "Comme le lasmiditan est susceptible de provoquer une sédation, ainsi que d’autres effets indésirables sur les plans cognitifs et/ou neuropsychiatriques, le lasmiditan doit être utilisé avec prudence en cas de consommation d’alcool ou avec d’autres dépresseurs du SNC.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "307d05bd"
    }
   ]
  },
@@ -4225,6 +5460,32 @@
      "meal_no_effect"
     ],
     "qid": "7705f814"
+   }
+  ]
+ },
+ "levodopa": {
+  "name": "Levodopa",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "levodopa",
+    "line": "Nausea , which is often reduced by taking the drug with food, although protein reduces drug absorption.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "fbdd3b00"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60092590",
+    "section": "5.2",
+    "line": "Rapidement absorbée au niveau du tube digestif, la lévodopa est transformée principalement en dopamine sous l'intervention de la dopadécarboxylase périphérique. L'acidité gastrique, la prise simultanée d'aliments, les repas riches en protéines ou en certains acides aminés retardent la résorption du produit et diminuent son pic plasmatique.",
+    "named": [
+     "meal_decreases",
+     "meal_delays",
+     "protein_lowers"
+    ],
+    "qid": "0b7f500a"
    }
   ]
  },
@@ -4673,16 +5934,6 @@
   "name": "Lormetazepam",
   "candidates": [
    {
-    "corpus": "papers",
-    "page": "humpel1982",
-    "line": "The milk specimens were stabilized by the addition of ethanol to a final concentration of 10% (v/v).",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "pdf_page": 1,
-    "qid": "6d2b35b0"
-   },
-   {
     "corpus": "bdpm_rcp",
     "page": "60186584",
     "section": "4.5",
@@ -4964,6 +6215,51 @@
      "caffeine_changes"
     ],
     "qid": "bf471252"
+   }
+  ]
+ },
+ "meclizine": {
+  "name": "Meclizine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "meclizine",
+    "line": "In children it has been found that taking meclizine with food increases its bioavailability slightly.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "1a77b264"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60456535",
+    "section": "4.4",
+    "line": "L’absorption de boissons alcoolisées ou de médicament contenant de l’alcool est déconseillée pendant le traitement (voir rubrique 4.5).",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "21176d0c"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60456535",
+    "section": "4.4",
+    "line": "L’absorption de boissons alcoolisées est déconseillée pendant le traitement.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "26061e31"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60456535",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif de ces substances. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "38ebdd8c"
    }
   ]
  },
@@ -5334,6 +6630,64 @@
      "meal_increases"
     ],
     "qid": "c1cbe627"
+   }
+  ]
+ },
+ "metoclopramide": {
+  "name": "Metoclopramide",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61729093",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif du métoclopramide.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "e2f3ca01"
+   }
+  ]
+ },
+ "metopimazine": {
+  "name": "Metopimazine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "metopimazine",
+    "line": "Exposure is reduced by ~30% and 50% (area under the curve (AUC) and Cmax, respectively) when metopimazine is administered with food.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "9e88e6af"
+   },
+   {
+    "corpus": "europepmc",
+    "page": "2206785",
+    "line": "Food intake decreased the serum concentrations of MPZ, suggesting that MPZ should be taken preprandially.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "f4170859"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61183089",
+    "section": "4.5",
+    "line": "Alcool : majoration par l’alcool de l’effet sédatif des neuroleptiques. L’altération de la vigilance peut rendre dangereuse la conduite de véhicules et l’utilisation de machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "6bbc3547"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61183089",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "80622afe"
    }
   ]
  },
@@ -5771,6 +7125,80 @@
    }
   ]
  },
+ "morphine": {
+  "name": "Morphine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "morphine",
+    "line": "Cessation of dosing with morphine creates the prototypical opioid withdrawal syndrome, which, unlike that of barbiturates , benzodiazepines , alcohol , or sedative -hypnotics, is not fatal by itself in otherwise healthy people.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "ab17061c"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "morphine",
+    "line": "In India, opium harvested by licensed poppy farmers is dehydrated to uniform levels of hydration at government processing centers and then sold to pharmaceutical companies that extract morphine from the opium.",
+    "named": [
+     "salt_changes"
+    ],
+    "qid": "d231ff7a"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60328261",
+    "section": "4.5",
+    "line": "Majoration par l’alcool de l’effet sédatif des analgésiques opioïdes.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "4cbe0dbd"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60328261",
+    "section": "4.5",
+    "line": "L’alcool pouvant renforcer les effets pharmacodynamiques de ACTISKENAN, la prise concomitante d’alcool ou de médicaments contenant de l’alcool et de ACTISKENAN doit être évitée.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "5d41455e"
+   }
+  ]
+ },
+ "nabilone": {
+  "name": "Nabilone",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "83c7ac15-ece9-47de-b83c-d575544fa449",
+    "line": "Clinical data suggests that the intake of food does not significantly affect either the rate or extent of absorption.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "799b1a4e"
+   }
+  ]
+ },
+ "nalbuphine": {
+  "name": "Nalbuphine",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61214830",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif de la nalbuphine. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "e8647679"
+   }
+  ]
+ },
  "nalmefene": {
   "name": "Nalmefene",
   "candidates": [
@@ -5816,15 +7244,6 @@
      "alcohol_potentiates"
     ],
     "qid": "8a73d733"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "naltrexone",
-    "line": "In addition to opioids, naltrexone has been found to block or reduce the rewarding and other effects of other euphoriant drugs including alcohol , nicotine , and amphetamines .",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "9dcafc69"
    },
    {
     "corpus": "stahl",
@@ -5875,6 +7294,54 @@
      "alcohol_potentiates"
     ],
     "qid": "a0f4c994"
+   }
+  ]
+ },
+ "naratriptan": {
+  "name": "Naratriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "63ea356f-0895-4540-b242-8e611eacd938",
+    "line": "Food does not affect the pharmacokinetics of naratriptan.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "f7223d13"
+   }
+  ]
+ },
+ "nefopam": {
+  "name": "Nefopam",
+  "candidates": [
+   {
+    "corpus": "europepmc",
+    "page": "22123270",
+    "line": "This validated LC/MS method was applied to a pharmacokinetic and bioavailability study in 12 fasting healthy Pakistani male subjects from the blood samples taken up to 24 h after an oral dose of one tablet of 30 mg nefopam in a double-blind, randomized, cross-over design.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "f5f2e092"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "62580656",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif de ces substances.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "8062fdeb"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "62580656",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "214f6295"
    }
   ]
  },
@@ -6114,6 +7581,67 @@
    }
   ]
  },
+ "opicapone": {
+  "name": "Opicapone",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "a511a531-112e-43f8-a43f-5334b0efe979",
+    "line": "Following a moderate fat/moderate calorie meal, the mean peak plasma concentration (C max ) for opicapone decreased 62%, the mean overall plasma exposure (AUC) decreased 31%, and the T max was delayed by 4 hours.",
+    "named": [
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "2acfb967"
+   }
+  ]
+ },
+ "opipramol": {
+  "name": "Opipramol",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "opipramol",
+    "line": "Acute alcohol , sedative , analgesic , and antidepressant intoxications",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "f5a8d12a"
+   }
+  ]
+ },
+ "opium": {
+  "name": "Opium",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "opium",
+    "line": "These pods can be boiled in water to produce a bitter tea that induces a long-lasting intoxication.",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "d36a9b58"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "opium",
+    "line": "Most heroin deaths result not from overdose per se , but combination with other depressant drugs such as alcohol or benzodiazepines .",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "1ec0f6fe"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "opium",
+    "line": "Taken thirty minutes prior to meals, it significantly slows intestinal motility, giving the intestines greater time to absorb fluid in the stool.",
+    "named": [
+     "meal_delays"
+    ],
+    "qid": "f09f4311"
+   }
+  ]
+ },
  "oxazepam": {
   "name": "Oxazepam",
   "candidates": [
@@ -6233,6 +7761,98 @@
      "alcohol_potentiates"
     ],
     "qid": "8ec622dc"
+   }
+  ]
+ },
+ "oxetorone": {
+  "name": "Oxetorone",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "69768949",
+    "section": "4.4",
+    "line": "L'absorption d'alcool est fortement déconseillée pendant la durée du traitement du fait de la majoration par l'alcool des effets sédatifs de l'oxétorone (voir rubrique 4.5).",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "abbcba05"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "69768949",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif de l'oxétorone. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "12698dae"
+   }
+  ]
+ },
+ "oxycodone": {
+  "name": "Oxycodone",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "oxycodone",
+    "line": "Conventional oral preparations start to reduce pain within 10 to 15 minutes on an empty stomach;",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "62393010"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60629186",
+    "section": "4.4",
+    "line": "La prise concomitante d’alcool et d’OXYNORM doit être évitée car elle peut entraîner une augmentation des effets indésirables d’OXYNORM.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "410646b0"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60629186",
+    "section": "4.5",
+    "line": "Majoration par l’alcool de l’effet sédatif des analgésiques morphiniques.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "7e694d3e"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60629186",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "80622afe"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60629186",
+    "section": "4.5",
+    "line": "+ Le jus de pamplemousse, inhibiteur du CYP3A4, administré à raison de 200 mL trois fois par jour pendant cinq jours, a augmenté l’ASC de l’oxycodone administré par voie orale. En moyenne, l’ASC était environ 1,7 fois plus élevée (intervalle de 1,1 à 2,1).",
+    "named": [
+     "grapefruit_raises"
+    ],
+    "qid": "a7505937"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60629186",
+    "section": "4.5",
+    "line": "Le millepertuis, un inducteur du CYP3A4, administré à raison de 300 mg trois fois par jour pendant quinze jours, a réduit l’ASC de l’oxycodone administré par voie orale. En moyenne, l’ASC était réduite d’environ 50 % (intervalle de 37 à 57 %).",
+    "named": [
+     "st_johns_wort_lowers"
+    ],
+    "qid": "9c0a1d22"
    }
   ]
  },
@@ -6448,6 +8068,41 @@
    }
   ]
  },
+ "periciazine": {
+  "name": "Periciazine",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "64676824",
+    "section": "4.4",
+    "line": "L'absorption d'alcool ainsi que la prise de médicament contenant de l'alcool sont fortement déconseillées pendant la durée du traitement.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "703df868"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "64676824",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif de ces substances. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "3e5d3fe1"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "64676824",
+    "section": "4.5",
+    "line": "Éviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "2900cac0"
+   }
+  ]
+ },
  "perphenazine": {
   "name": "Perphenazine",
   "candidates": [
@@ -6474,6 +8129,20 @@
      "alcohol_avoid"
     ],
     "qid": "861e7251"
+   }
+  ]
+ },
+ "phencyclidine": {
+  "name": "Phencyclidine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "phencyclidine",
+    "line": "This was lower than cannabis -induced psychosis (34%) but higher than amphetamine - (22%), opioid - (12%), alcohol - (10%), and sedative -induced (9%) psychoses.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "e900ce9c"
    }
   ]
  },
@@ -6627,6 +8296,20 @@
      "alcohol_avoid"
     ],
     "qid": "214f6295"
+   }
+  ]
+ },
+ "phentermine": {
+  "name": "Phentermine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "phentermine",
+    "line": "The oral bioavailability of phentermine is not affected by intake of a high-fat meal.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "0b82764b"
    }
   ]
  },
@@ -6784,6 +8467,21 @@
    }
   ]
  },
+ "piribedil": {
+  "name": "Piribedil",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61598530",
+    "section": "4.5",
+    "line": "Majoration par l’alcool de l’effet sédatif du piribédil.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "9072a4be"
+   }
+  ]
+ },
  "pitolisant": {
   "name": "Pitolisant",
   "candidates": [
@@ -6795,6 +8493,41 @@
      "meal_no_effect"
     ],
     "qid": "f8f70170"
+   }
+  ]
+ },
+ "pizotifen": {
+  "name": "Pizotifen",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "65458611",
+    "section": "4.4",
+    "line": "La prise de ce médicament avec des boissons alcoolisées ou des médicaments contenant de l’alcool est déconseillée (voir rubrique 4.5).",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "ae3c60b8"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "65458611",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif du pizotifène. L'altération de la vigilance peut rendre dangereuse la conduite des véhicules et l'utilisation des machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "10a3974e"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "65458611",
+    "section": "4.5",
+    "line": "Éviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "2900cac0"
    }
   ]
  },
@@ -7052,6 +8785,21 @@
    }
   ]
  },
+ "propofol": {
+  "name": "Propofol",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60616445",
+    "section": "4.4",
+    "line": "l’utilisation d’autres agents pouvant entraîner une sédation (ex. benzodiazépines, opiacés, alcool).",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "0a764d85"
+   }
+  ]
+ },
  "propranolol": {
   "name": "Propranolol",
   "candidates": [
@@ -7087,6 +8835,71 @@
      "alcohol_avoid"
     ],
     "qid": "c655546c"
+   }
+  ]
+ },
+ "pseudoephedrine": {
+  "name": "Pseudoephedrine",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "pseudoephedrine",
+    "line": "Urinary acidifying agents like ascorbic acid and ammonium chloride can increase the excretion of and thereby reduce exposure to amphetamines including pseudoephedrine, whereas urinary alkalinizing agents including antacids like sodium bicarbonate as well as acetazolamide can reduce the excretion of these agents and thereby increase exposure to them.",
+    "named": [
+     "acidic_lowers"
+    ],
+    "qid": "a0ca176f"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "pseudoephedrine",
+    "line": "In any case, the meta-analysis concluded that the performance-enhancing effects of pseudoephedrine were marginal to small and likely to be lower in magnitude than with caffeine .",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "c2df24a5"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "pseudoephedrine",
+    "line": "It is relevant in this regard that caffeine is a permitted stimulant in competitive sports.",
+    "named": [
+     "caffeine_changes"
+    ],
+    "qid": "6fc1b307"
+   }
+  ]
+ },
+ "psilocybin": {
+  "name": "Psilocybin",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "psilocybin",
+    "line": "Ingesting psilocybin in combination with other drugs, including alcohol , can also increase the likelihood of a bad trip.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "8aff7c63"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "psilocybin",
+    "line": "The effects of food on the pharmacokinetics of psilocybin have not been reported and are unknown, but no clear sign of food effects has been observed in preliminary analyses.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "577c16c6"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "psilocybin",
+    "line": "It has also been said that food might delay absorption , reduce peak levels, and reduce bioavailability.",
+    "named": [
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "3fd4a5ad"
    }
   ]
  },
@@ -7191,6 +9004,94 @@
    }
   ]
  },
+ "rasagiline": {
+  "name": "Rasagiline",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "rasagiline",
+    "line": "Consumption of food with very high amounts of tyramine such as certain aged cheeses should also be avoided while on rasagiline due to risk of hypertensive crisis .",
+    "named": [
+     "tyramine_hypertensive"
+    ],
+    "qid": "92b12152"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "rasagiline",
+    "line": "Taking rasagiline with food (as a high-fat meal) increases peak levels by approximately 60% and area-under-the-curve levels by approximately 20%, whereas time to peak levels is unchanged.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "4bb3f420"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "rasagiline",
+    "line": "Because exposure to rasagiline is not substantially modified, rasagiline can be taken with or without food.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "518cef82"
+   }
+  ]
+ },
+ "remifentanil": {
+  "name": "Remifentanil",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "64569231",
+    "section": "4.5",
+    "line": "Après avoir reçu ULTIVA, il est conseillé de ne pas consommer de boisson alcoolisée.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "eec3ecab"
+   }
+  ]
+ },
+ "remimazolam": {
+  "name": "Remimazolam",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "68722379",
+    "section": "4.2",
+    "line": "* Pour l’administration aux patients prenant simultanément des opioïdes, des dépresseurs du SNC, de l’alcool ou des benzodiazépines, voir la rubrique 4.4. ** par exemple 50 microgrammes de fentanyl ou une dose réduite adaptée pour les patients âgés ou affaiblis. Pour les doses de fentanyl administrées dans les essais cliniques, voir la rubrique 5.1. # American Society of Anesthesiologists",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "03eec751"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "68722379",
+    "section": "4.5",
+    "line": "La consommation d’alcool doit être évitée pendant les 24 heures qui précèdent l’administration de rémimazolam car elle peut sensiblement renforcer l’effet sédatif du rémimazolam (voir rubrique 4.4).",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "3a22396c"
+   }
+  ]
+ },
+ "riluzole": {
+  "name": "Riluzole",
+  "candidates": [
+   {
+    "corpus": "bdpm",
+    "page": "68413596",
+    "line": "La prise de nourriture riche en graisses réduit la vitesse et le niveau d'absorption du riluzole (diminution de la Cmax de 44 % et de l'aire sous la courbe de 17 %).",
+    "named": [
+     "meal_increases",
+     "meal_decreases"
+    ],
+    "qid": "ca1659da"
+   }
+  ]
+ },
  "risperidone": {
   "name": "Risperidone",
   "candidates": [
@@ -7279,6 +9180,31 @@
    }
   ]
  },
+ "rizatriptan": {
+  "name": "Rizatriptan",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
+    "line": "Food has no significant effect on the bioavailability of rizatriptan but delays the time to reach peak concentration by an hour.",
+    "named": [
+     "meal_delays",
+     "meal_no_effect"
+    ],
+    "qid": "6e6e72df"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "64983766",
+    "section": "4.2",
+    "line": "L'absorption du rizatriptan est retardée de 1 heure environ lorsqu'il est administré avec des aliments. Par conséquent, le début de l'effet peut être retardé lorsque le rizatriptan est pris avec des aliments (voir aussi rubrique 5.2 paragraphe « Absorption »).",
+    "named": [
+     "meal_delays"
+    ],
+    "qid": "a06315bf"
+   }
+  ]
+ },
  "ropinirole": {
   "name": "Ropinirole",
   "candidates": [
@@ -7329,6 +9255,20 @@
      "meal_no_effect"
     ],
     "qid": "b927c1a9"
+   }
+  ]
+ },
+ "rufinamide": {
+  "name": "Rufinamide",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
+    "line": "Food increased the extent of absorption of rufinamide in healthy volunteers by 34% and increased peak exposure by 56% after a single dose of 400 mg tablet, although the T",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "1e51e962"
    }
   ]
  },
@@ -7658,6 +9598,21 @@
    }
   ]
  },
+ "sevoflurane": {
+  "name": "Sevoflurane",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "67329056",
+    "section": "4.5",
+    "line": "Les médicaments et les substances potentialisant l’activité de l’isoenzyme cytochrome P450 CYP2E1, tels que l’isoniazide et l’alcool, peuvent augmenter le métabolisme du sévoflurane et entraîner une hausse significative des concentrations plasmatiques en fluor. L’utilisation concomitante du sévoflurane et d’isoniazide peut potentialiser l’effet hépatotoxique de l'isoniazide.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "5f41bce3"
+   }
+  ]
+ },
  "sildenafil": {
   "name": "Sildenafil",
   "candidates": [
@@ -7884,6 +9839,52 @@
    }
   ]
  },
+ "sufentanil": {
+  "name": "Sufentanil",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61562566",
+    "section": "4.4",
+    "line": "L’administration de ce médicament est déconseillée avec les boissons alcoolisées, avec les médicaments contenant de l’alcool ainsi qu’avec le crizotinib, l’idélalisib ou l’oxybate de sodium (voir rubrique 4.5).",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "154c74a1"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61562566",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif des analgésiques morphiniques. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "c76368aa"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61562566",
+    "section": "4.5",
+    "line": "La consommation concomitante d’alcool avec SUFENTA chez les patients respirant spontanément peut augmenter le risque de dépression respiratoire, de sédation profonde, de coma ou de mort. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "95547d6f"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61562566",
+    "section": "4.5",
+    "line": "Concernant l’interaction avec l’alcool, se référer au paragraphe Associations déconseillées ci-dessus.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "2fe0003e"
+   }
+  ]
+ },
  "sulpiride": {
   "name": "Sulpiride",
   "candidates": [
@@ -7916,6 +9917,21 @@
      "alcohol_avoid"
     ],
     "qid": "214f6295"
+   }
+  ]
+ },
+ "sumatriptan": {
+  "name": "Sumatriptan",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "64676030",
+    "section": "4.5",
+    "line": "Il n'a pas été mis en évidence d'interaction avec le propranolol, la flunarizine, le pizotifène ou l'alcool.",
+    "named": [
+     "alcohol_no_effect"
+    ],
+    "qid": "354cc8fa"
    }
   ]
  },
@@ -7968,6 +9984,65 @@
      "meal_delays"
     ],
     "qid": "c34ced4c"
+   }
+  ]
+ },
+ "tapentadol": {
+  "name": "Tapentadol",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tapentadol",
+    "line": "Concurrent use of tapendatol with serotonergic drugs can heighten the risk of excessive serotonin accumulation while concurrent use with CNS depressants — alcohol, benzodiazepines, other opioids — can heighten the risk of profound sedation, dangerously slowed breathing, and death.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "70997507"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tapentadol",
+    "line": "Use of tapentadol with alcohol or other central nervous system depressants such as benzodiazepines , barbiturates , nonbenzodiazepines , phenothiazines , gabapentinoids and other opiates may result in increased impairment, sedation, respiratory depression , and death.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "a7a2c6d0"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tapentadol",
+    "line": "The combination of tapentadol and alcohol may result in increased plasma concentrations of tapentadol and produce respiratory depression to a degree greater than the sum of the two drugs when administered separately;",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "b28fe157"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tapentadol",
+    "line": "Food intake has a minor impact on the drug's peak plasma concentration : increasing it by approximately 8% for immediate-release (IR) and 18% for extended-release (ER) formulations.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "373ed4f7"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tapentadol",
+    "line": "These differences are not clinically significant, and tapentadol may be taken with or without food.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "d683a091"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "5b769a76-5ca5-b2e9-e063-6394a90a1b1b",
+    "line": "max increased by 25% and 16%, respectively, when tapentadol was administered after a high-fat, high-calorie breakfast.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "0cecb7c2"
    }
   ]
  },
@@ -8300,6 +10375,78 @@
    }
   ]
  },
+ "tiapride": {
+  "name": "Tiapride",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tiapride",
+    "line": "While tiapride does not affect positive symptoms of psychosis such as hallucinosis or delirium sometimes manifested in alcohol withdrawal syndrome, if combined with a drug such as carbamazepine that addresses those symptoms, it is ideal for treating alcohol dependency because its metabolism does not depend on liver function and it has low potential for abuse.",
+    "named": [
+     "alcohol_no_effect"
+    ],
+    "qid": "f909e07f"
+   },
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tiapride",
+    "line": "This sets it apart from the benzodiazepines , which are contraindicated with alcohol and can be addictive.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "c9c7bc82"
+   },
+   {
+    "corpus": "bdpm",
+    "page": "67890598",
+    "line": "En cas de prise immédiatement avant le repas, la biodisponibilité est augmentée de 20 %, le pic plasmatique est augmenté de 40%.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "5e4d2ce3"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "67890598",
+    "section": "4.4",
+    "line": "La prise de ce médicament est déconseillée en association avec l’alcool, la lévodopa, les antiparkinsoniens dopaminergiques, les antiparasitaires susceptibles de donner des torsades de pointes, les neuroleptiques et les autres médicaments susceptibles de donner des torsades de pointes, la méthadone.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "3376e3db"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "67890598",
+    "section": "4.5",
+    "line": "Majoration par l’alcool de l’effet sédatif de ces substances.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "cd235c06"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "67890598",
+    "section": "4.5",
+    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
+    "named": [
+     "alcohol_avoid"
+    ],
+    "qid": "80622afe"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "67890598",
+    "section": "5.2",
+    "line": "La biodisponibilité absolue du comprimé de tiapride est de 75 %. En cas de prise immédiatement avant le repas, la biodisponibilité est augmentée de 20 %, le pic plasmatique est augmenté de 40%. Chez le sujet âgé, l'absorption est plus lente.",
+    "named": [
+     "meal_increases"
+    ],
+    "qid": "2ef0d7d6"
+   }
+  ]
+ },
  "tizanidine": {
   "name": "Tizanidine",
   "candidates": [
@@ -8329,6 +10476,20 @@
      "alcohol_potentiates"
     ],
     "qid": "288fdeaa"
+   }
+  ]
+ },
+ "tolcapone": {
+  "name": "Tolcapone",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tolcapone",
+    "line": "It has an absolute bioavailability of 65%, which is only slightly decreased when taken with food.",
+    "named": [
+     "meal_decreases"
+    ],
+    "qid": "ae8b32db"
    }
   ]
  },
@@ -8421,6 +10582,50 @@
      "meal_no_effect"
     ],
     "qid": "950a76c6"
+   }
+  ]
+ },
+ "tramadol": {
+  "name": "Tramadol",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "tramadol",
+    "line": "While less common, severe complications like respiratory depression and serotonin syndrome can occur, particularly in polydrug overdoses involving other CNS depressants (such as benzodiazepines , opioids, and alcohol ) and agents with serotonergic activity.",
+    "named": [
+     "alcohol_potentiates"
+    ],
+    "qid": "c0742047"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
+    "line": "Oral administration of tramadol hydrochloride tablets with food does not significantly affect its rate or extent of absorption, therefore, tramadol hydrochloride tablets can be administered without regard to food.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "347f9a45"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60344529",
+    "section": "4.5",
+    "line": "Majoration par l'alcool de l'effet sédatif des analgésiques morphiniques. L'effet sur la vigilance peut rendre la conduite de véhicules et l'utilisation de machines dangereuses. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "6528cc1f"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "60344529",
+    "section": "5.2",
+    "line": "Après administration orale de MONOCRIXO 200 mg à jeun, la concentration plasmatique maximale (Cmax) est de 299,59 ng/ml-1 (240-300 ng/ml). Le Tmax médian est de 9,59 heures (9-12 heures).",
+    "named": [
+     "meal_delays"
+    ],
+    "qid": "4de4d5af"
    }
   ]
  },
@@ -8649,6 +10854,21 @@
    }
   ]
  },
+ "ubrogepant": {
+  "name": "Ubrogepant",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "36106b14-d410-4faf-a361-2871de8198c3",
+    "line": "When UBRELVY was administered with a high-fat meal, the time to maximum ubrogepant plasma concentration was delayed by 2 hours and resulted in a 22% reduction in C",
+    "named": [
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "8d47e0a6"
+   }
+  ]
+ },
  "valproate": {
   "name": "Valproate",
   "candidates": [
@@ -8689,6 +10909,22 @@
      "meal_delays"
     ],
     "qid": "9f2d994d"
+   }
+  ]
+ },
+ "valpromide": {
+  "name": "Valpromide",
+  "candidates": [
+   {
+    "corpus": "bdpm_rcp",
+    "page": "63737879",
+    "section": "4.4",
+    "line": "Le valpromide potentialise les effets de l’alcool. La prise d’alcool est déconseillée pendant la durée du traitement par DEPAMIDE.",
+    "named": [
+     "alcohol_potentiates",
+     "alcohol_avoid"
+    ],
+    "qid": "d22e46e0"
    }
   ]
  },
@@ -8789,6 +11025,33 @@
    }
   ]
  },
+ "vigabatrin": {
+  "name": "Vigabatrin",
+  "candidates": [
+   {
+    "corpus": "dailymed",
+    "page": "93ba3894-fd97-4432-9f2d-e7050371e91f",
+    "line": "A food effect study involving administration of vigabatrin to healthy volunteers under fasting and fed conditions indicated that the C max was decreased by 33%, T max was increased to 2 hours, and AUC was unchanged under fed conditions.",
+    "named": [
+     "meal_increases",
+     "meal_decreases",
+     "meal_delays"
+    ],
+    "qid": "6d9d0bda"
+   },
+   {
+    "corpus": "bdpm_rcp",
+    "page": "61139833",
+    "section": "5.2",
+    "line": "La prise de nourriture n'influence pas l'absorption de la vigabatrine. Le temps pour atteindre la concentration plasmatique maximale (Tmax) est approximativement 1 heure.",
+    "named": [
+     "meal_delays",
+     "meal_no_effect"
+    ],
+    "qid": "cb145d15"
+   }
+  ]
+ },
  "vilazodone": {
   "name": "Vilazodone",
   "candidates": [
@@ -8855,15 +11118,6 @@
      "alcohol_no_effect"
     ],
     "qid": "5fde85bc"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "061efdcc-40ea-4647-8cc8-01cd1ccca68b",
-    "line": "In addition, neither the Tmax nor terminal elimination rate of vilazodone was altered by co-administration with either pantoprazole or ethanol.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "98a9e115"
    }
   ]
  },
@@ -9009,6 +11263,29 @@
      "meal_increases"
     ],
     "qid": "f6d6ec2c"
+   }
+  ]
+ },
+ "zolmitriptan": {
+  "name": "Zolmitriptan",
+  "candidates": [
+   {
+    "corpus": "wikipedia_pharm",
+    "page": "zolmitriptan",
+    "line": "According to a study of healthy volunteers, food intake seems to have no significant effect on the effectiveness of zolmitriptan in both men and women.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "2a1e3bf5"
+   },
+   {
+    "corpus": "dailymed",
+    "page": "333caafc-2e63-49f8-a0c6-534e528d228d",
+    "line": "Food has no significant effect on the bioavailability of zolmitriptan.",
+    "named": [
+     "meal_no_effect"
+    ],
+    "qid": "68ac4be9"
    }
   ]
  },
@@ -9321,2361 +11598,6 @@
      "grapefruit_avoid"
     ],
     "qid": "ae328555"
-   }
-  ]
- },
- "ethanol": {
-  "name": "Ethanol",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "alcohol_drug",
-    "line": "This progression can lead to further complications, alcohol-related liver disease may cause exocrine pancreatic insufficiency , the inability to properly digest food due to a lack or reduction of digestive enzymes made by the pancreas.",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "f50ea7b7"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "alcohol_drug",
-    "line": "Controlled animal and human studies showed that caffeine ( energy drinks ) in combination with alcohol increased the craving for more alcohol more strongly than alcohol alone.",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "db307de4"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "alcohol_drug",
-    "line": "SID Caffeine-induced anxiety disorder Caffeine-induced psychosis Caffeine-induced sleep disorder Caffeinism Caffeine withdrawal",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "61d4c63f"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "alcohol_drug",
-    "line": "Caffeine-induced anxiety disorder",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "29a2c306"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "alcohol_drug",
-    "line": "Caffeine-induced psychosis",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "767956df"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "alcohol_drug",
-    "line": "Caffeine-induced sleep disorder",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "40740b04"
-   }
-  ]
- },
- "apomorphine": {
-  "name": "Apomorphine",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63665248",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif de ces substances. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "3e5d3fe1"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63665248",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "214f6295"
-   }
-  ]
- },
- "bromocriptine": {
-  "name": "Bromocriptine",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "d69003ee-0b6f-47a9-834e-ba59c02f566c",
-    "line": "Effect of Food: Food did not significantly affect the systemic bromocriptine exposure following administration of 2.5 mg of bromocriptine mesylate.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "4d5400a5"
-   }
-  ]
- },
- "cabergoline": {
-  "name": "Cabergoline",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "cabergoline",
-    "line": "Also, a study on rats found that cabergoline reduces voluntary alcohol consumption, possibly by increasing GDNF expression in the ventral tegmental area .",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "e7896e3e"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "cabergoline",
-    "line": "Ingestion with food does not alter its absorption rate.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "35996961"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "69671845",
-    "section": "4.5",
-    "line": "Majoration par l’alcool de l’effet sédatif de ces substances. L’altération de la vigilance peut rendre dangereuse la conduite de véhicules et l’utilisation de machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "7d6e5659"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "69671845",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "80622afe"
-   }
-  ]
- },
- "rasagiline": {
-  "name": "Rasagiline",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "rasagiline",
-    "line": "Consumption of food with very high amounts of tyramine such as certain aged cheeses should also be avoided while on rasagiline due to risk of hypertensive crisis .",
-    "named": [
-     "tyramine_hypertensive"
-    ],
-    "qid": "92b12152"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "rasagiline",
-    "line": "Taking rasagiline with food (as a high-fat meal) increases peak levels by approximately 60% and area-under-the-curve levels by approximately 20%, whereas time to peak levels is unchanged.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "4bb3f420"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "rasagiline",
-    "line": "Because exposure to rasagiline is not substantially modified, rasagiline can be taken with or without food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "518cef82"
-   }
-  ]
- },
- "bumetanide": {
-  "name": "Bumetanide",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "bumetanide",
-    "line": "About 80% of bumetanide is absorbed, and its absorption does not change when it is taken with food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "d88a6867"
-   }
-  ]
- },
- "cannabidiol": {
-  "name": "Cannabidiol",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "cannabidiol",
-    "line": "Consumption Cannabis (drug) Drinks Edibles Smoking Tea Conversion of CBD to THC Vaping Adult lifetime cannabis use by country Annual cannabis use by country Bhang Blunt Charas Flower essential oil Hashish Oil Hemp Beer Milk Oil Protein Hempcrete Joint Kief Roach Synthetic cannabis Tincture",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "428e64bc"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "cannabidiol",
-    "line": "CBD derived from hemp (with 0.3% THC or lower) is legal to sell as a cosmetics ingredient or for other purposes not regulated by the FDA, but cannot be sold under federal law as an ingredient in food, dietary supplement, or animal feed.",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "95ab2656"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "cannabidiol",
-    "line": "Studies in dogs with chronic pain associated with osteoarthritis showed an increase in level of activity in animals receiving CBD-rich food supplements .",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "50f2255e"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
-    "line": "Coadministration of EPIDIOLEX (750 or 1500 mg) with a high-fat/high-calorie meal increased C max by 5‑fold, AUC by 4‑fold, and reduced the total variability, compared with the fasted state in healthy subjects [see Dosage and Administration ( 2.4 )] .",
-    "named": [
-     "meal_increases",
-     "meal_decreases"
-    ],
-    "qid": "83fd1f5e"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
-    "line": "Coadministration of EPIDIOLEX with a low-fat/low-calorie meal increased C max and AUC by 4‑fold and 3‑fold, respectively.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "b1d6af8e"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
-    "line": "Coadministration of EPIDIOLEX with alcohol also caused increased exposure to cannabidiol, with 93% increased C max and 63% greater AUC.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "b4682bc3"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "8bf27097-4870-43fb-94f0-f3d0871d1eec",
-    "line": "Coadministration of EPIDIOLEX (750 mg twice daily) with a single dose of caffeine (200 mg), a sensitive CYP1A2 substrate, showed increased caffeine exposure by 15% for C max and 95% for AUC compared to caffeine administered alone [see Drug Interactions ( 7.2 )] .",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "340638aa"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61680130",
-    "section": "4.2",
-    "line": "L’alimentation peut augmenter les niveaux de cannabidiol ; par conséquent, il doit être pris dans les mêmes conditions, avec ou sans aliments, y compris en cas de régime cétogène. En cas de prise avec des aliments, une composition alimentaire similaire doit être envisagée, si possible (voir rubrique 5.2).",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "fbbceb0a"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61680130",
-    "section": "4.4",
-    "line": "Le cannabidiol peut provoquer somnolence et sédation, qui apparaissent le plus souvent en début de traitement et peuvent se dissiper à la poursuite du traitement. L’incidence était plus élevée chez les patients prenant du clobazam en traitement concomitant (voir rubriques 4.5 et 4.8). Les autres dépresseurs du SNC, y compris l’alcool, peuvent potentialiser l’effet de somnolence et de sédation.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "81fd711b"
-   }
-  ]
- },
- "nabilone": {
-  "name": "Nabilone",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "83c7ac15-ece9-47de-b83c-d575544fa449",
-    "line": "Clinical data suggests that the intake of food does not significantly affect either the rate or extent of absorption.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "799b1a4e"
-   }
-  ]
- },
- "morphine": {
-  "name": "Morphine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "morphine",
-    "line": "Cessation of dosing with morphine creates the prototypical opioid withdrawal syndrome, which, unlike that of barbiturates , benzodiazepines , alcohol , or sedative -hypnotics, is not fatal by itself in otherwise healthy people.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "ab17061c"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "morphine",
-    "line": "In India, opium harvested by licensed poppy farmers is dehydrated to uniform levels of hydration at government processing centers and then sold to pharmaceutical companies that extract morphine from the opium.",
-    "named": [
-     "salt_changes"
-    ],
-    "qid": "d231ff7a"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60328261",
-    "section": "4.5",
-    "line": "Majoration par l’alcool de l’effet sédatif des analgésiques opioïdes.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "4cbe0dbd"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60328261",
-    "section": "4.5",
-    "line": "L’alcool pouvant renforcer les effets pharmacodynamiques de ACTISKENAN, la prise concomitante d’alcool ou de médicaments contenant de l’alcool et de ACTISKENAN doit être évitée.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "5d41455e"
-   }
-  ]
- },
- "tramadol": {
-  "name": "Tramadol",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tramadol",
-    "line": "While less common, severe complications like respiratory depression and serotonin syndrome can occur, particularly in polydrug overdoses involving other CNS depressants (such as benzodiazepines , opioids, and alcohol ) and agents with serotonergic activity.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "c0742047"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "e5005d9e-91cb-4ff8-bcf2-b5ee70cf4f3f",
-    "line": "Oral administration of tramadol hydrochloride tablets with food does not significantly affect its rate or extent of absorption, therefore, tramadol hydrochloride tablets can be administered without regard to food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "347f9a45"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60344529",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif des analgésiques morphiniques. L'effet sur la vigilance peut rendre la conduite de véhicules et l'utilisation de machines dangereuses. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "6528cc1f"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60344529",
-    "section": "5.2",
-    "line": "Après administration orale de MONOCRIXO 200 mg à jeun, la concentration plasmatique maximale (Cmax) est de 299,59 ng/ml-1 (240-300 ng/ml). Le Tmax médian est de 9,59 heures (9-12 heures).",
-    "named": [
-     "meal_delays"
-    ],
-    "qid": "4de4d5af"
-   }
-  ]
- },
- "codeine": {
-  "name": "Codeine",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60811833",
-    "section": "4.4",
-    "line": "L’association de ce médicament est déconseillée avec les morphiniques agonistes-antagonistes, avec les morphiniques antagonistes partiels, avec des boissons alcoolisées ou d’autres médicaments contenant de l’alcool (voir rubrique 4.5).",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "27f6a8c0"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60811833",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif des antitussifs centraux. L'altération de la vigilance peut rendre dangereuse la conduite de véhicules et l'utilisation de machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "c6578764"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60811833",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "214f6295"
-   }
-  ]
- },
- "oxycodone": {
-  "name": "Oxycodone",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "oxycodone",
-    "line": "Conventional oral preparations start to reduce pain within 10 to 15 minutes on an empty stomach;",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "62393010"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60629186",
-    "section": "4.4",
-    "line": "La prise concomitante d’alcool et d’OXYNORM doit être évitée car elle peut entraîner une augmentation des effets indésirables d’OXYNORM.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "410646b0"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60629186",
-    "section": "4.5",
-    "line": "Majoration par l’alcool de l’effet sédatif des analgésiques morphiniques.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "7e694d3e"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60629186",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "80622afe"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60629186",
-    "section": "4.5",
-    "line": "+ Le jus de pamplemousse, inhibiteur du CYP3A4, administré à raison de 200 mL trois fois par jour pendant cinq jours, a augmenté l’ASC de l’oxycodone administré par voie orale. En moyenne, l’ASC était environ 1,7 fois plus élevée (intervalle de 1,1 à 2,1).",
-    "named": [
-     "grapefruit_raises"
-    ],
-    "qid": "a7505937"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60629186",
-    "section": "4.5",
-    "line": "Le millepertuis, un inducteur du CYP3A4, administré à raison de 300 mg trois fois par jour pendant quinze jours, a réduit l’ASC de l’oxycodone administré par voie orale. En moyenne, l’ASC était réduite d’environ 50 % (intervalle de 37 à 57 %).",
-    "named": [
-     "st_johns_wort_lowers"
-    ],
-    "qid": "9c0a1d22"
-   }
-  ]
- },
- "hydromorphone": {
-  "name": "Hydromorphone",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "hydromorphone",
-    "line": "The depressant effect of hydromorphone also may be enhanced by monoamine oxidase inhibitors (MAO inhibitors), first-generation antihistamines (e.g., brompheniramine , promethazine , diphenhydramine , chlorphenamine ), beta blockers , and alcohol .",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "e43a3678"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "59d88866-e1ba-9d97-e063-6394a90a7b27",
-    "line": "In a study conducted with a single 8 mg dose of hydromorphone (2 mg hydromorphone immediate-release tablets), food lowered C",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "b2dcb8ec"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63771924",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif de ces substances.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "8062fdeb"
-   }
-  ]
- },
- "tapentadol": {
-  "name": "Tapentadol",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tapentadol",
-    "line": "Concurrent use of tapendatol with serotonergic drugs can heighten the risk of excessive serotonin accumulation while concurrent use with CNS depressants — alcohol, benzodiazepines, other opioids — can heighten the risk of profound sedation, dangerously slowed breathing, and death.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "70997507"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tapentadol",
-    "line": "Use of tapentadol with alcohol or other central nervous system depressants such as benzodiazepines , barbiturates , nonbenzodiazepines , phenothiazines , gabapentinoids and other opiates may result in increased impairment, sedation, respiratory depression , and death.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "a7a2c6d0"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tapentadol",
-    "line": "The combination of tapentadol and alcohol may result in increased plasma concentrations of tapentadol and produce respiratory depression to a degree greater than the sum of the two drugs when administered separately;",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "b28fe157"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tapentadol",
-    "line": "Food intake has a minor impact on the drug's peak plasma concentration : increasing it by approximately 8% for immediate-release (IR) and 18% for extended-release (ER) formulations.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "373ed4f7"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tapentadol",
-    "line": "These differences are not clinically significant, and tapentadol may be taken with or without food.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "d683a091"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "5b769a76-5ca5-b2e9-e063-6394a90a1b1b",
-    "line": "max increased by 25% and 16%, respectively, when tapentadol was administered after a high-fat, high-calorie breakfast.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "0cecb7c2"
-   }
-  ]
- },
- "heroin": {
-  "name": "Heroin",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "heroin",
-    "line": "Contraindications : Ethanol ( alcoholic beverages ), isopropanol , 2M2B Barbiturates and benzodiazepines Stimulants Other opioids",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "350f8f0a"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "heroin",
-    "line": "However, many fatalities reported as overdoses are probably caused by interactions with other depressant drugs such as alcohol or benzodiazepines .",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "acc33a39"
-   }
-  ]
- },
- "metoclopramide": {
-  "name": "Metoclopramide",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61729093",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif du métoclopramide.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "e2f3ca01"
-   }
-  ]
- },
- "meclizine": {
-  "name": "Meclizine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "meclizine",
-    "line": "In children it has been found that taking meclizine with food increases its bioavailability slightly.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "1a77b264"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60456535",
-    "section": "4.4",
-    "line": "L’absorption de boissons alcoolisées ou de médicament contenant de l’alcool est déconseillée pendant le traitement (voir rubrique 4.5).",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "21176d0c"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60456535",
-    "section": "4.4",
-    "line": "L’absorption de boissons alcoolisées est déconseillée pendant le traitement.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "26061e31"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60456535",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif de ces substances. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "38ebdd8c"
-   }
-  ]
- },
- "dimenhydrinate": {
-  "name": "Dimenhydrinate",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60173964",
-    "section": "4.4",
-    "line": "La prise de boissons alcoolisées et de médicaments contenant de l'alcool (voir rubrique 4.5) pendant le traitement est fortement déconseillée.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "3ba6cdd2"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60173964",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif des antihistaminiques H1. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "093df91b"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60173964",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "214f6295"
-   }
-  ]
- },
- "psilocybin": {
-  "name": "Psilocybin",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "psilocybin",
-    "line": "Ingesting psilocybin in combination with other drugs, including alcohol , can also increase the likelihood of a bad trip.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "8aff7c63"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "psilocybin",
-    "line": "The effects of food on the pharmacokinetics of psilocybin have not been reported and are unknown, but no clear sign of food effects has been observed in preliminary analyses.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "577c16c6"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "psilocybin",
-    "line": "It has also been said that food might delay absorption , reduce peak levels, and reduce bioavailability.",
-    "named": [
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "3fd4a5ad"
-   }
-  ]
- },
- "phencyclidine": {
-  "name": "Phencyclidine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "phencyclidine",
-    "line": "This was lower than cannabis -induced psychosis (34%) but higher than amphetamine - (22%), opioid - (12%), alcohol - (10%), and sedative -induced (9%) psychoses.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "e900ce9c"
-   }
-  ]
- },
- "propofol": {
-  "name": "Propofol",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60616445",
-    "section": "4.4",
-    "line": "l’utilisation d’autres agents pouvant entraîner une sédation (ex. benzodiazépines, opiacés, alcool).",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "0a764d85"
-   }
-  ]
- },
- "sevoflurane": {
-  "name": "Sevoflurane",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67329056",
-    "section": "4.5",
-    "line": "Les médicaments et les substances potentialisant l’activité de l’isoenzyme cytochrome P450 CYP2E1, tels que l’isoniazide et l’alcool, peuvent augmenter le métabolisme du sévoflurane et entraîner une hausse significative des concentrations plasmatiques en fluor. L’utilisation concomitante du sévoflurane et d’isoniazide peut potentialiser l’effet hépatotoxique de l'isoniazide.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "5f41bce3"
-   }
-  ]
- },
- "etomidate": {
-  "name": "Etomidate",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63444171",
-    "section": "4.5",
-    "line": "L'effet hypnotique de l'étomidate peut être majoré par des médicaments neuroleptiques, morphiniques et sédatifs, et par l'alcool.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "067eb471"
-   }
-  ]
- },
- "vigabatrin": {
-  "name": "Vigabatrin",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "93ba3894-fd97-4432-9f2d-e7050371e91f",
-    "line": "A food effect study involving administration of vigabatrin to healthy volunteers under fasting and fed conditions indicated that the C max was decreased by 33%, T max was increased to 2 hours, and AUC was unchanged under fed conditions.",
-    "named": [
-     "meal_increases",
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "6d9d0bda"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61139833",
-    "section": "5.2",
-    "line": "La prise de nourriture n'influence pas l'absorption de la vigabatrine. Le temps pour atteindre la concentration plasmatique maximale (Tmax) est approximativement 1 heure.",
-    "named": [
-     "meal_delays",
-     "meal_no_effect"
-    ],
-    "qid": "cb145d15"
-   }
-  ]
- },
- "lacosamide": {
-  "name": "Lacosamide",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "b9a0ca8c-593c-48e8-b2a7-d30d5f6e6a9b",
-    "line": "Food does not affect the rate and extent of absorption.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "dee0dff7"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "60575525",
-    "line": "Les aliments n’affectent pas le taux et l’importance de l’absorption.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "8cf0f924"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60575525",
-    "section": "4.5",
-    "line": "Des inducteurs enzymatiques puissants comme la rifampicine ou le millepertuis (Hypericum perforatum) peuvent réduire modérément l’exposition systémique du lacosamide. Par conséquent, la mise en œuvre ou l’interruption d’un traitement par ces inducteurs enzymatiques doit être effectuée avec précaution.",
-    "named": [
-     "st_johns_wort_lowers"
-    ],
-    "qid": "5839f75d"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60575525",
-    "section": "5.2",
-    "line": "Après administration orale, la concentration plasmatique du lacosamide sous forme inchangée augmente rapidement et la Cmax est atteinte environ 0,5 à 4 heures après l’administration. Les aliments n’affectent pas le taux et l’importance de l’absorption.",
-    "named": [
-     "meal_increases",
-     "meal_no_effect"
-    ],
-    "qid": "7e8fd600"
-   }
-  ]
- },
- "brivaracetam": {
-  "name": "Brivaracetam",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "brivaracetam",
-    "line": "No pharmacokinetic interaction was observed between single-dose 200mg brivaracetam and 0.6g/L ethanol in healthy subjects.",
-    "named": [
-     "alcohol_no_effect"
-    ],
-    "qid": "e4f2978a"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "brivaracetam",
-    "line": "Alcohol use while under brivaracetam treatment is not recommended.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "95b3d914"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
-    "line": "The median T max for tablets taken without food is 1 hour (range 0.25 to 3 hours).",
-    "named": [
-     "meal_delays"
-    ],
-    "qid": "fc83e48e"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
-    "line": "Co-administration with a high-fat meal slowed absorption, but the extent of absorption remained unchanged.",
-    "named": [
-     "meal_delays"
-    ],
-    "qid": "663695de"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "11ca0e1d-1c0d-4357-9ebd-ee1e87185dde",
-    "line": "Specifically, when a 50 mg tablet was administered with a high-fat meal, C max (maximum brivaracetam plasma concentration during a dose interval, an exposure metric) was decreased by 37% and T max was delayed by 3 hours, but AUC (area under the brivaracetam plasma concentration versus time curve, an exposure metric) was essentially unchanged (decreased by 5%).",
-    "named": [
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "1a60fab0"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60632830",
-    "section": "4.5",
-    "line": "Les autres inducteurs enzymatiques puissants (par exemple, millepertuis [Hypericum perforatum]) pourraient également diminuer l’exposition systémique au brivaracétam. Par conséquent, l’introduction ou l’arrêt d’un traitement par millepertuis doit être effectué(e) avec prudence.",
-    "named": [
-     "st_johns_wort_lowers"
-    ],
-    "qid": "ed834a88"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60632830",
-    "section": "5.2",
-    "line": "Après administration orale, le brivaracétam est rapidement et complètement absorbé, sa biodisponibilité absolue est d’environ 100 %. Pour les comprimés pris en dehors des repas, le tmax médian est de 1 heure (intervalle du tmax : 0,25 à 3 heures).",
-    "named": [
-     "meal_delays"
-    ],
-    "qid": "849b8c5d"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60632830",
-    "section": "5.2",
-    "line": "La co-administration au cours d’un repas riche en graisses a ralenti la vitesse d’absorption du brivaracétam (tmax médian : 3 heures) et diminué sa concentration plasmatique maximale (de 37 %), tandis que l’ampleur de l’absorption n’était pas modifiée.",
-    "named": [
-     "meal_increases",
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "b8660878"
-   }
-  ]
- },
- "levodopa": {
-  "name": "Levodopa",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "levodopa",
-    "line": "Nausea , which is often reduced by taking the drug with food, although protein reduces drug absorption.",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "fbdd3b00"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60092590",
-    "section": "5.2",
-    "line": "Rapidement absorbée au niveau du tube digestif, la lévodopa est transformée principalement en dopamine sous l'intervention de la dopadécarboxylase périphérique. L'acidité gastrique, la prise simultanée d'aliments, les repas riches en protéines ou en certains acides aminés retardent la résorption du produit et diminuent son pic plasmatique.",
-    "named": [
-     "meal_decreases",
-     "meal_delays",
-     "protein_lowers"
-    ],
-    "qid": "0b7f500a"
-   }
-  ]
- },
- "carbidopa": {
-  "name": "Carbidopa",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
-    "line": "Because levodopa competes with certain amino acids for transport across the gut wall, the absorption of levodopa may be impaired in some patients after eating a high protein meal.",
-    "named": [
-     "meal_decreases",
-     "protein_lowers"
-    ],
-    "qid": "7d651108"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
-    "line": "Meals rich in large neutral amino acids may delay and reduce the absorption of levodopa [see Patient Counseling Information (17)] .",
-    "named": [
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "eb329d12"
-   }
-  ]
- },
- "entacapone": {
-  "name": "Entacapone",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "entacapone",
-    "line": "Use of entacapone in the presence of diarrhea can also be associated with weight loss , low potassium levels, and dehydration .",
-    "named": [
-     "salt_changes"
-    ],
-    "qid": "acdf8019"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
-    "line": "Because levodopa competes with certain amino acids for transport across the gut wall, the absorption of levodopa may be impaired in some patients after eating a high protein meal.",
-    "named": [
-     "meal_decreases",
-     "protein_lowers"
-    ],
-    "qid": "7d651108"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "9d4e886e-edec-471d-b619-bf4828a6b7ce",
-    "line": "Meals rich in large neutral amino acids may delay and reduce the absorption of levodopa [see Patient Counseling Information (17)] .",
-    "named": [
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "eb329d12"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "65562898",
-    "line": "La nourriture n’a pas d’influence significative sur l’absorption de l’entacapone.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "cc33a51c"
-   }
-  ]
- },
- "tolcapone": {
-  "name": "Tolcapone",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tolcapone",
-    "line": "It has an absolute bioavailability of 65%, which is only slightly decreased when taken with food.",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "ae8b32db"
-   }
-  ]
- },
- "istradefylline": {
-  "name": "Istradefylline",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "istradefylline",
-    "line": "Caffeine, theophylline, and several adenosine A2A receptor antagonists (MSX-3, MSX-4, Lu AA47070, istradefylline) can reverse the low-effort bias induced by systemically administered DA D2 antagonists (Farrar et al.",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "09ced486"
-   }
-  ]
- },
- "sumatriptan": {
-  "name": "Sumatriptan",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64676030",
-    "section": "4.5",
-    "line": "Il n'a pas été mis en évidence d'interaction avec le propranolol, la flunarizine, le pizotifène ou l'alcool.",
-    "named": [
-     "alcohol_no_effect"
-    ],
-    "qid": "354cc8fa"
-   }
-  ]
- },
- "rizatriptan": {
-  "name": "Rizatriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "8e36b946-cf2a-44d9-9ba7-4385cfe6b360",
-    "line": "Food has no significant effect on the bioavailability of rizatriptan but delays the time to reach peak concentration by an hour.",
-    "named": [
-     "meal_delays",
-     "meal_no_effect"
-    ],
-    "qid": "6e6e72df"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64983766",
-    "section": "4.2",
-    "line": "L'absorption du rizatriptan est retardée de 1 heure environ lorsqu'il est administré avec des aliments. Par conséquent, le début de l'effet peut être retardé lorsque le rizatriptan est pris avec des aliments (voir aussi rubrique 5.2 paragraphe « Absorption »).",
-    "named": [
-     "meal_delays"
-    ],
-    "qid": "a06315bf"
-   }
-  ]
- },
- "flunarizine": {
-  "name": "Flunarizine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "flunarizine",
-    "line": "The effects of other sedating drugs and alcohol, as well as antihypertensives , can be increased.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "5c249b79"
-   }
-  ]
- },
- "pizotifen": {
-  "name": "Pizotifen",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "65458611",
-    "section": "4.4",
-    "line": "La prise de ce médicament avec des boissons alcoolisées ou des médicaments contenant de l’alcool est déconseillée (voir rubrique 4.5).",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "ae3c60b8"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "65458611",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif du pizotifène. L'altération de la vigilance peut rendre dangereuse la conduite des véhicules et l'utilisation des machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "10a3974e"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "65458611",
-    "section": "4.5",
-    "line": "Éviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "2900cac0"
-   }
-  ]
- },
- "phentermine": {
-  "name": "Phentermine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "phentermine",
-    "line": "The oral bioavailability of phentermine is not affected by intake of a high-fat meal.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "0b82764b"
-   }
-  ]
- },
- "fenfluramine": {
-  "name": "Fenfluramine",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62154820",
-    "section": "4.4",
-    "line": "D’autres dépresseurs du système nerveux central, dont l’alcool, pourraient potentialiser l’effet de somnolence induit par la fenfluramine (voir les rubriques 4.5 et 4.7).",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "49602d3b"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62154820",
-    "section": "5.2",
-    "line": "Le délai jusqu’à la concentration plasmatique maximale (Tmax) de la fenfluramine est de l’ordre de 3 à 5 heures à l’état d’équilibre. La biodisponibilité absolue de la fenfluramine est d’environ 68 % à 83 %. La nourriture n’a eu aucun effet sur la pharmacocinétique de la fenfluramine ou de la norfenfluramine.",
-    "named": [
-     "meal_delays",
-     "meal_no_effect"
-    ],
-    "qid": "928029b6"
-   }
-  ]
- },
- "ephedrine": {
-  "name": "Ephedrine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "ephedrine",
-    "line": "A 2021 systematic review found that ephedrine taken in doses from 60 mg to 150mg, with or without caffeine, for 4 to 24 weeks led to a 2 kilograms (4.4 lb) weight loss greater than placebo, raised heart rate , and reduced LDL and raised HDL , with no statistically significant difference in blood pressure .",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "057f7dde"
-   }
-  ]
- },
- "pseudoephedrine": {
-  "name": "Pseudoephedrine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "pseudoephedrine",
-    "line": "Urinary acidifying agents like ascorbic acid and ammonium chloride can increase the excretion of and thereby reduce exposure to amphetamines including pseudoephedrine, whereas urinary alkalinizing agents including antacids like sodium bicarbonate as well as acetazolamide can reduce the excretion of these agents and thereby increase exposure to them.",
-    "named": [
-     "acidic_lowers"
-    ],
-    "qid": "a0ca176f"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "pseudoephedrine",
-    "line": "In any case, the meta-analysis concluded that the performance-enhancing effects of pseudoephedrine were marginal to small and likely to be lower in magnitude than with caffeine .",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "c2df24a5"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "pseudoephedrine",
-    "line": "It is relevant in this regard that caffeine is a permitted stimulant in competitive sports.",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "6fc1b307"
-   }
-  ]
- },
- "tiapride": {
-  "name": "Tiapride",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tiapride",
-    "line": "While tiapride does not affect positive symptoms of psychosis such as hallucinosis or delirium sometimes manifested in alcohol withdrawal syndrome, if combined with a drug such as carbamazepine that addresses those symptoms, it is ideal for treating alcohol dependency because its metabolism does not depend on liver function and it has low potential for abuse.",
-    "named": [
-     "alcohol_no_effect"
-    ],
-    "qid": "f909e07f"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "tiapride",
-    "line": "This sets it apart from the benzodiazepines , which are contraindicated with alcohol and can be addictive.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "c9c7bc82"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "67890598",
-    "line": "En cas de prise immédiatement avant le repas, la biodisponibilité est augmentée de 20 %, le pic plasmatique est augmenté de 40%.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "5e4d2ce3"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67890598",
-    "section": "4.4",
-    "line": "La prise de ce médicament est déconseillée en association avec l’alcool, la lévodopa, les antiparkinsoniens dopaminergiques, les antiparasitaires susceptibles de donner des torsades de pointes, les neuroleptiques et les autres médicaments susceptibles de donner des torsades de pointes, la méthadone.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "3376e3db"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67890598",
-    "section": "4.5",
-    "line": "Majoration par l’alcool de l’effet sédatif de ces substances.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "cd235c06"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67890598",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "80622afe"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67890598",
-    "section": "5.2",
-    "line": "La biodisponibilité absolue du comprimé de tiapride est de 75 %. En cas de prise immédiatement avant le repas, la biodisponibilité est augmentée de 20 %, le pic plasmatique est augmenté de 40%. Chez le sujet âgé, l'absorption est plus lente.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "2ef0d7d6"
-   }
-  ]
- },
- "opipramol": {
-  "name": "Opipramol",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "opipramol",
-    "line": "Acute alcohol , sedative , analgesic , and antidepressant intoxications",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "f5a8d12a"
-   }
-  ]
- },
- "betahistine": {
-  "name": "Betahistine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "betahistine",
-    "line": "Patients experiencing chronic digestive problems may lower their dose to the minimum effective and may mitigate the effects by taking betahistine with meals.",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "8bb4a15e"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "62132998",
-    "line": "La prise de nourriture ralentit significativement l’absorption de la bétahistine (comme le montre la diminution de 30% environ de la Cmax) sans modifier les quantités absorbées.",
-    "named": [
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "3e759fb9"
-   }
-  ]
- },
- "periciazine": {
-  "name": "Periciazine",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64676824",
-    "section": "4.4",
-    "line": "L'absorption d'alcool ainsi que la prise de médicament contenant de l'alcool sont fortement déconseillées pendant la durée du traitement.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "703df868"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64676824",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif de ces substances. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "3e5d3fe1"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64676824",
-    "section": "4.5",
-    "line": "Éviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "2900cac0"
-   }
-  ]
- },
- "iproniazid": {
-  "name": "Iproniazid",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61561635",
-    "section": "4.5",
-    "line": "Majoration des effets hypertenseurs et/ou hyperthermiques de la tyramine présente dans certains boissons (chianti, certaines bières, etc).",
-    "named": [
-     "tyramine_hypertensive"
-    ],
-    "qid": "ce86f5ba"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61561635",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "214f6295"
-   }
-  ]
- },
- "etifoxine": {
-  "name": "Etifoxine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "etifoxine",
-    "line": "Caution is warranted with regard to combining etifoxine and other central depressants such as benzodiazepines , central analgesics , antipsychotics , sedative antihistamines , and alcohol .",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "7264def9"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "etifoxine",
-    "line": "L'alcool potentialise l'effet sédatif de l'étifoxine.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "14c02141"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63136857",
-    "section": "4.4",
-    "line": "l'absorption simultanée de boissons alcoolisées est à déconseiller.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "935e740e"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63136857",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif de ces substances. L'altération de la vigilance peut rendre dangereuse la conduite de véhicules et l'utilisation de machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "de3c5785"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63136857",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "214f6295"
-   }
-  ]
- },
- "nefopam": {
-  "name": "Nefopam",
-  "candidates": [
-   {
-    "corpus": "europepmc",
-    "page": "22123270",
-    "line": "This validated LC/MS method was applied to a pharmacokinetic and bioavailability study in 12 fasting healthy Pakistani male subjects from the blood samples taken up to 24 h after an oral dose of one tablet of 30 mg nefopam in a double-blind, randomized, cross-over design.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "f5f2e092"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62580656",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif de ces substances.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "8062fdeb"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62580656",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "214f6295"
-   }
-  ]
- },
- "piribedil": {
-  "name": "Piribedil",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61598530",
-    "section": "4.5",
-    "line": "Majoration par l’alcool de l’effet sédatif du piribédil.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "9072a4be"
-   }
-  ]
- },
- "eslicarbazepine_acetate": {
-  "name": "Eslicarbazepine acetate",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "eslicarbazepine_acetate",
-    "line": "Other fairly common side effects (1 to 10%) include impaired coordination, gastrointestinal disorders such as diarrhoea , nausea and vomiting, rash (1.1%), and hyponatremia (low sodium blood levels, 1.2%).",
-    "named": [
-     "salt_changes"
-    ],
-    "qid": "2c78f354"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63927729",
-    "section": "4.2",
-    "line": "Les patients qui n’arrivent pas à avaler les comprimés entiers peuvent les écraser et les mélanger à de l’eau ou à des aliments semi-liquides, tels que de la compote de pommes, juste avant leur administration par voie orale.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "a69f53d7"
-   }
-  ]
- },
- "valpromide": {
-  "name": "Valpromide",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63737879",
-    "section": "4.4",
-    "line": "Le valpromide potentialise les effets de l’alcool. La prise d’alcool est déconseillée pendant la durée du traitement par DEPAMIDE.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "d22e46e0"
-   }
-  ]
- },
- "oxetorone": {
-  "name": "Oxetorone",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "69768949",
-    "section": "4.4",
-    "line": "L'absorption d'alcool est fortement déconseillée pendant la durée du traitement du fait de la majoration par l'alcool des effets sédatifs de l'oxétorone (voir rubrique 4.5).",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "abbcba05"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "69768949",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif de l'oxétorone. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "12698dae"
-   }
-  ]
- },
- "opium": {
-  "name": "Opium",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "opium",
-    "line": "These pods can be boiled in water to produce a bitter tea that induces a long-lasting intoxication.",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "d36a9b58"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "opium",
-    "line": "Most heroin deaths result not from overdose per se , but combination with other depressant drugs such as alcohol or benzodiazepines .",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "1ec0f6fe"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "opium",
-    "line": "Taken thirty minutes prior to meals, it significantly slows intestinal motility, giving the intestines greater time to absorb fluid in the stool.",
-    "named": [
-     "meal_delays"
-    ],
-    "qid": "f09f4311"
-   }
-  ]
- },
- "droperidol": {
-  "name": "Droperidol",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61646847",
-    "section": "4.4",
-    "line": "Il convient d'être prudent en cas d'utilisation du dropéridol chez des patients qui ont, ou sont suspectés d'avoir, des antécédents d'alcoolisme ainsi que chez les patients ayant absorbé récemment de grandes quantités d'alcool, en raison de l'augmentation potentielle du risque d'arythmie.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "8dd63f45"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61646847",
-    "section": "4.5",
-    "line": "La consommation de boissons alcoolisées et la prise de médicaments qui contiennent de l'alcool doivent être évitées.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "d5b22312"
-   }
-  ]
- },
- "metopimazine": {
-  "name": "Metopimazine",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "metopimazine",
-    "line": "Exposure is reduced by ~30% and 50% (area under the curve (AUC) and Cmax, respectively) when metopimazine is administered with food.",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "9e88e6af"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "34918875",
-    "line": "The reactions were terminated by the addition of sample mixture of acetonitrile and ethanol (90:10, v/v).",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "4b9993a9"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "34918875",
-    "line": "All metabolic reactions in this study were terminated by the addition of chilled organic solvent (acetonitrile:ethanol 90:10, v/v) containing internal standards, unless otherwise indicated.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "165fd395"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "34918875",
-    "line": "The reactions were terminated by the addition of chilled acetonitrile: methanol, 90:10, (v/v).",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "c1e8df98"
-   },
-   {
-    "corpus": "europepmc",
-    "page": "2206785",
-    "line": "Food intake decreased the serum concentrations of MPZ, suggesting that MPZ should be taken preprandially.",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "f4170859"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61183089",
-    "section": "4.5",
-    "line": "Alcool : majoration par l’alcool de l’effet sédatif des neuroleptiques. L’altération de la vigilance peut rendre dangereuse la conduite de véhicules et l’utilisation de machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "6bbc3547"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61183089",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "80622afe"
-   }
-  ]
- },
- "remimazolam": {
-  "name": "Remimazolam",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "68722379",
-    "section": "4.2",
-    "line": "* Pour l’administration aux patients prenant simultanément des opioïdes, des dépresseurs du SNC, de l’alcool ou des benzodiazépines, voir la rubrique 4.4. ** par exemple 50 microgrammes de fentanyl ou une dose réduite adaptée pour les patients âgés ou affaiblis. Pour les doses de fentanyl administrées dans les essais cliniques, voir la rubrique 5.1. # American Society of Anesthesiologists",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "03eec751"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "68722379",
-    "section": "4.5",
-    "line": "La consommation d’alcool doit être évitée pendant les 24 heures qui précèdent l’administration de rémimazolam car elle peut sensiblement renforcer l’effet sédatif du rémimazolam (voir rubrique 4.4).",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "3a22396c"
-   }
-  ]
- },
- "remifentanil": {
-  "name": "Remifentanil",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "64569231",
-    "section": "4.5",
-    "line": "Après avoir reçu ULTIVA, il est conseillé de ne pas consommer de boisson alcoolisée.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "eec3ecab"
-   }
-  ]
- },
- "sufentanil": {
-  "name": "Sufentanil",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61562566",
-    "section": "4.4",
-    "line": "L’administration de ce médicament est déconseillée avec les boissons alcoolisées, avec les médicaments contenant de l’alcool ainsi qu’avec le crizotinib, l’idélalisib ou l’oxybate de sodium (voir rubrique 4.5).",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "154c74a1"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61562566",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif des analgésiques morphiniques. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "c76368aa"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61562566",
-    "section": "4.5",
-    "line": "La consommation concomitante d’alcool avec SUFENTA chez les patients respirant spontanément peut augmenter le risque de dépression respiratoire, de sédation profonde, de coma ou de mort. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "95547d6f"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61562566",
-    "section": "4.5",
-    "line": "Concernant l’interaction avec l’alcool, se référer au paragraphe Associations déconseillées ci-dessus.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "2fe0003e"
-   }
-  ]
- },
- "alfentanil": {
-  "name": "Alfentanil",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63670722",
-    "section": "4.4",
-    "line": "L’administration de ce médicament est à éviter avec le crizotinib, l’idélalisib et l’oxybate de sodium, ainsi qu’avec les boissons alcoolisées et les médicaments contenant de l’alcool (voir rubrique 4.5).",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "837eff88"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63670722",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif des analgésiques morphiniques. L'altération de la vigilance peut rendre dangereuses la conduite de véhicule et l'utilisation des machines.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "d68ddf74"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63670722",
-    "section": "4.5",
-    "line": "La consommation concomitante d’alcool avec RAPIFEN chez les patients respirant spontanément peut augmenter le risque de dépression respiratoire, de sédation profonde, de coma ou de mort.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "759ed557"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63670722",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "214f6295"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63670722",
-    "section": "4.5",
-    "line": "Concernant l’interaction avec l’alcool, voir le paragraphe « association déconseillée » ci-dessus.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "d26ab826"
-   }
-  ]
- },
- "dihydrocodeine": {
-  "name": "Dihydrocodeine",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67482372",
-    "section": "4.5",
-    "line": "Eviter la prise de boissons alcoolisées et de médicaments contenant de l’alcool.",
-    "named": [
-     "alcohol_avoid"
-    ],
-    "qid": "80622afe"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67482372",
-    "section": "4.5",
-    "line": "Majoration par l’alcool de l’effet sédatif des analgésiques morphiniques",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "b88c8a68"
-   }
-  ]
- },
- "nalbuphine": {
-  "name": "Nalbuphine",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61214830",
-    "section": "4.5",
-    "line": "Majoration par l'alcool de l'effet sédatif de la nalbuphine. L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines. Eviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "e8647679"
-   }
-  ]
- },
- "carisoprodol": {
-  "name": "Carisoprodol",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "carisoprodol",
-    "line": "Psychological dependence is more common in those who use carisoprodol non-medically and those who have a history of substance use (particularly sedatives or alcohol).",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "5b4be844"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "carisoprodol",
-    "line": "As with other GABAergic drugs, combination with other drugs that depress the respiratory system, such as alcohol, sedatives, and opioids, is risky.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "7017d23d"
-   }
-  ]
- },
- "opicapone": {
-  "name": "Opicapone",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "a511a531-112e-43f8-a43f-5334b0efe979",
-    "line": "Following a moderate fat/moderate calorie meal, the mean peak plasma concentration (C max ) for opicapone decreased 62%, the mean overall plasma exposure (AUC) decreased 31%, and the T max was delayed by 4 hours.",
-    "named": [
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "2acfb967"
-   }
-  ]
- },
- "cenobamate": {
-  "name": "Cenobamate",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "cenobamate",
-    "line": "Using cenobamate together with other central nervous system depressants such as barbiturates , benzodiazepines or alcohol may result in increased drowsiness and other central nervous system symptoms.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "9bfe36b6"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "61025114",
-    "section": "4.5",
-    "line": "L’utilisation concomitante de cénobamate avec d’autres dépresseurs du SNC, y compris l’alcool, les barbituriques et les benzodiazépines, peut augmenter le risque d’effets indésirables neurologiques. Par conséquent, en fonction de la réponse individuelle, il convient de réduire les doses de barbituriques et de benzodiazépines, si besoin, en cas d’utilisation concomitante au cénobamate.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "48bab961"
-   }
-  ]
- },
- "rufinamide": {
-  "name": "Rufinamide",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "e2ba061a-49f0-4330-b0f0-00f2c3725625",
-    "line": "Food increased the extent of absorption of rufinamide in healthy volunteers by 34% and increased peak exposure by 56% after a single dose of 400 mg tablet, although the T",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "1e51e962"
-   }
-  ]
- },
- "felbamate": {
-  "name": "Felbamate",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "1aa40de5-c02d-49d6-8722-ed88c40c3ba6",
-    "line": "There was no effect of food on absorption of the tablet.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "3808aff6"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "60223278",
-    "line": "La prise d’aliments n’affecte pas la vitesse et le degré d’absorption du felbamate.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "ab119fd5"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60223278",
-    "section": "5.2",
-    "line": "Après administration orale de felbamate 14C à des volontaires sains, 90 % environ de chaque dose sont retrouvés dans l'urine, et moins de 5 % dans les fèces. La biodisponibilité systémique absolue n'a pas été étudiée. Le felbamate est donc bien absorbé. La prise d’aliments n’affecte pas la vitesse et le degré d’absorption du felbamate.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "f101f6a7"
-   }
-  ]
- },
- "fosphenytoin": {
-  "name": "Fosphenytoin",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60771794",
-    "section": "4.4",
-    "line": "La consommation aiguë d'alcool peut augmenter les concentrations plasmatiques de phénytoïne tandis que la consommation chronique d'alcool peut les diminuer.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "d9b55d87"
-   }
-  ]
- },
- "ganaxolone": {
-  "name": "Ganaxolone",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.4",
-    "line": "D’autres dépresseurs du système nerveux central (SNC), y compris des médicaments anticonvulsivants, des opioïdes, des antidépresseurs et de l’alcool utilisés de manière concomitante pourraient potentialiser l’effet de somnolence et de sédation.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "d5b50d97"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.4",
-    "line": "Chez les animaux, il a été démontré que la ganaxolone potentialise les effets de l’alcool. Les patients ne doivent pas consommer d’alcool pendant le traitement (voir rubrique 4.5).",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "823d5952"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.4",
-    "line": "L’utilisation concomitante d’inducteurs puissants du cytochrome P450 (CYP) 3A4 tels que la carbamazépine, le phénobarbital, la phénytoïne, la primidone, la rifampicine et le millepertuis doit être évitée car ils peuvent réduire l’exposition à la ganaxolone (voir rubrique 4.5).",
-    "named": [
-     "st_johns_wort_lowers"
-    ],
-    "qid": "2b4b1d79"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "4.5",
-    "line": "Une utilisation concomitante avec des dépresseurs du SNC (y compris l’alcool) peut augmenter le risque de sédation et de somnolence (voir rubrique 4.4). Il doit être interdit aux patients de boire de l’alcool pendant le traitement.",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "92f14a5c"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005825",
-    "section": "5.2",
-    "line": "L’administration concomitante de ganaxolone et d’un repas riche en graisses a multiplié la Cmax par 2 et l’ASC par 3 par rapport aux taux à jeun. L’effet des différents types d’aliments n’est pas connu.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "c1b3749b"
-   }
-  ]
- },
- "riluzole": {
-  "name": "Riluzole",
-  "candidates": [
-   {
-    "corpus": "bdpm",
-    "page": "68413596",
-    "line": "La prise de nourriture riche en graisses réduit la vitesse et le niveau d'absorption du riluzole (diminution de la Cmax de 44 % et de l'aire sous la courbe de 17 %).",
-    "named": [
-     "meal_increases",
-     "meal_decreases"
-    ],
-    "qid": "ca1659da"
-   }
-  ]
- },
- "aprepitant": {
-  "name": "Aprepitant",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "696f9e80-9cae-403b-de9e-078343ce4713",
-    "line": "Oral administration of the capsule with a standard high-fat breakfast had no clinically meaningful effect on the bioavailability of aprepitant.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "a51ac85a"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "696f9e80-9cae-403b-de9e-078343ce4713",
-    "line": "In healthy young adults, the increase in AUC 0-∞ was 26% greater than dose proportional between 80-mg and 125-mg single doses administered in the fed state.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "706e5c50"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "66046596",
-    "line": "Chez le jeune adulte sain, l’augmentation de l’ASC0-∞ a été de 26 % supérieure à la proportionnalité de la dose, pour des doses uniques de 80 et de 125 mg administrées non à jeun.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "ad84f55b"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "66046596",
-    "section": "5.2",
-    "line": "La pharmacocinétique de l’aprépitant est non linéaire sur l’éventail des doses cliniques. Chez le jeune adulte sain, l’augmentation de l’ASC0-∞ a été de 26 % supérieure à la proportionnalité de la dose, pour des doses uniques de 80 et de 125 mg administrées non à jeun.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "e77aa928"
-   }
-  ]
- },
- "dantrolene": {
-  "name": "Dantrolene",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "60385682",
-    "section": "4.5",
-    "line": "La prise concomitante de dépresseurs du système nerveux central (tels que les tranquillisants de type benzodiazépines, les antihistaminiques, les sédatifs) et la consommation d'alcool doivent être évitées, car les effets indésirables avec DANTRIUM peuvent être accrus (en particulier l'effet dépresseur sur le système nerveux central et la faiblesse musculaire).",
-    "named": [
-     "alcohol_potentiates",
-     "alcohol_avoid"
-    ],
-    "qid": "a6a9d643"
-   }
-  ]
- },
- "zolmitriptan": {
-  "name": "Zolmitriptan",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "zolmitriptan",
-    "line": "According to a study of healthy volunteers, food intake seems to have no significant effect on the effectiveness of zolmitriptan in both men and women.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "2a1e3bf5"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "333caafc-2e63-49f8-a0c6-534e528d228d",
-    "line": "Food has no significant effect on the bioavailability of zolmitriptan.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "68ac4be9"
-   }
-  ]
- },
- "eletriptan": {
-  "name": "Eletriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "49686c51-bbd9-45f0-92b1-8ffa81612e35",
-    "line": "The AUC and C max of eletriptan are increased by approximately 20 to 30% following oral administration with a high fat meal.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "f3b3f8e9"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "63476564",
-    "line": "L'ASC et la Cmax de l'élétriptan ont augmenté d'environ 20 à 30 % lors d'une administration orale au cours d'un repas riche en graisses.",
-    "named": [
-     "meal_increases"
-    ],
-    "qid": "c38d08b9"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "63476564",
-    "section": "5.2",
-    "line": "L'ASC et la Cmax de l'élétriptan ont augmenté d'environ 20 à 30 % lors d'une administration orale au cours d'un repas riche en graisses. Après une administration orale pendant une crise de migraine, une réduction d'environ 30 % de l'ASC a été observée, et le Tmax a été prolongé jusqu'à 2,8 heures.",
-    "named": [
-     "meal_increases",
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "116ff4a1"
-   }
-  ]
- },
- "naratriptan": {
-  "name": "Naratriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "63ea356f-0895-4540-b242-8e611eacd938",
-    "line": "Food does not affect the pharmacokinetics of naratriptan.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "f7223d13"
-   }
-  ]
- },
- "almotriptan": {
-  "name": "Almotriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "6fa380c4-c885-4743-85bf-88819ae68645",
-    "line": "food does not affect pharmacokinetics.",
-    "named": [
-     "meal_no_effect"
-    ],
-    "qid": "827622c2"
-   }
-  ]
- },
- "frovatriptan": {
-  "name": "Frovatriptan",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "d303af88-e0c1-4fb2-ba8e-83b7e6d163cd",
-    "line": "Food has no significant effect on the bioavailability of frovatriptan, but delays tmax by one hour.",
-    "named": [
-     "meal_delays",
-     "meal_no_effect"
-    ],
-    "qid": "f1b29d20"
-   },
-   {
-    "corpus": "bdpm",
-    "page": "60435263",
-    "line": "L'alimentation n'a aucun effet significatif sur la biodisponibilité du frovatriptan, mais allonge légèrement le tmax d'environ 1 heure.",
-    "named": [
-     "meal_delays",
-     "meal_no_effect"
-    ],
-    "qid": "d2b05ee2"
-   }
-  ]
- },
- "lasmiditan": {
-  "name": "Lasmiditan",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "lasmiditan",
-    "line": "It should be used with caution if taken in combination with alcohol or other CNS depressants.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "91593b5b"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
-    "line": "Coadministration of lasmiditan with a high-fat meal increased the mean lasmiditan C max and AUC values by 22% and 19%, respectively, and delayed the median t max by 1 hour.",
-    "named": [
-     "meal_increases",
-     "meal_delays"
-    ],
-    "qid": "8e9228c9"
-   },
-   {
-    "corpus": "dailymed",
-    "page": "aea3358c-ff41-4490-9e6d-c7bf7b3de13f",
-    "line": "Daily dosing of lasmiditan did not alter the PK of midazolam, caffeine, or tolbutamide, which are substrates of CYP3A, CYP1A2, and CYP2C9, respectively.",
-    "named": [
-     "caffeine_changes"
-    ],
-    "qid": "adfc2fe6"
-   },
-   {
-    "corpus": "bdpm_rcp",
-    "page": "EMEA-H-C-005332",
-    "section": "4.4",
-    "line": "Comme le lasmiditan est susceptible de provoquer une sédation, ainsi que d’autres effets indésirables sur les plans cognitifs et/ou neuropsychiatriques, le lasmiditan doit être utilisé avec prudence en cas de consommation d’alcool ou avec d’autres dépresseurs du SNC.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "307d05bd"
-   }
-  ]
- },
- "ubrogepant": {
-  "name": "Ubrogepant",
-  "candidates": [
-   {
-    "corpus": "dailymed",
-    "page": "36106b14-d410-4faf-a361-2871de8198c3",
-    "line": "When UBRELVY was administered with a high-fat meal, the time to maximum ubrogepant plasma concentration was delayed by 2 hours and resulted in a 22% reduction in C",
-    "named": [
-     "meal_decreases",
-     "meal_delays"
-    ],
-    "qid": "8d47e0a6"
-   }
-  ]
- },
- "atogepant": {
-  "name": "Atogepant",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "67880725",
-    "section": "5.2",
-    "line": "Après administration d’atogépant avec un repas à haute teneur en lipides, l’ASC et la Cmax étaient diminuées d’environ 18 % et 22 % respectivement, sans effet observé sur le temps médian jusqu’à la concentration plasmatique maximale de l’atogépant. Dans les études d’efficacité clinique, l’atogépant était pris au cours ou en dehors des repas.",
-    "named": [
-     "meal_decreases"
-    ],
-    "qid": "fe103e2f"
-   }
-  ]
- },
- "dihydroergotamine": {
-  "name": "Dihydroergotamine",
-  "candidates": [
-   {
-    "corpus": "bdpm_rcp",
-    "page": "62455371",
-    "section": "4.5",
-    "line": "Des inhibiteurs faibles à modérés du CYP3A4 tels que le jus de pamplemousse, le saquinavir, la cimétidine, le métronidazole, la quinupristine/dalfopristine, le clotrimazole, le fluconazole, la néfazodone, la fluoxétine, la fluvoxamine et le zileuton peuvent également augmenter l'exposition à l'ergotamine et une prudence est recommandée en cas d’utilisation concomitante.",
-    "named": [
-     "grapefruit_raises"
-    ],
-    "qid": "82c12d6b"
-   }
-  ]
- },
- "gbl": {
-  "name": "GBL",
-  "candidates": [
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "gamma_butyrolactone",
-    "line": "When combined with alcohol the increased sedation and risk of vomiting results in a high risk of fatality.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "c4a65305"
-   },
-   {
-    "corpus": "wikipedia_pharm",
-    "page": "gamma_butyrolactone",
-    "line": "There have been several news reports of deaths associated with GBL, usually in combination with alcohol or other depressants.",
-    "named": [
-     "alcohol_potentiates"
-    ],
-    "qid": "2376d1a4"
    }
   ]
  }
