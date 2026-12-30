@@ -31,7 +31,7 @@
   {
    "amount": "80%",
    "aspect": "route",
-   "index": 4,
+   "index": 3,
    "qid": "3463a2f7",
    "value": "renal"
   },
@@ -43,9 +43,56 @@
   },
   {
    "aspect": "unchanged",
-   "index": 5,
+   "index": 4,
    "qid": "64db4fb9",
    "value": "urine"
+  }
+ ],
+ "alfentanil": [
+  {
+   "aspect": "route",
+   "index": 1,
+   "qid": "e3d1d26c",
+   "value": "renal"
+  },
+  {
+   "amount": "1 %",
+   "aspect": "unchanged",
+   "index": 0,
+   "qid": "122798e8",
+   "value": "urine"
+  }
+ ],
+ "alimemazine": [],
+ "alizapride": [
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "aab9a100",
+   "value": "renal"
+  }
+ ],
+ "almotriptan": [
+  {
+   "amount": "about 75%",
+   "aspect": "route",
+   "index": 1,
+   "qid": "fbf2a1b9",
+   "value": "renal"
+  },
+  {
+   "amount": "approximately 40%",
+   "aspect": "unchanged",
+   "index": 1,
+   "qid": "fbf2a1b9",
+   "value": "urine"
+  },
+  {
+   "amount": "Approximately 13%",
+   "aspect": "route",
+   "index": 3,
+   "qid": "7d59d30d",
+   "value": "fecal"
   }
  ],
  "alpidem": [
@@ -84,7 +131,7 @@
  "alprazolam": [
   {
    "aspect": "route",
-   "index": 4,
+   "index": 3,
    "qid": "15c84819",
    "value": "renal"
   },
@@ -253,50 +300,50 @@
  "amphetamine_d": [
   {
    "aspect": "route",
-   "index": 16,
+   "index": 12,
    "qid": "76fbbaf4",
    "value": "renal"
   },
   {
    "amount": "30–40%",
    "aspect": "unchanged",
-   "index": 16,
+   "index": 12,
    "qid": "76fbbaf4",
    "value": "urine"
   },
   {
    "aspect": "urine_ph",
-   "index": 12,
+   "index": 8,
    "qid": "3ff42248",
    "value": "dependent"
   },
   {
    "aspect": "urine_ph",
-   "index": 14,
+   "index": 10,
    "qid": "50196ec3",
    "value": "acidic_faster"
   },
   {
    "aspect": "urine_ph",
-   "index": 23,
+   "index": 18,
    "qid": "07210ba4",
    "value": "acidic_faster"
   },
   {
    "aspect": "unchanged",
-   "index": 21,
+   "index": 16,
    "qid": "83588290",
    "value": "urine"
   },
   {
    "aspect": "route",
-   "index": 36,
+   "index": 25,
    "qid": "19ec3e97",
    "value": "renal"
   },
   {
    "aspect": "urine_ph",
-   "index": 37,
+   "index": 26,
    "qid": "a2cc8d87",
    "value": "dependent"
   }
@@ -304,38 +351,38 @@
  "amphetamine_dl": [
   {
    "aspect": "route",
-   "index": 21,
+   "index": 13,
    "qid": "76fbbaf4",
    "value": "renal"
   },
   {
    "amount": "30–40%",
    "aspect": "unchanged",
-   "index": 21,
+   "index": 13,
    "qid": "76fbbaf4",
    "value": "urine"
   },
   {
    "aspect": "urine_ph",
-   "index": 17,
+   "index": 9,
    "qid": "3ff42248",
    "value": "dependent"
   },
   {
    "aspect": "urine_ph",
-   "index": 9,
+   "index": 8,
    "qid": "a89c50d7",
    "value": "acidic_faster"
   },
   {
    "aspect": "urine_ph",
-   "index": 19,
+   "index": 11,
    "qid": "50196ec3",
    "value": "acidic_faster"
   },
   {
    "aspect": "urine_ph",
-   "index": 33,
+   "index": 22,
    "qid": "07210ba4",
    "value": "acidic_faster"
   },
@@ -347,7 +394,7 @@
   },
   {
    "aspect": "unchanged",
-   "index": 27,
+   "index": 17,
    "qid": "83588290",
    "value": "urine"
   }
@@ -359,6 +406,22 @@
    "index": 0,
    "qid": "9c33119a",
    "value": "urine"
+  }
+ ],
+ "aprepitant": [
+  {
+   "amount": "57%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "3b79fb20",
+   "value": "renal"
+  },
+  {
+   "amount": "45%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "3b79fb20",
+   "value": "fecal"
   }
  ],
  "aripiprazole": [
@@ -422,27 +485,27 @@
   {
    "amount": "more than 96%",
    "aspect": "route",
-   "index": 5,
+   "index": 4,
    "qid": "c81dbf58",
    "value": "renal"
   },
   {
    "amount": "1 to 2%",
    "aspect": "route",
-   "index": 5,
+   "index": 4,
    "qid": "c81dbf58",
    "value": "fecal"
   },
   {
    "aspect": "route",
-   "index": 3,
+   "index": 2,
    "qid": "1a473217",
    "value": "renal"
   },
   {
    "amount": "Less than 3%",
    "aspect": "unchanged",
-   "index": 4,
+   "index": 3,
    "qid": "edda2669",
    "value": "urine"
   }
@@ -867,11 +930,27 @@
    "value": "renal"
   }
  ],
+ "butorphanol": [
+  {
+   "aspect": "route",
+   "index": 2,
+   "qid": "fc574d97",
+   "value": "renal",
+   "amount": "70 to 80%"
+  },
+  {
+   "aspect": "route",
+   "index": 2,
+   "qid": "fc574d97",
+   "value": "fecal",
+   "amount": "approximately 15%"
+  }
+ ],
  "cabergoline": [
   {
    "amount": "environ 18 %",
    "aspect": "route",
-   "index": 5,
+   "index": 4,
    "qid": "4194247a",
    "value": "renal"
   },
@@ -897,7 +976,7 @@
   {
    "amount": "2 à 3 %",
    "aspect": "unchanged",
-   "index": 6,
+   "index": 5,
    "qid": "f8d174b2",
    "value": "urine"
   }
@@ -920,13 +999,13 @@
  "cannabidiol": [
   {
    "aspect": "route",
-   "index": 1,
+   "index": 0,
    "qid": "b3a4d165",
    "value": "fecal"
   },
   {
    "aspect": "route",
-   "index": 1,
+   "index": 0,
    "qid": "b3a4d165",
    "value": "renal"
   }
@@ -951,34 +1030,34 @@
   {
    "amount": "About 70%",
    "aspect": "route",
-   "index": 2,
+   "index": 1,
    "qid": "22c3b750",
    "value": "renal"
   },
   {
    "amount": "30%",
    "aspect": "route",
-   "index": 2,
+   "index": 1,
    "qid": "22c3b750",
    "value": "fecal"
   },
   {
    "aspect": "route",
-   "index": 5,
+   "index": 4,
    "qid": "da8bb78d",
    "value": "renal"
   },
   {
    "amount": "only 3%",
    "aspect": "unchanged",
-   "index": 6,
+   "index": 5,
    "qid": "74b95497",
    "value": "urine"
   },
   {
    "amount": "2 %",
    "aspect": "unchanged",
-   "index": 7,
+   "index": 6,
    "qid": "691f35c7",
    "value": "urine"
   }
@@ -1010,6 +1089,44 @@
    "index": 1,
    "qid": "6fbcdb30",
    "value": "fecal"
+  }
+ ],
+ "carisoprodol": [
+  {
+   "index": 1,
+   "qid": "195e3563",
+   "aspect": "route",
+   "value": "renal"
+  }
+ ],
+ "carpipramine": [
+  {
+   "index": 0,
+   "qid": "a51265c2",
+   "aspect": "route",
+   "value": "renal"
+  },
+  {
+   "index": 0,
+   "qid": "a51265c2",
+   "aspect": "route",
+   "value": "fecal"
+  }
+ ],
+ "cenobamate": [
+  {
+   "index": 3,
+   "qid": "d2924d2e",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "87.8%"
+  },
+  {
+   "index": 3,
+   "qid": "d2924d2e",
+   "aspect": "route",
+   "value": "fecal",
+   "amount": "5.2%"
   }
  ],
  "chloral_hydrate": [
@@ -1046,6 +1163,14 @@
    "qid": "8d4aaa1c",
    "value": "urine"
   },
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "d15d14e0",
+   "value": "renal"
+  }
+ ],
+ "chlorphenamine": [
   {
    "aspect": "route",
    "index": 0,
@@ -1306,7 +1431,7 @@
   },
   {
    "aspect": "route",
-   "index": 10,
+   "index": 9,
    "qid": "e9284328",
    "value": "renal"
   },
@@ -1320,7 +1445,7 @@
   {
    "amount": "<5%",
    "aspect": "unchanged",
-   "index": 11,
+   "index": 10,
    "qid": "4ebbea14",
    "value": "urine"
   }
@@ -1346,11 +1471,20 @@
    "value": "renal"
   }
  ],
+ "cyclizine": [],
  "cyclobarbital": [
   {
    "aspect": "route",
    "index": 0,
    "qid": "aab9a100",
+   "value": "renal"
+  }
+ ],
+ "cyclobenzaprine": [
+  {
+   "aspect": "route",
+   "index": 1,
+   "qid": "a2143440",
    "value": "renal"
   }
  ],
@@ -1363,18 +1497,39 @@
    "value": "fecal"
   }
  ],
+ "dantrolene": [
+  {
+   "aspect": "route",
+   "index": 1,
+   "qid": "a4b83273",
+   "value": "renal"
+  },
+  {
+   "aspect": "route",
+   "index": 1,
+   "qid": "a4b83273",
+   "value": "fecal"
+  },
+  {
+   "amount": "1 à 4 %",
+   "aspect": "unchanged",
+   "index": 1,
+   "qid": "a4b83273",
+   "value": "urine"
+  }
+ ],
  "daridorexant": [
   {
    "amount": "57%",
    "aspect": "route",
-   "index": 2,
+   "index": 1,
    "qid": "103c03f3",
    "value": "fecal"
   },
   {
    "amount": "28%",
    "aspect": "route",
-   "index": 2,
+   "index": 1,
    "qid": "103c03f3",
    "value": "renal"
   },
@@ -1391,6 +1546,7 @@
    "value": "renal"
   }
  ],
+ "desflurane": [],
  "desipramine": [
   {
    "amount": "70%",
@@ -1466,14 +1622,14 @@
   },
   {
    "aspect": "route",
-   "index": 4,
+   "index": 2,
    "qid": "2c7f9fe1",
    "value": "renal"
   },
   {
    "amount": "Moins de 1 %",
    "aspect": "unchanged",
-   "index": 6,
+   "index": 4,
    "qid": "aaf78028",
    "value": "urine"
   }
@@ -1483,7 +1639,7 @@
  "diazepam": [
   {
    "aspect": "route",
-   "index": 4,
+   "index": 3,
    "qid": "8624f5eb",
    "value": "renal"
   },
@@ -1495,15 +1651,31 @@
   },
   {
    "aspect": "unchanged",
-   "index": 5,
+   "index": 4,
    "qid": "d6c9253d",
    "value": "urine"
   },
   {
    "aspect": "urine_ph",
-   "index": 2,
+   "index": 1,
    "qid": "423db4b8",
    "value": "acidic_faster"
+  }
+ ],
+ "dihydrocodeine": [],
+ "dihydroergotamine": [
+  {
+   "aspect": "route",
+   "index": 1,
+   "qid": "d66124d3",
+   "value": "fecal"
+  },
+  {
+   "amount": "2 %",
+   "aspect": "route",
+   "index": 2,
+   "qid": "cbdacf02",
+   "value": "renal"
   }
  ],
  "dimenhydrinate": [],
@@ -1694,6 +1866,22 @@
    "value": "fecal"
   }
  ],
+ "droperidol": [
+  {
+   "amount": "75 %",
+   "aspect": "route",
+   "index": 0,
+   "qid": "bac442e2",
+   "value": "renal"
+  },
+  {
+   "amount": "1 %",
+   "aspect": "unchanged",
+   "index": 1,
+   "qid": "4df14091",
+   "value": "urine"
+  }
+ ],
  "duloxetine": [
   {
    "amount": "70%",
@@ -1730,6 +1918,7 @@
    "value": "urine"
   }
  ],
+ "eletriptan": [],
  "entacapone": [
   {
    "amount": "90%",
@@ -1793,15 +1982,24 @@
   },
   {
    "aspect": "urine_ph",
-   "index": 8,
+   "index": 7,
    "qid": "563eb05e",
    "value": "dependent"
   },
   {
    "aspect": "urine_ph",
-   "index": 13,
+   "index": 12,
    "qid": "2d45c5f5",
    "value": "acidic_faster"
+  }
+ ],
+ "ergotamine": [
+  {
+   "amount": "90%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "c4a0d2e8",
+   "value": "fecal"
   }
  ],
  "escitalopram": [
@@ -1826,6 +2024,27 @@
   }
  ],
  "esketamine": [],
+ "eslicarbazepine_acetate": [
+  {
+   "index": 0,
+   "qid": "766d46a7",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "~90%"
+  },
+  {
+   "index": 1,
+   "qid": "5a55e720",
+   "aspect": "route",
+   "value": "renal"
+  },
+  {
+   "index": 6,
+   "qid": "f5e7cbd8",
+   "aspect": "route",
+   "value": "renal"
+  }
+ ],
  "estazolam": [
   {
    "aspect": "route",
@@ -1890,6 +2109,32 @@
    "value": "renal"
   }
  ],
+ "etifoxine": [
+  {
+   "index": 0,
+   "qid": "45dab16a",
+   "aspect": "route",
+   "value": "renal"
+  },
+  {
+   "index": 0,
+   "qid": "45dab16a",
+   "aspect": "route",
+   "value": "fecal"
+  },
+  {
+   "index": 1,
+   "qid": "63790ba1",
+   "aspect": "route",
+   "value": "renal"
+  },
+  {
+   "index": 2,
+   "qid": "859332aa",
+   "aspect": "route",
+   "value": "fecal"
+  }
+ ],
  "etomidate": [
   {
    "amount": "85%",
@@ -1912,19 +2157,35 @@
    "value": "renal"
   }
  ],
+ "felbamate": [
+  {
+   "index": 0,
+   "qid": "0e9f6802",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "Over 90%"
+  },
+  {
+   "index": 1,
+   "qid": "5549b374",
+   "aspect": "unchanged",
+   "value": "urine",
+   "amount": "40% to 50%"
+  }
+ ],
  "fenfluramine": [],
  "fentanyl": [
   {
    "amount": "environ 75 %",
    "aspect": "route",
-   "index": 7,
+   "index": 6,
    "qid": "a910e277",
    "value": "renal"
   },
   {
    "amount": "Environ 9 %",
    "aspect": "route",
-   "index": 9,
+   "index": 8,
    "qid": "5644284d",
    "value": "fecal"
   },
@@ -1937,7 +2198,7 @@
   },
   {
    "aspect": "unchanged",
-   "index": 8,
+   "index": 7,
    "qid": "897433a7",
    "value": "urine"
   },
@@ -2120,6 +2381,58 @@
    "value": "urine"
   }
  ],
+ "fosaprepitant": [
+  {
+   "amount": "57%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "61a9c883",
+   "value": "renal"
+  },
+  {
+   "amount": "45%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "61a9c883",
+   "value": "fecal"
+  }
+ ],
+ "fosphenytoin": [
+  {
+   "aspect": "route",
+   "index": 2,
+   "qid": "7887c8a2",
+   "value": "renal"
+  },
+  {
+   "aspect": "route",
+   "index": 6,
+   "qid": "bd07c976",
+   "value": "renal"
+  }
+ ],
+ "frovatriptan": [
+  {
+   "amount": "32%",
+   "aspect": "route",
+   "index": 1,
+   "qid": "77188a8d",
+   "value": "renal"
+  },
+  {
+   "amount": "62%",
+   "aspect": "route",
+   "index": 1,
+   "qid": "77188a8d",
+   "value": "fecal"
+  },
+  {
+   "aspect": "unchanged",
+   "index": 2,
+   "qid": "ddfeab1f",
+   "value": "urine"
+  }
+ ],
  "furosemide": [
   {
    "amount": "66%",
@@ -2156,7 +2469,7 @@
   },
   {
    "aspect": "unchanged",
-   "index": 16,
+   "index": 15,
    "qid": "4048d54f",
    "value": "urine"
   },
@@ -2168,7 +2481,7 @@
   },
   {
    "aspect": "route",
-   "index": 19,
+   "index": 18,
    "qid": "fe69838a",
    "value": "renal"
   }
@@ -2210,26 +2523,26 @@
   },
   {
    "aspect": "route",
-   "index": 6,
+   "index": 5,
    "qid": "8de427df",
    "value": "renal"
   },
   {
    "aspect": "route",
-   "index": 6,
+   "index": 5,
    "qid": "8de427df",
    "value": "fecal"
   },
   {
    "amount": "32%",
    "aspect": "unchanged",
-   "index": 7,
+   "index": 6,
    "qid": "4150f8ee",
    "value": "urine"
   },
   {
    "aspect": "unchanged",
-   "index": 5,
+   "index": 4,
    "qid": "cbe242da",
    "value": "urine"
   }
@@ -2280,20 +2593,20 @@
   },
   {
    "aspect": "route",
-   "index": 9,
+   "index": 7,
    "qid": "5e221596",
    "value": "renal"
   },
   {
    "amount": "Approximately 50 %",
    "aspect": "unchanged",
-   "index": 10,
+   "index": 8,
    "qid": "5bce5e7a",
    "value": "urine"
   },
   {
    "aspect": "renal_process",
-   "index": 11,
+   "index": 9,
    "qid": "dd315838",
    "value": "tubular_secretion"
   }
@@ -2396,21 +2709,44 @@
   {
    "amount": "80 %",
    "aspect": "route",
-   "index": 11,
+   "index": 10,
    "qid": "41c13981",
    "value": "renal"
   },
   {
    "aspect": "route",
-   "index": 10,
+   "index": 9,
    "qid": "9c98efcc",
    "value": "renal"
   },
   {
    "aspect": "route",
-   "index": 10,
+   "index": 9,
    "qid": "9c98efcc",
    "value": "fecal"
+  }
+ ],
+ "indalpine": [
+  {
+   "index": 3,
+   "qid": "08ddc62c",
+   "aspect": "unchanged",
+   "value": "urine",
+   "amount": "3 per cent"
+  }
+ ],
+ "iproniazid": [
+  {
+   "aspect": "route",
+   "index": 4,
+   "qid": "c069f3bf",
+   "value": "renal"
+  },
+  {
+   "aspect": "unchanged",
+   "index": 45,
+   "qid": "ce27e3c5",
+   "value": "urine"
   }
  ],
  "isocarboxazid": [
@@ -2429,7 +2765,7 @@
   {
    "amount": "70%",
    "aspect": "route",
-   "index": 38,
+   "index": 33,
    "qid": "c01b9745",
    "value": "renal"
   }
@@ -2481,7 +2817,7 @@
   },
   {
    "aspect": "route",
-   "index": 13,
+   "index": 12,
    "qid": "df0d2763",
    "value": "renal"
   }
@@ -2498,27 +2834,27 @@
   {
    "amount": "approximately 95%",
    "aspect": "route",
-   "index": 6,
+   "index": 5,
    "qid": "2246dce4",
    "value": "renal"
   },
   {
    "amount": "less than 0.5%",
    "aspect": "route",
-   "index": 6,
+   "index": 5,
    "qid": "2246dce4",
    "value": "fecal"
   },
   {
    "amount": "approximativement 40 %",
    "aspect": "unchanged",
-   "index": 12,
+   "index": 11,
    "qid": "7b3e4370",
    "value": "urine"
   },
   {
    "aspect": "unchanged",
-   "index": 7,
+   "index": 6,
    "qid": "5a02adfa",
    "value": "urine"
   },
@@ -2555,6 +2891,22 @@
    "index": 1,
    "qid": "baa6478b",
    "value": "renal"
+  }
+ ],
+ "lasmiditan": [
+  {
+   "amount": "approximately 66%",
+   "aspect": "route",
+   "index": 2,
+   "qid": "23bafe9a",
+   "value": "renal"
+  },
+  {
+   "amount": "approximately 3%",
+   "aspect": "unchanged",
+   "index": 1,
+   "qid": "79c0e721",
+   "value": "urine"
   }
  ],
  "lemborexant": [
@@ -2709,7 +3061,7 @@
   },
   {
    "aspect": "urine_ph",
-   "index": 8,
+   "index": 3,
    "qid": "3ff42248",
    "value": "dependent"
   },
@@ -2721,7 +3073,7 @@
   },
   {
    "aspect": "urine_ph",
-   "index": 10,
+   "index": 5,
    "qid": "50196ec3",
    "value": "acidic_faster"
   }
@@ -2962,7 +3314,7 @@
   {
    "amount": "environ 90 %",
    "aspect": "route",
-   "index": 4,
+   "index": 2,
    "qid": "b6239b5b",
    "value": "renal"
   },
@@ -2974,14 +3326,14 @@
   },
   {
    "aspect": "unchanged",
-   "index": 5,
+   "index": 3,
    "qid": "395d11b2",
    "value": "urine"
   },
   {
    "amount": "moins de 1 %",
    "aspect": "unchanged",
-   "index": 6,
+   "index": 4,
    "qid": "42fa1574",
    "value": "urine"
   }
@@ -3045,7 +3397,7 @@
   },
   {
    "aspect": "unchanged",
-   "index": 10,
+   "index": 9,
    "qid": "6e4f360c",
    "value": "urine",
    "amount": "12 to 20%"
@@ -3134,13 +3486,13 @@
  "methamphetamine": [
   {
    "aspect": "route",
-   "index": 7,
+   "index": 6,
    "qid": "a5384ffd",
    "value": "renal"
   },
   {
    "aspect": "urine_ph",
-   "index": 7,
+   "index": 6,
    "qid": "a5384ffd",
    "value": "dependent"
   },
@@ -3167,6 +3519,14 @@
    "index": 0,
    "qid": "19bee07b",
    "value": "renal"
+  }
+ ],
+ "methohexital": [
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "198bb7fa",
+   "value": "fecal"
   }
  ],
  "methylfolate_l": [
@@ -3236,6 +3596,15 @@
    "value": "renal"
   }
  ],
+ "metopimazine": [
+  {
+   "amount": "30%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "d39ea538",
+   "value": "renal"
+  }
+ ],
  "mianserin": [
   {
    "amount": "70 %",
@@ -3266,7 +3635,7 @@
  "midazolam": [
   {
    "aspect": "route",
-   "index": 5,
+   "index": 4,
    "qid": "c33aa739",
    "value": "renal"
   },
@@ -3279,7 +3648,7 @@
   {
    "amount": "Moins de 1 %",
    "aspect": "unchanged",
-   "index": 6,
+   "index": 5,
    "qid": "83fc36f7",
    "value": "urine"
   }
@@ -3305,7 +3674,7 @@
   },
   {
    "aspect": "renal_process",
-   "index": 15,
+   "index": 14,
    "qid": "4f41b9cf",
    "value": "tubular_secretion"
   }
@@ -3433,14 +3802,14 @@
   {
    "amount": "Approximately 10%",
    "aspect": "unchanged",
-   "index": 10,
+   "index": 8,
    "qid": "49b658d8",
    "value": "urine"
   },
   {
    "amount": "Seven to 10%",
    "aspect": "route",
-   "index": 12,
+   "index": 10,
    "qid": "a49112ae",
    "value": "fecal"
   },
@@ -3458,7 +3827,7 @@
   },
   {
    "aspect": "route",
-   "index": 9,
+   "index": 7,
    "qid": "917ad8b7",
    "value": "renal"
   }
@@ -3489,6 +3858,20 @@
    "index": 1,
    "qid": "f27c1d35",
    "value": "renal"
+  }
+ ],
+ "nalbuphine": [
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "5b5e3560",
+   "value": "renal"
+  },
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "5b5e3560",
+   "value": "fecal"
   }
  ],
  "nalmefene": [
@@ -3541,6 +3924,27 @@
   }
  ],
  "naltrexonebupropion": [],
+ "naratriptan": [
+  {
+   "aspect": "route",
+   "index": 1,
+   "qid": "0ef94aa2",
+   "value": "renal"
+  },
+  {
+   "amount": "50%",
+   "aspect": "unchanged",
+   "index": 1,
+   "qid": "0ef94aa2",
+   "value": "urine"
+  },
+  {
+   "aspect": "renal_process",
+   "index": 2,
+   "qid": "94046e2c",
+   "value": "tubular_secretion"
+  }
+ ],
  "nefazodone": [
   {
    "amount": "55%",
@@ -3564,16 +3968,58 @@
    "value": "urine"
   }
  ],
+ "nefopam": [
+  {
+   "index": 0,
+   "qid": "e3408768",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "79.3%"
+  },
+  {
+   "index": 0,
+   "qid": "e3408768",
+   "aspect": "route",
+   "value": "fecal",
+   "amount": "13.4%"
+  },
+  {
+   "index": 3,
+   "qid": "cb5fdc09",
+   "aspect": "route",
+   "value": "renal"
+  },
+  {
+   "index": 3,
+   "qid": "cb5fdc09",
+   "aspect": "route",
+   "value": "fecal"
+  },
+  {
+   "index": 4,
+   "qid": "88138b43",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "87 %"
+  },
+  {
+   "index": 5,
+   "qid": "5c461f38",
+   "aspect": "unchanged",
+   "value": "urine",
+   "amount": "Moins de 5 %"
+  }
+ ],
  "nicotine": [
   {
    "aspect": "route",
-   "index": 2,
+   "index": 1,
    "qid": "d054d7ca",
    "value": "renal"
   },
   {
    "aspect": "urine_ph",
-   "index": 2,
+   "index": 1,
    "qid": "d054d7ca",
    "value": "dependent"
   },
@@ -3592,13 +4038,13 @@
   {
    "amount": "Environ 10 %",
    "aspect": "unchanged",
-   "index": 11,
+   "index": 5,
    "qid": "bfaeda66",
    "value": "urine"
   },
   {
    "aspect": "urine_ph",
-   "index": 12,
+   "index": 6,
    "qid": "0c2cea76",
    "value": "acidic_faster"
   }
@@ -3616,6 +4062,20 @@
    "aspect": "route",
    "index": 0,
    "qid": "aab9a100",
+   "value": "renal"
+  }
+ ],
+ "nordazepam": [
+  {
+   "index": 0,
+   "qid": "aab9a100",
+   "aspect": "route",
+   "value": "renal"
+  },
+  {
+   "index": 1,
+   "qid": "2d9773f3",
+   "aspect": "route",
    "value": "renal"
   }
  ],
@@ -3666,6 +4126,22 @@
    "value": "renal"
   }
  ],
+ "opicapone": [
+  {
+   "index": 1,
+   "qid": "51963282",
+   "aspect": "route",
+   "value": "fecal",
+   "amount": "67%"
+  },
+  {
+   "index": 1,
+   "qid": "51963282",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "13%"
+  }
+ ],
  "opipramol": [
   {
    "amount": "About 70%",
@@ -3695,10 +4171,25 @@
    "value": "fecal"
   }
  ],
+ "opium": [],
+ "orphenadrine": [
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "f3133baf",
+   "value": "renal"
+  },
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "f3133baf",
+   "value": "fecal"
+  }
+ ],
  "oxazepam": [
   {
    "aspect": "route",
-   "index": 3,
+   "index": 2,
    "qid": "256ea6c5",
    "value": "renal"
   },
@@ -3750,6 +4241,21 @@
    "value": "renal"
   }
  ],
+ "oxetorone": [
+  {
+   "index": 0,
+   "qid": "ed0e6590",
+   "aspect": "route",
+   "value": "renal"
+  },
+  {
+   "index": 1,
+   "qid": "92cfb6d6",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "40%"
+  }
+ ],
  "oxycodone": [
   {
    "amount": "83%",
@@ -3778,6 +4284,20 @@
    "value": "renal"
   }
  ],
+ "oxymorphone": [
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "50228092",
+   "value": "renal"
+  },
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "50228092",
+   "value": "fecal"
+  }
+ ],
  "paliperidone": [
   {
    "amount": "Approximately 80%",
@@ -3804,6 +4324,29 @@
    "aspect": "unchanged",
    "index": 1,
    "qid": "26da627b",
+   "value": "urine"
+  }
+ ],
+ "palonosetron": [
+  {
+   "amount": "80%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "da6a03dc",
+   "value": "renal"
+  },
+  {
+   "amount": "49% unchanged",
+   "aspect": "unchanged",
+   "index": 0,
+   "qid": "da6a03dc",
+   "value": "urine"
+  },
+  {
+   "amount": "approximately 40% of the administered dose",
+   "aspect": "unchanged",
+   "index": 8,
+   "qid": "4d778a2c",
    "value": "urine"
   }
  ],
@@ -3887,6 +4430,14 @@
    "value": "urine"
   }
  ],
+ "periciazine": [
+  {
+   "index": 0,
+   "qid": "aab9a100",
+   "aspect": "route",
+   "value": "renal"
+  }
+ ],
  "perospirone": [
   {
    "aspect": "route",
@@ -3906,7 +4457,7 @@
  "pethidine": [
   {
    "aspect": "route",
-   "index": 3,
+   "index": 2,
    "qid": "8e8e3f28",
    "value": "renal"
   },
@@ -3996,25 +4547,25 @@
   {
    "amount": "62 to 85%",
    "aspect": "unchanged",
-   "index": 5,
+   "index": 4,
    "qid": "4c1a560a",
    "value": "urine"
   },
   {
    "aspect": "route",
-   "index": 5,
+   "index": 4,
    "qid": "4c1a560a",
    "value": "renal"
   },
   {
    "aspect": "route",
-   "index": 4,
+   "index": 3,
    "qid": "f03f4cbf",
    "value": "renal"
   },
   {
    "aspect": "urine_ph",
-   "index": 6,
+   "index": 5,
    "qid": "58ce86dc",
    "value": "dependent"
   },
@@ -4026,7 +4577,7 @@
   },
   {
    "aspect": "urine_ph",
-   "index": 7,
+   "index": 6,
    "qid": "94611f3f",
    "value": "acidic_faster"
   }
@@ -4091,6 +4642,38 @@
    "aspect": "route",
    "index": 1,
    "qid": "c003c0e0",
+   "value": "fecal"
+  }
+ ],
+ "piribedil": [
+  {
+   "index": 0,
+   "qid": "4813c24c",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "68%"
+  },
+  {
+   "index": 0,
+   "qid": "4813c24c",
+   "aspect": "route",
+   "value": "fecal",
+   "amount": "25%"
+  }
+ ],
+ "pitolisant": [
+  {
+   "amount": "environ 90 %",
+   "aspect": "route",
+   "index": 1,
+   "qid": "1bf76e6a",
+   "value": "renal"
+  },
+  {
+   "amount": "2,3 %",
+   "aspect": "route",
+   "index": 2,
+   "qid": "35381186",
    "value": "fecal"
   }
  ],
@@ -4196,14 +4779,14 @@
  "primidone": [
   {
    "aspect": "route",
-   "index": 4,
+   "index": 3,
    "qid": "6ffc4259",
    "value": "renal"
   },
   {
    "amount": "environ 40%",
    "aspect": "unchanged",
-   "index": 4,
+   "index": 3,
    "qid": "6ffc4259",
    "value": "urine"
   },
@@ -4259,14 +4842,14 @@
   {
    "amount": "Environ 88 %",
    "aspect": "route",
-   "index": 5,
+   "index": 4,
    "qid": "a7d2ff03",
    "value": "renal"
   },
   {
    "amount": "0,3 %",
    "aspect": "unchanged",
-   "index": 6,
+   "index": 5,
    "qid": "f5883a84",
    "value": "urine"
   }
@@ -4520,6 +5103,14 @@
    "value": "renal"
   }
  ],
+ "remifentanil": [
+  {
+   "aspect": "route",
+   "index": 2,
+   "qid": "07aa6ede",
+   "value": "renal"
+  }
+ ],
  "reserpine": [
   {
    "amount": "62%",
@@ -4534,6 +5125,28 @@
    "index": 0,
    "qid": "00831c22",
    "value": "renal"
+  }
+ ],
+ "riluzole": [
+  {
+   "amount": "environ 90 %",
+   "aspect": "route",
+   "index": 5,
+   "qid": "b2aae161",
+   "value": "renal"
+  },
+  {
+   "aspect": "route",
+   "index": 4,
+   "qid": "a702469c",
+   "value": "renal"
+  },
+  {
+   "amount": "2 %",
+   "aspect": "unchanged",
+   "index": 7,
+   "qid": "c663ace2",
+   "value": "urine"
   }
  ],
  "rimonabant": [
@@ -4590,14 +5203,14 @@
   {
    "amount": "97%",
    "aspect": "route",
-   "index": 7,
+   "index": 6,
    "qid": "f0cad3b9",
    "value": "renal"
   },
   {
    "amount": "0.4%",
    "aspect": "route",
-   "index": 7,
+   "index": 6,
    "qid": "f0cad3b9",
    "value": "fecal"
   },
@@ -4609,7 +5222,7 @@
   },
   {
    "aspect": "route",
-   "index": 6,
+   "index": 5,
    "qid": "2bef82bc",
    "value": "renal"
   }
@@ -4672,6 +5285,15 @@
    "index": 3,
    "qid": "c4d33711",
    "value": "fecal"
+  }
+ ],
+ "rufinamide": [
+  {
+   "index": 4,
+   "qid": "72381ab6",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "85%"
   }
  ],
  "safinamide": [
@@ -4892,6 +5514,22 @@
    "value": "urine"
   }
  ],
+ "stiripentol": [
+  {
+   "aspect": "route",
+   "index": 2,
+   "qid": "f0852a87",
+   "value": "renal"
+  },
+  {
+   "amount": "13 à 24%",
+   "aspect": "route",
+   "index": 3,
+   "qid": "7d966633",
+   "value": "fecal"
+  }
+ ],
+ "sufentanil": [],
  "sulpiride": [
   {
    "amount": "70–90%",
@@ -4908,19 +5546,19 @@
   },
   {
    "aspect": "unchanged",
-   "index": 3,
+   "index": 2,
    "qid": "78d8faeb",
    "value": "urine"
   },
   {
    "aspect": "route",
-   "index": 5,
+   "index": 4,
    "qid": "550369e9",
    "value": "renal"
   },
   {
    "aspect": "renal_process",
-   "index": 6,
+   "index": 5,
    "qid": "1669e37f",
    "value": "filtration"
   }
@@ -5122,6 +5760,22 @@
    "value": "renal"
   }
  ],
+ "thiocolchicoside": [
+  {
+   "index": 0,
+   "qid": "dae7d633",
+   "aspect": "route",
+   "value": "fecal",
+   "amount": "79 %"
+  },
+  {
+   "index": 0,
+   "qid": "dae7d633",
+   "aspect": "route",
+   "value": "renal",
+   "amount": "20 %"
+  }
+ ],
  "thioridazine": [
   {
    "aspect": "route",
@@ -5306,6 +5960,14 @@
    "value": "fecal"
   }
  ],
+ "tolperisone": [
+  {
+   "index": 1,
+   "qid": "fe12cded",
+   "aspect": "route",
+   "value": "renal"
+  }
+ ],
  "topiramate": [
   {
    "aspect": "route",
@@ -5344,19 +6006,19 @@
   {
    "amount": "Approximately 30%",
    "aspect": "unchanged",
-   "index": 5,
+   "index": 4,
    "qid": "45c23941",
    "value": "urine"
   },
   {
    "aspect": "route",
-   "index": 4,
+   "index": 3,
    "qid": "ff4a786b",
    "value": "renal"
   },
   {
    "aspect": "route",
-   "index": 8,
+   "index": 7,
    "qid": "e6c2fdc8",
    "value": "renal"
   }
@@ -5427,6 +6089,50 @@
    "index": 0,
    "qid": "aab9a100",
    "value": "renal"
+  }
+ ],
+ "tropatepine": [
+  {
+   "amount": "2%",
+   "aspect": "unchanged",
+   "index": 12,
+   "qid": "c4ae9b99",
+   "value": "urine"
+  }
+ ],
+ "tropisetron": [
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "b57f4f15",
+   "value": "renal"
+  },
+  {
+   "aspect": "route",
+   "index": 0,
+   "qid": "b57f4f15",
+   "value": "fecal"
+  }
+ ],
+ "ubrogepant": [
+  {
+   "aspect": "route",
+   "index": 1,
+   "qid": "d91c657c",
+   "value": "fecal"
+  },
+  {
+   "aspect": "route",
+   "index": 1,
+   "qid": "d91c657c",
+   "value": "renal"
+  },
+  {
+   "amount": "6%",
+   "aspect": "unchanged",
+   "index": 2,
+   "qid": "66c53037",
+   "value": "urine"
   }
  ],
  "valbenazine": [
@@ -5529,14 +6235,14 @@
   {
    "amount": "Environ 87 %",
    "aspect": "route",
-   "index": 7,
+   "index": 5,
    "qid": "1fb5a672",
    "value": "renal"
   },
   {
    "amount": "5 %",
    "aspect": "unchanged",
-   "index": 7,
+   "index": 5,
    "qid": "1fb5a672",
    "value": "urine"
   },
@@ -5554,7 +6260,7 @@
   },
   {
    "aspect": "route",
-   "index": 6,
+   "index": 4,
    "qid": "ce127bac",
    "value": "renal"
   }
@@ -5680,6 +6386,7 @@
    "value": "renal"
   }
  ],
+ "ziconotide": [],
  "zimelidine": [],
  "ziprasidone": [
   {
@@ -5716,6 +6423,28 @@
    "value": "fecal"
   }
  ],
+ "zolmitriptan": [
+  {
+   "amount": "~65%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "8ca61272",
+   "value": "renal"
+  },
+  {
+   "amount": "~30%",
+   "aspect": "route",
+   "index": 0,
+   "qid": "8ca61272",
+   "value": "fecal"
+  },
+  {
+   "aspect": "renal_process",
+   "index": 2,
+   "qid": "5030fdf3",
+   "value": "tubular_secretion"
+  }
+ ],
  "zolpidem": [
   {
    "amount": "56%",
@@ -5740,7 +6469,7 @@
   },
   {
    "aspect": "route",
-   "index": 3,
+   "index": 2,
    "qid": "9e42fe9c",
    "value": "renal"
   }
@@ -5799,734 +6528,5 @@
    "value": "fecal"
   }
  ],
- "zuranolone": [],
- "periciazine": [
-  {
-   "index": 0,
-   "qid": "aab9a100",
-   "aspect": "route",
-   "value": "renal"
-  }
- ],
- "iproniazid": [
-  {
-   "aspect": "route",
-   "index": 5,
-   "qid": "c069f3bf",
-   "value": "renal"
-  },
-  {
-   "aspect": "unchanged",
-   "index": 51,
-   "qid": "ce27e3c5",
-   "value": "urine"
-  }
- ],
- "etifoxine": [
-  {
-   "index": 0,
-   "qid": "45dab16a",
-   "aspect": "route",
-   "value": "renal"
-  },
-  {
-   "index": 0,
-   "qid": "45dab16a",
-   "aspect": "route",
-   "value": "fecal"
-  },
-  {
-   "index": 1,
-   "qid": "63790ba1",
-   "aspect": "route",
-   "value": "renal"
-  },
-  {
-   "index": 2,
-   "qid": "859332aa",
-   "aspect": "route",
-   "value": "fecal"
-  }
- ],
- "nefopam": [
-  {
-   "index": 0,
-   "qid": "e3408768",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "79.3%"
-  },
-  {
-   "index": 0,
-   "qid": "e3408768",
-   "aspect": "route",
-   "value": "fecal",
-   "amount": "13.4%"
-  },
-  {
-   "index": 3,
-   "qid": "cb5fdc09",
-   "aspect": "route",
-   "value": "renal"
-  },
-  {
-   "index": 3,
-   "qid": "cb5fdc09",
-   "aspect": "route",
-   "value": "fecal"
-  },
-  {
-   "index": 4,
-   "qid": "88138b43",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "87 %"
-  },
-  {
-   "index": 5,
-   "qid": "5c461f38",
-   "aspect": "unchanged",
-   "value": "urine",
-   "amount": "Moins de 5 %"
-  }
- ],
- "nordazepam": [
-  {
-   "index": 0,
-   "qid": "aab9a100",
-   "aspect": "route",
-   "value": "renal"
-  },
-  {
-   "index": 1,
-   "qid": "2d9773f3",
-   "aspect": "route",
-   "value": "renal"
-  }
- ],
- "piribedil": [
-  {
-   "index": 0,
-   "qid": "4813c24c",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "68%"
-  },
-  {
-   "index": 0,
-   "qid": "4813c24c",
-   "aspect": "route",
-   "value": "fecal",
-   "amount": "25%"
-  }
- ],
- "eslicarbazepine_acetate": [
-  {
-   "index": 0,
-   "qid": "766d46a7",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "~90%"
-  },
-  {
-   "index": 1,
-   "qid": "5a55e720",
-   "aspect": "route",
-   "value": "renal"
-  },
-  {
-   "index": 6,
-   "qid": "f5e7cbd8",
-   "aspect": "route",
-   "value": "renal"
-  }
- ],
- "oxetorone": [
-  {
-   "index": 0,
-   "qid": "ed0e6590",
-   "aspect": "route",
-   "value": "renal"
-  },
-  {
-   "index": 1,
-   "qid": "92cfb6d6",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "40%"
-  }
- ],
- "opium": [],
- "droperidol": [
-  {
-   "amount": "75 %",
-   "aspect": "route",
-   "index": 0,
-   "qid": "bac442e2",
-   "value": "renal"
-  },
-  {
-   "amount": "1 %",
-   "aspect": "unchanged",
-   "index": 1,
-   "qid": "4df14091",
-   "value": "urine"
-  }
- ],
- "palonosetron": [
-  {
-   "amount": "80%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "da6a03dc",
-   "value": "renal"
-  },
-  {
-   "amount": "49% unchanged",
-   "aspect": "unchanged",
-   "index": 0,
-   "qid": "da6a03dc",
-   "value": "urine"
-  },
-  {
-   "amount": "approximately 40% of the administered dose",
-   "aspect": "unchanged",
-   "index": 8,
-   "qid": "4d778a2c",
-   "value": "urine"
-  }
- ],
- "tropisetron": [
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "b57f4f15",
-   "value": "renal"
-  },
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "b57f4f15",
-   "value": "fecal"
-  }
- ],
- "metopimazine": [
-  {
-   "amount": "30%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "d39ea538",
-   "value": "renal"
-  }
- ],
- "alizapride": [
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "aab9a100",
-   "value": "renal"
-  }
- ],
- "chlorphenamine": [
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "d15d14e0",
-   "value": "renal"
-  }
- ],
- "cyclizine": [],
- "methohexital": [
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "198bb7fa",
-   "value": "fecal"
-  }
- ],
- "remifentanil": [
-  {
-   "aspect": "route",
-   "index": 3,
-   "qid": "07aa6ede",
-   "value": "renal"
-  }
- ],
- "alfentanil": [
-  {
-   "aspect": "route",
-   "index": 3,
-   "qid": "e3d1d26c",
-   "value": "renal"
-  },
-  {
-   "amount": "1 %",
-   "aspect": "unchanged",
-   "index": 2,
-   "qid": "122798e8",
-   "value": "urine"
-  }
- ],
- "desflurane": [],
- "sufentanil": [],
- "oxymorphone": [
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "50228092",
-   "value": "renal"
-  },
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "50228092",
-   "value": "fecal"
-  }
- ],
- "dihydrocodeine": [],
- "nalbuphine": [
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "5b5e3560",
-   "value": "renal"
-  },
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "5b5e3560",
-   "value": "fecal"
-  }
- ],
- "butorphanol": [
-  {
-   "aspect": "route",
-   "index": 3,
-   "qid": "fc574d97",
-   "value": "renal",
-   "amount": "70 to 80%"
-  },
-  {
-   "aspect": "route",
-   "index": 3,
-   "qid": "fc574d97",
-   "value": "fecal",
-   "amount": "approximately 15%"
-  }
- ],
- "cyclobenzaprine": [
-  {
-   "aspect": "route",
-   "index": 1,
-   "qid": "a2143440",
-   "value": "renal"
-  }
- ],
- "orphenadrine": [
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "f3133baf",
-   "value": "renal"
-  },
-  {
-   "aspect": "route",
-   "index": 0,
-   "qid": "f3133baf",
-   "value": "fecal"
-  }
- ],
- "carisoprodol": [
-  {
-   "index": 1,
-   "qid": "195e3563",
-   "aspect": "route",
-   "value": "renal"
-  }
- ],
- "tolperisone": [
-  {
-   "index": 1,
-   "qid": "fe12cded",
-   "aspect": "route",
-   "value": "renal"
-  }
- ],
- "thiocolchicoside": [
-  {
-   "index": 0,
-   "qid": "dae7d633",
-   "aspect": "route",
-   "value": "fecal",
-   "amount": "79 %"
-  },
-  {
-   "index": 0,
-   "qid": "dae7d633",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "20 %"
-  }
- ],
- "opicapone": [
-  {
-   "index": 1,
-   "qid": "51963282",
-   "aspect": "route",
-   "value": "fecal",
-   "amount": "67%"
-  },
-  {
-   "index": 1,
-   "qid": "51963282",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "13%"
-  }
- ],
- "cenobamate": [
-  {
-   "index": 3,
-   "qid": "d2924d2e",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "87.8%"
-  },
-  {
-   "index": 3,
-   "qid": "d2924d2e",
-   "aspect": "route",
-   "value": "fecal",
-   "amount": "5.2%"
-  }
- ],
- "rufinamide": [
-  {
-   "index": 5,
-   "qid": "72381ab6",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "85%"
-  }
- ],
- "felbamate": [
-  {
-   "index": 0,
-   "qid": "0e9f6802",
-   "aspect": "route",
-   "value": "renal",
-   "amount": "Over 90%"
-  },
-  {
-   "index": 1,
-   "qid": "5549b374",
-   "aspect": "unchanged",
-   "value": "urine",
-   "amount": "40% to 50%"
-  }
- ],
- "fosphenytoin": [
-  {
-   "aspect": "route",
-   "index": 2,
-   "qid": "7887c8a2",
-   "value": "renal"
-  },
-  {
-   "aspect": "route",
-   "index": 6,
-   "qid": "bd07c976",
-   "value": "renal"
-  }
- ],
- "riluzole": [
-  {
-   "amount": "environ 90 %",
-   "aspect": "route",
-   "index": 5,
-   "qid": "b2aae161",
-   "value": "renal"
-  },
-  {
-   "aspect": "route",
-   "index": 4,
-   "qid": "a702469c",
-   "value": "renal"
-  },
-  {
-   "amount": "2 %",
-   "aspect": "unchanged",
-   "index": 7,
-   "qid": "c663ace2",
-   "value": "urine"
-  }
- ],
- "ziconotide": [],
- "aprepitant": [
-  {
-   "amount": "57%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "3b79fb20",
-   "value": "renal"
-  },
-  {
-   "amount": "45%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "3b79fb20",
-   "value": "fecal"
-  }
- ],
- "fosaprepitant": [
-  {
-   "amount": "57%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "61a9c883",
-   "value": "renal"
-  },
-  {
-   "amount": "45%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "61a9c883",
-   "value": "fecal"
-  }
- ],
- "dantrolene": [
-  {
-   "aspect": "route",
-   "index": 1,
-   "qid": "a4b83273",
-   "value": "renal"
-  },
-  {
-   "aspect": "route",
-   "index": 1,
-   "qid": "a4b83273",
-   "value": "fecal"
-  },
-  {
-   "amount": "1 à 4 %",
-   "aspect": "unchanged",
-   "index": 1,
-   "qid": "a4b83273",
-   "value": "urine"
-  }
- ],
- "zolmitriptan": [
-  {
-   "amount": "~65%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "8ca61272",
-   "value": "renal"
-  },
-  {
-   "amount": "~30%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "8ca61272",
-   "value": "fecal"
-  },
-  {
-   "aspect": "renal_process",
-   "index": 2,
-   "qid": "5030fdf3",
-   "value": "tubular_secretion"
-  }
- ],
- "naratriptan": [
-  {
-   "aspect": "route",
-   "index": 2,
-   "qid": "0ef94aa2",
-   "value": "renal"
-  },
-  {
-   "amount": "50%",
-   "aspect": "unchanged",
-   "index": 2,
-   "qid": "0ef94aa2",
-   "value": "urine"
-  },
-  {
-   "aspect": "renal_process",
-   "index": 3,
-   "qid": "94046e2c",
-   "value": "tubular_secretion"
-  }
- ],
- "almotriptan": [
-  {
-   "amount": "about 75%",
-   "aspect": "route",
-   "index": 1,
-   "qid": "fbf2a1b9",
-   "value": "renal"
-  },
-  {
-   "amount": "approximately 40%",
-   "aspect": "unchanged",
-   "index": 1,
-   "qid": "fbf2a1b9",
-   "value": "urine"
-  },
-  {
-   "amount": "Approximately 13%",
-   "aspect": "route",
-   "index": 3,
-   "qid": "7d59d30d",
-   "value": "fecal"
-  }
- ],
- "frovatriptan": [
-  {
-   "amount": "32%",
-   "aspect": "route",
-   "index": 1,
-   "qid": "77188a8d",
-   "value": "renal"
-  },
-  {
-   "amount": "62%",
-   "aspect": "route",
-   "index": 1,
-   "qid": "77188a8d",
-   "value": "fecal"
-  },
-  {
-   "aspect": "unchanged",
-   "index": 2,
-   "qid": "ddfeab1f",
-   "value": "urine"
-  }
- ],
- "lasmiditan": [
-  {
-   "amount": "approximately 66%",
-   "aspect": "route",
-   "index": 2,
-   "qid": "23bafe9a",
-   "value": "renal"
-  },
-  {
-   "amount": "approximately 3%",
-   "aspect": "unchanged",
-   "index": 1,
-   "qid": "79c0e721",
-   "value": "urine"
-  }
- ],
- "eletriptan": [],
- "ubrogepant": [
-  {
-   "aspect": "route",
-   "index": 1,
-   "qid": "d91c657c",
-   "value": "fecal"
-  },
-  {
-   "aspect": "route",
-   "index": 1,
-   "qid": "d91c657c",
-   "value": "renal"
-  },
-  {
-   "amount": "6%",
-   "aspect": "unchanged",
-   "index": 2,
-   "qid": "66c53037",
-   "value": "urine"
-  }
- ],
- "ergotamine": [
-  {
-   "amount": "90%",
-   "aspect": "route",
-   "index": 0,
-   "qid": "c4a0d2e8",
-   "value": "fecal"
-  }
- ],
- "dihydroergotamine": [
-  {
-   "aspect": "route",
-   "index": 1,
-   "qid": "d66124d3",
-   "value": "fecal"
-  },
-  {
-   "amount": "2 %",
-   "aspect": "route",
-   "index": 2,
-   "qid": "cbdacf02",
-   "value": "renal"
-  }
- ],
- "tropatepine": [
-  {
-   "amount": "2%",
-   "aspect": "unchanged",
-   "index": 12,
-   "qid": "c4ae9b99",
-   "value": "urine"
-  }
- ],
- "pitolisant": [
-  {
-   "amount": "environ 90 %",
-   "aspect": "route",
-   "index": 1,
-   "qid": "1bf76e6a",
-   "value": "renal"
-  },
-  {
-   "amount": "2,3 %",
-   "aspect": "route",
-   "index": 2,
-   "qid": "35381186",
-   "value": "fecal"
-  }
- ],
- "stiripentol": [
-  {
-   "aspect": "route",
-   "index": 2,
-   "qid": "f0852a87",
-   "value": "renal"
-  },
-  {
-   "amount": "13 à 24%",
-   "aspect": "route",
-   "index": 3,
-   "qid": "7d966633",
-   "value": "fecal"
-  }
- ],
- "carpipramine": [
-  {
-   "index": 0,
-   "qid": "a51265c2",
-   "aspect": "route",
-   "value": "renal"
-  },
-  {
-   "index": 0,
-   "qid": "a51265c2",
-   "aspect": "route",
-   "value": "fecal"
-  }
- ],
- "indalpine": [
-  {
-   "index": 3,
-   "qid": "08ddc62c",
-   "aspect": "unchanged",
-   "value": "urine",
-   "amount": "3 per cent"
-  }
- ],
- "alimemazine": []
+ "zuranolone": []
 }

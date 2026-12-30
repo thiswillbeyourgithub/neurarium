@@ -42,6 +42,49 @@ class VocabularyTest(unittest.TestCase):
         line = "la radioactivité totale est principalement excrétée dans les fèces (79 %)"
         self.assertTrue(X.says("route", "fecal", line))
 
+    def test_urine_ph_needs_its_elimination_context(self):
+        # A bare "pH" is a buffer or a physiologic pH, a bare "acid" a metabolite name
+        # or a synthesis reagent: none of these may name a urine_ph value.
+        garbage = [
+            "2C-Ph",
+            "^ Caldwell PH, Sureshkumar P, Wong WC (January 2016).",
+            "The apparent hexane-water partition coefficient varied from 1.50 (at pH 4.83) "
+            "to over 100 (at pH 10.54).",
+            "Alfentanil has a pKa of approximately 6.5, uncharged at physiologic pH.",
+            "Its reported metabolite is hippuric acid , and excretion is primarily urinary.",
+            "Excretion | 65–80% (feces) 20–35% (urine) as acid metabolites",
+            "heating the resulting intermediate product with hydrochloric acid to eliminate water.",
+            "When amphetamine enters synaptic vesicles through VMAT2, it collapses the "
+            "vesicular pH gradient, which in turn causes dopamine to be released.",
+        ]
+        for line in garbage:
+            with self.subTest(line=line[:60]):
+                self.assertEqual([n for n in X.named(line) if n.startswith("urine_ph")], [])
+
+    def test_urine_ph_genuine_lines_still_named(self):
+        # The context window must not eat real claims, including the ones whose only
+        # elimination word is "half-life" or "diuresis", and the French RCP phrasings.
+        genuine = [
+            ("The pH of the urine has been reported to influence the excretion rate of "
+             "amantadine.", "urine_ph:dependent"),
+            ("In one study, a more acidic pH of 5.0 resulted in a half-life of 3.0 to 6.4 "
+             "hours, whereas a more alkaline pH of 8.0 resulted in a half-life of 9.2 to "
+             "16.0 hours.", "urine_ph:acidic_faster"),
+            ("Forced acid diuresis (e.g., with vitamin C ) will increase methamphetamine "
+             "excretion", "urine_ph:acidic_faster"),
+            ("L’élimination de l’amphétamine est dépendante du pH : à faible pH, environ "
+             "80 % de l’amphétamine peuvent être éliminés", "urine_ph:dependent"),
+            ("Quand l'urine est acidifiée à pH = 5, la demi-vie est de 3 heures", 
+             "urine_ph:acidic_faster"),
+            ("excrété par le rein sous forme inchangée (d'autant plus que les urines sont "
+             "alcalinisées)", "urine_ph:alkaline_faster"),
+            ("Highly acidic urine will reduce the enantiomer half-lives to 7 hours;",
+             "urine_ph:acidic_faster"),
+        ]
+        for line, value in genuine:
+            with self.subTest(value=value, line=line[:60]):
+                self.assertIn(value, X.named(line))
+
     def test_is_span(self):
         self.assertTrue(X.is_span("95%", LINE0))
         self.assertTrue(X.is_span("ABOUT  95%", LINE0))
@@ -161,6 +204,21 @@ class GeneratorTest(unittest.TestCase):
         data = json.loads(X.CACHE.read_text(encoding="utf-8"))
         for did in data["drugs"]:
             X.drug_excretion(did, _quote_sources, data)
+
+    def test_every_filed_quote_still_attests_its_value(self):
+        # The applier re-gates every pick with ``says`` on a fresh build, so a tightened
+        # pattern that a filed quote no longer matches silently drops the node on the
+        # next run. This invariant fails here first, at the pattern edit.
+        if not X.CACHE.exists():
+            self.skipTest("no excretion cache yet")
+        data = json.loads(X.CACHE.read_text(encoding="utf-8"))
+        for did, rows in data["drugs"].items():
+            for r in rows:
+                for s in r["sources"]:
+                    with self.subTest(drug=did, aspect=r["aspect"], value=r["value"]):
+                        self.assertTrue(X.says(r["aspect"], r["value"], s["quote"]),
+                                        f"{did} {r['aspect']}:{r['value']} no longer attested:\n"
+                                        f"{s['quote']}")
 
 
 if __name__ == "__main__":

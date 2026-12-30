@@ -35,6 +35,22 @@ from .caches import attests, labels
 
 CACHE = caches.CACHE_DIR / "excretion.json"
 
+# A urine-pH claim needs its context in the same line: a bare "pH" is a buffer or a
+# physiologic pH (an in-vitro partition coefficient, a solubility), a bare "acid" a
+# metabolite name ("hippuric acid") or a synthesis reagent. So the pH / acid /
+# alkaline word must sit near an elimination word, in either order, within 100
+# characters (a decimal point inside the gap, "pH of 5.0", must not break the match),
+# and the acid word must be its adjective or verb form ("acidic urine", "acidify"),
+# not the noun a metabolite name carries.
+_ELIM = (r"excret|excr[ée]t|[eé]limination|urin|clearance|clairance|\breins?\b|\br[ée]nal|"
+         r"diuresis|diur[ée]se|half-life(?:s)?|demi-vie")
+
+
+def _near(a: str, b: str) -> str:
+    """``a`` within 100 characters of ``b``, in either order."""
+    return r"(?:%s).{0,100}(?:%s)|(?:%s).{0,100}(?:%s)" % (a, b, b, a)
+
+
 # Aspect -> {en, fr, values}; value -> {en, fr, attests}. Order is display order.
 # Patterns are case-insensitive and bilingual (EN corpora + the French RCP 5.2).
 ASPECTS: dict[str, dict[str, Any]] = {
@@ -61,12 +77,13 @@ ASPECTS: dict[str, dict[str, Any]] = {
     }},
     "urine_ph": {"en": "urine pH", "fr": "pH urinaire", "values": {
         "dependent": {"en": "excretion depends on it", "fr": "l'excrétion en dépend",
-                      "attests": r"\bpH\b"},
+                      "attests": _near(r"\bpH\b", _ELIM)},
         "acidic_faster": {"en": "faster in acidic urine", "fr": "plus rapide en urine acide",
-                          "attests": r"acid"},
+                          "attests": _near(r"acidic|acidif\w*|acidity|acidit[ée]|"
+                                           r"acid(?=\s+diuresis)|acide(?=\s+diur[ée]se)", _ELIM)},
         "alkaline_faster": {"en": "faster in alkaline urine",
                             "fr": "plus rapide en urine alcaline",
-                            "attests": r"alkalin|alcalin|\bbasic\b|basique"},
+                            "attests": _near(r"alkalin\w*|alcalin\w*|\bbasic\b|basique", _ELIM)},
     }},
 }
 
