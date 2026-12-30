@@ -73,5 +73,50 @@ class ShownTest(unittest.TestCase):
         self.assertEqual(offenders, [], "use worklist_io.shown(path, ROOT)")
 
 
+class ReanchorTest(unittest.TestCase):
+    """``reanchor`` re-maps judged picks onto a rebuilt worklist by qid."""
+
+    def test_doctests(self):
+        import doctest
+        self.assertEqual(doctest.testmod(worklist_io).failed, 0)
+
+    def test_shifted_index_is_remapped_and_metadata_passes_through(self):
+        from pipeline.judged import qid
+        judged = {"x": [{"index": 0, "qid": qid("Alpha."), "effect": "e"}], "_v": 1}
+        offered = {"x": {"candidates": [{"line": "Other."}, {"line": "Alpha."}]}}
+        moved, problems = worklist_io.reanchor(judged, offered)
+        self.assertEqual(problems, [])
+        self.assertEqual(moved["x"], [{"index": 1, "qid": qid("Alpha."), "effect": "e"}])
+        self.assertEqual(moved["_v"], 1)
+        # The input is not mutated.
+        self.assertEqual(judged["x"][0]["index"], 0)
+
+    def test_a_repeated_qid_keeps_the_old_index_when_it_still_matches(self):
+        from pipeline.judged import qid
+        judged = {"x": [{"index": 1, "qid": qid("Same.")}]}
+        offered = {"x": {"candidates": [{"line": "Same."}, {"line": "Same."}]}}
+        moved, problems = worklist_io.reanchor(judged, offered)
+        self.assertEqual(problems, [])
+        self.assertEqual(moved["x"][0]["index"], 1)
+
+    def test_vanished_qid_and_dropped_drug_are_reported_not_dropped(self):
+        judged = {"x": [{"index": 0, "qid": "deadbeef"}], "y": [{"index": 0, "qid": "deadbeef"}],
+                  "z": []}
+        moved, problems = worklist_io.reanchor(judged, {"x": {"candidates": [{"line": "A."}]}})
+        self.assertEqual(len(problems), 2)
+        self.assertIn("vanished", problems[0])
+        self.assertIn("no longer offers", problems[1])
+        # The unmappable picks stay in place for the caller to review.
+        self.assertEqual(moved["x"], judged["x"])
+        self.assertEqual(moved["y"], judged["y"])
+        self.assertEqual(moved["z"], [])
+
+    def test_unmappable_pick_is_reported(self):
+        moved, problems = worklist_io.reanchor({"x": ["not-a-dict"]},
+                                               {"x": {"candidates": []}})
+        self.assertEqual(len(problems), 1)
+        self.assertIn("unmappable", problems[0])
+
+
 if __name__ == "__main__":
     unittest.main()

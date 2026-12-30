@@ -19,7 +19,7 @@ from typing import Any
 
 from lib import cache_io
 from lib.key_order import in_order
-from pipeline.judged import stamp
+from pipeline.judged import qid, stamp, text_of
 
 
 def merge_scoped(existing: dict, scoped: dict, key: str, order) -> dict:
@@ -69,6 +69,61 @@ def merge_scoped_ids(existing: dict, scoped: dict, only, order) -> dict:
     out = {k: v for k, v in existing.items() if k not in only or k in scoped}
     out.update(scoped)
     return in_order(out, order)
+
+
+def reanchor(judged: dict, offered: dict) -> tuple[dict, list[str]]:
+    """Re-map every pick of ``judged`` onto ``offered`` (a rebuilt worklist) by ``qid``.
+
+    A rebuild shifts candidate indices (a tightened pattern drops a line, a refreshed
+    page adds one), and the applier resolves a pick by index AND qid, so an unmoved
+    pick refuses and its node drops. This maps each pick onto the candidate carrying
+    its qid (its old index when the qid repeats) and updates the index; a pick whose
+    qid vanished, or whose drug the rebuild no longer offers, is reported in the
+    problems list, never dropped silently: the caller reviews them before writing.
+    ``_``-prefixed metadata keys pass through untouched.
+
+    >>> from pipeline.judged import qid as q
+    >>> old = {"x": [{"index": 0, "qid": q("Alpha."), "effect": "e"}], "_v": 1}
+    >>> new = {"x": {"candidates": [{"line": "Other."}, {"line": "Alpha."}]}}
+    >>> moved, problems = reanchor(old, new)
+    >>> moved["x"][0]["index"], problems, moved["_v"]
+    (1, [], 1)
+    >>> reanchor({"x": [{"index": 0, "qid": "deadbeef"}]}, new)[1]
+    ['x[0]: qid deadbeef vanished from the rebuild']
+    >>> reanchor({"y": [{"index": 0, "qid": "deadbeef"}]}, new)[1]
+    ['y: the rebuild no longer offers this drug']
+    """
+    out: dict[str, Any] = {}
+    problems: list[str] = []
+    for did, picks in sorted(judged.items()):
+        if did.startswith("_"):
+            out[did] = picks
+            continue
+        cands = (offered.get(did) or {}).get("candidates")
+        if cands is None:
+            if picks:
+                problems.append(f"{did}: the rebuild no longer offers this drug")
+            out[did] = picks
+            continue
+        by_qid: dict[str, list[int]] = {}
+        for i, c in enumerate(cands):
+            if isinstance(c, dict):
+                by_qid.setdefault(qid(text_of(c)), []).append(i)
+        mapped = []
+        for p in picks or []:
+            if not isinstance(p, dict) or not p.get("qid"):
+                problems.append(f"{did}: unmappable pick {p!r}")
+                mapped.append(p)
+                continue
+            places = by_qid.get(p["qid"])
+            if not places:
+                problems.append(f"{did}[{p.get('index')}]: qid {p['qid']} vanished from the rebuild")
+                mapped.append(p)
+                continue
+            index = p.get("index") if p.get("index") in places else places[0]
+            mapped.append({**p, "index": index} if index != p.get("index") else p)
+        out[did] = mapped
+    return out, problems
 
 
 def shown(path, root) -> Path:
