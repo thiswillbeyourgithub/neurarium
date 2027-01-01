@@ -86,12 +86,28 @@ def undecided(judged: dict, offered: dict) -> list[str]:
     return sorted(set(offered) - set(judged))
 
 
+def vanished_filed(cache: Path, out: dict[str, list]) -> dict[str, int]:
+    """The drugs the existing cache holds rows for that the new output drops, with their
+    row counts. ``run`` rewrites the cache from the judged file alone, so a drug that
+    falls out of both the judged file and the fresh offering would lose its filed rows
+    silently; the write is refused while any such drug exists (``--force`` overrides)."""
+    if not cache.exists():
+        return {}
+    old = worklist_io.read(cache, required=False, default={}) or {}
+    return {did: len(rows) for did, rows in old.get("drugs", {}).items()
+            if rows and did not in out}
+
+
 def run(doc: str, judged_path: Path, build, gate_fn, cache: Path, label: str) -> int:
     """The shared command line: gate the judged file against a fresh ``build()`` with
-    ``gate_fn(judged, offered, drug_ids, pages)`` and write ``{"drugs": out}`` to ``cache``."""
+    ``gate_fn(judged, offered, drug_ids, pages)`` and write ``{"drugs": out}`` to ``cache``.
+    The write is refused (exit 1) when a drug the cache files rows for is absent from the
+    new output, whatever the reason; ``--force`` writes anyway and says so."""
     ap = argparse.ArgumentParser(description=doc,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true", help="report without writing")
+    ap.add_argument("--force", action="store_true",
+                    help="write even when filed drugs vanish from the new output")
     ap.add_argument("--judged", type=Path, default=judged_path)
     args = ap.parse_args()
     judged = worklist_io.read(args.judged)
@@ -103,6 +119,14 @@ def run(doc: str, judged_path: Path, build, gate_fn, cache: Path, label: str) ->
     pending = undecided(judged, offered)
     if pending:
         print(f"[warn] {len(pending)} offered drug(s) not judged: {', '.join(pending)}")
+    dropped = vanished_filed(cache, out)
+    for did, n in sorted(dropped.items()):
+        print(f"[drop] {did}: {n} filed row(s) would be dropped "
+              f"(absent from the new output)")
+    if dropped and not args.force:
+        print("[refuse] write refused: re-run with --force to drop them, "
+              "or restore the drug's candidates")
+        return 1
     n = sum(len(v) for v in out.values())
     print(f"[ok] {n} {label} node(s) over {len(out)} drug(s), {len(rejected)} rejected")
     if not args.dry_run:

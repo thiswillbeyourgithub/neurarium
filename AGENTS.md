@@ -203,6 +203,8 @@ Full detail: [`docs/DRUGS.md`](docs/DRUGS.md).
 - Roster scope is **CNS-active, not psychiatric**: a drug belongs when it acts on a modeled target (exclusions in `docs/DRUGS.md`; open sourcing gaps in `docs/SOURCING_GAPS.md`).
 - Drugs live in `tools/data/drugs_data.jsonl`, never in `public/data/`. Stahl bindings are **strictly dump-sourced** and never overwritten (a target Stahl omits may be added from a judged Wikipedia sentence); non-Stahl drugs get bindings from **PDSP Ki**.
 - Every LLM pass is four steps: fetcher offers candidates with **no verdict** -> LLM answers by **index** echoing the candidate's `qid` (`tools/pipeline/judged.py`, a shifted worklist is refused) -> applier gates (`tools/pipeline/gate.py`) and is **sole writer** -> `recheck_quotes.py` stamps the judge. An `extraction: "code"` path needs no recheck.
+- A rebuilt worklist shifts judged indices: `tools/sourcing/reanchor_picks.py <fetcher_module> [--write]` re-maps each pick onto the candidate carrying its qid and refuses to write while any pick is unmappable.
+- An applier on `tools/sourcing/drug_effect_gate.py` refuses to write (exit 1) when a drug the cache files rows for is absent from the new output; `--force` overrides.
 - A hand-recorded Ki carries `ki.source.curated: true`, so `fetch_ki.py --apply` never strips it.
 
 ## Drug metabolism
